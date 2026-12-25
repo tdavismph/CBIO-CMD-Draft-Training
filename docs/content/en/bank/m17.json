@@ -379,5 +379,395 @@
 "M",
 "N"
 ]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 36 yes and 9 no. What is the score?",
+"why": "36 / 45 x 100 = 80 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 28 yes, 12 no and 10 that did not apply. What is the score?",
+"why": "28 / (28 + 12) = 0.7. The ten that did not apply are left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 70.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"17.3"
+],
+"q": "What score should each worker reach on each checklist, according to the Care Groups manual?",
+"why": "The manual's program goal is that 80 of every 100 checklists in a quarter reach that level. The CMD Register sets 70 percent for Leader Neighbors and 80 for Trainers.",
+"fields": [
+{
+"pre": "",
+"post": "percent or more.",
+"ans": [
+"80"
+],
+"why": ""
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "Why are steps that did not apply left out of the score?",
+"why": "Only steps that could be answered yes or no are counted.",
+"opts": [
+{
+"t": "A worker cannot be marked down for something that did not arise",
+"ok": true
+},
+{
+"t": "To make the arithmetic shorter for the supervisor",
+"ok": false
+},
+{
+"t": "So that every worker can reach 100 percent",
+"ok": false
+},
+{
+"t": "Because the checklist counts each of them as a \"no\"",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "A Leader Neighbor scores 88 percent, and did not ask about warning signs. What should her Trainer conclude?",
+"why": "The steps do not all weigh the same. Read the steps, not only the total.",
+"opts": [
+{
+"t": "The score is good and the visit was unsafe. That step is coached at once",
+"ok": true
+},
+{
+"t": "The score is above target, so nothing needs to be said",
+"ok": false
+},
+{
+"t": "The checklist is wrong and should not be used",
+"ok": false
+},
+{
+"t": "She should be replaced before her next visit",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"17.4"
+],
+"q": "Where and when is feedback given?",
+"why": "Private feedback, soon after the visit, is heard and remembered.",
+"fields": [
+{
+"pre": "In private, the same",
+"post": ".",
+"ans": [
+"day"
+],
+"why": ""
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "How does the feedback conversation begin?",
+"why": "Then ask her how she thinks it went. Most workers name their own weak points.",
+"opts": [
+{
+"t": "With what the worker did well, point by point",
+"ok": true
+},
+{
+"t": "With the score, as a percentage",
+"ok": false
+},
+{
+"t": "With the most serious mistake",
+"ok": false
+},
+{
+"t": "With a warning about the next observation",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"17.4"
+],
+"q": "How many good points does the manual ask for with each point to improve?",
+"why": "Focusing on what people do well helps them learn faster.",
+"fields": [
+{
+"pre": "",
+"post": "good points for each point to improve.",
+"ans": [
+"3 | three"
+],
+"why": ""
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "Which is the most useful praise?",
+"why": "Exact praise tells the worker what to keep doing.",
+"opts": [
+{
+"t": "\"You asked his daughter to sit with us, and she offered to remind him\"",
+"ok": true
+},
+{
+"t": "\"Good work. That was a very good visit, from start to finish\"",
+"ok": false
+},
+{
+"t": "\"You are my best Leader Neighbor, and I tell the others so\"",
+"ok": false
+},
+{
+"t": "\"That was fine. I have nothing to add about how you visit\"",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "How does the feedback conversation end?",
+"why": "It ends with a commitment and on a strong point.",
+"opts": [
+{
+"t": "She says what she will work on, and names again what she did well",
+"ok": true
+},
+{
+"t": "The supervisor reads the list of faults once more",
+"ok": false
+},
+{
+"t": "She signs the checklist, and a warning if below target",
+"ok": false
+},
+{
+"t": "The supervisor says when the stipend will be reviewed",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.5"
+],
+"q": "Five of six workers miss the same step on the checklist. What does this suggest?",
+"why": "Shared gaps need training. Individual gaps need coaching.",
+"opts": [
+{
+"t": "A gap in training or in the system, to be addressed for the whole group",
+"ok": true
+},
+{
+"t": "Five careless workers, who each need a warning",
+"ok": false
+},
+{
+"t": "A fault in the one worker who did not miss it",
+"ok": false
+},
+{
+"t": "Nothing that a supervisor can act on",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "What does the observer do during the visit?",
+"why": "The observer does not interrupt or comment. She steps in only if someone could be harmed.",
+"opts": [
+{
+"t": "Sits to one side, stays silent, and answers each step",
+"ok": true
+},
+{
+"t": "Corrects each mistake at once, as it happens",
+"ok": false
+},
+{
+"t": "Takes over the visit if the worker falters",
+"ok": false
+},
+{
+"t": "Talks with the neighbors about the worker",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "When does the observer step in during a visit?",
+"why": "The person's safety comes before the observation. She steps in quietly, and they talk afterward.",
+"opts": [
+{
+"t": "When a warning sign is being missed, or harmful advice is about to be given",
+"ok": true
+},
+{
+"t": "Whenever a step is done in the wrong order",
+"ok": false
+},
+{
+"t": "When the visit is taking longer than planned",
+"ok": false
+},
+{
+"t": "Never, whatever happens in the house",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "Before the visit begins, what does the observer do?",
+"why": "The worker and the family both know why the observer is there. Readings are private.",
+"opts": [
+{
+"t": "Tells the worker what she will do, and asks the family whether she may stay",
+"ok": true
+},
+{
+"t": "Waits outside the door, so the family does not know she is there",
+"ok": false
+},
+{
+"t": "Tells the family that the worker is being tested today",
+"ok": false
+},
+{
+"t": "Opens the person's record and reads out the last readings",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
 }
 ]

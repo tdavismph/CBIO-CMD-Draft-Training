@@ -1,0 +1,966 @@
+{
+"id": "m17-l2",
+"comps": [
+"17.3",
+"17.4",
+"17.5",
+"17.6"
+],
+"sources": [
+"Food Security and Nutrition Network Social and Behavioral Change Task Force (2014). Care Groups: A Training Manual for Program Design and Implementation. The TOPS Program. https://coregroup.org/wp-content/uploads/media-backup/documents/Resources/Tools/tops_care_group_training_manual_2014.pdf . Lesson 12, \"QIVCs and Giving Feedback\": what a Quality Improvement and Verification Checklist is and its three purposes; the checklist for facilitating a meeting; how to observe; the score; the goals of 80 percent; the steps for giving feedback.",
+"CMD Register, build 0.64, and the CMD Register Training, lessons 3.3, 3.4 and 4.3: two checklists (a home visit, 50 steps; a group session, 42 steps); each step answered Yes, No or Not applicable; the score is the Yes answers out of the Yes and No answers; ratings from 1 to 10; the Save button shows the score; feedback begins with praise, then what to do better, and the score is mentioned when it is 70 percent or higher; targets of 70 percent for Leader Neighbors and 80 percent for Trainers; a repeat observation after four weeks; the Promoter's tables of the steps most often not done and of the workers who need most support; My results on the Leader Neighbor's tablet.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9: skill checklists used during field visits; pairing a weaker worker with a stronger one."
+],
+"unverified": [
+"The Care Groups manual was read through a web reading tool, in paraphrase. Page numbers, the wording of the feedback steps and the scoring rule should be checked against the PDF.",
+"The manual lists twenty steps for giving feedback. The lesson groups them into seven, and begins with praise before asking the worker's own view, as the CMD Register Training does. The grouping and the order were made for this course.",
+"The rule that an observer steps in when a warning sign is being missed, or when advice that could harm is about to be given, was written for this course. The manual says only that the observer does not interrupt.",
+"The advice to speak of the steps and not of the number when a score is below target is the course's reading of the Register Training.",
+"The tables of six workers' scores, the scenario and the readings of them are invented for practice."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"A checklist for watching a worker at work",
+"How to work out the score by hand",
+"How to give feedback",
+"How to use scores across a Care Group"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you saw what supportive supervision is, and you planned a month of it.\nThe heart of supervision is watching the worker at work. This lesson gives you the tool for that. It is a checklist with a long name: the Quality Improvement and Verification Checklist. People call it the QIVC.\nYou will learn what it is and how to use it while you watch. You will work out a score by hand. You will learn how to give feedback so that the worker leaves encouraged and clear about what to change. And you will use the scores of a whole Care Group to decide where training and support should go.\nIn this design the checklist is used most by Leader Neighbor Trainers (Care Group Promoters), who observe their Leader Neighbors (Care Group Volunteers). Promoters (nurse supervisors) use it to observe the Trainers. You will teach it to both.\nYou will need paper and a pencil."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 32 answers of \"yes\" and 8 of \"no\". What is the score?",
+"why": "32 / (32 + 8) = 0.8. Times 100 = 80 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Try this first.\nA Trainer watches a Leader Neighbor make a home visit. She answers forty steps of her checklist: thirty-two with yes and eight with no. What is the score, as a percentage?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What the checklist is for",
+"points": [
+"A list of what good work looks like, step by step",
+"Each step is answered yes or no",
+"It is for improvement, never for shaming"
+],
+"visual": {
+"type": "steps",
+"args": [
+"To encourage ; To monitor ; To improve"
+]
+},
+"nar": "A QIVC is a list of the things a worker should do during one task, written as steps that can be answered yes or no. Did she greet the family? Did she ask about each warning sign? Did she ask what would make the advice hard to follow?\nThe Care Groups manual gives it three purposes: to encourage, to monitor and to improve.\nTo encourage. The checklist shows the worker, step by step, how much she does well. Most workers are surprised by how long that list is.\nTo monitor. The score lets the supervisor and the program follow quality over time.\nTo improve. The steps answered no are exactly the things to work on.\nThe manual insists on one point. The checklist is for improvement. It is not for failing or shaming a worker.\nIt can be used with anyone who teaches or leads: a Leader Neighbor at a home visit or with her group, a Trainer leading her Care Group. The manual notes that it is the main tool of supervision for volunteers, who are not employees and have no other review.\nThe CMD Register holds two such checklists, one for a home visit and one for a group session. The observer answers on her tablet while she watches, and the Register works out the score. You should still be able to do it by hand, on paper, on the day a tablet fails."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What is on it",
+"points": [
+"A good step can be seen or heard",
+"The same list is used for every worker",
+"Some steps protect people from harm"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard ; check"
+]
+},
+"table": [
+[
+"Group of steps",
+"Examples"
+],
+[
+"Method",
+"Seating, voice, pace, words people understand, checking that people understood"
+],
+[
+"Discussion",
+"Asking about what people do now, asking what makes it hard, asking for a commitment"
+],
+[
+"The task itself",
+"Warning signs asked. Blood pressure taken properly. Reading entered as shown. No advice on medicine"
+],
+[
+"Content",
+"Were the messages correct and relevant?"
+]
+],
+"nar": "What is on a checklist? The Care Groups manual gives one for leading a group meeting, in three groups of steps.\nThe first is about method. How did she arrange the seating? Could everyone hear her? Did she go at a pace they could follow? Did she use words people understand? Did she check that they had understood?\nThe second is about discussion. Did she ask what people do now? Did she ask what could make the new practice hard? Did she draw out the quiet people? Did she ask each person to commit to trying something?\nThe third is about content. Was what she taught correct? Was it relevant?\nA checklist for a home visit adds the steps of the task itself. In this work those are the steps of Module 14. Did she ask about each warning sign? Was the blood pressure taken properly? Did she enter the reading exactly as the machine showed it? Did she stay within her role, with no diagnosis and no advice on doses?\nNotice what kind of steps these are. Each one can be seen or heard. \"Was she a good visitor?\" cannot be answered. \"Did she let the person rest five minutes before the reading?\" can.\nThe Register's home visit checklist has fifty steps, and its group session checklist has forty-two. Module 15 looks at them more closely. Your project may use these, or write its own.\nWhatever list you use, use the same one for every worker. Then the scores can be compared."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "How to observe",
+"points": [
+"Do not interrupt, correct or comment",
+"Answer what you see, not what you expect",
+"Step in only if someone could be harmed"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Before: tell the worker what you will do, and ask the family's leave ; During: sit to one side, stay silent, and answer each step ; After: work out the score, away from the family ; Then: give feedback in private"
+]
+},
+"nar": "How you watch matters as much as what you mark.\nBefore the visit, tell the worker what you will do. You will watch, you will not speak, and afterward you will talk together. Ask the family whether they are willing to have you there. A person's readings are private, and a second visitor needs the person's leave.\nDuring the visit, sit to one side. Stay silent. The manual is firm that the observer does not interrupt or comment. If you correct a Leader Neighbor in front of a family, you take away the family's trust in her, and you will see a nervous performance for the rest of the visit.\nAnswer each step as you see it: yes, no, or not applicable. Answer what happened, not what you know she can do on a better day.\nThere is one exception, which this course adds. If she is about to miss a warning sign, or to give advice that could harm, the person comes first. Step in quietly: \"May I ask one question?\" Then talk about it afterward.\nAfter the visit, look at the score away from the family. On paper, work it out then. On the tablet, the Register shows it when you save.\nThen give feedback, in private, the same day."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Working out the score",
+"points": [
+"Steps that did not apply are left out",
+"The manual's goal for each worker: 80 percent or more",
+"The Register's targets: 70 percent for Leader Neighbors, 80 percent for Trainers"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Score = number of \"yes\" / (number of \"yes\" + number of \"no\") x 100"
+]
+},
+"table": [
+[
+"A checklist of 50 steps",
+"Count"
+],
+[
+"Yes",
+"33"
+],
+[
+"No",
+"11"
+],
+[
+"Not applicable",
+"6"
+],
+[
+"Score",
+"33 / (33 + 11) = 75 percent"
+]
+],
+"nar": "The score is simple arithmetic.\nCount the steps answered yes. Count the steps answered no. Leave out the steps that did not apply. Divide the number of yes answers by the number of yes and no answers together. Multiply by one hundred.\nTake the example in the table. A checklist has fifty steps. Thirty-three are answered yes, eleven no, and six did not apply. Thirty-three plus eleven is forty-four. Thirty-three divided by forty-four is zero point seven five. The score is seventy-five percent.\nWhy leave out the steps that did not apply? Suppose a step asks whether she explained a referral, and nobody needed one. She cannot be marked down for something that did not arise. Dividing by fifty would have given sixty-six percent, which is unfair to her.\nWhat is a good score? The Care Groups manual sets two goals. Each worker should reach eighty percent or more on each checklist. And across the program, eighty of every hundred checklists filled in during a quarter should reach that level.\nThe CMD Register sets its targets a little differently: seventy percent for Leader Neighbors and eighty for Trainers. A program can change them.\nThe score also sets the pace of supervision. In the manual, a worker below eighty percent is observed every month until she has reached it twice in a row. In the Register, anyone below target is observed again after four weeks.\nOne caution. The steps do not all weigh the same. A Leader Neighbor can score well and still have missed the warning signs. Read the steps, not only the total."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Giving feedback",
+"points": [
+"Three good points for each point to improve",
+"Be exact: say what you saw",
+"End on what she does well"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. In private, the same day ; 2. Go through what she did well, point by point ; 3. Ask her: how do you think it went? ; 4. Then the points to improve, a few at a time ; 5. Show the correct way, and find solutions together ; 6. She says what she will work on, and commits to it ; 7. She says again what she did well"
+]
+},
+"nar": "A score helps no one until it is talked through. The Care Groups manual lists twenty steps for giving feedback. This course groups them into seven.\nOne. Give feedback in private, the same day. On the path home is fine. In front of the family is not.\nTwo. Go through what she did well, point by point. Be exact. \"You did well\" teaches nothing. \"You asked his daughter to sit with us, and she said she would remind him about his tablets\" tells her what to keep doing.\nThree. Ask her. How do you think the visit went? Most workers name their own weak points, and it is easier to hear them in one's own voice.\nFour. Then the points to improve. The manual's rule is three good points for each point to improve. Choose the few that matter most. A worker who is handed ten faults will mend none. Steps that protect people come first: the warning signs, the method of the reading, the limits of her role.\nFive. For each point, show the correct way, and find solutions together. For a step on blood pressure, show it with the machine, on her own arm. What would help her remember the five minutes of rest?\nSix. Ask her to say in her own words what she will work on. Add anything she left out. Ask for her commitment.\nSeven. Ask her to say again what she did well, and add any strong point she missed. The conversation ends on that.\nWhat about the number? The Register Training advises mentioning the score when it has reached the target. When it has not, speak of the steps. She can see her own scores on her tablet, under My results, and a number given without a way forward only discourages.\nThe manual explains why so much weight falls on the good points. It cites a study of people learning to bowl. Those who were shown what they did right improved faster than those who were shown their mistakes."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Using scores across a Care Group",
+"points": [
+"Read down the list of workers: who needs support?",
+"Read across the steps: what does everyone find hard?",
+"Individual gaps need coaching. Shared gaps need training"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; group"
+]
+},
+"table": [
+[
+"Leader Neighbor",
+"Score",
+"Asked about each warning sign",
+"Asked about the last commitment",
+"Agreed one small action"
+],
+[
+"A",
+"92",
+"Yes",
+"Yes",
+"Yes"
+],
+[
+"B",
+"86",
+"Yes",
+"No",
+"Yes"
+],
+[
+"C",
+"78",
+"Yes",
+"No",
+"Yes"
+],
+[
+"D",
+"74",
+"Yes",
+"No",
+"Yes"
+],
+[
+"E",
+"62",
+"No",
+"No",
+"No"
+],
+[
+"F",
+"58",
+"No",
+"No",
+"Yes"
+]
+],
+"nar": "One checklist helps one worker. A set of checklists helps the Promoter and the coordinator.\nThe table shows six Leader Neighbors of one Care Group, observed at home visits, with invented figures. It gives each score, and three of the steps.\nRead it in two directions.\nRead down the list of workers. Four have reached the Register's target of seventy percent. Two, E and F, are below. Each is observed again after four weeks, and each could be paired with A, as the 2005 manual advises.\nNow read across the steps. \"Asked about the last commitment\" is answered no for five of the six. That is not five separate weaknesses. It is one gap in training. The answer is to teach that step again at a Care Group meeting, and to look at how it was taught the first time.\n\"Asked about each warning sign\" is answered no for only two, the same two with low scores. That is a matter for coaching those two, and at once, because it is a matter of safety. Until they have been observed again, they should not visit alone.\nSo the rule is this. A gap in one worker calls for coaching. A gap shared by most workers calls for training, or for a change in the system.\nLast, check the program's goal. Four of six checklists reached the target. That is sixty-seven percent, below the goal of eighty in every hundred.\nThe Register does this reading for the Promoter. Her Quality page lists the steps most often not done, and the workers who need the most support.\nFollow the scores from quarter to quarter. A Care Group whose scores rise is one whose supervision is working."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: work out the score",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "Three checklists. First: 40 yes, 10 no. Second: 28 yes, 14 no, 8 that did not apply. Third: 34 yes, 6 no, 10 that did not apply.",
+"why": "First: 40 / 50 = 80 percent. Second: 28 / 42 = 67 percent. The eight steps that did not apply are left out. Third: 34 / 40 = 85 percent.",
+"fields": [
+{
+"label": "First score",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "percent"
+},
+{
+"label": "Second score",
+"ans": 67.0,
+"tol": 0.5,
+"unit": "percent"
+},
+{
+"label": "Third score",
+"ans": 85.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 27 yes, 9 no and 14 that did not apply. A new Trainer writes 54 percent. What did she do wrong?",
+"why": "Steps that do not apply are left out of the sum.",
+"opts": [
+{
+"t": "She divided by all 50 steps. The score is 27 / 36, which is 75 percent",
+"ok": true
+},
+{
+"t": "Nothing. The score is 54 percent",
+"ok": false
+},
+{
+"t": "She should have counted the steps that did not apply as yes",
+"ok": false
+},
+{
+"t": "She should have divided 27 by 9",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Work these out by hand. Give each answer to the nearest whole number."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: give the feedback",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"17.4"
+],
+"q": "Feedback after a visit",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You and Abena leave the house. The family is still at the door. Abena looks at you anxiously.",
+"who": "Abena",
+"say": "\"Was it bad? Tell me now.\"",
+"ch": [
+[
+"\"Let us walk to the meeting place and talk there. I saw several things I want to tell you about.\"",
+"private"
+],
+[
+"\"You forgot the warning signs. That is the most serious mistake a Leader Neighbor can make.\"",
+"public"
+]
+]
+},
+"public": {
+"id": "public",
+"end": "bad",
+"title": "Abena is shamed in front of the family",
+"text": "The family hears that their Leader Neighbor has failed. Abena hears nothing else you say. Feedback is given in private, and it begins with what she did well."
+},
+"private": {
+"id": "private",
+"ctx": "At the meeting place, you tell Abena three things you saw her do well, with examples. She says the family was friendly, but that she felt hurried.",
+"who": "Abena",
+"say": "\"What should I do better?\"",
+"ch": [
+[
+"Raise the warning signs and the rest before the reading. Show the reading on her own arm. Ask what would help her, and agree what she will practise",
+"good"
+],
+[
+"Read her all fifteen steps answered \"no\", one after another, and give her the score",
+"list"
+]
+]
+},
+"list": {
+"id": "list",
+"end": "bad",
+"title": "Abena goes home discouraged",
+"text": "She remembers that she scored 66 and that there were fifteen faults. She does not remember what to do differently. A few points, each with a way forward, would have served her better."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "Abena knows what to keep and what to change",
+"text": "She herself says that the warning signs come first, before anything else, and that she will read each one aloud from the tablet. You take her blood pressure after five minutes of sitting, and she sees the difference. She commits to both for every visit this month. You end by asking her to name what she did well. The man's reading will be taken again, and you will observe her again in four weeks."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"review"
+]
+},
+"nar": "You are a Trainer. You have just watched a Leader Neighbor, Abena, make a home visit. Her score is sixty-six percent. She greeted the family warmly, asked who could stay before she spoke of readings, and used the counselling page well. She took the blood pressure as soon as the man had walked in from his field, with no rest. And she did not ask about each warning sign. Choose what you do."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: read the scores",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"17.5"
+],
+"q": "Which finding calls for teaching the whole Care Group again?",
+"why": "A gap shared by most workers is a gap in training. A gap in one worker calls for coaching.",
+"opts": [
+{
+"t": "\"Asked what makes it hard\" is answered no for four of the six",
+"ok": true
+},
+{
+"t": "\"Used the flipchart pictures\" is answered no for number 6 only",
+"ok": false
+},
+{
+"t": "Number 1 scored 92 percent, the highest of the six",
+"ok": false
+},
+{
+"t": "\"Asked each person for a commitment\" is yes for number 2",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.5"
+],
+"q": "What should the Trainer do about Leader Neighbor 6?",
+"why": "Below target, a worker is observed again after four weeks. Pairing with a stronger worker helps.",
+"opts": [
+{
+"t": "Coach her, pair her with 1 or 2, and observe her again in four weeks",
+"ok": true
+},
+{
+"t": "Ask her neighbors to choose someone else in her place",
+"ok": false
+},
+{
+"t": "Leave her alone, since she gives her time freely",
+"ok": false
+},
+{
+"t": "Wait and see whether her score is better in six months",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.5"
+],
+"q": "How many of the six checklists reached 70 percent or more, as a percentage of all six?",
+"why": "Three of six: numbers 1, 2 and 3. 3 / 6 = 50 percent, below the goal of 80 in every hundred.",
+"fields": [
+{
+"label": "Checklists at target",
+"ans": 50.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "flip",
+"comp": [
+"17.1"
+],
+"q": "Recall Module 17. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"How does the Care Groups manual define supportive supervision?",
+"Mentoring and coaching, so that the worker gains independence, confidence and skill",
+"Records are still checked. The purpose is to help the worker reach the standard."
+],
+[
+"How is a checklist score worked out?",
+"Yes answers, divided by yes plus no, times 100",
+"Steps that did not apply are left out."
+],
+[
+"How does the feedback conversation begin?",
+"In private, with what she did well, point by point",
+"Then ask her how she thinks it went."
+],
+[
+"Five of six workers miss the same step on the checklist. What does this suggest?",
+"A gap in training or in the system",
+"Address it for the whole group."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to supervise with a quality checklist?",
+"why": "",
+"levels": [
+"Not yet",
+"I could observe and score",
+"I could give feedback",
+"I could read a group's scores"
+],
+"tips": [
+"Go through lesson 1 again: supervision that supports, and the plan for a month.",
+"Score one observed visit. Leave out the steps that did not apply.",
+"Practise the feedback conversation with a colleague, as in this lesson.",
+"Look at one Care Group's scores step by step. Find what several workers miss."
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Leader Neighbor",
+"Score",
+"Used the flipchart pictures",
+"Asked what makes it hard",
+"Asked each person for a commitment"
+],
+[
+"1",
+"92",
+"Yes",
+"Yes",
+"Yes"
+],
+[
+"2",
+"85",
+"Yes",
+"Yes",
+"Yes"
+],
+[
+"3",
+"76",
+"Yes",
+"No",
+"Yes"
+],
+[
+"4",
+"68",
+"Yes",
+"No",
+"Yes"
+],
+[
+"5",
+"64",
+"Yes",
+"No",
+"Yes"
+],
+[
+"6",
+"55",
+"No",
+"No",
+"No"
+]
+],
+"nar": "A Trainer has observed her six Leader Neighbors teaching their group lessons. Use the table. The target is seventy percent."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the worker disagrees with an answer?",
+"a": "Listen. Ask her to describe what she did. If she is right, change the answer. If you still differ, agree to look for that step together at the next visit. The checklist is a tool for talking, and the talk matters more than the mark."
+},
+{
+"q": "What if a worker scores 100 percent?",
+"a": "Tell her so, with examples. Ask what she would like to learn next, and whether she would let a colleague watch her visits. Then observe her less often, but do not stop."
+},
+{
+"q": "What if a Trainer gives every Leader Neighbor a high score?",
+"a": "Have the Promoter and the Trainer observe the same visit and compare their answers, step by step. Differences show where a step is unclear, or where a supervisor is being too kind to be useful."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 36 yes and 9 no. What is the score?",
+"why": "36 / 45 x 100 = 80 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 28 yes, 12 no and 10 that did not apply. What is the score?",
+"why": "28 / (28 + 12) = 0.7. The ten that did not apply are left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 70.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"17.3"
+],
+"q": "What score should each worker reach on each checklist, according to the Care Groups manual?",
+"why": "The manual's program goal is that 80 of every 100 checklists in a quarter reach that level. The CMD Register sets 70 percent for Leader Neighbors and 80 for Trainers.",
+"fields": [
+{
+"pre": "",
+"post": "percent or more.",
+"ans": [
+"80"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "Why are steps that did not apply left out of the score?",
+"why": "Only steps that could be answered yes or no are counted.",
+"opts": [
+{
+"t": "A worker cannot be marked down for something that did not arise",
+"ok": true
+},
+{
+"t": "To make the arithmetic shorter for the supervisor",
+"ok": false
+},
+{
+"t": "So that every worker can reach 100 percent",
+"ok": false
+},
+{
+"t": "Because the checklist counts each of them as a \"no\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "A Leader Neighbor scores 88 percent, and did not ask about warning signs. What should her Trainer conclude?",
+"why": "The steps do not all weigh the same. Read the steps, not only the total.",
+"opts": [
+{
+"t": "The score is good and the visit was unsafe. That step is coached at once",
+"ok": true
+},
+{
+"t": "The score is above target, so nothing needs to be said",
+"ok": false
+},
+{
+"t": "The checklist is wrong and should not be used",
+"ok": false
+},
+{
+"t": "She should be replaced before her next visit",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"17.4"
+],
+"q": "Where and when is feedback given?",
+"why": "Private feedback, soon after the visit, is heard and remembered.",
+"fields": [
+{
+"pre": "In private, the same",
+"post": ".",
+"ans": [
+"day"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "How does the feedback conversation begin?",
+"why": "Then ask her how she thinks it went. Most workers name their own weak points.",
+"opts": [
+{
+"t": "With what the worker did well, point by point",
+"ok": true
+},
+{
+"t": "With the score, as a percentage",
+"ok": false
+},
+{
+"t": "With the most serious mistake",
+"ok": false
+},
+{
+"t": "With a warning about the next observation",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"17.4"
+],
+"q": "How many good points does the manual ask for with each point to improve?",
+"why": "Focusing on what people do well helps them learn faster.",
+"fields": [
+{
+"pre": "",
+"post": "good points for each point to improve.",
+"ans": [
+"3 | three"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "Which is the most useful praise?",
+"why": "Exact praise tells the worker what to keep doing.",
+"opts": [
+{
+"t": "\"You asked his daughter to sit with us, and she offered to remind him\"",
+"ok": true
+},
+{
+"t": "\"Good work. That was a very good visit, from start to finish\"",
+"ok": false
+},
+{
+"t": "\"You are my best Leader Neighbor, and I tell the others so\"",
+"ok": false
+},
+{
+"t": "\"That was fine. I have nothing to add about how you visit\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "How does the feedback conversation end?",
+"why": "It ends with a commitment and on a strong point.",
+"opts": [
+{
+"t": "She says what she will work on, and names again what she did well",
+"ok": true
+},
+{
+"t": "The supervisor reads the list of faults once more",
+"ok": false
+},
+{
+"t": "She signs the checklist, and a warning if below target",
+"ok": false
+},
+{
+"t": "The supervisor says when the stipend will be reviewed",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.5"
+],
+"q": "Five of six workers miss the same step on the checklist. What does this suggest?",
+"why": "Shared gaps need training. Individual gaps need coaching.",
+"opts": [
+{
+"t": "A gap in training or in the system, to be addressed for the whole group",
+"ok": true
+},
+{
+"t": "Five careless workers, who each need a warning",
+"ok": false
+},
+{
+"t": "A fault in the one worker who did not miss it",
+"ok": false
+},
+{
+"t": "Nothing that a supervisor can act on",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "What does the observer do during the visit?",
+"why": "The observer does not interrupt or comment. She steps in only if someone could be harmed.",
+"opts": [
+{
+"t": "Sits to one side, stays silent, and answers each step",
+"ok": true
+},
+{
+"t": "Corrects each mistake at once, as it happens",
+"ok": false
+},
+{
+"t": "Takes over the visit if the worker falters",
+"ok": false
+},
+{
+"t": "Talks with the neighbors about the worker",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "When does the observer step in during a visit?",
+"why": "The person's safety comes before the observation. She steps in quietly, and they talk afterward.",
+"opts": [
+{
+"t": "When a warning sign is being missed, or harmful advice is about to be given",
+"ok": true
+},
+{
+"t": "Whenever a step is done in the wrong order",
+"ok": false
+},
+{
+"t": "When the visit is taking longer than planned",
+"ok": false
+},
+{
+"t": "Never, whatever happens in the house",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "Before the visit begins, what does the observer do?",
+"why": "The worker and the family both know why the observer is there. Readings are private.",
+"opts": [
+{
+"t": "Tells the worker what she will do, and asks the family whether she may stay",
+"ok": true
+},
+{
+"t": "Waits outside the door, so the family does not know she is there",
+"ok": false
+},
+{
+"t": "Tells the family that the worker is being tested today",
+"ok": false
+},
+{
+"t": "Opens the person's record and reads out the last readings",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. Some need a calculation. You need four correct to pass."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 17 has the scoring formula, the goals, the steps for observing, and the seven steps of feedback. Role-play kit 6 lets supervisors practise feedback with one another.\nIn the next module you will use what the Register and the surveys have gathered, to review serious events and the care cascade and decide what to change."
+}
+],
+"module": 17,
+"title": "Quality checklists: scoring and feedback",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1963
+}
