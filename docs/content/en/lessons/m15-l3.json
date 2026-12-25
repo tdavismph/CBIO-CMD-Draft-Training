@@ -6,14 +6,14 @@
 "sources": [
 "Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 6 with Handouts 1 and 2 (roles and responsibilities of the volunteer, promoter, supervisor and coordinator) and Lesson 7 with Handout 3 (what motivates volunteers; low-cost recognition; incentives to avoid). Lesson 3, Handout 3 (volunteers try the behaviors first).",
 "CBIO Lecture Transcripts, Lecture 10, 10:35 to 20:35 and 29:45 to 45:12 (Henry Perry, Alma Dominguez, Ann Carubo, Tom Davis): what volunteers gain; women who had not left their homes; volunteers caring for one another; not overworking volunteers; why volunteers are not paid; an attempt to pay volunteers that failed. Lecture 04, 23:45: three to four hours a week.",
-"Ghana project narrative, version 8, work plan of 14 December 2026, skills-by-cadre note and answers to questions on the Ghana design: the Leader Neighbor (elected, a modest stipend, a tablet, a badge and T-shirt, a yearly gift, public recognition; six hours a week or less; about 26 households); the Trainer (a stipended community worker; one Care Group of about seven Leader Neighbors; meetings twice a month; coaching visits in the alternate week; a little over 20 hours a month); the Promoter (a nurse, Community Health Officer; trains and supervises the Trainers, checks again the highest readings, does the finger-prick tests, manages referrals; meets the Trainers monthly); a part-time field coordinator; the reasons given for a stipend (the work is heavier and more clinical); the lower stipend in the last three months and the stipend after the project to test whether work continues; congregations asked to carry recognition afterwards.",
+"Ghana project narrative, version 8, work plan of 14 December 2026, skills-by-cadre note and answers to questions on the Ghana design: the Leader Neighbor (elected, a modest stipend, a tablet, a badge and T-shirt, a yearly gift, public recognition; six hours a week or less; about 26 households); the Trainer (a stipended community worker; one Care Group of about seven Leader Neighbors; meetings twice a month; coaching visits in the alternate week; a little over 20 hours a month); the Promoter (a nurse, Community Health Officer; trains and supervises the Trainers, checks again the highest readings, does the finger-prick tests, manages referrals; meets the Trainers monthly); a part-time field coordinator; the reasons given for a stipend (the work is heavier and more clinical); the stipend paid for the 12 months of field work (Budget Calculator defaults of 25 December 2026); congregations asked to carry recognition afterwards.",
 "CMD Register, build 0.64: \"My results\" for a Leader Neighbor; \"My own check\"."
 ],
 "unverified": [
 "The manual was read through a reading tool, in parts and in paraphrase. The lists of duties are the manual's guidelines, shortened. The manual says each program writes its own job descriptions.",
 "The three motivators (feeling connected, valued and effective) are attributed in the manual to McCurley and Lynch. The original was not read.",
 "The statement that one project tried paying volunteers and closed the scheme is as told by Tom Davis in Lecture 10.",
-"The section on pay sets the manual's reasons against paying volunteers beside Ghana's decision to pay a modest stipend. The Ghana reasons are from the narrative. The list of what to watch (hours, expectations, what neighbors say, what happens when the stipend falls) is the course's own. Stipend amounts are left out of this public course. For review by the project lead.",
+"The section on pay sets the manual's reasons against paying volunteers beside Ghana's decision to pay a modest stipend. The Ghana reasons are from the narrative. The list of what to watch (hours, expectations, what neighbors say, what happens when the stipend ends) is the course's own. An earlier plan to lower the stipend in the last months as a test was dropped by the project lead on 25 December 2026 and is not taught. Stipend amounts are left out of this public course. For review by the project lead.",
 "The cases in the practice are invented."
 ],
 "slides": [
@@ -165,10 +165,10 @@
 "args": [
 "The manual: volunteers are not paid: The work is small enough to be given freely; Payment cannot be kept up after a project; Paying some sets neighbors against them; What is given freely is trusted",
 "",
-"Ghana: a modest stipend: The work is heavier and more clinical; Blood pressure, a tablet, referrals to follow; Up to six hours a week; The stipend is lowered at the end, to see what can last"
+"Ghana: a modest stipend: The work is heavier and more clinical; Blood pressure, a tablet, referrals to follow; Up to six hours a week; The stipend is paid by the grant, and ends with it"
 ]
 },
-"nar": "Should volunteers be paid? The manual's answer for a Care Group program is no. It gives four reasons.\nThe work is small. Ten or twelve neighbors, a meeting every two weeks, three or four hours a week. It is help that a person can give alongside her own life.\nPayment cannot be kept up. A project ends. A district health office cannot pay two hundred volunteers. Volunteers who were never paid can go on. In Mozambique, most were still visiting years after the projects closed.\nPayment divides. Tom Davis describes one project that tried paying volunteers. Jealousy and suspicion grew among the people they served, and the scheme was closed.\nAnd what is given freely is trusted. A neighbor who visits because she cares is heard differently from one who is paid to come.\nThe Ghana project decided otherwise, and says why. Its Leader Neighbors do more than the manual's volunteers. They measure blood pressure, record on a tablet, and follow each referral to its end, for up to six hours a week. The project judged that work of this weight should carry a modest stipend.\nIt also knows the risk, and tests it. In the last three months the stipend is lowered to a level that local sources might keep paying, and it continues for a short time after the project ends, to see whether the visits go on. The congregations are asked to carry recognition afterward.\nWhich is right? Nobody yet knows for this kind of work. What a coordinator can do is watch four things. The hours: do they stay under the limit? Expectations: is the stipend understood as support for a task, with an end date that everyone knows? The neighbors: is the Leader Neighbor still seen as one of them? And the end: what happens to the visits when the stipend falls?\nOne duty holds under either answer. If the work grows beyond what was agreed, the program has broken its side of the agreement. The answer then is to make the work smaller, not to ask for more goodwill."
+"nar": "Should volunteers be paid? The manual's answer for a Care Group program is no. It gives four reasons.\nThe work is small. Ten or twelve neighbors, a meeting every two weeks, three or four hours a week. It is help that a person can give alongside her own life.\nPayment cannot be kept up. A project ends. A district health office cannot pay two hundred volunteers. Volunteers who were never paid can go on. In Mozambique, most were still visiting years after the projects closed.\nPayment divides. Tom Davis describes one project that tried paying volunteers. Jealousy and suspicion grew among the people they served, and the scheme was closed.\nAnd what is given freely is trusted. A neighbor who visits because she cares is heard differently from one who is paid to come.\nThe Ghana project decided otherwise, and says why. Its Leader Neighbors do more than the manual's volunteers. They measure blood pressure, record on a tablet, and follow each referral to its end, for up to six hours a week. The project judged that work of this weight should carry a modest stipend.\nIt also knows the risk. The stipend is paid by the grant for the twelve months of field work, and the grant ends. The congregations are asked to carry recognition afterward. Whether anyone can carry a stipend is not yet known.\nWhich is right? Nobody yet knows for this kind of work. What a coordinator can do is watch four things. The hours: do they stay under the limit? Expectations: is the stipend understood as support for a task, with an end date that everyone knows? The neighbors: is the Leader Neighbor still seen as one of them? And the end: what happens to the visits when the stipend stops?\nOne duty holds under either answer. If the work grows beyond what was agreed, the program has broken its side of the agreement. The answer then is to make the work smaller, not to ask for more goodwill."
 },
 {
 "id": "s06",
@@ -587,23 +587,23 @@
 "comp": [
 "15.6"
 ],
-"q": "How does the Ghana project test whether the work can last?",
-"why": "The stipend falls to a level that local sources might keep paying.",
+"q": "A program pays its volunteers a stipend from a grant. Which of these should its coordinator watch?",
+"why": "Hours, expectations, how neighbors see the volunteer, and the end of the grant.",
 "opts": [
 {
-"t": "It lowers the stipend in the last months and watches whether the visits continue",
+"t": "Whether the hours stay within the limit, and what happens to the visits when the stipend stops",
 "ok": true
 },
 {
-"t": "It stops all visits for a month",
+"t": "Whether the volunteers spend the stipend wisely",
 "ok": false
 },
 {
-"t": "It asks the volunteers to pay a fee",
+"t": "Whether the stipend can be raised each year",
 "ok": false
 },
 {
-"t": "It does not test this",
+"t": "Nothing. A stipend removes the need to watch",
 "ok": false
 }
 ]
@@ -762,5 +762,5 @@
 "N"
 ],
 "kind": "std",
-"words": 1557
+"words": 1546
 }

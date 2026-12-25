@@ -92,7 +92,7 @@ And you tell the nurse the same day about anything urgent that a Leader Neighbor
 V: icon | handshake ; heart
 C: A few hours, given to your neighbors.
 N: This work is a few hours each week, given to the families near you.
-The project gives Leader Neighbors and Trainers a small stipend. It is thanks for your time. It is not a wage. The project has an end date, and the stipend will change before that date. Your Trainer or the nurse will tell you plainly when and how. Ask if you are not sure.
+The project gives Leader Neighbors and Trainers a small stipend. It is thanks for your time. It is not a wage. The stipend is paid by the project, and the project has an end date. Your Trainer or the nurse will tell you plainly when and how. Ask if you are not sure.
 You gain other things, and these can last. You learn new skills. You see neighbors get well and stay well. And people come to respect you.
 One rule protects you. If the work grows beyond what was agreed, say so. The project should make the work smaller again. It should not ask you for more and more.
 

@@ -5,7 +5,7 @@
 "4.4"
 ],
 "sources": [
-"CBIO+ Project Budget Calculator (14 December 2026), cardiometabolic disease settings and formulas: households are population divided by persons per household; Leader Neighbors are households divided by households for each Leader Neighbor; one Care Group for each Leader Neighbor Trainer; adults aged 35 or older about 30 percent of an urban population; about 3.6 persons per household in urban Ghana.",
+"CBIO+ Project Budget Calculator (cbio-igh/CBIOtools, calculator dated 25 December 2026), cardiometabolic disease settings and formulas: households are population divided by persons per household; Leader Neighbors are households divided by households for each Leader Neighbor; one Care Group for each Leader Neighbor Trainer; adults aged 35 or older about 30 percent of an urban population; about 3.6 persons per household in urban Ghana.",
 "Ghana project narrative, version 8, sections 4.1, 4.2 and 5 (48 Leader Neighbors, 7 Trainers, 2 Promoters for about 4,550 people; about 26 households for each Leader Neighbor; six hours a week or less). IGHA handover deck, slide 7 (about 11 or 12 patients, 15 at most, plus about 15 screening households). Answers to Barbara's questions (the Trainer's month: a little under 20.5 hours; about 10 households with high blood pressure and 2 with diabetes for each Leader Neighbor; a recheck surge in the first two months).",
 "Ghana work plan of 14 December 2026 (blood sugar screening: 48 groups, two Promoters, two or three sessions a week each, about five months for the first round).",
 "Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9, \"Estimate human resource needs\" (p. 94): the questions to ask, the factors that change the ratio, and the examples from Haiti and Bolivia.",
@@ -14,7 +14,7 @@
 ],
 "unverified": [
 "The lesson calls the Ghana figures \"planning ratios\". They are one project's plan, not tested standards. Whether they should be the course's starting ratios is for review.",
-"The Budget Calculator's default is 15 households for each Leader Neighbor, from an earlier design in which every household was visited monthly. The lesson uses the current Ghana plan of about 26 (about 11 or 12 monthly and about 15 for screening).",
+"The Budget Calculator's default is 26.4 households for each Leader Neighbor, the figure that gives the Ghana plan's 48 Leader Neighbors for 1,264 households. The lesson uses the plan's \"about 26\" (about 11 or 12 monthly and about 15 for screening); 26 exactly would round up to 49.",
 "The time allowed for visits in the workload check (about 45 minutes for a monthly visit, about 20 minutes for a screening visit, about 2 hours for the Neighbor Group lesson with preparation) was assumed for this lesson. No source gives these times. For review against what Leader Neighbors record.",
 "\"One Promoter for about four Trainers\" is taken from the Ghana numbers (2 Promoters, 7 Trainers), where the Promoters also do all blood sugar tests. No source gives a ratio.",
 "The worked example of 9,000 people, the scattered-villages scenario and its model answer were invented for this lesson.",

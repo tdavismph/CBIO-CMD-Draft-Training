@@ -1598,23 +1598,23 @@
 "comp": [
 "15.6"
 ],
-"q": "How does the Ghana project test whether the work can last?",
-"why": "The stipend falls to a level that local sources might keep paying.",
+"q": "A program pays its volunteers a stipend from a grant. Which of these should its coordinator watch?",
+"why": "Hours, expectations, how neighbors see the volunteer, and the end of the grant.",
 "opts": [
 {
-"t": "It lowers the stipend in the last months and watches whether the visits continue",
+"t": "Whether the hours stay within the limit, and what happens to the visits when the stipend stops",
 "ok": true
 },
 {
-"t": "It stops all visits for a month",
+"t": "Whether the volunteers spend the stipend wisely",
 "ok": false
 },
 {
-"t": "It asks the volunteers to pay a fee",
+"t": "Whether the stipend can be raised each year",
 "ok": false
 },
 {
-"t": "It does not test this",
+"t": "Nothing. A stipend removes the need to watch",
 "ok": false
 }
 ],
@@ -3455,7 +3455,7 @@
 "15.11"
 ],
 "q": "What is the limit of this evidence for a project on high blood pressure and diabetes?",
-"why": "No follow-up of Care Groups for long-term conditions was found. The Ghana project tests the question itself.",
+"why": "No follow-up of Care Groups for long-term conditions was found. A project of this kind has to go back and count for itself.",
 "opts": [
 {
 "t": "It all comes from programs for mothers and young children",
@@ -3578,23 +3578,23 @@
 "comp": [
 "15.11"
 ],
-"q": "How does the Ghana project test whether the work can last?",
+"q": "A program pays a stipend that nobody will be able to pay after the grant. What does this lesson advise?",
 "why": "Move to the level that can last while you are still there to see.",
 "opts": [
 {
-"t": "It lowers the stipend in the last three months to a level that might be kept up, and watches what happens",
+"t": "Find out before the end what level of support partners can carry, move to that level, and watch what happens",
 "ok": true
 },
 {
-"t": "It stops all visits for three months",
+"t": "Raise the stipend in the last months, as thanks",
 "ok": false
 },
 {
-"t": "It asks the households to pay for each visit",
+"t": "Say nothing until the last day",
 "ok": false
 },
 {
-"t": "It does not test this",
+"t": "Ask the households to pay for each visit",
 "ok": false
 }
 ],

@@ -5,15 +5,15 @@
 "5.4"
 ],
 "sources": [
-"CBIO+ Project Budget Calculator (cbio-igh/CBIOtools, version of 25 December 2026), the tab \"Cardiometabolic (Hypertension)\". Every result in this lesson was read from the calculator on 25 December 2026 with the settings stated on the slide (`qa/_bc.mjs` in the course repository repeats the runs).",
 "Lesson m05-l1 and its sources. Module 4 of this course (limits on the monthly list, the size of a Care Group, hours for volunteers).",
-"Ghana project narrative, version 8, sections 6 and 7 (the population was sized to the budget; 18 months allows six to twelve months of treatment before the last measurement)."
+"Ghana project narrative, version 8, sections 6 and 7 (the population was sized to the budget; 18 months allows six to twelve months of treatment before the last measurement).",
+"CBIO+ Project Budget Calculator (cbio-igh/CBIOtools, main branch, calculator dated 25 December 2026), the tab \"Cardiometabolic (Hypertension)\". Its default settings follow the Ghana plan. Every result in this lesson was read from the calculator on 25 December 2026 with the settings stated on the slide (`qa/_bc.mjs` in the course repository repeats the runs)."
 ],
 "unverified": [
-"All changes are given as percentages of the calculator's total at its example prices. They will differ with local prices. The lesson gives no amounts of money.",
-"The calculator has no stipend line for Leader Neighbors and counts 49 Leader Neighbors for the Ghana population where the plan has 48 (it rounds 48.6 up). Scenario 2 is therefore \"like Ghana\", not the Ghana budget.",
 "The judgments \"real saving\" and \"false saving\" for each change in scenario 3 are the course's own, reasoned from the limits in Module 4 and from the purpose of the project. For review.",
-"The MCH course's budget slider exercise is left out of this lesson."
+"The MCH course's budget slider exercise is left out of this lesson.",
+"All changes are given as percentages of the calculator's total at its placeholder prices. Prices differ between settings and from year to year, so the percentages will differ with local prices. The lesson gives no amounts of money.",
+"In scenario 3, \"12 months in all\" was run with 6 months of Leader Neighbor stipend and 9 months of Trainer stipend and Promoter support, and \"30 months\" with 24 and 27. The combination that reaches about one tenth (Care Groups of 10 and an area of 3,900 people) was found by trial in the calculator: 10.4 percent lower."
 ],
 "slides": [
 {
@@ -32,7 +32,7 @@
 "guide"
 ]
 },
-"nar": "In the last lesson you learned what drives the budget of a CBIO plus project on cardiometabolic disease: the size of the area, the structure, the parts of the project, prices, the length of the project and the reserve.\nNow you will use the calculator. You will run three scenarios. A scenario is one set of choices that you test to see its result.\nThe first checks the hand count you made in the last lesson. The second is a project like the one in Ghana. The third asks you to fit a plan to less funding than you hoped for, without breaking the method.\nOpen the calculator in another tab and keep it beside this lesson. If you cannot open it now, you can still follow. Every result you need is on the slides.\nI will give changes as percentages, not as amounts of money. The calculator shows amounts at its example prices."
+"nar": "In the last lesson you learned what drives the budget of a CBIO plus project on cardiometabolic disease: the size of the area, the structure, the parts of the project, prices, the length of the project and the reserve.\nNow you will use the calculator. You will run three scenarios. A scenario is one set of choices that you test to see its result.\nThe first checks the hand count you made in the last lesson. The second is the calculator's own example, which follows the Ghana plan. The third asks you to fit a plan to less funding than you hoped for, without breaking the method.\nOpen the calculator in another tab and keep it beside this lesson. If you cannot open it now, you can still follow. Every result you need is on the slides.\nI will give changes as percentages, not as amounts of money. The calculator shows amounts at its placeholder prices. Prices differ between settings and from year to year, so your own percentages will differ a little from mine."
 },
 {
 "id": "s02",
@@ -45,7 +45,7 @@
 "5.3"
 ],
 "q": "The population falls by about 15 percent. Everything else stays the same. What happens to the total?",
-"why": "In the calculator the total falls by 7 to 8 percent. The coordinator, the study visit, the surveys, community entry and the support for the nurses cost the same for 3,850 people as for 4,550. Only the lines that follow the number of Leader Neighbors and adults become smaller.",
+"why": "In the calculator the total falls by about 9 percent. The coordinator, the study visit, the survey interviews, community entry and the support for the nurses cost the same for 3,850 people as for 4,550. Only the lines that follow the number of Leader Neighbors, households and adults become smaller.",
 "opts": [
 {
 "t": "It falls by much less than 15 percent, because many costs do not depend on the number of people",
@@ -89,7 +89,7 @@
 "clipboard"
 ]
 },
-"nar": "Open the calculator with the button on this slide. It opens in a new tab.\nAt the top you can enter the name of your organization, the area, the country, your currency and its exchange rate. You can leave these empty for now.\nNext, choose the project type. There are two buttons. Press the second one, Cardiometabolic. The name on the button also says Hypertension, which is another word for high blood pressure.\nThe inputs are in panels: Project period; Reach and structure; Interventions; Estimated impact; Stipends, staff and recognition; Volunteer kits, screening equipment and supplies; Training, census and community; and Onboarding, reserves and in-kind. Some panels are closed at first. Press the heading to open one.\nEach input has a box for typing and a slider. Many have a small button marked i, which explains the input.\nThe button Reset to defaults returns every figure to the example. Use it before each scenario, so that a change left over from the last one does not spoil the next.",
+"nar": "Open the calculator with the button on this slide. It opens in a new tab.\nAt the top you can enter the name of your organization, the area, the country, your currency and its exchange rate. You can leave these empty for now.\nNext, choose the project type. There are two buttons. Press the second one, Cardiometabolic. The name on the button also says Hypertension, which is another word for high blood pressure.\nThe inputs are in panels: Project period; Reach and structure; Interventions; Estimated impact; Stipends, staff and recognition; Volunteer kits, screening equipment and supplies; Training, census and community; Census and surveys; and Onboarding, reserves and in-kind. Some panels are closed at first. Press the heading to open one.\nEach input has a box for typing and a slider. Many have a small button marked i, which explains the input.\nThe button Reset to defaults returns every figure to the example, which follows the Ghana plan. Use it before each scenario, so that a change left over from the last one does not spoil the next.",
 "links": [
 {
 "t": "Open the Budget Calculator",
@@ -109,10 +109,10 @@
 "visual": {
 "type": "steps",
 "args": [
-"Program shape: households, Leader Neighbors, Trainers, adults, tablets, machines ; Budget by category: stipends and staff, kits, equipment, supplies, community activities, training and census, surveys, study visit, the reserve and the total ; By funder: your organization, the Alliance, and support in kind as a note ; By year ; Unit costs ; Estimated impact"
+"Program shape: households, Leader Neighbors, Trainers, adults, tablets, machines, enumerators ; Budget by category: stipends and staff, kits, equipment, blood sugar testing, training, census and surveys, community activities, running costs, clinic support, study visit, the reserve and the total ; By funder: your organization, the Alliance, and support in kind as a note ; By year ; Unit costs ; Estimated impact"
 ]
 },
-"nar": "The calculator shows its results in six panels.\nProgram shape lists the people and the equipment. It gives the households, the Leader Neighbors (Care Group Volunteers), the Leader Neighbor Trainers (Care Group Promoters), the Promoters (nurse supervisors), the coordinators, the adults aged 35 or older, the tablets and the blood pressure machines. Read this panel first. If the people are wrong, everything after it is wrong.\nBudget by category gives the total for each group of costs, then the reserve and the total.\nBy funder splits the cash between your organization and the Alliance, and shows support in kind as a note.\nBy year shows how the cash falls across the years. Costs that come once are placed in the first year.\nUnit costs divides the total by the number of people in the area and by the number of adults aged 35 or older.\nEstimated impact shows a planning estimate: how many adults would be measured, how many would have raised blood pressure, how many of those would be newly found, how many would start treatment, and how many would reach control. It uses rates that you can change. These are estimates before the project starts. They are not results. Module 8 teaches how the census replaces them with real figures."
+"nar": "The calculator shows its results in six panels.\nProgram shape lists the people and the equipment. It gives the households, the Leader Neighbors (Care Group Volunteers), the Leader Neighbor Trainers (Care Group Promoters), the Promoters (nurse supervisors), the coordinators, the adults aged 35 or older, the tablets, the blood pressure machines and the blood sugar tests. It also gives the enumerators and the number of three-hour shifts each pair will work. Read this panel first. If the people are wrong, everything after it is wrong.\nBudget by category gives the total for each group of costs, then the reserve and the total.\nBy funder splits the cash between your organization and the Alliance, and shows support in kind as a note.\nBy year shows how the cash falls across the years. Costs that come once are placed in the first year.\nUnit costs divides the total by the number of people in the area and by the number of adults aged 35 or older.\nEstimated impact shows a planning estimate: how many adults would be measured, how many would have raised blood pressure, how many of those would be newly found, how many would start treatment, and how many would reach control. It uses rates that you can change. These are estimates before the project starts. They are not results. Module 8 teaches how the census replaces them with real figures."
 },
 {
 "id": "s05",
@@ -120,7 +120,7 @@
 "title": "Scenario 1: check your hand count",
 "points": [
 "Change three inputs",
-"Read households, Leader Neighbors, Trainers, adults and tablets",
+"Read households, Leader Neighbors, Trainers, adults, tablets and machines",
 "They should match your hand count"
 ],
 "acts": [
@@ -129,12 +129,12 @@
 "comp": [
 "5.3"
 ],
-"q": "In scenario 1, the panel shows 60 Leader Neighbors and 9 Trainers, each with a blood pressure machine. How many machines?",
-"why": "60 + 9 = 69. The two Promoters would need machines too. The calculator does not count them, so add them after download.",
+"q": "In scenario 1, the panel shows 60 Leader Neighbors, 9 Trainers, 2 Promoters and 1 field coordinator, each with a blood pressure machine. How many machines?",
+"why": "60 + 9 + 2 + 1 = 72. The calculator counts everyone who measures blood pressure.",
 "fields": [
 {
 "label": "Blood pressure machines",
-"ans": 69.0,
+"ans": 72.0,
 "tol": 0.5,
 "unit": "machines"
 }
@@ -144,27 +144,27 @@
 "visual": {
 "type": "steps",
 "args": [
-"Press \"Reset to defaults\" ; Set \"Catchment population\" to 5,400 ; Set \"Households per Leader Neighbor\" to 25 ; Set \"Volunteers sharing one blood-pressure monitor\" to 1 ; Read the \"Program shape\" panel"
+"Press \"Reset to defaults\" ; Set \"Catchment population\" to 5,400 ; Set \"Households per Leader Neighbor\" to 25 ; Set \"Spare tablets\" to 2 ; Read the \"Program shape\" panel"
 ]
 },
-"nar": "Scenario one checks the count you made by hand in the last lesson.\nPress Reset to defaults. Choose Cardiometabolic. Then change three inputs in the panel Reach and structure. Set the catchment population to 5,400. The catchment is the area a project serves. Set the households for each Leader Neighbor to 25. Set the number of volunteers sharing one blood pressure machine to 1.\nNow read the Program shape panel.\nIn the last lesson you worked out 1,500 households, 60 Leader Neighbors, 9 Trainers, 1,620 adults aged 35 or older and 71 tablets. The panel should show the same. It also shows 69 blood pressure machines: one for each of the 60 Leader Neighbors and 9 Trainers.\nIf a number differs, look for the reason. Did you press Reset first? Is the project type Cardiometabolic? Did the calculator round up where you rounded down?\nNow compare the total with the example project of 3,400 people. The population is nearly six tenths larger. The total is only about 8 percent larger. You saw the reason in the opening problem. With 25 households for each Leader Neighbor instead of 15, the larger area needs no more volunteers than the smaller one did, and the fixed costs are the same. The census is the main line that grows, because it follows the number of households."
+"nar": "Scenario one checks the count you made by hand in the last lesson.\nPress Reset to defaults. Choose Cardiometabolic. Then change three inputs in the panel Reach and structure. Set the catchment population to 5,400. The catchment is the area a project serves. Set the households for each Leader Neighbor to 25. Set the spare tablets to 2.\nNow read the Program shape panel.\nIn the last lesson you worked out 1,500 households, 60 Leader Neighbors, 9 Trainers, 1,620 adults aged 35 or older, 73 tablets and 72 blood pressure machines. The panel should show the same.\nThe calculator's own example has 1 spare tablet. If you leave that input alone, the panel shows 72 tablets: 60 for the Leader Neighbors, 9 for the Trainers, 2 for the Promoters and 1 spare.\nThe 72 machines are one for each of the 60 Leader Neighbors, the 9 Trainers, the 2 Promoters and the field coordinator.\nIf a number differs, look for the reason. Did you press Reset first? Is the project type Cardiometabolic? Did the calculator round up where you rounded down?\nNow compare the total with the example project of 4,550 people. The population is nearly one fifth larger. The total is about 16 percent larger. Most lines follow the number of Leader Neighbors, and this scenario has 60 where the example has 48. A few lines stay the same whatever the size: the coordinator, the study visit, the survey interviews and community entry. That is why the total grows a little less than the population."
 },
 {
 "id": "s06",
 "sec": "teach",
-"title": "Scenario 2: a project like Ghana's",
+"title": "Scenario 2: the Ghana example",
 "acts": [
 {
 "type": "calc",
 "comp": [
 "5.3"
 ],
-"q": "In scenario 2, what share of the households would be on the monthly list if each of 49 Leader Neighbors has 12 such households? Give the number of households.",
-"why": "49 x 12 = 588 households, a little under half of the 1,264. Stipend and visit time are spent mainly on these.",
+"q": "In scenario 2, how many households would be on a monthly list if each of the 48 Leader Neighbors has 12 such households?",
+"why": "48 x 12 = 576 households, a little under half of the 1,264. Stipend and visit time are spent mainly on these.",
 "fields": [
 {
-"label": "Households on a monthly list (49 x 12)",
-"ans": 588.0,
+"label": "Households on a monthly list (48 x 12)",
+"ans": 576.0,
 "tol": 0.5,
 "unit": "households"
 }
@@ -175,8 +175,8 @@
 "comp": [
 "5.3"
 ],
-"q": "In scenario 2, why does nearly nine tenths of the cash fall in the first year?",
-"why": "Equipment, the census, training, the first survey and the study visit all come once. The second year holds only six months of running costs.",
+"q": "In scenario 2, why does a little over eight tenths of the cash fall in the first year?",
+"why": "Equipment, the census, training, the first survey and the study visit all come once. The second year holds six months of running costs and the survey at the end.",
 "opts": [
 {
 "t": "Costs that come once are placed in year 1, and the project runs only six months into year 2",
@@ -205,35 +205,43 @@
 },
 "table": [
 [
-"Input",
-"Set to"
+"Program shape, at the defaults",
+""
 ],
 [
-"Project length in months",
-"18"
+"Households",
+"1,264"
 ],
 [
-"Catchment population",
-"4,550"
+"Leader Neighbors",
+"48"
 ],
 [
-"Households per Leader Neighbor",
-"26"
+"Trainers, each with one Care Group",
+"7"
 ],
 [
-"Volunteers sharing one blood-pressure monitor",
-"1"
+"Promoters, and field coordinators",
+"2, and 1"
 ],
 [
-"Blood-glucose testing and supplies",
-"On"
+"Adults aged 35 or older",
+"1,365"
 ],
 [
-"Share of adults 35+ getting a blood-glucose test",
-"95 percent"
+"Tablets, and blood pressure machines",
+"58, and 58"
+],
+[
+"First blood sugar tests",
+"1,297"
+],
+[
+"Enumerators",
+"12, in 6 pairs"
 ]
 ],
-"nar": "Scenario two is a project like the one in Ghana.\nPress Reset to defaults. Then enter the six settings in the table. The switch for blood sugar testing is in the panel on kits, equipment and supplies. It appears when the diabetes risk questions are switched on.\nRead the Program shape panel. It shows 1,264 households, 49 Leader Neighbors, 7 Trainers, 2 Promoters, 1 coordinator, 1,365 adults, 58 tablets and 56 blood pressure machines.\nThe Ghana plan has 48 Leader Neighbors. The calculator shows 49, because 1,264 divided by 26 is 48.6 and it rounds up. The plan accepted a few groups slightly larger than 26.\nNow read the categories. Stipends and staff are about 25 percent of the cash before the reserve. Equipment is about 21 percent. Training and the census are 15 percent, community activities 13 percent, the study visit 11 percent, testing supplies 7 percent, kits 5 percent, and surveys under 3 percent.\nRead By year. Nearly nine tenths of the cash falls in the first year.\nTwo things are missing from this picture, and you met both in the last lesson. The calculator has no stipend for Leader Neighbors, and it does not count the confirmatory laboratory tests. You will add them in the next lesson. With a stipend for 48 Leader Neighbors over 12 months, the share for stipends and staff rises well above any other category."
+"nar": "Scenario two is the calculator's own example. It follows the Ghana plan, so you have nothing to enter.\nPress Reset to defaults and choose Cardiometabolic.\nRead the Program shape panel. It shows 4,550 people in 1,264 households, 48 Leader Neighbors, 7 Trainers, 2 Promoters, 1 coordinator and 1,365 adults aged 35 or older. It shows 58 tablets and 58 blood pressure machines, 1,297 first blood sugar tests, and 12 enumerators in 6 pairs.\nNow read the categories, as shares of the cash before the reserve. Stipends and staff are about 36 percent. Equipment is about 25 percent. The census and the surveys are 8 percent, the study visit 7 percent, blood sugar testing 7 percent, running costs 5 percent, training 4 percent, kits 3 percent, community activities 2 percent and support for the clinic 2 percent.\nRead By year. A little over eight tenths of the cash falls in the first year: about 84 percent.\nRead the panel Stipends, staff and recognition. Leader Neighbors receive a stipend for 12 months. Trainers receive a stipend and a transport allowance for 15 months.\nThese are the Ghana project's choices at the Ghana project's prices. Treat them as an example of a complete budget, not as a standard."
 },
 {
 "id": "s07",
@@ -250,7 +258,7 @@
 "No more than 15 households on a Leader Neighbor's monthly list ; 6 to 16 Leader Neighbors in each Care Group ; A machine in the hands of every Leader Neighbor on visit days ; Every Trainer can coach every Leader Neighbor ; Enough months of treatment to see control ; A way to measure the result"
 ]
 },
-"nar": "Before the third scenario, recall the limits that protect quality. A budget can be made smaller in many ways. Some of them break the method.\nOne. A Leader Neighbor has no more than 15 households on her monthly list. If a little under half of all households need a monthly visit, that means about 30 households in all, at most. The calculator's slider goes up to 40. The slider does not know the limit. You do.\nTwo. A Care Group has between 6 and 16 Leader Neighbors.\nThree. A Leader Neighbor has a blood pressure machine in her hands when she visits. Sharing one machine among four volunteers saves money, but a visit that waits for a machine is a visit that may not happen.\nFour. Every Trainer can coach every Leader Neighbor in the field. If you give a Trainer a larger group, check her hours.\nFive. The project lasts long enough to see blood pressure under control. The Ghana narrative allows six to twelve months of treatment before the last measurement.\nSix. The project can measure its result. Without a survey or a full count at the end, nobody can say what changed.\nA saving that breaks one of these is a false saving. It makes the budget smaller and the project worth less."
+"nar": "Before the third scenario, recall the limits that protect quality. A budget can be made smaller in many ways. Some of them break the method.\nOne. A Leader Neighbor has no more than 15 households on her monthly list. If a little under half of all households need a monthly visit, that means about 30 households in all, at most. The calculator's slider goes up to 40. The slider does not know the limit. You do.\nTwo. A Care Group has between 6 and 16 Leader Neighbors.\nThree. A Leader Neighbor has a blood pressure machine in her hands when she visits. Sharing one machine among four people saves money, but a visit that waits for a machine is a visit that may not happen.\nFour. Every Trainer can coach every Leader Neighbor in the field. If you give a Trainer a larger group, check her hours.\nFive. The project lasts long enough to see blood pressure under control. The Ghana narrative allows six to twelve months of treatment before the last measurement.\nSix. The project can measure its result. Without a survey or a full count at the end, nobody can say what changed.\nA saving that breaks one of these is a false saving. It makes the budget smaller and the project worth less."
 },
 {
 "id": "s08",
@@ -262,14 +270,14 @@
 "comp": [
 "5.4"
 ],
-"q": "Use the table. A manager chooses Care Groups of 10 (5 percent lower) and then needs 4 to 5 percent more. Which single change in the table gives about 4 percent, and what does it break? Enter the number of volunteers who would share one machine.",
-"why": "Sharing one machine among four volunteers gives 4 percent. It breaks limit three: a Leader Neighbor needs a machine in her hands on visit days. A smaller area is the better way to find the rest.",
+"q": "Use the table. A manager chooses Care Groups of 10 (4 percent lower) and looks for more. One other change in the table also gives 4 percent, and it breaks a limit. Enter the number of people who would share one machine.",
+"why": "Sharing one machine among four people gives 4 percent. It breaks limit three: a Leader Neighbor needs a machine in her hands on visit days. A smaller area is the better way to find the rest.",
 "fields": [
 {
-"label": "Volunteers sharing one machine",
+"label": "People sharing one machine",
 "ans": 4.0,
 "tol": 0.5,
-"unit": "volunteers"
+"unit": "people"
 }
 ]
 },
@@ -290,7 +298,7 @@
 "ok": false
 },
 {
-"t": "12 months in all, and four volunteers to a machine",
+"t": "12 months in all, and four people to a machine",
 "ok": false
 },
 {
@@ -313,19 +321,19 @@
 ],
 [
 "40 households for each Leader Neighbor",
-"12 percent lower"
-],
-[
-"No study visit for staff",
-"11 percent lower"
+"18 percent lower"
 ],
 [
 "12 months in all, not 18",
-"11 percent lower"
+"17 percent lower"
 ],
 [
 "Area 15 percent smaller",
-"7 to 8 percent lower"
+"9 percent lower"
+],
+[
+"No study visit for staff",
+"7 percent lower"
 ],
 [
 "No blood sugar testing",
@@ -333,37 +341,37 @@
 ],
 [
 "10 Leader Neighbors in a Care Group, not 7",
-"5 percent lower"
+"4 percent lower"
 ],
 [
-"Four volunteers share one machine",
+"Four people share one machine",
 "4 percent lower"
 ],
 [
 "No survey at the start or the end",
-"a little over 2 percent lower"
+"3 percent lower"
 ]
 ],
-"nar": "Scenario three is the one managers meet most often. Your plan is scenario two. The funding will cover only about nine tenths of it. You must bring the total down by about one tenth.\nEnter scenario two again and write down the total. Then test each change in the table, one at a time. After each test, put the input back before the next. The table shows what you should find.\nNow judge each change against the limits.\nForty households for each Leader Neighbor saves the most. It also puts about 18 households on each monthly list. That breaks the first limit. It is a false saving.\nTwelve months in all leaves about seven months of home visits. That is too short to see control. False.\nNo survey saves almost nothing and leaves the project unable to show its result. False.\nSharing machines saves little and delays visits. A poor saving.\nNo blood sugar testing saves 7 percent, and changes what the project is. It would no longer find diabetes. That is a decision about purpose, to take with your partners, and not a budget trick.\nThree changes stay inside the limits. A Care Group of 10 is allowed, if the Trainer's hours still fit. A smaller area is always allowed. And the study visit could be replaced by advice at a distance, if your team already has experience.\nA Care Group of 10 with an area about 10 percent smaller brings the total down by about one tenth."
+"nar": "Scenario three is the one managers meet most often. Your plan is scenario two. The funding will cover only about nine tenths of it. You must bring the total down by about one tenth.\nPress Reset to defaults and write down the total. Then test each change in the table, one at a time. After each test, put the input back before the next. The table shows what you should find.\nFor the shorter project, set the length to 12 months, the Leader Neighbor stipend to 6 months, and the Trainer stipend and the Promoter support to 9 months each.\nNow judge each change against the limits.\nForty households for each Leader Neighbor saves the most. It also puts about 18 households on each monthly list. That breaks the first limit. It is a false saving.\nTwelve months in all leaves about six months of home visits. That is too short to see control. False.\nNo survey saves little and leaves the project unable to show its result. False.\nSharing machines saves little and delays visits. A poor saving.\nNo blood sugar testing saves 7 percent, and changes what the project is. It would no longer find diabetes. That is a decision about purpose, to take with your partners, and not a budget trick.\nThree changes stay inside the limits. A Care Group of 10 is allowed, if the Trainer's hours still fit. A smaller area is always allowed. And the study visit could be replaced by advice at a distance, if your team already has experience.\nA Care Group of 10 with an area of 3,900 people, about one seventh smaller, brings the total down by about one tenth."
 },
 {
 "id": "s09",
 "sec": "teach",
 "title": "Savings that are real, and savings that are false",
 "points": [
-"The largest real saving is a smaller area, and it is smaller than you expect",
-"A longer project costs little more",
-"Do not cut what shows whether the project works"
+"The largest savings in the table were false",
+"A smaller area saves less than its share of the people",
+"Twice the months of visits cost about a third more"
 ],
 "visual": {
 "type": "compare",
 "args": [
-"Real: A smaller area served well; Ratios moved inside their limits; Local prices lower than the examples; Support in kind that is agreed in writing; A longer project, for each month of service",
+"Real: A smaller area served well; Ratios moved inside their limits; Local prices lower than the placeholders; Support in kind that is agreed in writing; A longer project, for each month of service",
 "",
-"False: Monthly lists above 15; Machines that volunteers must wait for; Supervision travel removed; Surveys removed; A project too short to show control"
+"False: Monthly lists above 15; Machines that people must wait for; Supervision travel removed; Surveys removed; A project too short to show control"
 ]
 },
-"nar": "Look at what the third scenario showed.\nThe largest savings in the table were false. They broke a limit.\nThe real savings were modest. A smaller area saved less than you might expect, because so many costs are fixed. This cuts both ways. A somewhat larger area costs little more. If your fixed costs are already paid, serving more people is good value, as long as you add the Leader Neighbors and Trainers they need.\nLength works the same way. Run scenario two for 30 months instead of 18, with stipends for 25 months. The total rises by less than a quarter, for twice the months of home visits. The costs that come once are already paid. If a funder asks what a second year would cost, this is your answer.\nLocal prices matter. The example prices are planning figures. A lower local quotation for tablets is a real saving.\nSupport in kind is a real saving for the project, as long as it is agreed in writing and shown in the budget.\nAnd remember what the calculator leaves out. If your budget must also carry stipends for Leader Neighbors and confirmatory tests, find room for them first. They are part of the method in Ghana, not extras.\nNever cut the things that tell you whether the project works: supervision, the survey at the start and the end, and the review of referrals."
+"nar": "Look at what the third scenario showed.\nThe two largest savings in the table were false. They broke a limit.\nThe real savings were modest. A smaller area saved less than its share of the people, because some costs are fixed. This cuts both ways. A somewhat larger area costs less than its share. If your fixed costs are already paid, serving more people is good value, as long as you add the Leader Neighbors and Trainers they need.\nLength works in a similar way. Run scenario two for 30 months instead of 18, with the Leader Neighbor stipend for 24 months and the Trainer stipend and Promoter support for 27. The total rises by about a third, for twice the months of home visits. The costs that come once are already paid. If a funder asks what a second year would cost, this is your answer.\nLocal prices matter. The prices in the calculator are placeholders. A lower local quotation for tablets is a real saving.\nSupport in kind is a real saving for the project, as long as it is agreed in writing and shown in the budget.\nNever cut the things that tell you whether the project works: supervision, the survey at the start and the end, and the review of referrals."
 },
 {
 "id": "s10",
@@ -401,7 +409,7 @@
 "comp": [
 "5.4"
 ],
-"q": "A funder asks you to cut the budget by removing the survey at the end. It saves under 2 percent. What do you answer?",
+"q": "A funder asks you to cut the budget by removing the survey at the end. It saves under 2 percent of the total. What do you answer?",
 "why": "The estimates in the panel \"Estimated impact\" are plans, not results. Only measurement at the end shows what happened.",
 "opts": [
 {
@@ -437,8 +445,8 @@
 ],
 [
 "The population falls by 15 percent. What happens to the total?",
-"It falls by 7 to 8 percent",
-"Many costs are fixed."
+"It falls by about 9 percent",
+"Some costs are fixed."
 ],
 [
 "What does 40 households for each Leader Neighbor break?",
@@ -447,7 +455,7 @@
 ],
 [
 "What does 12 more months of field work add to the total?",
-"Less than a quarter",
+"About a third",
 "The costs that come once are already paid."
 ]
 ]
@@ -490,7 +498,7 @@
 },
 {
 "q": "What if your organization has a cost that the calculator does not list?",
-"a": "Note it now. In the next lesson you will add lines to the downloaded budget. Leader Neighbor stipends and confirmatory tests are the two most likely."
+"a": "Note it now. In the next lesson you will add lines to the downloaded budget. Per diems and extra materials are the most likely."
 },
 {
 "q": "What if the funder asks for the cost for each person?",
@@ -520,7 +528,7 @@
 "pairs": [
 [
 "Program shape",
-"Households, Leader Neighbors, Trainers, adults, tablets and machines"
+"Households, Leader Neighbors, Trainers, adults, tablets, machines and enumerators"
 ],
 [
 "Budget by category",
@@ -560,47 +568,50 @@
 ]
 },
 {
-"type": "mcq",
+"type": "calc",
 "comp": [
 "5.3"
 ],
-"q": "The calculator shows 49 Leader Neighbors for 1,264 households at 26 each. The Ghana plan has 48. Why the difference?",
-"why": "The calculator rounds up at each step. A plan may accept a few groups slightly larger than the planning figure.",
-"opts": [
+"q": "An area has 1,264 households. How many Leader Neighbors does the calculator show at 26.4 households each, and how many at 26 each? Round up.",
+"why": "1,264 / 26.4 = 47.9, rounded up to 48. 1,264 / 26 = 48.6, rounded up to 49. The calculator rounds up at each step, so a small change in a ratio can add a whole person.",
+"fields": [
 {
-"t": "1,264 divided by 26 is 48.6, and the calculator rounds up",
-"ok": true
+"label": "At 26.4 each",
+"ans": 48.0,
+"tol": 0.0,
+"unit": "Leader Neighbors"
 },
 {
-"t": "The calculator adds one spare Leader Neighbor",
-"ok": false
-},
-{
-"t": "The plan forgot one Neighbor Group",
-"ok": false
-},
-{
-"t": "The calculator counts the coordinator as a Leader Neighbor",
-"ok": false
+"label": "At 26 each",
+"ans": 49.0,
+"tol": 0.0,
+"unit": "Leader Neighbors"
 }
 ]
 },
 {
-"type": "blank",
+"type": "mcq",
 "comp": [
 "5.3"
 ],
 "q": "In scenario 2, about how much of the cash falls in the first year?",
-"why": "Costs that come once are placed in year 1, and the second year holds only six months of running costs.",
-"fields": [
+"why": "About 84 percent. Costs that come once are placed in year 1, and the second year holds only six months of running costs and the last survey.",
+"opts": [
 {
-"pre": "Nearly",
-"post": "tenths.",
-"ans": [
-"nine",
-"9"
-],
-"why": ""
+"t": "A little over eight tenths",
+"ok": true
+},
+{
+"t": "About half",
+"ok": false
+},
+{
+"t": "About one third",
+"ok": false
+},
+{
+"t": "All of it",
+"ok": false
 }
 ]
 },
@@ -671,7 +682,7 @@
 "why": "Only the lines that follow the number of Leader Neighbors and adults become smaller.",
 "opts": [
 {
-"t": "Many costs are fixed: the coordinator, the study visit, the surveys, community entry",
+"t": "Some costs are fixed: the coordinator, the study visit, the survey interviews, community entry",
 "ok": true
 },
 {
@@ -697,7 +708,7 @@
 "why": "The costs that come once are already paid. A longer project mostly adds stipends and other running costs.",
 "opts": [
 {
-"t": "By less than a quarter",
+"t": "By about a third",
 "ok": true
 },
 {
@@ -705,7 +716,7 @@
 "ok": false
 },
 {
-"t": "It rises by two thirds",
+"t": "It rises by nine tenths",
 "ok": false
 },
 {
@@ -753,7 +764,7 @@
 "ok": true
 },
 {
-"t": "The example prices",
+"t": "The placeholder prices",
 "ok": false
 },
 {
@@ -789,5 +800,5 @@
 "M"
 ],
 "kind": "data",
-"words": 1823
+"words": 1891
 }

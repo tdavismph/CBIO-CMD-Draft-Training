@@ -15,22 +15,22 @@ CALC[5.2|M]: A project will serve 4,320 people. There are 3.6 people in a househ
 ? Trainers = 7 ~ 0.5 | Trainers
 ! 4,320 / 3.6 = 1,200 households. 1,200 / 24 = 50 Leader Neighbors. 50 / 8 = 6.25, rounded up to 7 Trainers.
 
-CALC[5.2|M]: A project has 42 Leader Neighbors, 6 Trainers and 2 Promoters. Each Leader Neighbor and each Trainer has a tablet, and there are 3 spare tablets. Every Leader Neighbor, Trainer and Promoter has a blood pressure machine.
-? Tablets = 51 ~ 0.5 | tablets
+CALC[5.2|M]: A project has 42 Leader Neighbors, 6 Trainers and 2 Promoters. Each Leader Neighbor, each Trainer and each Promoter has a tablet, and there are 3 spare tablets. Every Leader Neighbor, Trainer and Promoter has a blood pressure machine.
+? Tablets = 53 ~ 0.5 | tablets
 ? Blood pressure machines = 50 ~ 0.5 | machines
-! Tablets: 42 + 6 + 3 = 51. Machines: 42 + 6 + 2 = 50. The calculator does not count machines for the Promoters, so add them after the download.
+! Tablets: 42 + 6 + 2 + 3 = 53. Machines: 42 + 6 + 2 = 50.
 
-MCQ[5.3|M]: A coordinator runs the Budget Calculator for a project of 18 months. The panel by year shows that nearly nine tenths of the cash falls in year 1. She thinks the calculator is wrong. What is the explanation?
+MCQ[5.3|M]: A coordinator runs the Budget Calculator for a project of 18 months. The panel by year shows that a little over eight tenths of the cash falls in year 1. She thinks the calculator is wrong. What is the explanation?
 + Costs that come once, such as equipment, the census and first training, are placed in year 1, and year 2 has only six months
 - The calculator cannot handle a project that is not a whole number of years
 - Stipends are paid only in the first year of a project
-- Prices are assumed to fall by nine tenths in the second year
-! In the example, about six tenths of the cash is spent once, mostly at the start. A short second year adds little.
+- Prices are assumed to fall sharply in the second year
+! In the example, a little over half of the cash is spent once, mostly at the start. A second year of six months adds little.
 
 MCQ[5.4|M]: A funder offers nine tenths of the budget. The coordinator must find one tenth. Which plan stays inside the quality limits?
 + Care Groups of 10 Leader Neighbors, with the Trainers' hours checked, and a somewhat smaller area
 - 40 households for each Leader Neighbor, so that fewer volunteers are needed
-- Four volunteers sharing each blood pressure machine, and no survey at the end
+- Four people sharing each blood pressure machine, and no survey at the end
 - A project of 12 months in place of 18, with the same targets
 ! A smaller area served well and ratios moved inside their limits are real savings. Monthly lists above 15, shared machines, no survey and too few months of treatment break the method or hide the result.
 
@@ -132,10 +132,10 @@ MCQ[7.6]: At the census, a man of 50 who feels well has an average reading of 16
 - Does not tell him the reading
 ! One raised reading is not a diagnosis. At 160 over 100 or more, a Promoter checks it again. The enumerator reads the words as written.
 
-CALC[7.8|M]: A census will visit 1,440 households and will measure adults aged 35 or older. There are 6 pairs of enumerators, and each pair completes about 8 households a day. Add one extra day for every five working days, for return visits.
-? Working days for first visits = 30 ~ 0.5 | days
-? Days added for return visits = 6 ~ 0.5 | days
-! 6 x 8 = 48 households a day. 1,440 / 48 = 30 working days. One extra day for every five gives 6 days.
+CALC[7.8|M]: A census will visit 1,440 households and will measure adults aged 35 or older. There are 6 pairs of enumerators, and a pair completes about 10 households in a 3-hour shift. Add one tenth more shifts for return visits, and round up.
+? Shifts for the pairs together = 159 ~ 0.5 | shifts
+? Shifts for each pair = 27 ~ 0.5 | shifts
+! 1,440 / 10 = 144 shifts. 144 x 1.1 = 158.4, rounded up to 159. 159 / 6 pairs = 26.5, rounded up to 27 shifts each.
 
 MCQ[7.8|M]: Ten days into the census, the Register shows that 92 of every 100 households in the finished streets are complete, but only 58 of every 100 adults aged 35 or older listed have been measured. Most of those not measured are men recorded as "out". What should the coordinator change?
 + The hours: add evening and weekend shifts, and make the call-backs at the times recorded

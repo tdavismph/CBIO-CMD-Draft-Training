@@ -1,20 +1,27 @@
 [
 {
-"type": "blank",
+"type": "mcq",
 "comp": [
 "5.1"
 ],
 "q": "In the calculator's example for a cardiometabolic disease project, about how much of the cash budget is spent once, at the start?",
-"why": "About six tenths. Equipment, the census, first training, the first survey and the study visit are all spent once.",
-"fields": [
+"why": "About 56 percent. Equipment, the census, first training, the first survey and the study visit are all spent once.",
+"opts": [
 {
-"pre": "About",
-"post": "tenths.",
-"ans": [
-"six",
-"6"
-],
-"why": ""
+"t": "A little over half",
+"ok": true
+},
+{
+"t": "About one tenth",
+"ok": false
+},
+{
+"t": "About one quarter",
+"ok": false
+},
+{
+"t": "Nearly all of it",
+"ok": false
 }
 ],
 "lesson": "m05-l1",
@@ -27,11 +34,11 @@
 "comp": [
 "5.1"
 ],
-"q": "Why is the share for stipends and staff smaller in the cardiometabolic example than Ira Stollak's rule would suggest?",
-"why": "Once the value of the nurses' time and the clinic's work is counted, people are again far the largest part.",
+"q": "In the cardiometabolic example, stipends and staff are the largest group, at about 36 percent of the cash budget. Why would the share for people be far larger if everything were counted?",
+"why": "Once the value of the nurses' time and the clinic's work is counted, people are far the largest part.",
 "opts": [
 {
-"t": "The nurses and clinic staff are paid by others and are outside the cash budget, and the project is short",
+"t": "The nurses and clinic staff are paid by others and are outside the cash budget",
 "ok": true
 },
 {
@@ -114,7 +121,7 @@
 "5.1"
 ],
 "q": "What is the money called that is set aside for costs that turn out higher than planned?",
-"why": "The calculator adds a percentage to all cash lines as a reserve. In Ghana it covers changes in the exchange rate.",
+"why": "The calculator adds a percentage to your organization's lines as a reserve. In Ghana it covers changes in the exchange rate.",
 "fields": [
 {
 "pre": "A",
@@ -156,12 +163,12 @@
 "comp": [
 "5.2"
 ],
-"q": "A project has 84 Leader Neighbors, 12 Trainers and 3 spare tablets. How many tablets?",
-"why": "84 + 12 + 3 = 99 tablets.",
+"q": "A project has 84 Leader Neighbors, 12 Trainers, 3 Promoters and 3 spare tablets. How many tablets?",
+"why": "84 + 12 + 3 + 3 = 102 tablets. Promoters have tablets too.",
 "fields": [
 {
 "label": "Tablets",
-"ans": 99.0,
+"ans": 102.0,
 "tol": 0.5,
 "unit": "tablets"
 }
@@ -176,12 +183,12 @@
 "comp": [
 "5.2"
 ],
-"q": "A project has 50 Leader Neighbors and 8 Trainers. Four volunteers share one blood pressure machine. How many machines? Round up.",
-"why": "50 + 8 = 58 volunteers. 58 / 4 = 14.5, rounded up to 15. With one machine each, the answer would be 58.",
+"q": "A project has 50 Leader Neighbors, 8 Trainers, 2 Promoters and 1 field coordinator, who all measure blood pressure. Four people share one machine. How many machines? Round up.",
+"why": "50 + 8 + 2 + 1 = 61 people. 61 / 4 = 15.25, rounded up to 16. With one machine each, the answer would be 61.",
 "fields": [
 {
 "label": "Blood pressure machines",
-"ans": 15.0,
+"ans": 16.0,
 "tol": 0.5,
 "unit": "machines"
 }
@@ -226,11 +233,11 @@
 "comp": [
 "5.5"
 ],
-"q": "Your project will pay Leader Neighbors a modest stipend. The calculator's example has a stipend line for Trainers only. What do you do?",
-"why": "The calculator is a starting point. Lines it lacks are added in the spreadsheet, as the next lessons show.",
+"q": "Your project will pay per diems to staff who travel to the central training. The calculator has no line for per diems. What do you do?",
+"why": "The calculator is a starting point. Lines it lacks are added in the spreadsheet, as the third lesson shows.",
 "opts": [
 {
-"t": "Add a line for Leader Neighbor stipends after download, with the number of Leader Neighbors and the months of field work",
+"t": "Add a line after download, with the number of people, the days and your own rate",
 "ok": true
 },
 {
@@ -238,11 +245,11 @@
 "ok": false
 },
 {
-"t": "Take the money from the reserve each month",
+"t": "Take the money from the reserve",
 "ok": false
 },
 {
-"t": "Reduce the number of Leader Neighbors to zero",
+"t": "Cancel the training",
 "ok": false
 }
 ],
@@ -321,7 +328,7 @@
 "pairs": [
 [
 "Program shape",
-"Households, Leader Neighbors, Trainers, adults, tablets and machines"
+"Households, Leader Neighbors, Trainers, adults, tablets, machines and enumerators"
 ],
 [
 "Budget by category",
@@ -369,28 +376,24 @@
 ]
 },
 {
-"type": "mcq",
+"type": "calc",
 "comp": [
 "5.3"
 ],
-"q": "The calculator shows 49 Leader Neighbors for 1,264 households at 26 each. The Ghana plan has 48. Why the difference?",
-"why": "The calculator rounds up at each step. A plan may accept a few groups slightly larger than the planning figure.",
-"opts": [
+"q": "An area has 1,264 households. How many Leader Neighbors does the calculator show at 26.4 households each, and how many at 26 each? Round up.",
+"why": "1,264 / 26.4 = 47.9, rounded up to 48. 1,264 / 26 = 48.6, rounded up to 49. The calculator rounds up at each step, so a small change in a ratio can add a whole person.",
+"fields": [
 {
-"t": "1,264 divided by 26 is 48.6, and the calculator rounds up",
-"ok": true
+"label": "At 26.4 each",
+"ans": 48.0,
+"tol": 0.0,
+"unit": "Leader Neighbors"
 },
 {
-"t": "The calculator adds one spare Leader Neighbor",
-"ok": false
-},
-{
-"t": "The plan forgot one Neighbor Group",
-"ok": false
-},
-{
-"t": "The calculator counts the coordinator as a Leader Neighbor",
-"ok": false
+"label": "At 26 each",
+"ans": 49.0,
+"tol": 0.0,
+"unit": "Leader Neighbors"
 }
 ],
 "lesson": "m05-l2",
@@ -399,21 +402,28 @@
 ]
 },
 {
-"type": "blank",
+"type": "mcq",
 "comp": [
 "5.3"
 ],
 "q": "In scenario 2, about how much of the cash falls in the first year?",
-"why": "Costs that come once are placed in year 1, and the second year holds only six months of running costs.",
-"fields": [
+"why": "About 84 percent. Costs that come once are placed in year 1, and the second year holds only six months of running costs and the last survey.",
+"opts": [
 {
-"pre": "Nearly",
-"post": "tenths.",
-"ans": [
-"nine",
-"9"
-],
-"why": ""
+"t": "A little over eight tenths",
+"ok": true
+},
+{
+"t": "About half",
+"ok": false
+},
+{
+"t": "About one third",
+"ok": false
+},
+{
+"t": "All of it",
+"ok": false
 }
 ],
 "lesson": "m05-l2",
@@ -500,7 +510,7 @@
 "why": "Only the lines that follow the number of Leader Neighbors and adults become smaller.",
 "opts": [
 {
-"t": "Many costs are fixed: the coordinator, the study visit, the surveys, community entry",
+"t": "Some costs are fixed: the coordinator, the study visit, the survey interviews, community entry",
 "ok": true
 },
 {
@@ -530,7 +540,7 @@
 "why": "The costs that come once are already paid. A longer project mostly adds stipends and other running costs.",
 "opts": [
 {
-"t": "By less than a quarter",
+"t": "By about a third",
 "ok": true
 },
 {
@@ -538,7 +548,7 @@
 "ok": false
 },
 {
-"t": "It rises by two thirds",
+"t": "It rises by nine tenths",
 "ok": false
 },
 {
@@ -594,7 +604,7 @@
 "ok": true
 },
 {
-"t": "The example prices",
+"t": "The placeholder prices",
 "ok": false
 },
 {
@@ -617,7 +627,7 @@
 "5.6"
 ],
 "q": "Match each part of the Budget sheet to what it holds.",
-"why": "Change only the blue figures. The calculated rows follow from them.",
+"why": "Change only the blue figures. The calculated figures follow from them.",
 "pairs": [
 [
 "Heading",
@@ -625,15 +635,15 @@
 ],
 [
 "Calculation drivers",
-"Population, structure, share of adults aged 35 or older, length, reserve rate and exchange rate"
+"Population, structure, months of each stipend, the pace of the census, reserve rate and exchange rate"
 ],
 [
 "Blue figures",
 "Inputs that you may change"
 ],
 [
-"\"Calculated\" rows",
-"Households, communities and staff at each level, which you do not type over"
+"Black figures marked \"calculated\"",
+"Households, Leader Neighbors, Trainers, tablets and machines, which you do not type over"
 ]
 ],
 "lesson": "m05-l3",
@@ -646,14 +656,14 @@
 "comp": [
 "5.6"
 ],
-"q": "How is the cost of one line worked out?",
-"why": "Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.",
+"q": "How is the cost of one line worked out in the Cardiometabolic workbook?",
+"why": "Each line multiplies its price by its quantity. For pay, the months are inside the number of units: 7 Trainers for 15 months are 105 units.",
 "fields": [
 {
-"pre": "Unit cost, times number of units, times",
+"pre": "Unit cost, times number of",
 "post": ".",
 "ans": [
-"years"
+"units | unit"
 ],
 "why": ""
 }
@@ -706,7 +716,7 @@
 "ok": true
 },
 {
-"t": "The calculated row for the number of Trainers",
+"t": "The calculated figure for the number of Trainers",
 "ok": false
 },
 {
@@ -844,21 +854,28 @@
 ]
 },
 {
-"type": "blank",
+"type": "mcq",
 "comp": [
 "5.5"
 ],
-"q": "What does a task budget for the census contain?",
-"why": "Each large task can have its own small budget. Its total comes into the main budget as one line.",
-"fields": [
+"q": "What does the calculator count for the census, as a task with its own lines?",
+"why": "Each large task can have its own small budget. For a task the calculator does not cover, build one on a new sheet and bring its total into the main budget as one line.",
+"opts": [
 {
-"pre": "The enumerators, their training and their",
-"post": ".",
-"ans": [
-"transport",
-"travel"
-],
-"why": ""
+"t": "The pairs of enumerators, the shifts they work, their training and a supervisor",
+"ok": true
+},
+{
+"t": "Only the price of the tablets",
+"ok": false
+},
+{
+"t": "The salaries of the clinic's staff",
+"ok": false
+},
+{
+"t": "Nothing. The census has no cost",
+"ok": false
 }
 ],
 "lesson": "m05-l3",

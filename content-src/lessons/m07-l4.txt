@@ -4,14 +4,14 @@ source: CMD Register, build 0.64 (README): works without a connection; example d
 source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5 (pp. 30 to 36): the census team and its roles; the planning table; training topics; review of all forms by the supervisor each day; tabulation in teams; the yearly roll call.
 source: Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: one supervisor for every two teams; returning the information to the community.
 source: Ghana work plan of 14 December 2026: twelve enumerators in six pairs, paid for each shift of three hours; self-paced lessons in the Register Training, then two days of training in person; the census from mid-March to mid-April 2027; one Survey supervisor.
-source: CBIO+ Project Budget Calculator, Cardiometabolic tab (25 December 2026): census enumeration by pairs, at 8 households a day for each pair, plus one day in five for call-backs. Project lead, 25 December 2026: this pace is agreed for planning.
 source: CBIO Lecture Transcripts, Lecture 05, 34:15 (KIKOP, Kenya): families who move in and out; newcomers registered after six months.
-unverified: The pace of 8 households a day for each pair was chosen for this course and agreed by the project lead on 25 December 2026 for planning. The Ghana documents give the number of pairs and the dates and do not state a pace. It has not been tested in the field. Test the pace in a few households first.
-unverified: The share of days to add for call-backs (about one day in five) was chosen for the exercise. No source gives a figure.
 unverified: The Ghana plan has one Survey supervisor for six pairs, with the Register's reports for each pair. The manual advises one supervisor for every two teams. The lesson reports both.
 unverified: The advice to visit a few households again as a check, and to re-measure a few adults, is drawn from the manual's general guidance on spot checks. The Ghana documents do not describe it for the census.
 unverified: How often to go round every household again has not been decided for this course. In the CMD Register every household is visited at least about three times a year, and the lesson says that these visits keep the list current. Whether a separate sweep for missed households is also needed is for review.
 unverified: The names of buttons and tabs are taken from the Register Training for build 0.64. The Register changes often, and names may differ.
+source: CBIO+ Project Budget Calculator, Cardiometabolic tab (cbio-igh/CBIOtools, main branch, calculator dated 25 December 2026), panel "Census and surveys": enumerators work in pairs and are paid for each 3-hour shift; a pair completes 10 households in a shift; 10 percent more shifts for return visits to absent adults; 300 baseline interviews of 35 minutes, done during the census; the result for the Ghana example (140 census shifts and 59 survey shifts, 199 in all, 34 for each of 6 pairs). Project lead, 25 December 2026: this pace is to be used everywhere in the course, in place of 8 households a day for each pair.
+unverified: The pace of 10 households for each pair in a 3-hour shift (18 minutes a household on average, with the walk) and the 10 percent of extra shifts for return visits are the calculator's planning figures, decided by the project lead on 25 December 2026. The Ghana documents give the number of pairs, the length of a shift and the dates, and do not state a pace. It has not been tested in the field. Test the pace in a few households first.
+unverified: The figure of about 25 four-hour shifts for each pair is the course's arithmetic: 199 three-hour shifts are 597 hours, or about 150 shifts of four hours, shared among 6 pairs.
 
 == intro | Welcome and recap
 V: icon | guide
@@ -20,17 +20,17 @@ V: icon | guide
 * From the census to Neighbor Groups and Care Groups
 * Keeping the census up to date
 N: In the last lesson you learned how the scope of a census is set, what is asked and measured, and how the interview runs.
-This lesson has five parts. First, how a census is recorded in the CMD Register. Second, how to plan a census: how many people, for how many days. Third, how the work is checked each day. Fourth, what the census is turned into: the Neighbor Groups, the Care Group areas and the elected Leader Neighbors (Care Group Volunteers). Fifth, how the census is kept up to date.
+This lesson has five parts. First, how a census is recorded in the CMD Register. Second, how to plan a census: how many people, for how many shifts. Third, how the work is checked each day. Fourth, what the census is turned into: the Neighbor Groups, the Care Group areas and the elected Leader Neighbors (Care Group Volunteers). Fifth, how the census is kept up to date.
 The Ghana project is the example throughout. A project that uses paper forms, or another app, does the same five things with other tools.
 
 == try | Try it first
 V: icon | question
 N: Try this first.
-A project has 1,200 households to visit. It has twelve enumerators, who work in six pairs. An enumerator is a person who goes from door to door to collect the census. Each pair can complete about eight households in a day, because the adults are measured as well as listed.
-How many working days will the first visits take, before any return visits?
-CALC[7.8]: 1,200 households, 6 pairs, about 8 households a day for each pair. How many working days for the first visits?
-? Working days = 25 ~ 0.5 | days
-! 6 pairs x 8 households = 48 households a day. 1,200 / 48 = 25 working days. Return visits come on top.
+A project has 1,200 households to visit. It has twelve enumerators, who work in six pairs. An enumerator is a person who goes from door to door to collect the census. Each pair works in shifts of three hours, and completes about ten households in a shift.
+How many shifts must each pair work for the first visits, before any return visits?
+CALC[7.8]: 1,200 households, 6 pairs, about 10 households for each pair in a 3-hour shift. How many shifts for each pair, for the first visits?
+? Shifts for each pair = 20 ~ 0.5 | shifts
+! 1,200 / 10 = 120 shifts for the pairs together. 120 / 6 pairs = 20 shifts each. Return visits come on top.
 
 == teach | The Register and the census
 V: icon | phone ; map
@@ -58,17 +58,26 @@ Last, the pair touches Finish this household. If an adult aged 35 or older is ou
 The Register checks as the pair goes. A page with a gap is marked in red and cannot be passed. A house outside the red line is labelled "Outside the project area: ask the supervisor".
 
 == teach | Plan the census
-V: formula | Households, divided by pairs times households a day for each pair, gives working days. Then add days for return visits
+V: formula | Households, divided by the households a pair completes in a shift, gives shifts. Add one tenth for return visits, and round up. Divide by the pairs
+| The Ghana example | |
+| Households | 1,264 |
+| Shifts for the census: 1,264 / 10 x 1.1, rounded up | 140 |
+| Shifts for 300 baseline interviews of 35 minutes | 59 |
+| Shifts in all | 199 |
+| For each of 6 pairs | About 34 |
 * Estimate the households from the map
 * Test the pace in a few households before you fix the dates
 * Plan the hours around when adults are at home
 N: A census needs a plan. The manual gives a table of what to work out. Here are its main lines.
 How many households are to be visited? Before the census you have an estimate, from the map or from the local authority.
-How long does one household take? A census that only lists takes a few minutes at each door. A census that measures takes far longer: five minutes of rest, two readings, height and waist for each adult aged 35 or older. Allow half an hour for a household with two such adults, and then the walk to the next door.
-How many households can one pair complete in a day? This lesson uses eight, for a pair that works two shifts. Treat it as a starting figure. The Budget Calculator uses the same figure for a project of this kind, with one extra day in five for call-backs. Test your own pace in a few households before you fix the dates.
-Then the formula. Households, divided by pairs times households a day for each pair, gives the working days for first visits. Add days for return visits. One extra day for every five is a reasonable start.
-Ghana's plan: about 1,260 households, six pairs paid for each shift of three hours, and about five weeks from mid-March to mid-April, with a pause for Easter. The dates were chosen with care. The area is largely Muslim, and the census starts after the fast of Ramadan has ended, because people who are fasting are tired by day and busy at sunset.
-Plan the hours as well as the days. The last lesson explained why some shifts must be in the evening and at weekends.
+How long does one household take? A census that only lists takes a few minutes at each door. A census that measures takes far longer: five minutes of rest, two readings, height and waist for each adult aged 35 or older. A household with two such adults can take half an hour. A household with none takes a few minutes. The plan uses an average.
+How many households can one pair complete in a shift? This course uses ten in a shift of three hours. That is 18 minutes a household, with the walk to the next door. The Budget Calculator uses the same figure. Treat it as a starting figure, and test your own pace in a few households before you fix the dates.
+Then the formula. Households, divided by ten, gives the shifts for the pairs together. Add one tenth for return visits to adults who were out, and round up. Divide by the number of pairs to see what each pair must work.
+Take Ghana's plan. About 1,264 households, divided by ten, is 127 shifts. With one tenth more, it is 140.
+There is one more task for the same pairs. The baseline survey of Module 10 is done during the census: 300 interviews of about 35 minutes each. That is 175 hours, or 59 shifts of three hours.
+So the pairs have 199 shifts to work. With six pairs, that is about 34 shifts for each pair. If a shift lasted four hours, it would be about 25.
+The Ghana census runs for about five weeks, from mid-March to mid-April, with a pause for Easter. Thirty-four shifts in five weeks is about seven shifts a week for each pair. The dates were chosen with care. The area is largely Muslim, and the census starts after the fast of Ramadan has ended, because people who are fasting are tired by day and busy at sunset.
+Plan the hours as well as the shifts. The last lesson explained why some shifts must be in the evening and at weekends.
 And plan supervision. The manual advises one supervisor for every two teams. Ghana has one Survey supervisor for six pairs, helped by the Register's daily report on each pair.
 
 == teach | Train the teams
@@ -157,11 +166,11 @@ min: 50
 == practice | Practice: plan and check
 V: icon | clipboard
 N: This practice is for coordinators. Plan a census, then judge what a supervisor finds.
-CALC[7.8|M]: A project has 1,920 households and 16 enumerators working in 8 pairs. Each pair completes about 8 households a day. Add one extra day for every five working days, for return visits.
-? Working days for first visits = 30 ~ 0.5 | days
-? Days added for return visits = 6 ~ 0.5 | days
+CALC[7.8|M]: A project has 1,920 households and 16 enumerators working in 8 pairs. A pair completes about 10 households in a 3-hour shift. Add one tenth more shifts for return visits, and round up.
+? Shifts for the pairs together, with return visits = 212 ~ 0.5 | shifts
+? Shifts for each pair = 27 ~ 0.5 | shifts
 ? Supervisors, at one for every two pairs = 4 ~ 0.5 | supervisors
-! 8 x 8 = 64 households a day. 1,920 / 64 = 30 working days. One extra day for every five gives 6 days. Eight pairs at one supervisor for every two is 4.
+! 1,920 / 10 = 192 shifts. 192 x 1.1 = 211.2, rounded up to 212. 212 / 8 pairs = 26.5, rounded up to 27 shifts each. Eight pairs at one supervisor for every two is 4.
 MCQ[7.8|M]: After a week, the Register's table shows that one pair's blood pressure readings end in 0 four times in ten. The other pairs are near one in ten. What should the supervisor do first?
 + Go out with that pair, watch them take readings, and see whether numbers are being rounded or written without reading the screen
 - Praise the pair for neat figures
@@ -176,7 +185,7 @@ What does an enumerator say after a raised reading? => The words the Register sh
 POLL: How ready are you to plan a census of your own area?
 - Not yet => Go through the four lessons again with the job aid, one step at a time.
 - I could plan the map and the numbering => Agree the boundary and the hard cases with the local leaders.
-- I could plan the pairs and the days => Work out the pairs, the days and the supervisors for your number of households, as in this lesson.
+- I could plan the pairs and the shifts => Work out the pairs, the shifts and the supervisors for your number of households, as in this lesson.
 - I could train the census pairs => Use the interview practice of lesson 3 with your team, and have a nurse check each person's measuring.
 
 == whatif | What if?
@@ -214,16 +223,17 @@ MCQ[7.7]: Which doors does a pair record?
 - Only doors where an adult aged 35 or older lives
 ! Nobody home, a refusal and a vacant building are all recorded, so that no door is counted as missed.
 
-CALC[7.8|M]: A project has 960 households and 5 pairs of enumerators. Each pair completes about 8 households a day. How many working days do the first visits take?
-? Working days = 24 ~ 0.5 | days
-! 5 x 8 = 40 households a day. 960 / 40 = 24 working days.
+CALC[7.8|M]: A project has 960 households and 5 pairs of enumerators. A pair completes about 10 households in a 3-hour shift. Add one tenth more shifts for return visits, and round up.
+? Shifts for the pairs together = 106 ~ 0.5 | shifts
+? Shifts for each pair = 22 ~ 0.5 | shifts
+! 960 / 10 = 96 shifts. 96 x 1.1 = 105.6, rounded up to 106. 106 / 5 pairs = 21.2, rounded up to 22 shifts each.
 
-MCQ[7.8|M]: Why does a census that measures need more days than a census that only lists?
+MCQ[7.8|M]: Why does a census that measures need more shifts than a census that only lists?
 + Each adult measured must rest, have two readings, and have height and waist taken
 - Tablets are slower than paper
 - Measured households must be visited twice by rule
 - Enumerators who measure work shorter weeks
-! Allow about half an hour for a household with two adults aged 35 or older. Test the pace before fixing the dates.
+! A household with two adults aged 35 or older can take half an hour. The plan uses an average of 18 minutes a household. Test the pace before fixing the dates.
 
 MCQ[7.8|M]: When should the supervisor review the census records?
 + By the end of each day
