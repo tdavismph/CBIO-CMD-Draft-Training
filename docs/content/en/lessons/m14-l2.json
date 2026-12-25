@@ -1,0 +1,941 @@
+{
+"id": "m14-l2",
+"comps": [
+"14.3",
+"14.4",
+"14.5",
+"14.9"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 6 (criteria for families at high risk), chapter 7 (more frequent visits where risk is higher) and chapter 8 (the first coverage measure: the percentage of high-risk families contacted as planned; coverage as numerator over denominator).",
+"CMD Register, build 0.64 (README), and CBIO+ CMD Register Training, lessons 2.1 \"The Today list\", 2.3 \"A raised reading\", 2.4 \"Danger signs and very high readings\", 2.4b \"Warning signs since the last visit\", 2.5 \"Visiting a person on treatment\", 2.6 \"Following up a referral\", 3.5 \"Referrals\" and 4.2 \"Blood pressure re-checks\": the list of warning signs; what follows each kind of reading; the emergency card that hides the medicine questions, the habits and the counselling; the rule in pregnancy; referral back for a diagnosed person who is not taking medicine; no new routine referral for a person seen at the facility in the last 30 days; open referrals on the Today list under Priority; who may close a referral; medicine reported out of stock, the Promoter's answer and when it is due; the order of the Today list; a household counted as visited only when every member who is due has been visited.",
+"Ghana project narrative, version 8, section 4.4, and work plan: paced referral; the Trainer reviews every open referral at the second Care Group meeting of the month; members of the congregation go with referred adults to the clinic.",
+"Lessons m13-l3 (the four delays) and m09-l2 (coverage) of this course."
+],
+"unverified": [
+"Every threshold and rule in this lesson is the CMD Register's working rule of December 2026. The Register and the Ghana narrative both say that clinical staff in Ghana have not yet reviewed them. A country's own guidelines take precedence. For clinical review.",
+"The column \"What it may mean\" in the table of warning signs, and the explanation of why no new routine referral is made within 30 days of a clinic visit (the treatment has just been adjusted and needs time to work), were written for this lesson. For clinical review.",
+"The table of who comes first combines the Register's Priority cards with its rules for monthly visits. No single source gives it. The \"why\" column was written for this lesson.",
+"The steps for an emergency (stop, say it plainly, help the person leave, call the Promoter, follow up, record) were written for the course from the Register's emergency card and the four delays.",
+"The lesson says that a person with diabetes who is sweating, shaking or confused may have low blood sugar and should be given something sweet at once while the Promoter is called. The Ghana skills list gives the first response to low blood sugar to the Promoter and asks the Leader Neighbor to recognize the signs. The wording is the course's own, for clinical review.",
+"The four signs for a supervisor to watch each month, and the times attached to them, were written for this lesson.",
+"The coverage table and the case in the practice are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Who comes first, and why",
+"Warning signs and very high readings",
+"Following a referral to its end",
+"Missed medicine, and finding who is being missed"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you saw the two visit schedules and the five steps of a visit.\nA schedule treats every household on a list alike. Risk does not. Some people are in more danger than others, and some are in danger today. This lesson is about putting them first.\nYou will see who comes first. You will learn the warning signs that the CMD Register uses, and what a worker does when she finds one. You will follow a referral from the door to the clinic and back. You will see what happens when medicine is missed. And you will use coverage to find the households that nobody has reached.\nThe rules in this lesson are the Register's working rules. They have not yet had clinical review in Ghana, and your own country's guidelines come first."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "A Leader Neighbor has four tasks and time for three. Which must not wait?",
+"why": "An open referral for a very high reading is the most urgent. He should have been seen within days. The others matter, and they can wait a week.",
+"opts": [
+{
+"t": "A man referred ten days ago with a reading of 182 over 112, who has not yet gone to the clinic",
+"ok": true
+},
+{
+"t": "A screening visit to a household where everyone was normal four months ago",
+"ok": false
+},
+{
+"t": "A monthly visit to a woman whose blood pressure has been under control for a year",
+"ok": false
+},
+{
+"t": "Preparing the pictures for next week's group lesson",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nIt is Saturday. A Leader Neighbor (Care Group Volunteer) has four tasks and time for three. Which one must she not leave until next week?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Who comes first",
+"points": [
+"Risk decides who is seen first",
+"The Register puts these people at the top of the list"
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning ; family"
+]
+},
+"table": [
+[
+"Who",
+"Why first"
+],
+[
+"A person with a warning sign, now or in the past week",
+"A stroke or a heart attack may be starting"
+],
+[
+"A person with a reading of 180 over 110 or more",
+"Needs to be seen at the clinic within days"
+],
+[
+"A person never diagnosed whose first reading was 160 over 100 or more",
+"Needs a second reading within 7 days"
+],
+[
+"A person with an open referral",
+"Has not yet reached care"
+],
+[
+"A person in care who is not taking medicine",
+"Is unprotected, and may not say so again"
+],
+[
+"A person who has had a stroke or a heart attack",
+"Is at high risk of another"
+],
+[
+"A pregnant woman",
+"High blood pressure can appear within weeks"
+]
+],
+"nar": "Who comes first?\nThe 2005 manual lists families at high risk for programs on mothers and children, and says they are visited more often. In this work the households on the monthly list are the high-risk households. Among them, some people come before the others.\nThe table lists them. A person with a warning sign, now or in the past week. A person with a very high reading. A person never diagnosed whose first reading was 160 over 100 or more, who needs a second reading within seven days. A person with an open referral. A person in care who has stopped taking medicine. A person who has had a stroke or a heart attack. And a pregnant woman.\nThe Register marks most of these for the Leader Neighbor. Her Today list begins with a number called Priority, and the households under it are the ones to see first.\nOne more group moves up the list in the Ghana design: a person in care who missed the month's group lesson. The lesson and the visit support each other, and someone who came to neither has had no contact at all."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Warning signs",
+"points": [
+"Any one sign now: to the health facility today",
+"Signs of a stroke that came and passed in the past week: also today"
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning ; heart"
+]
+},
+"table": [
+[
+"Warning sign",
+"What it may mean"
+],
+[
+"Weakness or numbness on one side",
+"Stroke"
+],
+[
+"A drooping face",
+"Stroke"
+],
+[
+"Trouble speaking",
+"Stroke"
+],
+[
+"A sudden change in sight",
+"Stroke"
+],
+[
+"Confusion",
+"Stroke, or very low or very high blood sugar"
+],
+[
+"A severe headache",
+"Very high blood pressure, or bleeding in the brain"
+],
+[
+"Chest pain",
+"Heart attack"
+],
+[
+"Breathlessness",
+"Heart attack or heart failure"
+]
+],
+"nar": "A warning sign is a sign that a person may die or be disabled without care today. The Register asks about eight of them at the start of every visit. Learn them as a group.\nFive point to a stroke: weakness or numbness on one side, a drooping face, trouble speaking, a sudden change in sight, and confusion.\nA severe headache is the sixth. A little headache is not a warning sign. The sign is a headache that is severe.\nChest pain and breathlessness are the last two. They point to the heart.\nThe rule is simple. Any one of these signs, present now, is an emergency. The person goes to the health facility today. The reading does not matter. A man with chest pain and a reading of 136 over 84 goes today.\nThe question is asked about the time since the last visit as well as about now. Signs of a stroke that came and passed are a warning that a full stroke may follow within days. If they happened in the past seven days and no health worker has seen the person since, the Register treats the visit as an emergency. If they happened longer ago, the person is referred promptly. Chest pain or breathlessness that has passed leads to a prompt referral when it was in the past seven days, and a routine one when it was longer ago.\nA person with diabetes has one more danger. A person on medicine for diabetes who is sweating, shaking or confused may have very low blood sugar. Give something sweet at once, and call the Promoter (nurse supervisor)."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What follows each reading",
+"points": [
+"Raised means 140 or more above, or 90 or more below",
+"One raised reading is not a diagnosis",
+"Three situations do not wait for a second reading"
+],
+"visual": {
+"type": "icon",
+"args": [
+"heart ; clinic"
+]
+},
+"table": [
+[
+"Reading or finding",
+"What follows"
+],
+[
+"Raised for the first time, below 160 over 100, never diagnosed",
+"The Leader Neighbor checks again at the next visit, within one month"
+],
+[
+"Raised for the first time, at 160 over 100 or more, never diagnosed",
+"Checked again within 7 days, by the Promoter or the Leader Neighbor"
+],
+[
+"Raised again on another day",
+"Routine referral to the clinic"
+],
+[
+"180 over 110 or more, no warning sign",
+"Prompt referral: seen within days. The Promoter is told today"
+],
+[
+"Any warning sign",
+"Emergency: to the health facility today"
+],
+[
+"Pregnant, any raised reading",
+"Referral now. At 160 over 110 or more: emergency"
+],
+[
+"Already diagnosed, and not taking medicine or still raised",
+"Referral back to the clinic"
+]
+],
+"nar": "The table sets out what follows each reading. A reading is raised when the upper number is 140 or more, or the lower number is 90 or more.\nFor a person who has never been diagnosed, one raised reading is not enough. It is checked again on another day. If the first reading was below 160 over 100, the Leader Neighbor checks again at her next visit, within one month. If it was 160 over 100 or more, the second reading is due within seven days. The person appears on the Promoter's list and on the Leader Neighbor's, and whichever of them reaches the person first takes it.\nA reading that is raised again on another day leads to a routine referral. The clinic confirms and decides on treatment. A reading at the census counts as the first.\nThree situations do not wait for a second reading. A warning sign. A reading of 180 over 110 or more. And any raised reading in a pregnant woman.\nA person who is already diagnosed is handled differently. No second reading is needed. If the medicine is not being taken, or the reading is still raised, the person is referred back to the clinic.\nThe Register holds back one kind of referral. A person who was seen at the clinic in the last 30 days is not given a new routine referral. The clinic has just adjusted the treatment, and it needs time to work.\nThe worker does not have to carry this table in her head. She records the readings and the answers, and the Register shows what follows. She does need to understand it, so that she can explain it calmly. After one raised reading she says: this is raised today. One reading does not show a condition. I will check again."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "When a warning sign is found",
+"points": [
+"Volunteers check, refer and encourage. They do not treat",
+"The referral stays open until the clinic records the visit",
+"Record every reason a person gives for not going"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Stop the visit. Counselling waits ; Tell the person and the family plainly: go to the health facility today ; Help them to leave: where, how, who goes, who pays ; Call the Promoter ; Follow up the same day or the next ; Record what happened"
+]
+},
+"nar": "What does a Leader Neighbor do when she finds a warning sign?\nShe stops the visit. In the Register, a red card appears: Emergency, no counselling today. The medicine questions, the questions about habits, the counselling pages and the small actions are no longer shown. Only the button to save remains. Nothing is allowed to delay the person.\nShe tells the person and the family plainly. This is a warning sign. You need to go to the health facility today.\nShe helps them to leave. Which facility? How will they travel? Who will go with the person? Who has money for the fare and the card? This is where a household emergency plan, made in calmer days, saves hours. Module 13 showed that most of the time lost on the day of a stroke is lost at home.\nShe calls the Promoter.\nShe follows up, the same day or the next. Did they go? What happened?\nAnd she records it.\nFor a reading of 180 over 110 or more with no warning sign, the steps are the same in a lower key. The person is to be seen within days, and she tells the Promoter the same day.\nShe does not treat. She does not tell the person to take an extra tablet, or someone else's tablets."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Following a referral to its end",
+"points": [
+"A referral that is made and never followed is only half a referral",
+"A Leader Neighbor records follow-up. She cannot close a referral",
+"The reasons people give are counted, so that the project can act on them"
+],
+"visual": {
+"type": "steps",
+"args": [
+"The referral is made when the visit is saved ; The clinic sees it on its list ; It stays under Priority on the Leader Neighbor's list ; At each contact: have you been? If not, why? What shall we do? ; The clinic records the visit, which closes it ; The Trainer reviews every open referral twice a month"
+]
+},
+"nar": "A referral that is made and never followed is only half a referral.\nIn the Register, the referral is made when the visit is saved. The clinic sees it on its own list. And it stays on the Leader Neighbor's Today list, under Priority, until the clinic records that the person was seen. An urgent referral appears there at once. A routine one appears when it is more than two weeks old.\nAt each contact, the Leader Neighbor asks three things. Have you been to the facility? If not, what stopped you? What shall we do about it?\nShe listens without scolding, and records the reason: transport or distance, money, no time off work, fear, a belief that it is not needed. These are the second and third delays of Module 13, written down while there is still time to act on them. The reasons are added up in the reports. If half of them are \"no money for the card\", the project has learned something that it can take to the clinic.\nThen she agrees an action. A return visit. A companion: in Ghana, members of the congregation go with referred people to the clinic. A day and a time.\nShe cannot close a referral. The clinic's record closes it, and brings back the clinic's reading, the diagnosis, the medicines and the date of the next review. If the person decides not to go, or was seen at another hospital, only the Leader Neighbor Trainer (Care Group Promoter) or the Promoter can close it, as declined or as seen elsewhere.\nThe Trainer goes through every open referral with her Leader Neighbors at the second Care Group meeting of each month. A referral open for six weeks is a question for the whole group."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "When medicine is missed",
+"points": [
+"\"Most days\" is not every day",
+"Ask to see the medicine",
+"An empty shelf is the system's problem, not the person's"
+],
+"visual": {
+"type": "compare",
+"args": [
+"The person is not taking it: Ask which medicine, and why; Listen without scolding; Share the page that fits; The Register refers the person back to the clinic",
+"",
+"The clinic or pharmacy had none: No referral for the missed medicine; The report goes to the Promoter; The Promoter asks at the dispensary; The Leader Neighbor brings the answer back"
+]
+},
+"nar": "At every monthly visit, a person in care is asked: are you taking your medicine every day?\n\"Most days\" is not every day. When the answer is no, the Leader Neighbor asks which medicine is missed, and why. She asks to see the medicine in the house. The first time, she asks the person to show her which one is taken and when.\nShe listens without scolding. People stop for reasons: I forget. I feel well. It makes me pass water all night. It is finished and I have no money this week. Each reason has its own counselling page, and the Register opens the one that fits.\nWhen a diagnosed person is not taking the medicine, the Register refers the person back to the clinic, even if today's reading is normal. The clinician decides what to change.\nOne reason is handled differently. When the only reason is that the clinic or the pharmacy did not have the medicine, the fault is not the person's, and a referral would send them back to an empty shelf. So no referral is made for it. The report goes to the Promoter. She asks at the dispensary and records the answer: when it will arrive, or where it can be found. The Leader Neighbor sees the answer on her Today list and carries it to the person.\nThe Promoter's answer is due the same day for insulin, within two days for a person who has had a stroke or a heart attack, and within three days otherwise. Three or more reports for one medicine in a month are raised with the person in charge of the facility.\nThe Leader Neighbor never tells a person to stop a medicine, to change the dose, or to take another person's tablets while waiting."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Working through the Today list",
+"points": [
+"Start at the top, every time",
+"A household stays on the list until every member who is due has been seen",
+"Plan the route after the order of need"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Priority: open referrals, second readings due within 7 days, a person not taking medicine, a reading that was high last time, an answer about a medicine to pass on ; 2. The other monthly visits ; 3. Screening visits due"
+]
+},
+"nar": "Each time she sets out, a Leader Neighbor faces the same question. Whom do I see first?\nThe Register answers with her Today list. At the top is this month's group lesson. Under it are three numbers: Priority, Monthly visits left, and Screening visits due. Below the numbers, the households are listed in the order to visit them.\nPriority comes first. It holds the people with an open referral to follow, the people whose high first reading needs a second reading within seven days, the people who were not taking their medicine, those whose reading was high last time, and the answers about a medicine that she has to pass on.\nThen come the other monthly visits that are left for this month.\nThen come the screening visits that are due.\nA household stays on the list until every member who is due has been visited. If the wife was seen on Tuesday and the husband was at work, the card stays, and its last line names him.\nThe lesson for a supervisor is to look at how the list is worked, and not only at how many visits were made. A Leader Neighbor who has done twenty screening visits and left three Priority cards untouched has been busy with the wrong work."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "Finding who is being missed",
+"points": [
+"Coverage of visits = households visited as planned / households that should have been visited",
+"Look area by area, and then Leader Neighbor by Leader Neighbor",
+"Then ask for the names of those not visited"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; houses"
+]
+},
+"table": [
+[
+"Care Group area",
+"Monthly households",
+"Visited in full this month",
+"Coverage"
+],
+[
+"1",
+"80",
+"72",
+"90 percent"
+],
+[
+"2",
+"84",
+"74",
+"88 percent"
+],
+[
+"3",
+"76",
+"38",
+"50 percent"
+],
+[
+"All",
+"240",
+"184",
+"77 percent"
+]
+],
+"nar": "A Promoter or a coordinator asks a wider question. Across the whole project, who is being missed?\nThe tool is coverage, from Module 9. The manual's first coverage measure fits here exactly: the percentage of high-risk families who were contacted as planned.\nLook at the table, which uses invented figures. Across three Care Group areas, 184 of 240 monthly households were visited in full. That is 77 percent. It sounds fair. But look area by area. Areas 1 and 2 are near ninety percent. Area 3 is at fifty. Half of its households on the monthly list were not seen.\nA whole-project figure can hide a failing area. Always look beneath it.\nThen go one step further, as the manual advises. Coverage gives a percentage, and the same records give names. Which 38 households in Area 3 were not visited? Do they belong to one or two Leader Neighbors? Has one of them been ill, or does she have too many households?\nThe Register counts strictly. A household is counted as visited only when every member who was due has been seen, and the report says how many more were visited in part. The households visited in part are worth a look of their own. The person who was missed is usually the one who is out at work, month after month.\nFour signs deserve a supervisor's eye each month: second readings of 160 over 100 or more that are older than seven days, urgent referrals open for more than a few days, routine referrals open for more than a month, and households on the monthly list with no visit for two months."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: order the list",
+"acts": [
+{
+"type": "order",
+"comp": [
+"14.4"
+],
+"q": "Put these in the order she should see them.",
+"why": "Open urgent referrals come first, then second readings due within seven days, then monthly visits with a problem, then screening visits.",
+"steps": [
+"A man referred last week at 184 over 110, who has not yet gone",
+"A woman never diagnosed whose reading on Monday was 164 over 102",
+"A man in care who said last month that he had stopped his tablets",
+"A household due a screening visit, all normal four months ago"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A woman is five months pregnant. Her reading is 144 over 92. She feels well and has never had high blood pressure. What follows?",
+"why": "The rule of two readings does not apply in pregnancy. At 160 over 110 or more it is an emergency.",
+"opts": [
+{
+"t": "A referral now. In pregnancy one raised reading is enough",
+"ok": true
+},
+{
+"t": "A second reading next month",
+"ok": false
+},
+{
+"t": "Advice to rest, and no referral",
+"ok": false
+},
+{
+"t": "Nothing, because she feels well",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "A Leader Neighbor opens her list on Saturday morning. Put these four in the order she should see them."
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Practice: a warning sign",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"14.5"
+],
+"q": "\"It passed, I am fine\"",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You have come to see Akua, who is 61 and takes medicine for high blood pressure. You ask about warning signs.",
+"who": "Akua",
+"say": "\"On Wednesday my hand went weak and I dropped my cup. My mouth felt strange. After half an hour it passed. I am fine now.\"",
+"ch": [
+[
+"Record \"weakness on one side\", not happening now, in the last 7 days, not seen by a health worker",
+"record"
+],
+[
+"Say \"Good, it passed\", record \"None of these\", and go on to the reading",
+"none"
+]
+]
+},
+"none": {
+"id": "none",
+"end": "bad",
+"title": "The warning is lost",
+"text": "You take her reading, talk about salt, and leave. Four days later Akua has a full stroke. The signs on Wednesday were the first chance."
+},
+"record": {
+"id": "record",
+"ctx": "The Register shows a red card: Emergency. Akua is surprised.",
+"who": "Akua",
+"say": "\"But I feel well. And it is Saturday. I will go on Monday.\"",
+"ch": [
+[
+"\"Signs like these can come before a stroke. It is safest to be seen today. Who can go with you? How will you get there?\" Then call the Promoter",
+"go"
+],
+[
+"\"All right, Monday. I will come and remind you.\"",
+"monday"
+]
+]
+},
+"monday": {
+"id": "monday",
+"end": "bad",
+"title": "Two days are a long time",
+"text": "You have let her decide without knowing what you know. If a stroke comes on Sunday night, the review will find that a worker was in the house on Saturday."
+},
+"go": {
+"id": "go",
+"end": "good",
+"title": "She is seen the same day",
+"text": "Her son takes her in a taxi. You call the Promoter, who phones the clinic. The clinic sees her, changes her medicine, and records the visit, which closes the referral. On Monday you visit to ask how she is."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"nar": "You are a Leader Neighbor at a monthly visit. Choose what you do."
+},
+{
+"id": "s13",
+"sec": "practice",
+"title": "Practice: who is being missed",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"14.9"
+],
+"q": "In Area 3, 38 of 76 monthly households were visited in full. What is the coverage?",
+"why": "38 / 76 = 0.50. Times 100 = 50 percent.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 50.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "The whole project's coverage is 77 percent. What should the coordinator do next?",
+"why": "A whole-project figure can hide a failing area. Coverage gives a percentage, and the records give the names.",
+"opts": [
+{
+"t": "Look at each area, find that Area 3 is at 50 percent, and ask for the names of the households not visited and which Leader Neighbors they belong to",
+"ok": true
+},
+{
+"t": "Report 77 percent as a good result, and move on",
+"ok": false
+},
+{
+"t": "Ask every Leader Neighbor in every area to work faster",
+"ok": false
+},
+{
+"t": "Lower the target to 75 percent",
+"ok": false
+}
+]
+},
+{
+"type": "flip",
+"comp": [
+"14.1"
+],
+"q": "Recall Module 14. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"Which households are visited every month?",
+"Those with a person in care, a person at risk, or a pregnant woman",
+"All others have a screening visit about three times a year."
+],
+[
+"What comes first at every visit?",
+"The question about warning signs",
+"A sign that came and passed in the past week still counts."
+],
+[
+"A Leader Neighbor finds a warning sign in the middle of a visit. What happens to the talk she had planned?",
+"It waits",
+"The Register hides the counselling so that nothing delays the person."
+],
+[
+"What is the manual's first measure of coverage for a CBIO program?",
+"The percentage of high-risk families contacted as planned",
+"Ask also who was missed, and whose list they are on."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to set up routine home visits in your area?",
+"why": "",
+"levels": [
+"Not yet",
+"I know the steps of a visit",
+"I could set priorities on a Today list",
+"I could set up the system"
+],
+"tips": [
+"Go through lesson 1 again, and put the steps of a visit in order.",
+"Practise one visit with a colleague, with the job aid beside you.",
+"Take one day's list and decide the order, as in this lesson.",
+"Check each thing that must be in place before the first visit, beginning with the link to the clinic."
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"nar": "Use the table from the lesson."
+},
+{
+"id": "s14",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the person refuses to go to the facility?",
+"a": "Ask why, and listen. Is it the cost, the distance, fear, or a past experience there? Solve what can be solved: a companion, the fare, a different hour. Record the reason. Tell the Trainer or the Promoter the same day if it was an emergency. Visit again soon. Do not close the door."
+},
+{
+"q": "What if the facility sends the person home without seeing them?",
+"a": "Record what happened, with the day and the hour. Tell the Promoter, who takes it up with the clinic. Check on the person again the same day or the next. If the warning sign is still there, help them to go again, or to another facility."
+},
+{
+"q": "What if a Leader Neighbor is unsure whether what she sees is a warning sign?",
+"a": "She calls her Promoter or her Trainer. If she cannot reach them, she treats it as a warning sign. A needless trip to the clinic costs a fare. A stroke that was missed costs far more."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s15",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "From what reading is blood pressure counted as raised?",
+"why": "Either number is enough.",
+"opts": [
+{
+"t": "An upper number of 140 or more, or a lower number of 90 or more",
+"ok": true
+},
+{
+"t": "An upper number of 120 or more",
+"ok": false
+},
+{
+"t": "Only 180 over 110 or more",
+"ok": false
+},
+{
+"t": "Any reading in a person over 60",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A man never diagnosed has a first reading of 150 over 94, with no warning sign. What follows?",
+"why": "One reading does not show a condition. A second raised reading on another day leads to a referral.",
+"opts": [
+{
+"t": "The Leader Neighbor checks again at her next visit, within one month",
+"ok": true
+},
+{
+"t": "A referral today",
+"ok": false
+},
+{
+"t": "Nothing for four months",
+"ok": false
+},
+{
+"t": "Medicine from the Leader Neighbor",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A woman never diagnosed has a first reading of 166 over 104, with no warning sign. When is the second reading due?",
+"why": "At 160 over 100 or more, the Promoter or the Leader Neighbor checks again within seven days.",
+"opts": [
+{
+"t": "Within 7 days",
+"ok": true
+},
+{
+"t": "Within one month",
+"ok": false
+},
+{
+"t": "Within four months",
+"ok": false
+},
+{
+"t": "It is not needed",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"14.4"
+],
+"q": "Under which heading does the Today list show the people to see first?",
+"why": "Priority holds open referrals, second readings due within seven days, people not taking their medicine or with a high reading last time, and answers about a medicine to pass on.",
+"fields": [
+{
+"pre": "",
+"post": "",
+"ans": [
+"Priority"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "The wife in a monthly household was visited on Tuesday. The husband, who is also in care, was at work. What does the Today list show?",
+"why": "A household is done only when every member who is due has been seen.",
+"opts": [
+{
+"t": "The household stays on the list, and its card names him as still to visit",
+"ok": true
+},
+{
+"t": "The household is done for the month",
+"ok": false
+},
+{
+"t": "The husband is removed from the list",
+"ok": false
+},
+{
+"t": "The visit to the wife is deleted",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A man has chest pain. His reading is 136 over 84. What follows?",
+"why": "The warning sign decides, not the reading.",
+"opts": [
+{
+"t": "An emergency: he goes to the health facility today",
+"ok": true
+},
+{
+"t": "Nothing, because the reading is normal",
+"ok": false
+},
+{
+"t": "A second reading next month",
+"ok": false
+},
+{
+"t": "A lesson on salt",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"14.5"
+],
+"q": "Match each finding to what follows.",
+"why": "Three situations do not wait for a second reading: a warning sign, 180 over 110 or more, and a raised reading in pregnancy.",
+"pairs": [
+[
+"Trouble speaking, happening now",
+"Emergency: to the health facility today"
+],
+[
+"180 over 110 or more, no warning sign",
+"Prompt referral: seen within days"
+],
+[
+"Raised again on another day, never diagnosed",
+"Routine referral"
+],
+[
+"Diagnosed, and not taking the medicine",
+"Referral back to the clinic"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "What does the Register do to the visit form when a warning sign is recorded as present now?",
+"why": "Nothing is allowed to delay the person. The Leader Neighbor helps them to reach the facility first.",
+"opts": [
+{
+"t": "It hides the medicine questions, the habits, the counselling pages and the small actions",
+"ok": true
+},
+{
+"t": "It adds more questions",
+"ok": false
+},
+{
+"t": "It deletes the person",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"14.5"
+],
+"q": "Who closes a referral when the person has been seen?",
+"why": "A Leader Neighbor records follow-up. Only a Trainer or a Promoter can close a referral as declined or seen elsewhere.",
+"fields": [
+{
+"pre": "The",
+"post": "'s record of the visit closes it.",
+"ans": [
+"clinic | clinic's | facility"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A person says the tablets were missed because the dispensary had none. What follows?",
+"why": "An empty shelf is the system's problem. The Leader Neighbor carries the Promoter's answer back to the person.",
+"opts": [
+{
+"t": "No referral for the missed medicine; the report goes to the Promoter, who asks at the dispensary",
+"ok": true
+},
+{
+"t": "A referral back to the clinic",
+"ok": false
+},
+{
+"t": "A warning to the person",
+"ok": false
+},
+{
+"t": "The Leader Neighbor lends her own tablets",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "In the Register's report, when is a household counted as visited?",
+"why": "The report also says how many households were visited in part.",
+"opts": [
+{
+"t": "When every member who was due has been seen",
+"ok": true
+},
+{
+"t": "When anyone in it was seen",
+"ok": false
+},
+{
+"t": "When the Leader Neighbor walked past",
+"ok": false
+},
+{
+"t": "When the month ends",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "Which of these should a supervisor look for each month?",
+"why": "Also second readings older than seven days, routine referrals open for more than a month, and monthly households with no visit for two months.",
+"opts": [
+{
+"t": "Referrals for very high readings that have been open for more than a few days",
+"ok": true
+},
+{
+"t": "Households with too many visits",
+"ok": false
+},
+{
+"t": "Leader Neighbors who ask questions",
+"ok": false
+},
+{
+"t": "People whose readings are normal",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s16",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 14 has the table of who comes first, the eight warning signs, the table of what follows each reading, the steps for an emergency and for following a referral, and the order of the Today list.\nThis is the end of Module 14 for coordinators and nurses. Unit test 4 follows. It covers Modules 13 and 14."
+}
+],
+"module": 14,
+"title": "Priority contact: raised readings, referrals and missed medicine",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2344
+}

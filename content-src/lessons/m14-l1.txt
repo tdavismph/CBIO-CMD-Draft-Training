@@ -1,0 +1,264 @@
+comps: 14.1, 14.2, 14.6, 14.8
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 7, "Home Visitation" (pp. 47 to 48): the three ways to reach people; the visitor's roles and protocol; how often to visit; more frequent visits where risk is higher. CBIO Lecture Transcripts, Lecture 01, 22:09 (Henry Perry): routine systematic home visitation.
+source: CBIO+ Learning Activities page (project document), activity 1 (the scenario of counselling by negotiation, from which the five habits were drawn) and activity 9 (common problems at start-up).
+source: CMD Register, build 0.64, and CBIO+ CMD Register Training, lessons 2.1 "The Today list", 2.2 "A screening visit from start to finish", 2.4c "Asking permission, and when a person wants visits to stop", 2.5 "Visiting a person on treatment" and 2.7 "Counselling pages": monthly visits for a household with a person in care or at risk, screening visits about three times a year for the others; the five steps of the visit form; the four answers when permission is asked at the first visit; the medicine questions; counselling pages with a question to ask first, short messages and small actions; a Leader Neighbor never advises starting, stopping or changing a medicine.
+source: CBIO CMD flipcharts, Lesson A, "Your Work as a Leader Neighbor" (draft of November 2026): Ask, Check, Encourage, Refer.
+source: Ghana work plan and project narrative, version 8: a Leader Neighbor serves about 26 households (11 or 12 on monthly visits, 15 at most, and about 15 on screening visits) in six hours a week or less; a pregnant woman is visited monthly; the Trainer goes with two to four Leader Neighbors on home visits in alternate weeks; the Promoter checks again the highest readings and tests blood sugar.
+unverified: The estimate of a Leader Neighbor's households to visit in a month (monthly households, plus screening households times 3 divided by 12) and the time allowed for a visit (about 45 minutes with the walk) were worked out for this lesson. The Ghana documents give the limit of six hours a week and do not give the length of a visit. For review.
+unverified: The six parts of setting up a visit system (a list for each worker, time, introductions and permission, supplies, links with the clinic, records) follow the maternal and child health course, which took its headings from a comment by Ira Stollak. The detail under each heading was written for this lesson.
+unverified: The five points on counselling were drawn from the Learning Activities page. The story of Kojo and Ama is invented. Its advice on seasoning cubes (they are mostly salt; use fewer, and flavor with onion, ginger, pepper and herbs) is general health teaching, for clinical review against the project's counselling pages.
+unverified: Clinical content follows the Register (build 0.64), whose rules are drafts for clinical review in Ghana.
+
+== intro | Welcome
+V: icon | guide
+* The census found every household
+* The records follow every event
+* Now: the visit that reaches each home
+* This lesson: the schedule, the steps, and the set-up
+N: Welcome to Module 14.
+Everything so far has prepared for this. The census found every household and gave most adults a first reading. The records follow every death, stroke and move. Now the program goes to each home, on a schedule, and keeps going.
+Dr. Perry recalls that when his team began in Bolivia in the early nineteen eighties, people thought routine home visits to every family were a laughable idea, because of the work involved. Forty years on, he says, the value of reaching every home has been shown again and again.
+This module has two lessons for coordinators and nurses. This one covers the visit schedule, the steps of a visit, how to counsel a family, and how to set the system up. The next covers who comes first: raised readings, warning signs, referrals and missed medicine.
+Leader Neighbors (Care Group Volunteers) and Leader Neighbor Trainers (Care Group Promoters) have three lessons of their own.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A Leader Neighbor arrives for a monthly visit. Her plan is to talk about salt. The man she has come to see says that since yesterday he has had a heavy pain in his chest.
+What should she do first?
+MCQ[14.2]: A Leader Neighbor comes to talk about salt. The man says he has had a heavy pain in his chest since yesterday. What does she do first?
++ Treat it as an emergency: help him get to the health facility today, and call the Promoter
+- Give the lesson on salt, then mention the pain to her Trainer next week
+- Take his blood pressure, and leave if it is normal
+- Tell him to rest and come back tomorrow
+! Warning signs come before everything else. In the Register, a warning sign turns the visit into an emergency whatever the reading, and the counselling is left out so that nothing delays him.
+
+== teach | Why the home visit
+V: steps | It reaches the people who never come to the clinic ; The worker sees the home as it is ; The whole household can take part ; News of illness, deaths and moves is gathered ; Trust grows with each visit
+* The fullest way to understand a family's needs
+* Also the way that takes the most work
+* So it is aimed at those who need it most
+N: The 2005 manual names three ways to reach people: home visits, group meetings, and Care Groups.
+It says that the home visit gives the greatest opportunity to understand what a family needs and to respond to it. In the home, the worker can teach, check for illness, and refer. She sees the home as it is: what is on the fire, where the medicine is kept, who is present. And she meets the people who make the decisions.
+The manual describes the visitor as wearing many hats. She is a problem solver, a friend, and a source of support. Through all of these she follows a set order of work. She reviews the health of the family. She strengthens what they already do well. She teaches. She records. She gathers news. And she supports the family in taking charge of its own health.
+For high blood pressure and diabetes the home has one more advantage. These conditions are managed at home, every day, for life. A person spends perhaps an hour a month at a clinic. Whether the tablets are taken, what goes into the pot, and whether anyone walks are all decided in the house.
+The manual is also honest about the price. The home visit takes the most work of the three ways. That is why CBIO aims its visits. The schedule in this lesson puts most visits where the risk is.
+
+== teach | Who visits, and when
+V: compare | Monthly visit: A household with a person in care; Or a person at risk; Or a pregnant woman; About 11 or 12 households for each Leader Neighbor || Screening visit: Every other household; About three times a year; Each adult aged 35 or older is checked; About 15 households for each Leader Neighbor
+* One kind of worker visits: the Leader Neighbor
+* Risk decides how often
+* Every household is visited
+N: In the Ghana project, one kind of worker makes the routine visits: the Leader Neighbor. She has about 26 households, and she visits them on two schedules.
+A household is visited every month when a person in it is in care, which means diagnosed with high blood pressure or diabetes, or has had a stroke or a heart attack. It is also visited every month when a person in it is at risk. At risk means one raised reading that has not yet been confirmed, or a raised score for the risk of diabetes. And it is visited every month when a woman in it is pregnant, until six weeks after the pregnancy ends.
+Every other household receives a screening visit, about three times a year. At a screening visit, each adult aged 35 or older has the blood pressure checked. An adult with a normal reading is due again after 120 days.
+The two lists are not fixed. A raised reading at a screening visit moves a household to the monthly list the same day.
+Other workers come at particular moments. A Promoter (nurse supervisor) comes within seven days to check again a first reading of 160 over 100 or more. The Trainer comes with the Leader Neighbor from time to time, to watch and coach. Module 17 covers that.
+Notice the rule behind the schedule. It is the one the manual gave for Bolivia: more visits where the risk is higher, and at least some visits for everyone. No household is left out, and none is visited more than its risk calls for.
+
+== teach | Before the first visit: permission
+V: steps | Yes, visits and group meetings ; Group meetings only, no home visits ; Not now ; No
+* Nobody is visited without agreeing to it
+* Each person answers for themselves
+* A no is recorded and respected
+N: Nobody is visited without agreeing to it. Agreement was asked at the census. It is asked again at the first home visit, by the person who will be coming every month.
+The Register shows the words to say. The Leader Neighbor says who she works with, what the visits are, and that the person may say no. There are four answers.
+Yes, to visits and group meetings. The visit goes on.
+Group meetings only, and no home visits. The person stays on her list for the monthly lesson and leaves her list of visits.
+Not now. She is reminded to ask again at the next visit that falls due.
+No. No visits and no group meetings.
+She records the answer the person gives, and the reason if one is offered. She does not press for a yes. A person who said no is not asked again for twelve months, unless the person asks or a referral brings them back.
+Two things override this. If the person has a warning sign at that moment, she does not stop to ask the question. She helps. And a person who refused visits and later comes to her with a warning sign is helped at once.
+Each person answers for themselves. A husband's yes is not his wife's.
+
+== teach | The five steps of a visit
+V: steps | 1. Greet, and ask about warning signs ; 2. Ask about diagnoses, and measure blood pressure ; 3. Medicine, and the action agreed last time ; 4. Ask, listen, and share the page that fits ; 5. Agree on one or two small actions
+* Warning signs come before everything else
+* The reading comes before the talking
+* One or two small actions, chosen by the person
+N: Every visit follows the same five steps. The Register's visit form is laid out in this order.
+One. Greet the person, and ask about warning signs. Right now, or at any time since I last visited, have you had any of these? She reads the list. If there is one, the visit becomes an emergency. The next lesson covers this.
+Two. Ask whether a health worker has told the person of high blood pressure or diabetes, and measure the blood pressure. Two readings, taken by the method you learned in Module 7. The Register shows the average and what it means.
+Three. For a person in care: the medicine, and the action agreed last time. Is the medicine taken every day? If not, which one is missed, and why? May I see the medicine? Is the health insurance card active? Then she asks how the small action agreed at the last visit went.
+Four. Ask, listen, and share. The Register opens the counselling page that fits what she has just found: a raised reading, a forgotten medicine, salt at the table. Each page has a question to ask first, a few short messages, and small actions to choose from. She asks the question and listens before she shares the messages.
+Five. Agree on one or two small actions. The person chooses. She records the choice, and asks about it next time.
+Then she saves the visit, and says when she will come again.
+A flipchart lesson for Leader Neighbors puts the same work in four words: ask, check, encourage, refer.
+One rule runs through every step. A Leader Neighbor is not a nurse. She does not diagnose. She never advises a person to start, stop or change a medicine. That is the clinician's decision.
+
+== teach | Counselling: one small action, agreed together
+V: steps | Praise what the family already does well ; Ask before you tell ; Bring in the person who decides ; Explain the reason, simply ; Agree on one small action, and check it next time
+* Telling is not the same as teaching
+* The person with the condition often does not decide alone
+* Respect opens ears. Scolding closes them
+N: Steps four and five are the heart of the visit, and the hardest to do well. A story shows how.
+Kojo is 58 and takes medicine for high blood pressure. At the last visit he agreed to eat less salt. Today he says: I eat what is cooked. Ama, my son's wife, cooks for all of us, and she puts two seasoning cubes in every soup.
+The Leader Neighbor could tell Kojo again that salt is harmful. Kojo would agree, and nothing would change. Ama decides what goes into the pot, and she was not part of the talk.
+So the Leader Neighbor does something else. She praises Kojo for taking his medicine every day. She asks whether Ama might join them.
+Ama sits down and says: without the cubes the soup has no taste. The children will not eat it, and visitors will say I cannot cook. The Leader Neighbor does not argue. She thanks Ama for cooking for the whole household, and asks what she has noticed about Kojo's health. Then she explains. Seasoning cubes are mostly salt. Salt holds water in the body and pushes the blood pressure up. Less salt helps Kojo's tablets to do their work, and it protects everyone at the table. And she asks for Ama's ideas.
+Ama says she could try one cube in place of two, with more onion, ginger and pepper. The Leader Neighbor records this and asks about it at the next visit.
+Five habits are at work here: praise first, ask before telling, bring in the person who decides, explain the reason, and agree on one small action.
+
+== teach | Setting up the visit system
+V: steps | A list for each worker ; Time for the visits ; Introductions and permission ; Supplies ; Links with the clinic ; Records
+* Check each worker's load before you begin
+* A referral needs somewhere to go
+* Tablets and machines must arrive before the training ends
+N: A visit system needs six things in place before the first visit.
+A list. Each Leader Neighbor needs to know which visits are due. In the Register this is her Today list. Check her load first. A rough estimate is her monthly households, plus her screening households times three, divided by twelve. With 11 monthly and 15 screening households, that is about 15 households to visit in a month. If a visit takes about 45 minutes with the walk, that is 11 hours. To these add the group lesson, two Care Group meetings, second readings and referrals to follow. The Ghana plan allows six hours a week or less. A Leader Neighbor with 19 monthly households will not fit inside it.
+Time. Visits happen when people are at home, which is often early in the morning, in the evening or at the weekend. Volunteers have their own work. Agree with each one when she can visit, and do not plan for hours she does not have.
+Introductions and permission. A Leader Neighbor is chosen by her neighbors, so she seldom needs a guide. She does need the words for the first visit, and practice in asking permission.
+Supplies. She needs a charged tablet, a blood pressure machine with cuffs of more than one size, spare batteries and a tape measure. Programs often report that equipment arrives after the training has started. Order it early.
+Links with the clinic. A referral must have somewhere to go. Agree with the clinic how a referred person will be received and how word will come back. In Ghana the clinic's staff record the visit in the same Register, and that closes the referral. Module 16 covers this.
+Records. Decide who checks the visit records, and how often. The Trainer observes visits with a checklist. Module 17 covers it.
+
+== practice | Practice: the steps in order
+V: icon | question
+N: Put these steps of a home visit in order.
+ORDER[14.2]: Put the five steps of a visit in order.
+1. Greet, and ask about warning signs
+2. Ask about diagnoses, and measure blood pressure
+3. Ask about the medicine, and about the action agreed last time
+4. Ask, listen, and share the counselling page that fits
+5. Agree on one or two small actions
+! Warning signs come first. The reading comes before the talking, because it decides what the talk is about.
+MCQ[14.1]: Which household is visited every month in the Ghana design?
++ A household with a person in care, a person at risk, or a pregnant woman
+- Every household in the area
+- Only households that ask for a visit
+- Only households near the Leader Neighbor's home
+! Risk decides how often. Every other household has a screening visit about three times a year.
+
+== practice | Practice: Kojo and Ama
+V: scene | visit
+N: Now you are the Leader Neighbor. Kojo is 58 and takes medicine for high blood pressure. Choose what you do.
+SCEN[14.6]: Two cubes in every soup
+# start: Kojo says: "I eat what is cooked. Ama cooks, and she puts two seasoning cubes in every soup." Ama is in the yard. :: Kojo :: "What can I do? I cannot tell her how to cook."
+> Praise Kojo for taking his medicine, and ask whether Ama might join you -> join
+> Tell Kojo again, firmly, that salt is dangerous for him -> tell
+# tell (bad): Kojo agrees, and nothing changes :: He nods and looks at the floor. He knew it already. Next month there are still two cubes in the soup. The person who decides was not in the talk.
+# join: Ama sits down. She looks wary. :: Ama :: "Without the cubes the soup has no taste. The children will not eat it."
+> "You must stop using them. They are making him ill." -> order
+> Thank her for cooking for everyone, ask what she has noticed about Kojo's health, explain simply what salt does, and ask what she could try -> ask
+# order (bad): Ama stops listening :: She hears that she is being blamed in her own kitchen. She says "yes" and changes nothing. At the next visit she is not at home when you come.
+# ask (good): One small action, chosen by the cook :: Ama says she could use one cube in place of two, with more onion, ginger and pepper. You record it. At the next visit you ask her how it went, and you thank her in front of Kojo.
+
+== practice | Practice: setting up
+V: icon | clipboard
+N: Two questions on setting up the system.
+CALC[14.8]: A Leader Neighbor has 12 households on monthly visits and 16 on screening visits, each about three times a year. About how many households does she visit in a month?
+? Households to visit in a month = 16 ~ 0.5 | households
+! 12 monthly households, plus 16 x 3 / 12 = 4 screening households. 12 + 4 = 16.
+MCQ[14.8]: The training of Leader Neighbors ends on Friday. The blood pressure machines will arrive three weeks later. What is the risk?
++ Skills fade before they are used, and the first visits begin with people who have not measured for three weeks
+- None. Visits can begin without machines
+- The machines will be out of date
+- The Leader Neighbors will have too much time
+! Equipment must be in hand before the training ends. End the training with real visits, and begin at once.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a Leader Neighbor cannot complete her visits each month? || Work out her load. If her monthly list is above 15 households, the group is too heavy: her Trainer gives more support, or the Administrator moves a few households to the group next door. If the load is fair, ask when she is able to visit, and what gets in the way.
+W: What if the person is never at home when she comes? || Ask the family when the person is at home. Many working adults can be seen only in the evening or on one day of the week. Plan that household for that hour.
+W: What if a person refuses advice again and again? || Ask who decides, and include that person. Ask what makes the change hard. Agree on a smaller step. Do not scold. Keep visiting, keep measuring, and keep the door open.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+BLANK[14.1]: About how many times a year does a household on the screening list receive a visit in the Ghana design?
+? About ___ times a year. = 3 | three
+! An adult with a normal reading is due again after 120 days.
+
+MCQ[14.1]: Which of these puts a household on the monthly list?
++ One raised reading that has not yet been confirmed
+- A normal reading in every adult
+- A child under five
+- A new roof
+! In care, at risk, or pregnant. One raised reading counts as at risk.
+
+MCQ[14.1]: A screening visit finds a raised reading in a woman never diagnosed. What happens to her household's schedule?
++ It moves to the monthly list
+- Nothing changes
+- It leaves the project
+- It is visited once a year
+! The two lists are not fixed. Risk decides.
+
+MCQ[14.1]: Why does CBIO aim its home visits and not visit every household every month?
++ The home visit takes the most work, so most visits go where the risk is highest
+- Low-risk households refuse visits
+- The tablet allows only twelve households
+- The clinic forbids it
+! More visits where the risk is higher, and at least some visits for everyone.
+
+MCQ[14.2]: What does the Leader Neighbor ask about first at every visit?
++ Warning signs, now or at any time since the last visit
+- Salt
+- The health insurance card
+- The neighbors
+! A warning sign turns the visit into an emergency.
+
+MCQ[14.2]: In which step is the blood pressure measured?
++ Step two, before the talk about medicine and habits
+- Step five, at the end
+- Only when the person asks
+- Only at the first visit
+! The reading decides which counselling page the Register opens.
+
+MCQ[14.2]: A person in care says: "Should I take two tablets when my head aches?" What does the Leader Neighbor say?
++ "That is for the clinic to decide. Take it as they told you, and let us plan your next visit there."
+- "Yes, take two."
+- "No, stop the tablets."
+- "Take one of your husband's."
+! She never advises a person to start, stop or change a medicine.
+
+MCQ[14.2]: At the first home visit, a woman says: "I will come to the meetings, and I do not want visits at home." What does the Leader Neighbor do?
++ Records "Group meetings only, no home visits", and does not press her
+- Visits her anyway
+- Removes her from the project
+- Asks her husband to decide
+! Nobody is visited without agreeing to it. She stays on the list for the monthly lesson.
+
+MCQ[14.6]: A man with high blood pressure eats food cooked by his daughter-in-law. Who should be part of the talk about salt?
++ The daughter-in-law, because she decides what goes into the pot
+- Only the man
+- The neighbors
+- Nobody. Salt cannot be changed
+! Bring in the person who decides.
+
+MCQ[14.6]: Which comes first when counselling?
++ Praise for what the family already does well
+- A list of everything they do wrong
+- A warning about stroke
+- A lecture
+! Praise first, ask before telling, bring in the person who decides, explain the reason, agree on one small action.
+
+BLANK[14.6]: Complete the sentence.
+? Agree on one small ___, and ask about it at the next visit. = action
+! The person chooses the action. The Leader Neighbor records it.
+
+MCQ[14.8]: Which of these must be agreed before the first visit is made?
++ How the clinic will receive a referred person, and how word will come back
+- The date of the final report
+- The color of the T-shirts
+- The name of the next project
+! A referral needs somewhere to go.
+
+MCQ[14.8]: A Leader Neighbor has 19 households on her monthly list. What follows?
++ Her load is above the limit of 15, and must be reduced or supported before she stops
+- Nothing. She will manage
+- She should visit only the first ten
+- She should make shorter visits and skip the reading
+! Check each worker's load before the visits begin.
+
+MCQ[14.8]: When should visits be planned?
++ When people are at home, which is often early, in the evening or at the weekend
+- Only between nine and three
+- Only when the clinic is open
+- At any time, without asking
+! Working adults are the people most often missed.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 14 has the two visit schedules, the four answers on permission, the five steps of a visit, the five habits of counselling, and the list for setting up.
+In the next lesson you will look at who comes first: raised readings, warning signs, referrals and missed medicine.

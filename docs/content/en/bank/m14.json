@@ -1,0 +1,776 @@
+[
+{
+"type": "blank",
+"comp": [
+"14.1"
+],
+"q": "About how many times a year does a household on the screening list receive a visit in the Ghana design?",
+"why": "An adult with a normal reading is due again after 120 days.",
+"fields": [
+{
+"pre": "About",
+"post": "times a year.",
+"ans": [
+"3 | three"
+],
+"why": ""
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "Which of these puts a household on the monthly list?",
+"why": "In care, at risk, or pregnant. One raised reading counts as at risk.",
+"opts": [
+{
+"t": "One raised reading that has not yet been confirmed",
+"ok": true
+},
+{
+"t": "A normal reading in every adult",
+"ok": false
+},
+{
+"t": "A child under five",
+"ok": false
+},
+{
+"t": "A new roof",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "A screening visit finds a raised reading in a woman never diagnosed. What happens to her household's schedule?",
+"why": "The two lists are not fixed. Risk decides.",
+"opts": [
+{
+"t": "It moves to the monthly list",
+"ok": true
+},
+{
+"t": "Nothing changes",
+"ok": false
+},
+{
+"t": "It leaves the project",
+"ok": false
+},
+{
+"t": "It is visited once a year",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "Why does CBIO aim its home visits and not visit every household every month?",
+"why": "More visits where the risk is higher, and at least some visits for everyone.",
+"opts": [
+{
+"t": "The home visit takes the most work, so most visits go where the risk is highest",
+"ok": true
+},
+{
+"t": "Low-risk households refuse visits",
+"ok": false
+},
+{
+"t": "The tablet allows only twelve households",
+"ok": false
+},
+{
+"t": "The clinic forbids it",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "What does the Leader Neighbor ask about first at every visit?",
+"why": "A warning sign turns the visit into an emergency.",
+"opts": [
+{
+"t": "Warning signs, now or at any time since the last visit",
+"ok": true
+},
+{
+"t": "Salt",
+"ok": false
+},
+{
+"t": "The health insurance card",
+"ok": false
+},
+{
+"t": "The neighbors",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "In which step is the blood pressure measured?",
+"why": "The reading decides which counselling page the Register opens.",
+"opts": [
+{
+"t": "Step two, before the talk about medicine and habits",
+"ok": true
+},
+{
+"t": "Step five, at the end",
+"ok": false
+},
+{
+"t": "Only when the person asks",
+"ok": false
+},
+{
+"t": "Only at the first visit",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "A person in care says: \"Should I take two tablets when my head aches?\" What does the Leader Neighbor say?",
+"why": "She never advises a person to start, stop or change a medicine.",
+"opts": [
+{
+"t": "\"That is for the clinic to decide. Take it as they told you, and let us plan your next visit there.\"",
+"ok": true
+},
+{
+"t": "\"Yes, take two.\"",
+"ok": false
+},
+{
+"t": "\"No, stop the tablets.\"",
+"ok": false
+},
+{
+"t": "\"Take one of your husband's.\"",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "At the first home visit, a woman says: \"I will come to the meetings, and I do not want visits at home.\" What does the Leader Neighbor do?",
+"why": "Nobody is visited without agreeing to it. She stays on the list for the monthly lesson.",
+"opts": [
+{
+"t": "Records \"Group meetings only, no home visits\", and does not press her",
+"ok": true
+},
+{
+"t": "Visits her anyway",
+"ok": false
+},
+{
+"t": "Removes her from the project",
+"ok": false
+},
+{
+"t": "Asks her husband to decide",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A man with high blood pressure eats food cooked by his daughter-in-law. Who should be part of the talk about salt?",
+"why": "Bring in the person who decides.",
+"opts": [
+{
+"t": "The daughter-in-law, because she decides what goes into the pot",
+"ok": true
+},
+{
+"t": "Only the man",
+"ok": false
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "Nobody. Salt cannot be changed",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "Which comes first when counselling?",
+"why": "Praise first, ask before telling, bring in the person who decides, explain the reason, agree on one small action.",
+"opts": [
+{
+"t": "Praise for what the family already does well",
+"ok": true
+},
+{
+"t": "A list of everything they do wrong",
+"ok": false
+},
+{
+"t": "A warning about stroke",
+"ok": false
+},
+{
+"t": "A lecture",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"14.6"
+],
+"q": "Complete the sentence.",
+"why": "The person chooses the action. The Leader Neighbor records it.",
+"fields": [
+{
+"pre": "Agree on one small",
+"post": ", and ask about it at the next visit.",
+"ans": [
+"action"
+],
+"why": ""
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "Which of these must be agreed before the first visit is made?",
+"why": "A referral needs somewhere to go.",
+"opts": [
+{
+"t": "How the clinic will receive a referred person, and how word will come back",
+"ok": true
+},
+{
+"t": "The date of the final report",
+"ok": false
+},
+{
+"t": "The color of the T-shirts",
+"ok": false
+},
+{
+"t": "The name of the next project",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "A Leader Neighbor has 19 households on her monthly list. What follows?",
+"why": "Check each worker's load before the visits begin.",
+"opts": [
+{
+"t": "Her load is above the limit of 15, and must be reduced or supported before she stops",
+"ok": true
+},
+{
+"t": "Nothing. She will manage",
+"ok": false
+},
+{
+"t": "She should visit only the first ten",
+"ok": false
+},
+{
+"t": "She should make shorter visits and skip the reading",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "When should visits be planned?",
+"why": "Working adults are the people most often missed.",
+"opts": [
+{
+"t": "When people are at home, which is often early, in the evening or at the weekend",
+"ok": true
+},
+{
+"t": "Only between nine and three",
+"ok": false
+},
+{
+"t": "Only when the clinic is open",
+"ok": false
+},
+{
+"t": "At any time, without asking",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "From what reading is blood pressure counted as raised?",
+"why": "Either number is enough.",
+"opts": [
+{
+"t": "An upper number of 140 or more, or a lower number of 90 or more",
+"ok": true
+},
+{
+"t": "An upper number of 120 or more",
+"ok": false
+},
+{
+"t": "Only 180 over 110 or more",
+"ok": false
+},
+{
+"t": "Any reading in a person over 60",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A man never diagnosed has a first reading of 150 over 94, with no warning sign. What follows?",
+"why": "One reading does not show a condition. A second raised reading on another day leads to a referral.",
+"opts": [
+{
+"t": "The Leader Neighbor checks again at her next visit, within one month",
+"ok": true
+},
+{
+"t": "A referral today",
+"ok": false
+},
+{
+"t": "Nothing for four months",
+"ok": false
+},
+{
+"t": "Medicine from the Leader Neighbor",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A woman never diagnosed has a first reading of 166 over 104, with no warning sign. When is the second reading due?",
+"why": "At 160 over 100 or more, the Promoter or the Leader Neighbor checks again within seven days.",
+"opts": [
+{
+"t": "Within 7 days",
+"ok": true
+},
+{
+"t": "Within one month",
+"ok": false
+},
+{
+"t": "Within four months",
+"ok": false
+},
+{
+"t": "It is not needed",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"14.4"
+],
+"q": "Under which heading does the Today list show the people to see first?",
+"why": "Priority holds open referrals, second readings due within seven days, people not taking their medicine or with a high reading last time, and answers about a medicine to pass on.",
+"fields": [
+{
+"pre": "",
+"post": "",
+"ans": [
+"Priority"
+],
+"why": ""
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "The wife in a monthly household was visited on Tuesday. The husband, who is also in care, was at work. What does the Today list show?",
+"why": "A household is done only when every member who is due has been seen.",
+"opts": [
+{
+"t": "The household stays on the list, and its card names him as still to visit",
+"ok": true
+},
+{
+"t": "The household is done for the month",
+"ok": false
+},
+{
+"t": "The husband is removed from the list",
+"ok": false
+},
+{
+"t": "The visit to the wife is deleted",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A man has chest pain. His reading is 136 over 84. What follows?",
+"why": "The warning sign decides, not the reading.",
+"opts": [
+{
+"t": "An emergency: he goes to the health facility today",
+"ok": true
+},
+{
+"t": "Nothing, because the reading is normal",
+"ok": false
+},
+{
+"t": "A second reading next month",
+"ok": false
+},
+{
+"t": "A lesson on salt",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"14.5"
+],
+"q": "Match each finding to what follows.",
+"why": "Three situations do not wait for a second reading: a warning sign, 180 over 110 or more, and a raised reading in pregnancy.",
+"pairs": [
+[
+"Trouble speaking, happening now",
+"Emergency: to the health facility today"
+],
+[
+"180 over 110 or more, no warning sign",
+"Prompt referral: seen within days"
+],
+[
+"Raised again on another day, never diagnosed",
+"Routine referral"
+],
+[
+"Diagnosed, and not taking the medicine",
+"Referral back to the clinic"
+]
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "What does the Register do to the visit form when a warning sign is recorded as present now?",
+"why": "Nothing is allowed to delay the person. The Leader Neighbor helps them to reach the facility first.",
+"opts": [
+{
+"t": "It hides the medicine questions, the habits, the counselling pages and the small actions",
+"ok": true
+},
+{
+"t": "It adds more questions",
+"ok": false
+},
+{
+"t": "It deletes the person",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"14.5"
+],
+"q": "Who closes a referral when the person has been seen?",
+"why": "A Leader Neighbor records follow-up. Only a Trainer or a Promoter can close a referral as declined or seen elsewhere.",
+"fields": [
+{
+"pre": "The",
+"post": "'s record of the visit closes it.",
+"ans": [
+"clinic | clinic's | facility"
+],
+"why": ""
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A person says the tablets were missed because the dispensary had none. What follows?",
+"why": "An empty shelf is the system's problem. The Leader Neighbor carries the Promoter's answer back to the person.",
+"opts": [
+{
+"t": "No referral for the missed medicine; the report goes to the Promoter, who asks at the dispensary",
+"ok": true
+},
+{
+"t": "A referral back to the clinic",
+"ok": false
+},
+{
+"t": "A warning to the person",
+"ok": false
+},
+{
+"t": "The Leader Neighbor lends her own tablets",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "In the Register's report, when is a household counted as visited?",
+"why": "The report also says how many households were visited in part.",
+"opts": [
+{
+"t": "When every member who was due has been seen",
+"ok": true
+},
+{
+"t": "When anyone in it was seen",
+"ok": false
+},
+{
+"t": "When the Leader Neighbor walked past",
+"ok": false
+},
+{
+"t": "When the month ends",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "Which of these should a supervisor look for each month?",
+"why": "Also second readings older than seven days, routine referrals open for more than a month, and monthly households with no visit for two months.",
+"opts": [
+{
+"t": "Referrals for very high readings that have been open for more than a few days",
+"ok": true
+},
+{
+"t": "Households with too many visits",
+"ok": false
+},
+{
+"t": "Leader Neighbors who ask questions",
+"ok": false
+},
+{
+"t": "People whose readings are normal",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]
