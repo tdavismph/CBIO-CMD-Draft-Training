@@ -1,0 +1,575 @@
+{
+"id": "ut2",
+"title": "Unit test: starting up (budget, community entry, mapping and census)",
+"draw": 10,
+"items": [
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "A project will serve 4,320 people. There are 3.6 people in a household. Each Leader Neighbor serves 24 households, and each Trainer has 8 Leader Neighbors. Round up at each step.",
+"paths": [
+"M"
+],
+"why": "4,320 / 3.6 = 1,200 households. 1,200 / 24 = 50 Leader Neighbors. 50 / 8 = 6.25, rounded up to 7 Trainers.",
+"fields": [
+{
+"label": "Households",
+"ans": 1200.0,
+"tol": 0.5,
+"unit": "households"
+},
+{
+"label": "Leader Neighbors",
+"ans": 50.0,
+"tol": 0.5,
+"unit": "Leader Neighbors"
+},
+{
+"label": "Trainers",
+"ans": 7.0,
+"tol": 0.5,
+"unit": "Trainers"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "A project has 42 Leader Neighbors, 6 Trainers and 2 Promoters. Each Leader Neighbor and each Trainer has a tablet, and there are 3 spare tablets. Every Leader Neighbor, Trainer and Promoter has a blood pressure machine.",
+"paths": [
+"M"
+],
+"why": "Tablets: 42 + 6 + 3 = 51. Machines: 42 + 6 + 2 = 50. The calculator does not count machines for the Promoters, so add them after the download.",
+"fields": [
+{
+"label": "Tablets",
+"ans": 51.0,
+"tol": 0.5,
+"unit": "tablets"
+},
+{
+"label": "Blood pressure machines",
+"ans": 50.0,
+"tol": 0.5,
+"unit": "machines"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "A coordinator runs the Budget Calculator for a project of 18 months. The panel by year shows that nearly nine tenths of the cash falls in year 1. She thinks the calculator is wrong. What is the explanation?",
+"paths": [
+"M"
+],
+"why": "In the example, about six tenths of the cash is spent once, mostly at the start. A short second year adds little.",
+"opts": [
+{
+"t": "Costs that come once, such as equipment, the census and first training, are placed in year 1, and year 2 has only six months",
+"ok": true
+},
+{
+"t": "The calculator cannot handle a project that is not a whole number of years",
+"ok": false
+},
+{
+"t": "Stipends are paid only in the first year of a project",
+"ok": false
+},
+{
+"t": "Prices are assumed to fall by nine tenths in the second year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "A funder offers nine tenths of the budget. The coordinator must find one tenth. Which plan stays inside the quality limits?",
+"paths": [
+"M"
+],
+"why": "A smaller area served well and ratios moved inside their limits are real savings. Monthly lists above 15, shared machines, no survey and too few months of treatment break the method or hide the result.",
+"opts": [
+{
+"t": "Care Groups of 10 Leader Neighbors, with the Trainers' hours checked, and a somewhat smaller area",
+"ok": true
+},
+{
+"t": "40 households for each Leader Neighbor, so that fewer volunteers are needed",
+"ok": false
+},
+{
+"t": "Four volunteers sharing each blood pressure machine, and no survey at the end",
+"ok": false
+},
+{
+"t": "A project of 12 months in place of 18, with the same targets",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "A manager proposes to save money by removing the Trainers' transport and airtime. \"They live nearby,\" he says. \"They can manage.\" What is the best reply?",
+"paths": [
+"M"
+],
+"why": "Every Trainer must be able to coach every Leader Neighbor. Do not cut what keeps the work accurate.",
+"opts": [
+{
+"t": "This is a false saving: a Trainer who cannot reach and coach every Leader Neighbor is a quality limit broken, and the readings and referrals will suffer",
+"ok": true
+},
+{
+"t": "It is a real saving, because supervision does not affect the results",
+"ok": false
+},
+{
+"t": "It is a real saving, provided the Leader Neighbors are told to work harder",
+"ok": false
+},
+{
+"t": "It is acceptable if the Promoters stop their field work as well",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "You have five minutes at a community assembly. You have explained who you are and what the project proposes. A man stands and asks: \"Will you give us free medicine?\" The project gives none. What do you say?",
+"why": "Say what you can offer and what you cannot. A promise that cannot be kept costs the project its trust.",
+"opts": [
+{
+"t": "\"No. We do not give medicine. We check blood pressure at home, we teach, and we help people reach the clinic, which has the medicine.\"",
+"ok": true
+},
+{
+"t": "\"Yes, medicine will come later,\" so that the meeting ends well",
+"ok": false
+},
+{
+"t": "\"That will be decided,\" and move to the next question",
+"ok": false
+},
+{
+"t": "Nothing. Ask the leader to take another question",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "A project wants to hold its first community meeting next week. The coordinator plans to book a hall, print invitations and invite the leaders as guests. What should change?",
+"why": "Prepare the meeting with the leaders. Use the community's own assembly where there is one.",
+"opts": [
+{
+"t": "The leaders call the meeting and the project is their guest: visit them first, and agree the place, the date and who is invited",
+"ok": true
+},
+{
+"t": "Nothing. The project should lead, since it has the funds",
+"ok": false
+},
+{
+"t": "The leaders should be told after the meeting, so that they do not influence it",
+"ok": false
+},
+{
+"t": "The meeting should be held at the clinic, without the leaders",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "A Leader Neighbor comes to a household for the first time. She greets the family and gives her name. Which of these must she also do before she takes out the blood pressure machine?",
+"why": "At the door: greet, say who you are and why you have come, and ask permission. Accept a no.",
+"opts": [
+{
+"t": "Say who she works with and why she has come, and ask permission for the visit and again before measuring",
+"ok": true
+},
+{
+"t": "Tell the family which of their neighbors have high blood pressure",
+"ok": false
+},
+{
+"t": "Ask to see the family's rent receipt",
+"ok": false
+},
+{
+"t": "Explain that the visit is required by the health service",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "A mosque committee offers to pay the Leader Neighbors' stipends for the whole area \"for as long as the project lasts\". The committee has no regular income and depends on gifts at festivals. Which test of a fair arrangement does this most clearly fail?",
+"paths": [
+"M"
+],
+"why": "A fair arrangement asks each partner for what it is able to give. A yearly cost should rest with a body that has a yearly budget. The committee could give something within its means, such as a meeting place or recognition for volunteers.",
+"opts": [
+{
+"t": "The contribution is not within the partner's means, so it is unlikely to last",
+"ok": true
+},
+{
+"t": "It keeps people from care",
+"ok": false
+},
+{
+"t": "It is not recognized",
+"ok": false
+},
+{
+"t": "It fails no test. Any offer should be accepted",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "The district offers to cover laboratory tests for people referred by the project, and asks that each referred person pay a registration fee at the clinic door. What is the main problem?",
+"paths": [
+"M"
+],
+"why": "Cost-sharing must never put a barrier between the poorest people and care. Thank the district for the tests, and look for another way to cover what the fee was meant to pay for.",
+"opts": [
+{
+"t": "A fee at the door keeps the poorest people from care, which no cost-sharing arrangement may do",
+"ok": true
+},
+{
+"t": "The district should not contribute at all",
+"ok": false
+},
+{
+"t": "Laboratory tests are not needed",
+"ok": false
+},
+{
+"t": "The fee is too low to matter",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "A census pair enters a compound with five doors. Behind two doors lives one family that cooks together. Behind two more doors live two tenants, each cooking for herself. The fifth is a store where nobody sleeps. How many households are recorded?",
+"why": "People who share food from the same pot are one household. The family is one, and each tenant is one. Every door is recorded, including the store.",
+"opts": [
+{
+"t": "Three households, and the store is recorded as not a home",
+"ok": true
+},
+{
+"t": "One household, because there is one gate",
+"ok": false
+},
+{
+"t": "Five households, because there are five doors",
+"ok": false
+},
+{
+"t": "Two households: the owner's family and \"the tenants\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "A family does not want a number painted on its wall. \"People will think we are sick,\" the father says. What does the pair do?",
+"why": "Permission is asked at every house. A number must never show who has a condition. Number every door, or none.",
+"opts": [
+{
+"t": "Explain that every home gets a number and that it shows nothing about health; if he still says no, leave the wall unmarked and keep the number in the record",
+"ok": true
+},
+{
+"t": "Paint it anyway, since the leaders agreed",
+"ok": false
+},
+{
+"t": "Leave the household out of the census",
+"ok": false
+},
+{
+"t": "Paint numbers only on the homes of people with high blood pressure, so that he can see the difference",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "In a crowded compound, the tablet records one location for several households. What makes it possible to find the right door later?",
+"why": "The location shows the compound. The words show which door.",
+"opts": [
+{
+"t": "The description of the place in words, such as \"blue gate opposite the tailor, second door on the right\"",
+"ok": true
+},
+{
+"t": "The color of the square on the map",
+"ok": false
+},
+{
+"t": "The age of the head of the household",
+"ok": false
+},
+{
+"t": "Nothing. One location is enough",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.3"
+],
+"q": "A small organization plans a project on high blood pressure. It has volunteers who are not yet trained to measure, and home visits will begin in two months. Which census is the sound choice?",
+"why": "Every project goes to every door. Whether it measures at the census depends on having people who are trained and checked. Readings taken without training cannot be trusted.",
+"opts": [
+{
+"t": "List every household and adult now, and measure at the first round of home visits, after the volunteers have been trained and checked",
+"ok": true
+},
+{
+"t": "Have the untrained volunteers measure at the census, to get figures sooner",
+"ok": false
+},
+{
+"t": "Skip the census and invite people to be measured at the clinic",
+"ok": false
+},
+{
+"t": "Visit only the households where someone is known to have high blood pressure",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.3"
+],
+"q": "A coordinator wants the census to test every adult's blood sugar with a finger-prick, \"to have everything at once\". In the Ghana design, what is done at the census and why?",
+"why": "Blood is handled by a clinical worker. The census asks the questions that show whom the nurses should test.",
+"opts": [
+{
+"t": "Blood pressure, height and waist are measured, and questions show who is at higher risk of diabetes; blood tests are left to the nurses, who have the supplies and can dispose of sharps safely",
+"ok": true
+},
+{
+"t": "Blood sugar is tested by the enumerators, since it takes one minute",
+"ok": false
+},
+{
+"t": "Nothing is measured, because measuring takes too long",
+"ok": false
+},
+{
+"t": "Only people who say they are ill are measured",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "A pair knocks at a door. A girl of about twelve opens it. Her parents are at the market. What does the pair do?",
+"why": "A child is never asked the questions. Only an adult who lives there can answer for the household.",
+"opts": [
+{
+"t": "Ask her kindly when an adult will be home, record a call-back with that time, and leave without going inside",
+"ok": true
+},
+{
+"t": "Ask her the census questions, since she knows the family",
+"ok": false
+},
+{
+"t": "Go inside and wait for the parents",
+"ok": false
+},
+{
+"t": "Record the house as vacant",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "A woman agrees to the census and is measured. Her husband, aged 58, is at work until evening. What happens to the household?",
+"why": "One call-back is made for each adult aged 35 or older who was away. Working adults are the people most often missed, so the time of the call-back matters.",
+"opts": [
+{
+"t": "It is saved for those at home, and the pair returns once, at a time when he is in, to measure him",
+"ok": true
+},
+{
+"t": "It is left unfinished until he is home",
+"ok": false
+},
+{
+"t": "His wife answers the health questions for him and her reading is used for both",
+"ok": false
+},
+{
+"t": "He is removed from the list",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "At the census, a man of 50 who feels well has an average reading of 164 over 102. He asks, \"Do I have high blood pressure?\" What does the enumerator do?",
+"why": "One raised reading is not a diagnosis. At 160 over 100 or more, a Promoter checks it again. The enumerator reads the words as written.",
+"opts": [
+{
+"t": "Reads the words the Register shows, which say that a nurse from the project will come to check it again, and adds no advice of her own",
+"ok": true
+},
+{
+"t": "Tells him that he has high blood pressure and should start medicine",
+"ok": false
+},
+{
+"t": "Tells him not to worry, because he feels well",
+"ok": false
+},
+{
+"t": "Does not tell him the reading",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"7.8"
+],
+"q": "A census will visit 1,440 households and will measure adults aged 35 or older. There are 6 pairs of enumerators, and each pair completes about 8 households a day. Add one extra day for every five working days, for return visits.",
+"paths": [
+"M"
+],
+"why": "6 x 8 = 48 households a day. 1,440 / 48 = 30 working days. One extra day for every five gives 6 days.",
+"fields": [
+{
+"label": "Working days for first visits",
+"ans": 30.0,
+"tol": 0.5,
+"unit": "days"
+},
+{
+"label": "Days added for return visits",
+"ans": 6.0,
+"tol": 0.5,
+"unit": "days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "Ten days into the census, the Register shows that 92 of every 100 households in the finished streets are complete, but only 58 of every 100 adults aged 35 or older listed have been measured. Most of those not measured are men recorded as \"out\". What should the coordinator change?",
+"paths": [
+"M"
+],
+"why": "A census that works only in the middle of the day measures the old and misses the working. Change the hours and make the call-backs.",
+"opts": [
+{
+"t": "The hours: add evening and weekend shifts, and make the call-backs at the times recorded",
+"ok": true
+},
+{
+"t": "Nothing. Fifty-eight in a hundred is a good share",
+"ok": false
+},
+{
+"t": "The age: measure only adults aged 50 or older",
+"ok": false
+},
+{
+"t": "The scope: stop listing adults who are out",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "The Survey supervisor sees that one pair's readings end in 0 far more often than one time in ten. What does this suggest, and what is the first step?",
+"why": "A machine shows every last digit about equally often. Watch the pair the same week and correct the method.",
+"opts": [
+{
+"t": "Numbers are being rounded or written without reading the screen; go out with the pair and watch readings being taken",
+"ok": true
+},
+{
+"t": "The pair's machine is more accurate; give it to the other pairs",
+"ok": false
+},
+{
+"t": "The people in that area are healthier; no step is needed",
+"ok": false
+},
+{
+"t": "The tablet is faulty; replace it",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 5 to 7. Each question is a short case from the field. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}

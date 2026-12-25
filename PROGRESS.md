@@ -83,7 +83,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 ### Module 7: Mapping and census (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut2: not started.
+Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut2: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|

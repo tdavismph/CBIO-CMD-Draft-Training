@@ -1200,7 +1200,7 @@
 6,
 7
 ],
-"built": false
+"built": true
 },
 "ut3": {
 "title": "Unit test: baseline, priorities and the KPC survey",
@@ -2304,5 +2304,5 @@
 ]
 }
 },
-"version": "2a03e5395b"
+"version": "fea73a80f3"
 }
