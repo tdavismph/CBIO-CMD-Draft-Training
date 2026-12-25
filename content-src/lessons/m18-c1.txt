@@ -1,0 +1,197 @@
+comps: 18.7
+source: CMD Register, build 0.65, and the CMD Register Training, lessons 2.12 (My results: a Leader Neighbor's own households and adults, the main figures such as open referrals, and tables that give each number, what it is out of, and the target), 3.1 (My Care Group: one row for each Leader Neighbor, with monthly visits done, screening up to date, the group lesson, attendance, when her tablet last connected, open referrals and the latest checklist scores; a household counts as done only when every member who is due has been visited) and 2.4d (the tablet notes where a visit was saved).
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Monthly health worker meetings": workers assess their own performance from community health statistics and their monthly objectives.
+source: Lessons m18-l2 and m17-l2 of this course.
+unverified: The steps for using one's own numbers (look, ask which and why, choose one thing, tell the Trainer, look again) were written for this course.
+unverified: The lesson describes the Register's My results and My Care Group pages in general terms. The screens change often.
+unverified: The advice on looking at numbers with Leader Neighbors (praise first, never shame, one person changes a small number a great deal) applies Module 17. Its wording was written for this course.
+unverified: The rule never to record a visit or a reading that was not made is stated plainly here. The Register Training explains that the place of each visit is noted and does not state the rule in these words.
+
+== intro | Welcome
+V: icon | guide
+C: Your own numbers.
+N: Hello again. I am your guide.
+This lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).
+Every visit you record becomes part of a number. How many of your households you visited. How many adults you measured. How many people you sent to the clinic, and how many were seen.
+These numbers are yours. They can show you where your work is going well, and where a person is being missed.
+Today you will learn how to look at your own numbers, and how to choose one thing to do differently.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Eight of twelve households visited.
+N: First, try a question. It is fine to get it wrong.
+Your numbers show that you visited eight of your twelve monthly households last month. What do you do? Tap one answer.
+The first answer is: hide the number from your Trainer. The second answer is: look at which four were missed, and ask why.
+MCQ[18.7]: You visited eight of your twelve monthly households. What do you do?
++ {listen} Look at which four were missed, and ask why
+- {person} Hide the number from your Trainer
+! Look at which were missed, and ask why. A number is there to help you, not to shame you.
+
+== teach | Where to find your numbers
+V: icon | register ; chart
+C: Open My results.
+N: On your tablet there is a page called My results.
+It shows your own work. No other Leader Neighbor sees it.
+Look for four things.
+One. Your visits. How many of your monthly households you visited this month. How many of your other households are up to date.
+Two. Your measuring. How many of your adults aged thirty-five or older have had their blood pressure measured.
+Three. Your referrals. How many people you sent to the clinic have not yet been seen there. These are called open referrals.
+Four. Your scores. Each time your Trainer watches you work with the checklist, the score is kept here.
+Look at this page once a month. A good time is just after your tablet has connected at a Care Group meeting.
+
+== teach | How to read a number
+V: icon | chart ; family
+C: Out of twelve, how many? And who is still waiting?
+N: A number on your tablet is a part of a whole.
+Ten of twelve households visited. That means: you had twelve to visit, and you visited ten. Two are still waiting.
+Three open referrals. That means: three people were sent to the clinic and have not been seen yet.
+So each number tells you two things. How many you reached. And how many are still waiting.
+One more thing about visits. A household counts as visited only when you have seen every person in it who was due. If the wife was home and the husband was not, the household is not done yet. It stays on your Today list.
+Then think of last month. Is the number going up, or going down?
+
+== teach | Numbers are to help
+V: icon | handshake ; heart
+C: A low number is a question, not a shame.
+N: Some people are afraid of their numbers. Do not be.
+A low number is not a shame. It is a question. It asks: what is making this hard?
+Maybe some people are never home in the day. Maybe you were sick. Maybe your tablet did not connect, so your visits have not been counted yet.
+Your Trainer looks at your numbers to help you. She cannot help if she does not know.
+So never hide a number. And never record a visit you did not make, or a reading you did not take. A false number helps no one. It hides a person who needs you. A false reading can send a well person to the clinic, or keep a sick person at home.
+
+== practice | Check what you heard
+V: icon | question
+C: Three open referrals.
+N: Here is a question.
+Your page shows three open referrals. What does this tell you? Tap one answer.
+The first answer is: three people have not yet been seen at the clinic. The second answer is: three people are cured. The third answer is: nothing.
+MCQ[18.7]: Your page shows three open referrals. What does this tell you?
++ {clinic} Three people have not yet been seen at the clinic
+- {check} Three people are cured
+- {talk} Nothing
+! Three people were sent and have not been seen. Ask each of them, at your next visit, what is making it hard to go.
+
+== teach | Ask which, and ask why
+V: icon | question ; houses
+C: Which ones? Why?
+N: When a number is low, ask two things.
+Which ones? Which households were missed? Which people have not gone to the clinic?
+Why? Look for what they have in common.
+Are the missed households all people who work at the market until dark? Then the hour of your visits is the reason. Try the early morning, or the day they rest.
+Are the open referrals all people who say the clinic is too far? Then distance is the reason. Tell your Trainer. Someone may be able to go with them.
+Are the people who miss their medicine all saying that the clinic had none? Then the lesson is not the problem. The supply is. Record that reason each time, so that the nurse can ask at the clinic.
+When you know which and why, you know what to do.
+
+== teach | Choose one thing
+V: icon | check ; calendar
+C: One thing to do differently this month.
+N: Now choose one thing to do differently this month. Only one.
+For example: I will visit the market sellers early on Sunday. Or: I will ask each person with an open referral which day they will go.
+Tell your Trainer what you chose. Ask for her help if you need it.
+Next month, look at your numbers again. Did the number move?
+If it moved, keep going. If it did not, ask again why, and try another way.
+
+== teach | For Trainers: your Leader Neighbors' numbers
+V: icon | leader ; group
+C: Look at numbers with each one, kindly.
+N: Trainers, this part is for you.
+On your tablet, the page My Care Group has one line for each of your Leader Neighbors. It shows her visits, her open referrals, her scores, and the day her tablet last connected.
+Look at each one's numbers with her, alone. Begin with what is going well.
+A Leader Neighbor has only about twelve households on monthly visits. So one household changes her number a lot. If she goes from nine to ten, that is one household. Do not make much of a small change.
+Never read out one Leader Neighbor's low number in front of the others.
+Look at the day her tablet last connected. If it is shown in amber, her tablet has missed a meeting. Her numbers are not complete. Phone her before you judge them.
+Ask her the same two things. Which ones? Why? Then help her choose one thing to try.
+
+== practice | Check what you heard
+V: icon | question
+C: Two questions.
+N: Here are two questions.
+The households you missed are all people who work until dark. What do you choose to do? Tap one answer.
+The first answer is: stop visiting those households. The second answer is: record that you visited them. The third answer is: visit them early, or on their day of rest, and tell your Trainer.
+The second question. How many things do you choose to do differently in a month? The first answer is: one thing. The second answer is: ten things.
+MCQ[18.7]: The households you missed all work until dark. What do you choose to do?
++ {sun} Visit them early, or on their day of rest, and tell your Trainer
+- {cross} Stop visiting those households
+- {register} Record that you visited them
+! Go at an hour when they are home. Tell your Trainer what you are trying.
+MCQ[18.7]: How many things do you choose to do differently in a month?
++ {check} One thing
+- {group} Ten things
+! One thing. Then look at your numbers again next month.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if your numbers are low because you have too much to do? || Tell your Trainer. Show her the numbers. Do not make your visits shorter, and do not skip the five minutes of rest before a reading. She will look for a way to help.
+W: What if a Leader Neighbor's numbers look too good? || Trainers: visit two or three of her households with her. Ask how the visits are going. If something is wrong, talk with her alone, and tell your Promoter (nurse supervisor).
+W: What if you do not understand a number? || Ask your Trainer to explain it. It is good to ask.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[18.7]: How often do you look at your numbers?
++ {calendar} Once a month
+- {cross} Never
+! Look once a month, and think of last month.
+
+MCQ[18.7]: You visited ten of your twelve monthly households. How many are still waiting?
++ {house} Two
+- {houses} Ten
+- {group} Twelve
+! Twelve to visit, ten visited. Two are still waiting.
+
+MCQ[18.7]: What is a low number?
++ {question} A question: what is making this hard?
+- {warning} A shame to hide
+! A low number asks a question. It helps you find who is being missed.
+
+MCQ[18.7]: Do you ever record a visit you did not make, or a reading you did not take?
++ {cross} No, never
+- {check} Yes, to make the number look good
+! Never. A false number hides a person who needs you.
+
+MCQ[18.7]: When a number is low, what two things do you ask?
++ {question} Which ones, and why
+- {money} How much, and who pays
+! Which households or people, and why. Then you know what to do.
+
+MCQ[18.7]: What is an open referral?
++ {clinic} A person sent to the clinic who has not been seen there yet
+- {check} A person whose blood pressure is now good
+- {book} A lesson you have not taught yet
+! Ask each one what is making it hard to go.
+
+MCQ[18.7]: The wife was home and you visited her. The husband was also due, and was out. Is the household done?
++ {calendar} Not yet. It stays on your list until you see him
+- {check} Yes. One person is enough
+! A household is done when every person who was due has been seen.
+
+MCQ[18.7]: A Leader Neighbor's number goes from nine to ten of twelve households. What does this mean?
++ {house} One household changed. It is a small change
+- {sun} A very great change
+! With about twelve households, one changes the number a lot. Do not make much of it.
+
+MCQ[18.7]: Where does a Trainer talk with a Leader Neighbor about a low number?
++ {person} Alone with her
+- {group} In front of the whole Care Group
+! Alone, and beginning with what is going well.
+
+MCQ[18.7]: A Leader Neighbor's tablet has not connected for three weeks. What should her Trainer do before judging her numbers?
++ {phone} Phone her. Her numbers are not complete
+- {cross} Mark her as failing
+! Her visits are counted only when her tablet connects.
+
+MCQ[18.7]: After you choose one thing to change, what do you do next month?
++ {chart} Look at your numbers again
+- {cross} Forget about it
+! If the number moved, keep going. If not, ask why again.
+
+== jobaid | Well done
+V: icon | book
+C: Look. Ask which and why. Choose one thing. Look again.
+N: Well done. You have finished this lesson.
+Remember four steps. Look at your numbers once a month. Ask which ones, and why. Choose one thing to do differently. Look again next month.
+Your job aid shows these four steps.

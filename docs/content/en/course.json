@@ -1274,7 +1274,11 @@
 "L"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1115,
+"audio": [],
+"bankModule": 18
 }
 ]
 },
@@ -2468,5 +2472,5 @@
 ]
 }
 },
-"version": "0f57f4abae"
+"version": "23e06ef27d"
 }

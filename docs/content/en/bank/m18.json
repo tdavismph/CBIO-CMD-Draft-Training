@@ -2,6 +2,291 @@
 {
 "type": "mcq",
 "comp": [
+"18.7"
+],
+"q": "How often do you look at your numbers?",
+"why": "Look once a month, and think of last month.",
+"opts": [
+{
+"t": "Once a month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "You visited ten of your twelve monthly households. How many are still waiting?",
+"why": "Twelve to visit, ten visited. Two are still waiting.",
+"opts": [
+{
+"t": "Two",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "Ten",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Twelve",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "What is a low number?",
+"why": "A low number asks a question. It helps you find who is being missed.",
+"opts": [
+{
+"t": "A question: what is making this hard?",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "A shame to hide",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Do you ever record a visit you did not make, or a reading you did not take?",
+"why": "Never. A false number hides a person who needs you.",
+"opts": [
+{
+"t": "No, never",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes, to make the number look good",
+"ok": false,
+"icon": "check"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "When a number is low, what two things do you ask?",
+"why": "Which households or people, and why. Then you know what to do.",
+"opts": [
+{
+"t": "Which ones, and why",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "How much, and who pays",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "What is an open referral?",
+"why": "Ask each one what is making it hard to go.",
+"opts": [
+{
+"t": "A person sent to the clinic who has not been seen there yet",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "A person whose blood pressure is now good",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "A lesson you have not taught yet",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "The wife was home and you visited her. The husband was also due, and was out. Is the household done?",
+"why": "A household is done when every person who was due has been seen.",
+"opts": [
+{
+"t": "Not yet. It stays on your list until you see him",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Yes. One person is enough",
+"ok": false,
+"icon": "check"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "A Leader Neighbor's number goes from nine to ten of twelve households. What does this mean?",
+"why": "With about twelve households, one changes the number a lot. Do not make much of it.",
+"opts": [
+{
+"t": "One household changed. It is a small change",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "A very great change",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Where does a Trainer talk with a Leader Neighbor about a low number?",
+"why": "Alone, and beginning with what is going well.",
+"opts": [
+{
+"t": "Alone with her",
+"ok": true,
+"icon": "person"
+},
+{
+"t": "In front of the whole Care Group",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "A Leader Neighbor's tablet has not connected for three weeks. What should her Trainer do before judging her numbers?",
+"why": "Her visits are counted only when her tablet connects.",
+"opts": [
+{
+"t": "Phone her. Her numbers are not complete",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Mark her as failing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "After you choose one thing to change, what do you do next month?",
+"why": "If the number moved, keep going. If not, ask why again.",
+"opts": [
+{
+"t": "Look at your numbers again",
+"ok": true,
+"icon": "chart"
+},
+{
+"t": "Forget about it",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
 "18.1"
 ],
 "q": "What is the purpose of the review meeting?",
