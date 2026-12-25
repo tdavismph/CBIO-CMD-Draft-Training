@@ -170,7 +170,7 @@
 "sec": "teach",
 "title": "Prices, length and the reserve",
 "points": [
-"Replace example prices with your own, starting with stipends and tablets",
+"Replace placeholder prices with your own, starting with stipends and tablets",
 "Set the real length of the project",
 "Keep a reserve for price rises and exchange-rate losses"
 ],
@@ -420,7 +420,7 @@
 "whatif": [
 {
 "q": "What if you do not know local prices yet?",
-"a": "Leave the example prices in place and mark the budget as a first estimate. Then get real quotations for the items that are multiplied most: stipends, tablets, blood pressure machines and test strips. Replace the others as you learn them."
+"a": "Leave the placeholder prices in place and mark the budget as a first estimate. Then get real quotations for the items that are multiplied most: stipends, tablets, blood pressure machines and test strips. Replace the others as you learn them."
 },
 {
 "q": "What if the health service will provide nurses as Promoters?",

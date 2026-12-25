@@ -145,7 +145,7 @@
 "Days in the field = interviews needed / interviews in a day / number of interviewers or pairs (round up)"
 ]
 },
-"nar": "Next, work out the total effort.\nDivide the interviews needed by the interviews in a day. Three hundred divided by six is fifty. The survey needs fifty pair-days. If your interviewers work alone, read that as fifty interviewer-days.\nNow divide by the number of pairs. With six pairs, fifty divided by six is eight and a third. Round up to nine days in the field. With ten pairs, it is five days.\nThis is the trade that Ira Stollak describes. If the survey will take too long, add interviewers to shorten it. The total effort stays about the same. What changes is the number of people to train and to supervise, and the number of days that supervisors are tied up.\nAdd spare days. Some people will be away and must be visited again. Rain will stop a day's work. This course suggests one spare day for every five days in the field. So nine days become eleven.\nA short survey has one more advantage. The answers are all gathered in the same few days, before a festival, a fast or a change in the price of food changes what people report.\nThe baseline in Ghana is a special case. It is done at the door, during the census, in every so-many-th household. There is no travel to add, because the pair is already there. What it adds is about 35 minutes in each chosen household. Three hundred interviews add about 175 hours to the census, shared among six pairs. Count that when you plan the census."
+"nar": "Next, work out the total effort.\nDivide the interviews needed by the interviews in a day. Three hundred divided by six is fifty. The survey needs fifty pair-days. If your interviewers work alone, read that as fifty interviewer-days.\nNow divide by the number of pairs. With six pairs, fifty divided by six is eight and a third. Round up to nine days in the field. With ten pairs, it is five days.\nThis is the trade that Ira Stollak describes. If the survey will take too long, add interviewers to shorten it. The total effort stays about the same. What changes is the number of people to train and to supervise, and the number of days that supervisors are tied up.\nAdd spare days. Some people will be away and must be visited again. Rain will stop a day's work. This course suggests one spare day for every five days in the field. So nine days become eleven.\nA short survey has one more advantage. The answers are all gathered in the same few days, before a festival, a fast or a change in the price of food changes what people report.\nThe baseline in Ghana is a special case. It is done at the door, during the census, in every so-many-th household. There is no travel to add, because the pair is already there. What it adds is about 35 minutes in each chosen household. Three hundred interviews add about 175 hours to the census. That is 59 shifts of three hours, shared among six pairs. Count that when you plan the census."
 },
 {
 "id": "s06",
@@ -772,5 +772,5 @@
 "M"
 ],
 "kind": "data",
-"words": 1832
+"words": 1839
 }

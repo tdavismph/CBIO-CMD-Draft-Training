@@ -101,7 +101,7 @@ There is a second reason. Everything in kind is a promise by someone else. If th
 
 == teach | Prices, length and the reserve
 V: icon | clipboard ; calendar
-* Replace example prices with your own, starting with stipends and tablets
+* Replace placeholder prices with your own, starting with stipends and tablets
 * Set the real length of the project
 * Keep a reserve for price rises and exchange-rate losses
 N: Now the fourth group of inputs.
@@ -178,7 +178,7 @@ MCQ[5.1]: A partner says: "This project serves 4,500 people for a very small cas
 == whatif | What if?
 V: icon | warning
 N: Here are three situations managers meet when they prepare a budget.
-W: What if you do not know local prices yet? || Leave the example prices in place and mark the budget as a first estimate. Then get real quotations for the items that are multiplied most: stipends, tablets, blood pressure machines and test strips. Replace the others as you learn them.
+W: What if you do not know local prices yet? || Leave the placeholder prices in place and mark the budget as a first estimate. Then get real quotations for the items that are multiplied most: stipends, tablets, blood pressure machines and test strips. Replace the others as you learn them.
 W: What if the health service will provide nurses as Promoters? || Enter their value as support in kind. It is shown apart from the cash total, so that anyone who reads the budget sees the true size of the project. Agree in writing how many days a month the nurses will give, because blood sugar testing depends on it.
 W: What if the budget is larger than the funding? || Do not thin out the workers until they cannot reach every home, and do not cut the equipment each worker needs. Serve a smaller population fully. The Ghana project chose its population in this way. The next lesson shows other choices and what each one gives up.
 

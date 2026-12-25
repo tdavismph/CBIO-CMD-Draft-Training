@@ -1789,18 +1789,24 @@
 "comp": [
 "7.8"
 ],
-"q": "A project has 960 households and 5 pairs of enumerators. Each pair completes about 8 households a day. How many working days do the first visits take?",
+"q": "A project has 960 households and 5 pairs of enumerators. A pair completes about 10 households in a 3-hour shift. Add one tenth more shifts for return visits, and round up.",
 "paths": [
 "M",
 "N"
 ],
-"why": "5 x 8 = 40 households a day. 960 / 40 = 24 working days.",
+"why": "960 / 10 = 96 shifts. 96 x 1.1 = 105.6, rounded up to 106. 106 / 5 pairs = 21.2, rounded up to 22 shifts each.",
 "fields": [
 {
-"label": "Working days",
-"ans": 24.0,
+"label": "Shifts for the pairs together",
+"ans": 106.0,
 "tol": 0.5,
-"unit": "days"
+"unit": "shifts"
+},
+{
+"label": "Shifts for each pair",
+"ans": 22.0,
+"tol": 0.5,
+"unit": "shifts"
 }
 ],
 "lesson": "m07-l4"
@@ -1810,12 +1816,12 @@
 "comp": [
 "7.8"
 ],
-"q": "Why does a census that measures need more days than a census that only lists?",
+"q": "Why does a census that measures need more shifts than a census that only lists?",
 "paths": [
 "M",
 "N"
 ],
-"why": "Allow about half an hour for a household with two adults aged 35 or older. Test the pace before fixing the dates.",
+"why": "A household with two adults aged 35 or older can take half an hour. The plan uses an average of 18 minutes a household. Test the pace before fixing the dates.",
 "opts": [
 {
 "t": "Each adult measured must rest, have two readings, and have height and waist taken",

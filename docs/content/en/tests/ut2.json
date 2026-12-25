@@ -39,15 +39,15 @@
 "comp": [
 "5.2"
 ],
-"q": "A project has 42 Leader Neighbors, 6 Trainers and 2 Promoters. Each Leader Neighbor and each Trainer has a tablet, and there are 3 spare tablets. Every Leader Neighbor, Trainer and Promoter has a blood pressure machine.",
+"q": "A project has 42 Leader Neighbors, 6 Trainers and 2 Promoters. Each Leader Neighbor, each Trainer and each Promoter has a tablet, and there are 3 spare tablets. Every Leader Neighbor, Trainer and Promoter has a blood pressure machine.",
 "paths": [
 "M"
 ],
-"why": "Tablets: 42 + 6 + 3 = 51. Machines: 42 + 6 + 2 = 50. The calculator does not count machines for the Promoters, so add them after the download.",
+"why": "Tablets: 42 + 6 + 2 + 3 = 53. Machines: 42 + 6 + 2 = 50.",
 "fields": [
 {
 "label": "Tablets",
-"ans": 51.0,
+"ans": 53.0,
 "tol": 0.5,
 "unit": "tablets"
 },
@@ -64,11 +64,11 @@
 "comp": [
 "5.3"
 ],
-"q": "A coordinator runs the Budget Calculator for a project of 18 months. The panel by year shows that nearly nine tenths of the cash falls in year 1. She thinks the calculator is wrong. What is the explanation?",
+"q": "A coordinator runs the Budget Calculator for a project of 18 months. The panel by year shows that a little over eight tenths of the cash falls in year 1. She thinks the calculator is wrong. What is the explanation?",
 "paths": [
 "M"
 ],
-"why": "In the example, about six tenths of the cash is spent once, mostly at the start. A short second year adds little.",
+"why": "In the example, a little over half of the cash is spent once, mostly at the start. A second year of six months adds little.",
 "opts": [
 {
 "t": "Costs that come once, such as equipment, the census and first training, are placed in year 1, and year 2 has only six months",
@@ -83,7 +83,7 @@
 "ok": false
 },
 {
-"t": "Prices are assumed to fall by nine tenths in the second year",
+"t": "Prices are assumed to fall sharply in the second year",
 "ok": false
 }
 ]
@@ -108,7 +108,7 @@
 "ok": false
 },
 {
-"t": "Four volunteers sharing each blood pressure machine, and no survey at the end",
+"t": "Four people sharing each blood pressure machine, and no survey at the end",
 "ok": false
 },
 {
@@ -495,23 +495,23 @@
 "comp": [
 "7.8"
 ],
-"q": "A census will visit 1,440 households and will measure adults aged 35 or older. There are 6 pairs of enumerators, and each pair completes about 8 households a day. Add one extra day for every five working days, for return visits.",
+"q": "A census will visit 1,440 households and will measure adults aged 35 or older. There are 6 pairs of enumerators, and a pair completes about 10 households in a 3-hour shift. Add one tenth more shifts for return visits, and round up.",
 "paths": [
 "M"
 ],
-"why": "6 x 8 = 48 households a day. 1,440 / 48 = 30 working days. One extra day for every five gives 6 days.",
+"why": "1,440 / 10 = 144 shifts. 144 x 1.1 = 158.4, rounded up to 159. 159 / 6 pairs = 26.5, rounded up to 27 shifts each.",
 "fields": [
 {
-"label": "Working days for first visits",
-"ans": 30.0,
+"label": "Shifts for the pairs together",
+"ans": 159.0,
 "tol": 0.5,
-"unit": "days"
+"unit": "shifts"
 },
 {
-"label": "Days added for return visits",
-"ans": 6.0,
+"label": "Shifts for each pair",
+"ans": 27.0,
 "tol": 0.5,
-"unit": "days"
+"unit": "shifts"
 }
 ]
 },

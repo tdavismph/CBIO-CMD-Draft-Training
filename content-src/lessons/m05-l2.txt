@@ -259,7 +259,7 @@ MCQ[5.4]: Removing blood sugar testing lowers the total by about 7 percent. How 
 
 MCQ[5.4]: Which of these should never be cut to make a budget fit?
 + Supervision, the surveys and the review of referrals, which show whether the project works
-- The example prices
+- The placeholder prices
 - The number of scenarios tested
 - The colour of the T-shirts
 ! A project that cannot see its own results cannot improve or be defended.

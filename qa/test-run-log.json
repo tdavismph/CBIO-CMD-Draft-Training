@@ -40,26 +40,6 @@
   "date": "2026-12-25"
  },
  {
-  "id": "ut2",
-  "role": "M",
-  "mode": "wrong answers",
-  "ok": true,
-  "items": 10,
-  "best": 25,
-  "note": "",
-  "date": "2026-12-25"
- },
- {
-  "id": "ut2",
-  "role": "N",
-  "mode": "wrong answers",
-  "ok": true,
-  "items": 10,
-  "best": 0,
-  "note": "",
-  "date": "2026-12-25"
- },
- {
   "id": "ut3",
   "role": "M",
   "mode": "right answers",
@@ -96,26 +76,6 @@
   "ok": true,
   "items": 10,
   "best": 43,
-  "note": "",
-  "date": "2026-12-25"
- },
- {
-  "id": "ut2",
-  "role": "M",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-25"
- },
- {
-  "id": "ut2",
-  "role": "N",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
   "note": "",
   "date": "2026-12-25"
  },
@@ -196,6 +156,46 @@
   "ok": true,
   "items": 10,
   "best": 20,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut2",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut2",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut2",
+  "role": "M",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 10,
+  "best": 38,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut2",
+  "role": "N",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 10,
+  "best": 0,
   "note": "",
   "date": "2026-12-25"
  }
