@@ -1,0 +1,858 @@
+{
+"id": "m02-l2",
+"comps": [
+"2.4",
+"2.5",
+"2.6"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 06 (Henry Perry), 00:36 to 18:37 (Matlab; BRAC's two kinds of community health worker; BRAC's tuberculosis work).",
+"CBIO Lecture Transcripts, Lecture 04, 22:30 (Ethiopia's health extension program) and Lecture 09, 00:04 to 06:09 (a fall in mortality does not prove the program caused it; comparison areas; documenting services and coverage).",
+"Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper, November 2024. \"Discussion\" (elements of CBIO at scale; CBIO never applied in more than 140,000 people).",
+"Shanklin D, Sillan D. The Census-Based, Impact-Oriented Methodology: A Resource Guide. 2005. Chapter 8, \"Attributing mortality impact to your health program\", pages 81 to 83.",
+"Jafar TH and co-authors (COBRA-BPS Study Group). A Community-Based Intervention for Managing Hypertension in Rural South Asia. New England Journal of Medicine 2020; 382: 717 to 726. Abstract (2,645 adults; 24 months; systolic pressure fell 9.0 mm Hg against 3.9; difference 5.2).",
+"Neupane D, McLachlan CS, Mishra SR, Olsen MH, Perry HB, Karki A, Kallestrup P. Effectiveness of a lifestyle intervention led by female community health volunteers versus usual care in blood pressure reduction (COBIN). Lancet Global Health 2018; 6: e66 to e73. Abstract (14 clusters; 43 volunteers; home visits every 4 months; lower systolic pressure at 1 year).",
+"Ogedegbe G and co-authors. Health insurance coverage with or without a nurse-led task shifting strategy for hypertension control: a pragmatic cluster randomized trial in Ghana. PLoS Medicine 2018; 15(5): e1002561. Abstract (757 patients; 32 community health centers; difference in systolic pressure 3.6 mm Hg at 12 months).",
+"Ettehad D and co-authors. Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. Lancet 2016; 387: 957 to 967. Abstract (123 studies; 613,815 participants; each 10 mm Hg: major cardiovascular events down 20 percent, stroke 27 percent, deaths from all causes 13 percent).",
+"Ghana project narrative, version 8, sections 5 and 7 (planning estimates; the suggestion of a comparison population). CMD Register build 0.64 (modelled events averted, marked as estimates)."
+],
+"unverified": [
+"Matlab visit intervals and population sizes, and the BRAC figures, are as stated from memory by the speaker in Lecture 06.",
+"The four trials were read in abstract only, on 25 December 2026. The lesson gives no size of effect for the Nepal trial because the abstract text seen did not show the figures.",
+"The worked scenario figures (control rising from 10 to 40 percent in a program area and from 10 to 16 percent in the country) are invented for teaching.",
+"\"Regression to the mean\" is explained here in the course's own words. For review by someone with training in epidemiology."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"The same principles across whole countries",
+"Community programs on high blood pressure",
+"Why a fall in blood pressure is not yet proof",
+"Four ways to make a claim believable"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you saw what CBIO and Care Group projects found when they measured results for mothers and children. You learned to ask which level of result a report gives: services counted, coverage, or a change in health.\nThis lesson asks three further questions.\nFirst, can the principles work across a whole country? You will look briefly at Bangladesh, Ethiopia and other places.\nSecond, what is known about community programs on high blood pressure? CBIO+ has not been tested on it yet, but other programs with home visits by community workers have been, in careful trials.\nThird, how do you judge a claim? When blood pressure falls in a program area, how much of the fall is due to the program? Blood pressure has a trap of its own, which catches many programs. You will learn it, and four ways to make a claim believable."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Control rose from 10 to 40 percent in the program area and from 10 to 16 percent in the country. The report says, \"Our program raised control by 30 percentage points.\" Is this fair?",
+"why": "The area rose by 30 points and the country by 6. Some of the area's rise is likely due to changes happening everywhere. A fair report says that control rose by 30 points, far faster than nationally, and describes the services and coverage that could explain the difference.",
+"opts": [
+{
+"t": "Not as written. Control rose much faster than in the country, which fits the program having an effect, but part of the rise would probably have happened anyway.",
+"ok": true
+},
+{
+"t": "Yes. Control rose by 30 points and every adult was measured, so the program raised it by 30 points.",
+"ok": false
+},
+{
+"t": "No. Control rose in the whole country in the same years, which shows that the program had no effect.",
+"ok": false
+},
+{
+"t": "It cannot be judged. Program data and national data are collected in different ways, so the two can never be set side by side.",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "bars",
+"args": [
+"Program area, start = 10 ; Program area, two years later = 40 ; Whole country, start = 10 ; Whole country, two years later = 16",
+"percent of adults with high blood pressure who have it under control"
+]
+},
+"nar": "Try this first. A program measured every adult at a census and again two years later. At the start, 10 percent of the adults with high blood pressure had it under control. Two years later the figure was 40 percent. Over the same years, national surveys showed control rising from 10 percent to 16 percent. The program's report says: \"Our program raised blood pressure control by 30 percentage points.\" Is this a fair statement?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Matlab: sixty years of visiting every home",
+"points": [
+"A research area in rural Bangladesh since the 1960s",
+"Women health workers visit every home and register births and deaths",
+"An area with visits is compared with an area with usual services"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chw ; calendar"
+]
+},
+"nar": "Matlab is a rural area of Bangladesh. It has been a health research site since the 1960s. Dr. Perry describes what was built there.\nLocal women were trained as community health workers. Each one visited every home in her area on a regular round. She offered family planning. She also gave basic care for mothers and children at home, including care in pregnancy. At every visit, births and deaths were registered.\nThe site was divided in two. In one area, of about 100,000 people, the workers made these visits. A second area of about the same size had only the usual government services. So the two could be compared, year after year.\nThe results shaped world policy. The family planning work was so successful that it was taken across the whole country. And the infant mortality rate stayed clearly lower in the visited area than in the comparison area for many years.\nDr. Perry adds two points. The visits have become less frequent over time, from every two weeks to every three months, but every home is still visited and vital events are still recorded. And the gap between the two areas has narrowed. Government services improved, and the comparison area caught up. He calls this an example of priorities changing over time. The site is now used to test work on long-term diseases of adults, such as high blood pressure."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "BRAC: every home, across a country",
+"points": [
+"Bangladesh's largest organization built home visiting at national scale",
+"Two kinds of worker, one supporting the other",
+"Home visits also find tuberculosis"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Salaried worker with ten years of schooling ; Supports several local workers with six weeks of training ; Each local worker visits every home in her area"
+]
+},
+"nar": "BRAC began in Bangladesh in 1972 and became the largest non-governmental organization in the world. Early on, Dr. Perry says, it set up a system of community health workers visiting every home on a regular basis.\nBRAC uses two kinds of worker. The first is a local woman with about six weeks of training. She is not salaried and earns a small income from her work. She visits the homes around her. The second is a salaried woman with ten years of schooling. Her job is to support a number of the local workers. When a local worker finds a pregnant woman, the salaried worker follows up.\nThis is close to the structure you met in Module 1: many local people who each know a few households, supported by fewer trained workers.\nBRAC's tuberculosis work shows what such a system can do. At a home visit the worker asks whether anyone has coughed for two weeks or more. If so, a sample is collected and sent for testing, and treatment follows. Dr. Perry says this now covers well over 100 million people. He describes it as a disease control program joined to a community-based primary health care system. In the terms of Module 1, a disease-oriented program is carried by a community-oriented one."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Ethiopia and other countries",
+"points": [
+"Ethiopia: paid government workers visit every home",
+"Homes are numbered and each has a family folder",
+"Brazil and Costa Rica have visited every home for decades"
+],
+"visual": {
+"type": "icon",
+"args": [
+"houses ; clipboard"
+]
+},
+"nar": "Ethiopia built a government program on the same idea. Dr. Perry says its health extension program rests on the principle of visiting every home, with a health extension worker paid and supported by the government.\nThe working paper on CBIO adds detail. In Ethiopia, homes are numbered. A family health folder is made for each home and kept at the local health post. The health extension workers take the folders when they visit, and they aim their visits at the homes that most need a service, such as an immunization or a family planning follow-up. Registration of births and deaths by these workers on mobile devices is now being expanded.\nThe paper lists other examples. All homes have been mapped and listed in the poor city neighborhoods of Bangladesh where BRAC works. Visiting every home on a regular round has gone on for decades, at national scale, in Brazil and in Costa Rica as well as Bangladesh.\nThe paper is also honest about the limit. No country has yet applied all the CBIO principles together at scale. In particular, the repeated community diagnosis, with priorities reset every few years, has not been done at scale. The full method has never been used in a population larger than 140,000, and it needs five to ten years to show its full effect."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Community programs on high blood pressure: three trials",
+"points": [
+"Trials in South Asia, Nepal and Ghana",
+"Communities or clinics were chosen by chance",
+"Blood pressure fell more where the program ran"
+],
+"visual": {
+"type": "bars",
+"args": [
+"South Asia: home visits by community health workers = 5.2 ; Ghana: nurse-led care at community health centers = 3.6",
+"mm Hg more fall in the upper blood pressure number than in the comparison group"
+]
+},
+"nar": "The strongest kind of evidence is a randomized trial. In such a trial, communities are chosen by chance to receive a program or to continue as usual. Chance makes the two groups alike, so a difference at the end can be credited to the program. Three trials are close to the work in this course.\nThe first was in rural Bangladesh, Pakistan and Sri Lanka, and was published in 2020. Government community health workers visited adults with high blood pressure at home, to check blood pressure and to counsel. Doctors were trained, and care was coordinated with public clinics. The trial followed 2,645 adults for two years. The upper blood pressure number fell by 9.0 millimetres of mercury where the program ran, and by 3.9 in the comparison villages. The program added 5.2.\nThe second was in Nepal, published in 2018. Dr. Perry was one of its authors, and it is the study he mentions in the lectures. Female community health volunteers visited homes every four months to counsel and to measure blood pressure. After one year, blood pressure was lower in their areas than in the comparison areas.\nThe third was in Ghana, published in 2018. It tested care led by nurses at 32 community health centers, for 757 patients who all had health insurance. With nurses giving counselling and adjusting medicine, the upper number fell 3.6 more than with insurance alone.\nThese falls may look small. The next slide shows why they matter."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Why a few points of blood pressure matter",
+"points": [
+"Lower blood pressure means fewer strokes and deaths",
+"The link comes from more than 100 trials",
+"It lets a project estimate events prevented"
+],
+"visual": {
+"type": "bars",
+"args": [
+"Major heart and blood vessel events = 20 ; Strokes = 27 ; Deaths from all causes = 13",
+"percent fewer for each 10 mm Hg lower upper number"
+]
+},
+"nar": "Blood pressure is written as two numbers, such as 140 over 90. The upper number is the pressure when the heart beats. The unit is millimetres of mercury.\nIn 2016 a team at Oxford brought together 123 trials of blood pressure treatment, with more than 600,000 people. They asked what happens when the upper number is lowered by 10 millimetres of mercury. The answer: 20 percent fewer major events of the heart and blood vessels, 27 percent fewer strokes, and 13 percent fewer deaths from all causes.\nSo a fall of 5 points across many people prevents a real number of strokes.\nThis finding has two uses for a manager.\nFirst, it explains why control of blood pressure is a result worth measuring. It stands close to the harm the project wants to prevent.\nSecond, it lets a project estimate the strokes and deaths prevented, from the fall in blood pressure it measured. The CMD Register makes such an estimate on its Reports page. Remember what kind of result this is. It is an estimate from a model, like the Liberia figure in the last lesson. It is not a count. Report it under that name.\nOne more point. None of these trials tested CBIO+. They tested home visits and counselling by community workers, linked to clinics. CBIO+ adds a census of every household and the Care Group structure. Whether that adds to the effect is what the Ghana project will begin to show."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "A fall in blood pressure is not yet proof",
+"points": [
+"Other things change in the area and the country",
+"The way of measuring can change",
+"People picked for a high reading tend to read lower next time"
+],
+"visual": {
+"type": "icon",
+"args": [
+"down ; question"
+]
+},
+"nar": "Now the third question. Dr. Perry puts it plainly in the lectures, speaking of deaths: a fall in your program area does not necessarily mean that your program caused the fall. The same holds for blood pressure. There are three reasons to be careful.\nFirst, other things change. A new clinic opens. Medicines become cheaper. A national campaign on salt begins. Each can lower blood pressure in your area without your program.\nSecond, the measuring can change. At the census, a stranger measures a person who has just walked in from the market. A year later a trusted neighbor measures the same person, rested and seated. The second reading will often be lower, though nothing in the body has changed. Different machines and different cuff sizes do the same.\nThird, there is a trap called regression to the mean. A person's blood pressure moves up and down from day to day. Suppose you pick the people whose reading was high on one day. Some of them truly have high blood pressure. Others were having a high day. Measure the same group again, and the average will be lower, with no treatment at all.\nThis is why a second raised reading on another day is needed before a person is referred. It is also why \"the people we referred now have lower readings\" is weak evidence. They were chosen because their reading was high.\nA randomized trial would settle the matter. Such trials are rarely possible for a working program. So programs use other ways to make their case."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Four ways to make a claim believable",
+"points": [
+"No single method is proof",
+"Together they make a claim plausible"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Compare with a similar area ; Compare with local and national trends ; Show the services and coverage that could explain the change ; Follow your own cascade over time"
+]
+},
+"nar": "The CBIO manual and Dr. Perry describe several ways to strengthen a claim. Here are four, applied to blood pressure.\nOne. Compare with a similar area that did not have the program. The narrative of the Ghana project suggests this: follow blood pressure in another similar population at the start and at the end, if funds allow. The trials you just met did the same, with the areas chosen by chance.\nTwo. Compare with local and national figures. Did control rise faster in your area than in the country? This is quick and useful, but weaker, because national data are collected in a different way.\nThree. Show the services and coverage. Document what the program did and show that it fits the change. If control rose, did more people start treatment? Do more people say they take their medicine every day? Did salt use change in the household survey?\nFour. Follow your own cascade over time, for the whole population. Compare all adults with high blood pressure at the start with all adults with high blood pressure at the end. Do not compare only the people who stayed in the program. This protects you from regression to the mean and from counting only your successes.\nNone of these is proof. Dr. Perry uses the word plausibility, which means that a claim is reasonable and fits everything else we know. He compares it to smoking and lung cancer. No trial ever assigned people to smoke, yet the evidence became so strong that the cause is accepted."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "Check the count before you compare",
+"points": [
+"Was blood pressure measured the same way each time?",
+"Out of whom is the percentage taken?",
+"What happened to the people who dropped out?"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard ; check"
+]
+},
+"nar": "Before comparing figures, check that they can be trusted. Three questions help.\nWas blood pressure measured the same way each time? The same kind of machine, the right cuff, the person seated and rested for five minutes, two readings. The CMD Register asks for two readings and a third when they differ, and supervisors watch the technique with a checklist. A program that changes its method between baseline and endline cannot compare the two.\nOut of whom is the percentage taken? \"55 percent controlled\" can mean 55 percent of people on treatment, or 55 percent of all people with high blood pressure. The second is always lower and tells you more. In the Ghana plan, the target of 55 percent is for people on treatment. State the group every time you give a percentage.\nWhat happened to the people who dropped out? People who stop coming are often those doing worst. If they vanish from the count, the result looks better than it is. A census-based project has an advantage here. It keeps every person on the list, so it can say how many were lost, moved or died.\nA program that shows its doubts is more believable than one that reports only its best number."
+},
+{
+"id": "s11",
+"sec": "teach",
+"title": "What should a small project report?",
+"points": [
+"The cascade is the main result",
+"Serious events are recorded and reviewed",
+"Estimates are labelled as estimates"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Report with confidence: Share of adults measured; Share diagnosed and in care; Share under control, with the group stated; Change in habits from the household survey",
+"",
+"Report with care: Strokes, heart attacks and deaths counted, as numbers and not rates; Events prevented, as a model's estimate; Any claim that the program caused the change"
+]
+},
+"nar": "What should a project of a few thousand people report? Managers are asked to defend this choice, so you should know both sides.\nThe care cascade can be reported with confidence. The numbers are large enough to be steady, and they come from the project's own census and register. Changes in habits come from a household survey at the start and the end, which Module 10 teaches.\nSerious events need more care. In an area with about 1,400 adults aged 35 or older, there may be a handful of strokes in a year. That number can double or halve by chance. So report events as a count, record each one, and review each one to learn what the program missed. Do not report a rate from one small area as proof of anything.\nEvents prevented can be estimated from the fall in blood pressure, as you saw. Label the figure as a model's estimate, and say which study the model rests on.\nThere are honest arguments for measuring more. Dr. Perry says he has seen few programs go beyond coverage, and that this is a weakness of the field. Funders of future work will ask whether strokes and deaths fell. A small demonstration cannot answer that alone. It can show that the cascade moved, and it can prepare the ground for a larger study that counts events.\nStating openly what was measured, what was estimated and what is unknown is what a reader needs most."
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Practice: judge the claim",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "A program reports: \"Among adults with high blood pressure in our area, control rose from 12 to 41 percent in a year. In a similar area nearby with no program, it rose from 11 to 15 percent.\" What makes this claim stronger than a report of the program area alone?",
+"why": "The comparison area rose by 4 points and the program area by 29. A similar area without the program is the first of the four ways to make a claim believable. It still is not proof, because the two areas may differ in other ways.",
+"opts": [
+{
+"t": "A similar comparison area shows how much control rose without the program",
+"ok": true
+},
+{
+"t": "The program area's first figure was higher than the comparison area's",
+"ok": false
+},
+{
+"t": "Both areas used different ways of measuring blood pressure",
+"ok": false
+},
+{
+"t": "The comparison area proves the program caused the whole rise",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "A program reports: \"The 200 people we referred for raised blood pressure had an average upper reading of 162. Three months later their average was 151, so our counselling lowered blood pressure by 11 points.\" What is the main weakness of this claim?",
+"why": "This is regression to the mean. A group picked for high readings reads lower next time. A fair comparison follows all adults with high blood pressure, or uses a comparison group picked the same way.",
+"opts": [
+{
+"t": "These people were chosen because their reading was high, so their average would fall on a second measurement even with no program",
+"ok": true
+},
+{
+"t": "Three months is too long a time between two blood pressure readings",
+"ok": false
+},
+{
+"t": "An average cannot be used with blood pressure readings",
+"ok": false
+},
+{
+"t": "Two hundred people is too many to measure accurately",
+"ok": false
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"2.5"
+],
+"q": "A program wants to credit a rise in blood pressure control to its work. Does each fact make the claim stronger or weaker?",
+"why": "Comparison areas, matching changes in services and a steady method all support a claim. Other changes in the area, a count that drops the people doing worst, and an equal national rise all offer other explanations.",
+"cats": [
+"Makes the claim stronger",
+"Makes the claim weaker"
+],
+"items": [
+[
+"Control rose faster than in a similar area without the program.",
+0
+],
+[
+"More people started treatment, and more say they take medicine every day.",
+0
+],
+[
+"The same machines and the same method were used at the start and the end.",
+0
+],
+[
+"A new government clinic with free medicine opened in the second year.",
+1
+],
+[
+"People who stopped coming were left out of the final count.",
+1
+],
+[
+"The national figure rose by the same amount over the same years.",
+1
+]
+]
+}
+],
+"nar": "Now practise. Read each claim and choose the best judgment."
+},
+{
+"id": "s13",
+"sec": "practice",
+"title": "Practice: the debate",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"2.6"
+],
+"q": "The adviser's doubt",
+"paths": [
+"M"
+],
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You are presenting your project plan to a donor's adviser. The plan includes recording every stroke, heart attack and death in the project area. The adviser raises a doubt.",
+"who": "Donor's adviser",
+"say": "\"Your area has 4,500 people. You will see a handful of strokes a year. Why not just report how many people you screened, as other projects do?\"",
+"ch": [
+[
+"Say that the CBIO method requires events to be recorded, so the project must do it.",
+"a"
+],
+[
+"Agree that a rate from a handful of events will move by chance, and explain what recording and reviewing each event gives the project that a count of screenings cannot.",
+"b"
+],
+[
+"Say that with a handful of strokes the project will be able to prove its impact within one year.",
+"c"
+]
+]
+},
+"a": {
+"id": "a",
+"end": "bad",
+"title": "This is not an argument.",
+"text": "The adviser asked for a reason. \"The method requires it\" does not say what the project gains."
+},
+"c": {
+"id": "c",
+"end": "bad",
+"title": "This promises too much.",
+"text": "A handful of events a year gives an unsteady figure. One year cannot prove anything, and a fall would still need to be explained."
+},
+"b": {
+"id": "b",
+"ctx": "The adviser listens, then presses further.",
+"who": "Donor's adviser",
+"say": "\"Fine. But if blood pressure control improves, critics will say the people you picked would have improved anyway. What will you say?\"",
+"ch": [
+[
+"Say that critics can never be satisfied, so there is no point in answering them.",
+"b1"
+],
+[
+"Say that you will report the cascade for all adults with high blood pressure and not only for those in the program, compare with national trends, show the changes in treatment and habits that fit the result, and report the limits openly.",
+"b2"
+]
+]
+},
+"b1": {
+"id": "b1",
+"end": "bad",
+"title": "This gives up the argument.",
+"text": "A claim that is not defended will not be believed."
+},
+"b2": {
+"id": "b2",
+"end": "good",
+"title": "The adviser supports the plan.",
+"text": "You accepted the limits of small numbers. You explained that each event recorded and reviewed shows who is missed and why. And you named how you would make a claim believable: the whole population as the base, comparison with wider trends, matching coverage, and open reporting."
+}
+}
+},
+{
+"type": "flip",
+"comp": [
+"2.5"
+],
+"q": "Recall Module 2. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What do Matlab, BRAC, Ethiopia's health extension program and CBIO have in common?",
+"Health workers visit every home on a regular round",
+"That is why they are used as evidence for home visiting at scale."
+],
+[
+"Blood pressure fell among the people a program referred. Is that proof that the program caused the fall?",
+"No",
+"A group picked for high readings reads lower next time. Other things may also have changed."
+],
+[
+"What does coverage tell you that a count of services does not?",
+"How much of the whole population was reached",
+"A count of services shows effort only."
+],
+[
+"What do 10 points less on the upper blood pressure number mean, across many people?",
+"About 20 percent fewer major heart and blood vessel events",
+"From 123 trials brought together in 2016."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to judge a claim that a program improved blood pressure control?",
+"why": "",
+"levels": [
+"Not yet",
+"I know what to ask",
+"I could check one report",
+"I could explain it to my team",
+"I could teach it"
+],
+"tips": [
+"Go back to the slide on the four ways to make a claim believable, and read it with the job aid beside you.",
+"Write the questions you would ask on a card, and keep it with your reports.",
+"Take one report from your own organization and test its main claim this week.",
+"Use the team study guide for this module at your next meeting.",
+"Offer to lead the session, and ask each person to bring one claim to test."
+]
+}
+],
+"nar": "This practice is for coordinators and managers. A donor's adviser doubts that your project should spend effort on recording strokes and deaths. Choose your answers. If one does not work out, go back and try another."
+},
+{
+"id": "s14",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if there is no similar area to compare with?",
+"a": "Use the other three ways. Compare with national trends, show the services and coverage that fit the change, and follow your own cascade for the whole population. Say in your report that there was no comparison area."
+},
+{
+"q": "What if the number of people with high blood pressure rises after the first year?",
+"a": "First ask whether more people were measured. A census and regular screening visits find cases that were always there. A rising number of known cases is a sign of better case-finding. Compare shares of the whole adult population, not raw numbers of patients."
+},
+{
+"q": "What if a senior person wants the report to say the program \"caused\" the improvement?",
+"a": "Offer wording that is true and still strong: control rose by this much, faster than in the country, alongside these rises in treatment and these changes in habits. Explain that a claim which survives questioning helps the program more than one that does not."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Here are three situations you may meet when results are discussed. Open each box."
+},
+{
+"id": "s15",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "What do Matlab, BRAC and Ethiopia's health extension program have in common with CBIO?",
+"paths": [
+"M"
+],
+"why": "Each applies the principle of reaching every household. Matlab and BRAC are in Bangladesh, and Ethiopia's program is run by its government.",
+"opts": [
+{
+"t": "Health workers visit every home on a regular round",
+"ok": true
+},
+{
+"t": "They rely only on hospitals",
+"ok": false
+},
+{
+"t": "They serve only people who register at a clinic",
+"ok": false
+},
+{
+"t": "They measure results with one national survey every ten years",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "How does BRAC organize its community health workers?",
+"paths": [
+"M"
+],
+"why": "BRAC uses two kinds of worker, one supporting the other. The structure is close to Leader Neighbors supported by Trainers in the Ghana project.",
+"opts": [
+{
+"t": "Local women with short training visit homes, and salaried workers with more schooling support them",
+"ok": true
+},
+{
+"t": "Doctors visit every home once a year, and nurses with long training work from the clinics",
+"ok": false
+},
+{
+"t": "Volunteers with no training work alone in their villages, and report to nobody",
+"ok": false
+},
+{
+"t": "Only men are employed, and they work from the clinics and do not visit homes",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "According to the working paper on CBIO, what has NOT yet been done at national scale?",
+"paths": [
+"M"
+],
+"why": "Parts of CBIO run at scale in several countries. The full method has never been used in a population larger than 140,000.",
+"opts": [
+{
+"t": "Applying all the CBIO principles together, including the repeated community diagnosis",
+"ok": true
+},
+{
+"t": "Visiting every home on a regular round, as health workers do in Bangladesh",
+"ok": false
+},
+{
+"t": "Numbering every home and keeping a folder for each family, as in Ethiopia",
+"ok": false
+},
+{
+"t": "Mapping and listing all the homes in poor city neighborhoods where BRAC works",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "In the trial in rural Bangladesh, Pakistan and Sri Lanka, what did home visits by community health workers, with trained doctors and coordinated care, achieve over two years?",
+"why": "The fall was 9.0 where the program ran and 3.9 in the comparison villages, a difference of 5.2 millimetres of mercury.",
+"opts": [
+{
+"t": "The upper blood pressure number fell about 5 points more than in the comparison villages",
+"ok": true
+},
+{
+"t": "Blood pressure did not change in either group",
+"ok": false
+},
+{
+"t": "Blood pressure rose where the program ran",
+"ok": false
+},
+{
+"t": "Every person with high blood pressure was cured",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "Has CBIO+ itself been tested in a trial on high blood pressure?",
+"why": "The evidence from trials supports the kind of work CBIO+ does. It does not test CBIO+ itself.",
+"opts": [
+{
+"t": "No. Trials have tested home visits by community workers linked to clinics. The Ghana project is planned as the first test of CBIO+ on these conditions.",
+"ok": true
+},
+{
+"t": "Yes. The trial in South Asia used the full CBIO+ method with a census and Care Groups.",
+"ok": false
+},
+{
+"t": "Yes. The trial in Ghana tested Leader Neighbors and Care Groups.",
+"ok": false
+},
+{
+"t": "No, and no community program on high blood pressure has ever been tested.",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"2.4"
+],
+"q": "Across many trials, what does a fall of 10 points in the upper blood pressure number do to major heart and blood vessel events?",
+"why": "The 2016 review of 123 trials found 20 percent fewer major events, 27 percent fewer strokes and 13 percent fewer deaths from all causes.",
+"fields": [
+{
+"pre": "About",
+"post": "percent fewer events.",
+"ans": [
+"20",
+"twenty"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Blood pressure fell in a program area. Why is that alone not proof that the program caused the fall?",
+"why": "Other changes, changes in measuring and regression to the mean are the three reasons for care that this lesson gives.",
+"opts": [
+{
+"t": "Other things may have changed, the way of measuring may have changed, or the people followed were picked for high readings",
+"ok": true
+},
+{
+"t": "Blood pressure can never be measured accurately enough to show a fall",
+"ok": false
+},
+{
+"t": "Health programs do not affect blood pressure, which depends only on age",
+"ok": false
+},
+{
+"t": "Only hospitals can lower blood pressure, so a fall must come from hospital care",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"2.5"
+],
+"q": "A group of people is picked because one reading was high. Measured again, their average is lower, with no treatment. What is this called?",
+"why": "Blood pressure moves up and down from day to day. A group picked on a high day reads lower next time. This is why a second raised reading is needed before referral.",
+"fields": [
+{
+"pre": "Regression to the",
+"post": ".",
+"ans": [
+"mean",
+"average"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Which of these is one of the four ways to make a claim about blood pressure control more believable?",
+"why": "The four ways are: a similar comparison area, local and national trends, matching services and coverage, and your own cascade for the whole population over time.",
+"opts": [
+{
+"t": "Showing the rise in treatment and the changes in habits that could explain it",
+"ok": true
+},
+{
+"t": "Reporting only the month in which control was highest",
+"ok": false
+},
+{
+"t": "Leaving out of the report the people who stopped coming",
+"ok": false
+},
+{
+"t": "Using a different kind of machine at the end than at the start",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "A report says \"55 percent controlled\". What must a careful reader ask first?",
+"why": "The share of all people with high blood pressure who are controlled is always lower than the share of those on treatment, and it tells you more.",
+"opts": [
+{
+"t": "Out of whom: people on treatment, or all people with high blood pressure?",
+"ok": true
+},
+{
+"t": "Whether 55 is an odd or an even number",
+"ok": false
+},
+{
+"t": "Whether the report was printed in color",
+"ok": false
+},
+{
+"t": "Whether the readings were taken in the morning",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"2.5"
+],
+"q": "A claim about a program's effect is reasonable and fits the other evidence, but it is not proved. What is this quality called?",
+"why": "Dr. Perry says programs can rarely prove their effect. They can make it plausible with comparisons, coverage data and careful counting.",
+"fields": [
+{
+"pre": "It is called",
+"post": ".",
+"ans": [
+"plausibility",
+"plausible"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "The Register shows \"strokes prevented: 6 (estimate)\". What kind of result is this?",
+"paths": [
+"M"
+],
+"why": "The figure comes from applying the trials' result to the fall in blood pressure. It is useful, and it must be labelled as an estimate.",
+"opts": [
+{
+"t": "A model's estimate, worked out from the measured fall in blood pressure",
+"ok": true
+},
+{
+"t": "A count of six people who were seen to avoid a stroke",
+"ok": false
+},
+{
+"t": "A coverage figure for the stroke prevention service",
+"ok": false
+},
+{
+"t": "A measured fall in the stroke rate of the project area",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "Which is an honest reason for caution about reporting a stroke rate from a small project area?",
+"paths": [
+"M"
+],
+"why": "Small numbers give unsteady rates. This is a reason to report counts with care and to review each event, not a reason to stop recording them.",
+"opts": [
+{
+"t": "With a handful of events a year, the figure rises and falls by chance",
+"ok": true
+},
+{
+"t": "Families never agree to report a stroke",
+"ok": false
+},
+{
+"t": "Strokes are not related to blood pressure",
+"ok": false
+},
+{
+"t": "Good screening figures make event data unnecessary in any project",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions."
+},
+{
+"id": "s16",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "You have finished Module 2. You can say where the evidence for CBIO comes from, what trials of community programs on high blood pressure found, and how to judge whether a claim is believable. The job aid for Module 2 lists the four ways to strengthen a claim and the three checks on a count.\nModule 3 is for coordinators and managers. It asks whether CBIO+ fits your setting, what you need to start, and in what order to begin. Promoters (nurse supervisors) go on to Module 4, on staffing."
+}
+],
+"module": 2,
+"title": "Evidence on high blood pressure and diabetes, and how to judge evidence",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2522
+}

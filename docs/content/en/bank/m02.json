@@ -1,0 +1,678 @@
+[
+{
+"type": "blank",
+"comp": [
+"2.2"
+],
+"q": "What did the 1980 review of ten programs conclude about taking basic services to every household?",
+"why": "This is the usual size of effect Dr. Perry cites from the review by Gwatkin, Wilcox and Wray.",
+"fields": [
+{
+"pre": "It can reduce under-five mortality by a third to a",
+"post": "in three to five years.",
+"ans": [
+"half"
+],
+"why": ""
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.2"
+],
+"q": "In the Bolivia comparison of 1992 to 1993, how did under-five mortality in CBIO areas compare with neighboring communities?",
+"why": "98.5 is a little less than half of 205.5. This fits the range of a third to a half found in the earlier review.",
+"opts": [
+{
+"t": "It was about half: 98.5 against 205.5 per 1,000 live births",
+"ok": true
+},
+{
+"t": "It was the same in both",
+"ok": false
+},
+{
+"t": "It was higher in the CBIO areas",
+"ok": false
+},
+{
+"t": "It was one hundredth of the rate in the neighboring communities",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"2.1"
+],
+"q": "Which project reported, as of 2018, no maternal death in more than ten years and an infant mortality rate of 3 per 1,000 live births?",
+"why": "Montero's program has run for more than three decades and came to be funded locally. Its priorities then moved to high blood pressure.",
+"fields": [
+{
+"pre": "The project in",
+"post": ", Bolivia.",
+"ans": [
+"Montero"
+],
+"why": ""
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.1"
+],
+"q": "What did the first Guatemala project (2002 to 2007) find that led to the building of birthing centers?",
+"why": "Deaths of mothers had fallen, but most women still gave birth at home, far from skilled help. The casas maternas were the response.",
+"opts": [
+{
+"t": "89 percent of births were still taking place at home",
+"ok": true
+},
+{
+"t": "Child malnutrition had risen",
+"ok": false
+},
+{
+"t": "Care Group Volunteers had stopped visiting",
+"ok": false
+},
+{
+"t": "The census had missed half the households",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.1"
+],
+"q": "In Kisii County, Kenya, what happened to the maternal mortality ratio over the project's first three years?",
+"why": "KIKOP registered births and deaths door to door, so it could measure the change. Infant mortality fell from 77 to 18 per 1,000 live births.",
+"opts": [
+{
+"t": "It fell from 1,243 to 163 per 100,000 live births",
+"ok": true
+},
+{
+"t": "It stayed the same",
+"ok": false
+},
+{
+"t": "It rose from 163 to 1,243 per 100,000 live births",
+"ok": false
+},
+{
+"t": "It could not be measured because deaths were not registered",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.1"
+],
+"q": "How was the fall in under-five mortality in the Liberia project arrived at?",
+"why": "The project chose not to record vital events. The Lives Saved Tool estimated a 63 percent fall from the coverage gains.",
+"opts": [
+{
+"t": "It was estimated by a computer model from the rise in coverage, because deaths were not registered",
+"ok": true
+},
+{
+"t": "It was measured by registering every birth and every death in the project area for five years",
+"ok": false
+},
+{
+"t": "It was taken from the records of the hospitals and health centers that serve the project area",
+"ok": false
+},
+{
+"t": "It was reported by community leaders, who counted the deaths of children in each village",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.3"
+],
+"q": "\"Measles immunization rose from 45 percent to 97 percent.\" Which level of result is this?",
+"why": "Coverage is the share of all those in need who received the service.",
+"opts": [
+{
+"t": "Coverage",
+"ok": true
+},
+{
+"t": "Services counted",
+"ok": false
+},
+{
+"t": "Impact, measured",
+"ok": false
+},
+{
+"t": "Impact, estimated by a model",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.3"
+],
+"q": "Why does CBIO+ measure deaths and not only coverage?",
+"why": "Coverage is necessary information, but only counting deaths shows whether fewer people are dying.",
+"opts": [
+{
+"t": "Coverage can rise while deaths do not fall, if services miss those most at risk or address the wrong causes",
+"ok": true
+},
+{
+"t": "Coverage figures are always too high, because health workers report more services than they give",
+"ok": false
+},
+{
+"t": "Donors and ministries of health do not accept coverage figures as a result that a program can report",
+"ok": false
+},
+{
+"t": "Counting deaths is easier and takes less staff time than measuring the coverage of each service",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.3"
+],
+"q": "In Gaza, Mozambique, volunteers' registers showed a 62 percent fall in under-five mortality and an outside survey showed 42 percent. What is the soundest conclusion?",
+"why": "Two different methods both found a large fall. Checking your own figures with a second method makes the result more believable, even when the sizes differ.",
+"opts": [
+{
+"t": "Mortality fell by a large amount, and the exact size is uncertain",
+"ok": true
+},
+{
+"t": "The volunteers' registers were falsified, and should be set aside",
+"ok": false
+},
+{
+"t": "The outside survey proves that there was no real fall in mortality",
+"ok": false
+},
+{
+"t": "The true fall was 62 percent, since registers count every death",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.3"
+],
+"q": "A result is described as \"a 63 percent fall in under-five mortality, estimated with the Lives Saved Tool\". What should a careful reader note?",
+"why": "A model converts coverage gains into deaths prevented. It is useful, and it is weaker than complete registration of deaths.",
+"opts": [
+{
+"t": "It is an estimate from coverage data, not a count of deaths",
+"ok": true
+},
+{
+"t": "It is the strongest kind of evidence that a program can give",
+"ok": false
+},
+{
+"t": "It means that 63 percent of the children were reached",
+"ok": false
+},
+{
+"t": "It means that the lives of 63 children were saved",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "What do Matlab, BRAC and Ethiopia's health extension program have in common with CBIO?",
+"paths": [
+"M",
+"N"
+],
+"why": "Each applies the principle of reaching every household. Matlab and BRAC are in Bangladesh, and Ethiopia's program is run by its government.",
+"opts": [
+{
+"t": "Health workers visit every home on a regular round",
+"ok": true
+},
+{
+"t": "They rely only on hospitals",
+"ok": false
+},
+{
+"t": "They serve only people who register at a clinic",
+"ok": false
+},
+{
+"t": "They measure results with one national survey every ten years",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "How does BRAC organize its community health workers?",
+"paths": [
+"M",
+"N"
+],
+"why": "BRAC uses two kinds of worker, one supporting the other. The structure is close to Leader Neighbors supported by Trainers in the Ghana project.",
+"opts": [
+{
+"t": "Local women with short training visit homes, and salaried workers with more schooling support them",
+"ok": true
+},
+{
+"t": "Doctors visit every home once a year, and nurses with long training work from the clinics",
+"ok": false
+},
+{
+"t": "Volunteers with no training work alone in their villages, and report to nobody",
+"ok": false
+},
+{
+"t": "Only men are employed, and they work from the clinics and do not visit homes",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "According to the working paper on CBIO, what has NOT yet been done at national scale?",
+"paths": [
+"M",
+"N"
+],
+"why": "Parts of CBIO run at scale in several countries. The full method has never been used in a population larger than 140,000.",
+"opts": [
+{
+"t": "Applying all the CBIO principles together, including the repeated community diagnosis",
+"ok": true
+},
+{
+"t": "Visiting every home on a regular round, as health workers do in Bangladesh",
+"ok": false
+},
+{
+"t": "Numbering every home and keeping a folder for each family, as in Ethiopia",
+"ok": false
+},
+{
+"t": "Mapping and listing all the homes in poor city neighborhoods where BRAC works",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "In the trial in rural Bangladesh, Pakistan and Sri Lanka, what did home visits by community health workers, with trained doctors and coordinated care, achieve over two years?",
+"why": "The fall was 9.0 where the program ran and 3.9 in the comparison villages, a difference of 5.2 millimetres of mercury.",
+"opts": [
+{
+"t": "The upper blood pressure number fell about 5 points more than in the comparison villages",
+"ok": true
+},
+{
+"t": "Blood pressure did not change in either group",
+"ok": false
+},
+{
+"t": "Blood pressure rose where the program ran",
+"ok": false
+},
+{
+"t": "Every person with high blood pressure was cured",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "Has CBIO+ itself been tested in a trial on high blood pressure?",
+"why": "The evidence from trials supports the kind of work CBIO+ does. It does not test CBIO+ itself.",
+"opts": [
+{
+"t": "No. Trials have tested home visits by community workers linked to clinics. The Ghana project is planned as the first test of CBIO+ on these conditions.",
+"ok": true
+},
+{
+"t": "Yes. The trial in South Asia used the full CBIO+ method with a census and Care Groups.",
+"ok": false
+},
+{
+"t": "Yes. The trial in Ghana tested Leader Neighbors and Care Groups.",
+"ok": false
+},
+{
+"t": "No, and no community program on high blood pressure has ever been tested.",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"2.4"
+],
+"q": "Across many trials, what does a fall of 10 points in the upper blood pressure number do to major heart and blood vessel events?",
+"why": "The 2016 review of 123 trials found 20 percent fewer major events, 27 percent fewer strokes and 13 percent fewer deaths from all causes.",
+"fields": [
+{
+"pre": "About",
+"post": "percent fewer events.",
+"ans": [
+"20",
+"twenty"
+],
+"why": ""
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Blood pressure fell in a program area. Why is that alone not proof that the program caused the fall?",
+"why": "Other changes, changes in measuring and regression to the mean are the three reasons for care that this lesson gives.",
+"opts": [
+{
+"t": "Other things may have changed, the way of measuring may have changed, or the people followed were picked for high readings",
+"ok": true
+},
+{
+"t": "Blood pressure can never be measured accurately enough to show a fall",
+"ok": false
+},
+{
+"t": "Health programs do not affect blood pressure, which depends only on age",
+"ok": false
+},
+{
+"t": "Only hospitals can lower blood pressure, so a fall must come from hospital care",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"2.5"
+],
+"q": "A group of people is picked because one reading was high. Measured again, their average is lower, with no treatment. What is this called?",
+"why": "Blood pressure moves up and down from day to day. A group picked on a high day reads lower next time. This is why a second raised reading is needed before referral.",
+"fields": [
+{
+"pre": "Regression to the",
+"post": ".",
+"ans": [
+"mean",
+"average"
+],
+"why": ""
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Which of these is one of the four ways to make a claim about blood pressure control more believable?",
+"why": "The four ways are: a similar comparison area, local and national trends, matching services and coverage, and your own cascade for the whole population over time.",
+"opts": [
+{
+"t": "Showing the rise in treatment and the changes in habits that could explain it",
+"ok": true
+},
+{
+"t": "Reporting only the month in which control was highest",
+"ok": false
+},
+{
+"t": "Leaving out of the report the people who stopped coming",
+"ok": false
+},
+{
+"t": "Using a different kind of machine at the end than at the start",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "A report says \"55 percent controlled\". What must a careful reader ask first?",
+"why": "The share of all people with high blood pressure who are controlled is always lower than the share of those on treatment, and it tells you more.",
+"opts": [
+{
+"t": "Out of whom: people on treatment, or all people with high blood pressure?",
+"ok": true
+},
+{
+"t": "Whether 55 is an odd or an even number",
+"ok": false
+},
+{
+"t": "Whether the report was printed in color",
+"ok": false
+},
+{
+"t": "Whether the readings were taken in the morning",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"2.5"
+],
+"q": "A claim about a program's effect is reasonable and fits the other evidence, but it is not proved. What is this quality called?",
+"why": "Dr. Perry says programs can rarely prove their effect. They can make it plausible with comparisons, coverage data and careful counting.",
+"fields": [
+{
+"pre": "It is called",
+"post": ".",
+"ans": [
+"plausibility",
+"plausible"
+],
+"why": ""
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "The Register shows \"strokes prevented: 6 (estimate)\". What kind of result is this?",
+"paths": [
+"M",
+"N"
+],
+"why": "The figure comes from applying the trials' result to the fall in blood pressure. It is useful, and it must be labelled as an estimate.",
+"opts": [
+{
+"t": "A model's estimate, worked out from the measured fall in blood pressure",
+"ok": true
+},
+{
+"t": "A count of six people who were seen to avoid a stroke",
+"ok": false
+},
+{
+"t": "A coverage figure for the stroke prevention service",
+"ok": false
+},
+{
+"t": "A measured fall in the stroke rate of the project area",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "Which is an honest reason for caution about reporting a stroke rate from a small project area?",
+"paths": [
+"M",
+"N"
+],
+"why": "Small numbers give unsteady rates. This is a reason to report counts with care and to review each event, not a reason to stop recording them.",
+"opts": [
+{
+"t": "With a handful of events a year, the figure rises and falls by chance",
+"ok": true
+},
+{
+"t": "Families never agree to report a stroke",
+"ok": false
+},
+{
+"t": "Strokes are not related to blood pressure",
+"ok": false
+},
+{
+"t": "Good screening figures make event data unnecessary in any project",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+}
+]

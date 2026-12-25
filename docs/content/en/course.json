@@ -112,7 +112,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1953,
+"audio": [],
+"bankModule": 2
 },
 {
 "id": "m02-l2",
@@ -122,7 +126,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 16,
+"words": 2522,
+"audio": [],
+"bankModule": 2
 }
 ]
 },
@@ -2212,5 +2220,5 @@
 ]
 }
 },
-"version": "63e264f1e5"
+"version": "3817e2b99f"
 }

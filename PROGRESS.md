@@ -36,8 +36,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m02-l1 | What CBIO and CBIO+ projects have achieved | M N | not started | none |
-| m02-l2 | Evidence on high blood pressure and diabetes, and how to judge evidence | M N | not started | none |
+| m02-l1 | What CBIO and CBIO+ projects have achieved | M N | checked | none |
+| m02-l2 | Evidence on high blood pressure and diabetes, and how to judge evidence | M N | checked | none |
 
 ### Module 3: Fit, needs and phasing (Level 1)
 
