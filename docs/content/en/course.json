@@ -1357,7 +1357,7 @@
 "modules": [
 15
 ],
-"built": false
+"built": true
 },
 "ut7": {
 "title": "Unit test: working with the clinic",
@@ -2428,5 +2428,5 @@
 ]
 }
 },
-"version": "118c3af56a"
+"version": "bb557906ce"
 }

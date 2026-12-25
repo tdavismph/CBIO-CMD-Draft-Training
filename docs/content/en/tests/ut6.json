@@ -1,0 +1,620 @@
+{
+"id": "ut6",
+"title": "Unit test: Care Groups",
+"draw": 10,
+"items": [
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A program has groups of 14 volunteers. Each volunteer has 11 nearby households, was chosen by them, and visits them monthly. Groups meet every two weeks for 90 minutes with a paid worker, who uses a flipchart and has each volunteer practise. Attendance and events are recorded. Is this a Care Group program by the manual's criteria?",
+"why": "6 to 16 volunteers, no more than 15 households each, chosen by those they serve, monthly contact, records, and lessons with practice.",
+"opts": [
+{
+"t": "Yes. Size, selection, contact, records and method all meet the criteria",
+"ok": true
+},
+{
+"t": "No. Groups must have exactly 10 volunteers",
+"ok": false
+},
+{
+"t": "No. Volunteers must be appointed by the health service",
+"ok": false
+},
+{
+"t": "No. Meetings must last at least three hours",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A project calls its work \"Care Groups\". Each volunteer was named by the project office, has 40 households to visit every month, and attends a lecture once a quarter. Results are poor. What should a reviewer conclude?",
+"why": "When a program keeps the name and drops the criteria, the results go too. Ask what was actually done.",
+"opts": [
+{
+"t": "The criteria were not met, so the results say little about Care Groups",
+"ok": true
+},
+{
+"t": "Care Groups do not work",
+"ok": false
+},
+{
+"t": "The volunteers were lazy",
+"ok": false
+},
+{
+"t": "The lectures were too short",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "In the Ghana design a Leader Neighbor has about 26 households, above the manual's ceiling of 15. How does the design answer this?",
+"why": "The number she keeps close contact with stays inside the limit. The difference from the criteria is stated, and watched.",
+"opts": [
+{
+"t": "No more than 15 households are on monthly visits. The others are visited about three times a year",
+"ok": true
+},
+{
+"t": "It ignores the ceiling, since the manual is for mothers",
+"ok": false
+},
+{
+"t": "Each Leader Neighbor has an assistant",
+"ok": false
+},
+{
+"t": "The households are visited once a year only",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "A census finds 1,820 households. The plan is 26 households for each Leader Neighbor. How many Leader Neighbors are needed?",
+"why": "1,820 / 26 = 70.",
+"fields": [
+{
+"label": "Leader Neighbors",
+"ans": 70.0,
+"tol": 0.0,
+"unit": "Leader Neighbors"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "A census finds 1,000 households. The plan is 26 households for each Leader Neighbor. How many Leader Neighbors are needed? Round up.",
+"why": "1,000 / 26 = 38.5. Round up to 39, because part of a volunteer does not exist.",
+"fields": [
+{
+"label": "Leader Neighbors",
+"ans": 39.0,
+"tol": 0.0,
+"unit": "Leader Neighbors"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "A project has 63 Leader Neighbors and plans 7 in each Care Group, with one Trainer for each Care Group and one Promoter for every 4 Trainers. How many Trainers and how many Promoters are needed? Round up.",
+"why": "63 / 7 = 9 Care Groups and Trainers. 9 / 4 = 2.25, so 3 Promoters.",
+"fields": [
+{
+"label": "Trainers",
+"ans": 9.0,
+"tol": 0.0,
+"unit": "Trainers"
+},
+{
+"label": "Promoters",
+"ans": 3.0,
+"tol": 0.0,
+"unit": "Promoters"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.5"
+],
+"q": "After the census and the second readings, a project with 50 Leader Neighbors has 900 households on monthly visits. How many monthly households is that for each Leader Neighbor, on average?",
+"why": "900 / 50 = 18. That is above the limit of 15. The design needs more Leader Neighbors with smaller Neighbor Groups.",
+"fields": [
+{
+"label": "Monthly households for each",
+"ans": 18.0,
+"tol": 0.0,
+"unit": "households"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "The Register proposes Neighbor Groups from the location of each household. Before the groups are fixed, what should the Administrator do?",
+"why": "A tablet does not know that a drain cannot be crossed in the rains, or that two compounds are one family.",
+"opts": [
+{
+"t": "Look at the proposal on the map with someone who knows the area, and correct what a stranger could not know",
+"ok": true
+},
+{
+"t": "Fix the groups at once, since the tablet is exact",
+"ok": false
+},
+{
+"t": "Ask each household which group it would like",
+"ok": false
+},
+{
+"t": "Form the groups by the alphabet instead",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "A Neighbor Group meets to choose its Leader Neighbor. The coordinator would prefer a retired teacher she knows. What should she do?",
+"why": "Volunteers chosen by the people they serve are more likely to be accepted and to stay.",
+"opts": [
+{
+"t": "Explain the work and what to look for, and let the group choose",
+"ok": true
+},
+{
+"t": "Appoint the teacher, since she is best qualified",
+"ok": false
+},
+{
+"t": "Ask the clinic to choose",
+"ok": false
+},
+{
+"t": "Choose by drawing lots among those present",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "A Leader Neighbor's work was planned at six hours a week. After a researcher adds a monthly weighing of every adult, it takes ten. Two Leader Neighbors stop coming to meetings. What should the program do?",
+"why": "If the work grows beyond what was agreed, the program has broken its side of the agreement. Make the work smaller again.",
+"opts": [
+{
+"t": "Take the added task back, so that the work returns to what was agreed",
+"ok": true
+},
+{
+"t": "Thank them for the extra effort and continue",
+"ok": false
+},
+{
+"t": "Replace the two who stopped",
+"ok": false
+},
+{
+"t": "Lengthen the meetings to explain why the task matters",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "A Promoter wants to thank her Care Groups at the end of the year with a small budget. Which choice best fits the manual's test for recognition?",
+"why": "Free or cheap, for the whole group, and able to go on for years.",
+"opts": [
+{
+"t": "A certificate for every Leader Neighbor, given at a celebration in front of the community",
+"ok": true
+},
+{
+"t": "A costly prize for the one Leader Neighbor with the best results",
+"ok": false
+},
+{
+"t": "A cash bonus this year that cannot be repeated next year",
+"ok": false
+},
+{
+"t": "Nothing, since they receive a stipend",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "A Trainer's Care Group meeting has a game, attendance, the story, the pictures and a long explanation. It ends with \"any questions?\" Which steps were left out?",
+"why": "Those four steps are where people do, find what is hard, practise and commit. Without them it is a talk.",
+"opts": [
+{
+"t": "The activity, the discussion of barriers, practice in pairs, and commitments",
+"ok": true
+},
+{
+"t": "The game and the attendance",
+"ok": false
+},
+{
+"t": "The story and the pictures",
+"ok": false
+},
+{
+"t": "None. This is a complete lesson",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "At a Neighbor Group lesson on salt, the Leader Neighbor measures the salt into the bowl herself while everyone watches. What should her Trainer suggest?",
+"why": "People learn a behavior by doing it.",
+"opts": [
+{
+"t": "Let a participant measure it for her own pot, with her own seasoning",
+"ok": true
+},
+{
+"t": "Skip the activity next time, to save time",
+"ok": false
+},
+{
+"t": "Explain the measuring twice, more slowly",
+"ok": false
+},
+{
+"t": "Show a picture of the bowl instead",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A Leader Neighbor has time for four visits this week. Which four come first?",
+"why": "Priority households first, then those who missed the lesson. Every monthly household is still seen within the month.",
+"opts": [
+{
+"t": "A man with an open referral, a woman who has stopped her tablets, a man whose first reading was 164 over 102 four days ago, and a person in care who missed the lesson",
+"ok": true
+},
+{
+"t": "The four households nearest to her home",
+"ok": false
+},
+{
+"t": "Four screening households that fall due next month",
+"ok": false
+},
+{
+"t": "The four people who spoke most at the lesson",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "At a home visit after the lesson on moving more, a man says he cannot walk: he drives for twelve hours and the road is not safe at night. What should the Leader Neighbor do?",
+"why": "Find the obstacle, offer a few ways around it, and let the person choose. Then ask about it next time.",
+"opts": [
+{
+"t": "Ask what would be possible, offer two or three ways, and let him choose one small step",
+"ok": true
+},
+{
+"t": "Tell him that he must walk thirty minutes every day",
+"ok": false
+},
+{
+"t": "Record that he refuses, and move on",
+"ok": false
+},
+{
+"t": "Repeat the whole lesson, picture by picture",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A Leader Neighbor comes to follow up the lesson on salt. At step one the woman says her face felt numb on one side yesterday. What happens to the follow-up?",
+"why": "The check comes before the talking. She goes to the health facility today, and the Promoter is called.",
+"opts": [
+{
+"t": "It waits. A warning sign makes the visit an emergency",
+"ok": true
+},
+{
+"t": "It goes ahead first, since the family is gathered",
+"ok": false
+},
+{
+"t": "It goes ahead if her blood pressure is normal",
+"ok": false
+},
+{
+"t": "It is replaced by the lesson on emergencies",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A Trainer observes a home visit with the checklist of 50 steps. She answers 34 yes, 11 no and 5 not applicable. What is the score, to the nearest whole number?",
+"why": "34 / (34 + 11) = 34 / 45 = 76 percent. Steps that did not apply are left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 76.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A Leader Neighbor scores 66 percent on the home visit checklist. The Register's target for her is 70. What follows?",
+"why": "A score below target brings a repeat observation. One score is one day.",
+"opts": [
+{
+"t": "Feedback now, beginning with what went well, and a repeat observation after four weeks",
+"ok": true
+},
+{
+"t": "She is replaced",
+"ok": false
+},
+{
+"t": "Nothing, until the next observation in six months",
+"ok": false
+},
+{
+"t": "Her score is announced at the Care Group meeting",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "In one Care Group, six of seven Leader Neighbors did not take the blood pressure properly at their observed visits. What should the Promoter do first?",
+"why": "When nearly everyone misses the same step, the cause lies in how it was taught. The group's readings are also in doubt.",
+"opts": [
+{
+"t": "Watch the Trainer take a blood pressure, and plan a practice session for the whole Care Group",
+"ok": true
+},
+{
+"t": "Replace the six Leader Neighbors",
+"ok": false
+},
+{
+"t": "Lower the target score",
+"ok": false
+},
+{
+"t": "Nothing, since their total scores were above 70",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Care Group of 7 Leader Neighbors held two meetings this month. Six came to the first and four to the second. What is the attendance for the month, to the nearest whole number?",
+"why": "10 of 14 is 71 percent.",
+"fields": [
+{
+"label": "Attendance",
+"ans": 71.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Care Group has 84 monthly households. This month 63 are done. What percentage is that?",
+"why": "63 / 84 = 75 percent. The manual's guide is at least 80 of every 100.",
+"fields": [
+{
+"label": "Monthly visits done",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A Trainer's table shows a group total of 70 of 82 monthly visits done. One Leader Neighbor shows 3 of 12, and her tablet last connected 26 days ago. What should the Trainer do?",
+"why": "A fair total can hide one Neighbor Group. A low figure can mean work not done, or work not yet sent.",
+"opts": [
+{
+"t": "Phone or visit her to learn whether the visits were not made or have not been sent, and why she has missed the meetings",
+"ok": true
+},
+{
+"t": "Nothing, since the group total is 85 percent",
+"ok": false
+},
+{
+"t": "Report to the Promoter that she has stopped working",
+"ok": false
+},
+{
+"t": "Divide her households among the others at once",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A coordinator proposes adding twelve questions on diet to every home visit \"because the data would be interesting\". What should the team ask?",
+"why": "Extra questions lengthen the visit and invite guesses. Collect only what you will use.",
+"opts": [
+{
+"t": "What decision each question would serve. If none, do not add it",
+"ok": true
+},
+{
+"t": "Whether the tablet has room for them",
+"ok": false
+},
+{
+"t": "Whether the questions can be made compulsory",
+"ok": false
+},
+{
+"t": "Nothing. More data is always better",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "A project for high blood pressure has six months left. Which plan gives its Care Groups the best chance of continuing?",
+"why": "What partners already do during the project, they can go on doing. The ending is planned, not discovered.",
+"opts": [
+{
+"t": "Agree now what the health service and the community will carry, move to that level, and watch what happens before the project ends",
+"ok": true
+},
+{
+"t": "Hand everything to the clinic on the last day",
+"ok": false
+},
+{
+"t": "Double the stipend for the last six months",
+"ok": false
+},
+{
+"t": "Say nothing until the final week, so that nobody loses heart",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Studies in Mozambique found most Care Group volunteers still visiting years after projects ended. How far does this apply to a project on high blood pressure and diabetes?",
+"why": "No follow-up of Care Groups for long-term conditions was found. Readings, medicine and working machines must go on.",
+"opts": [
+{
+"t": "With caution: those were unpaid volunteers in programs for mothers and children, with no equipment, and people with long-term conditions stay in care for life",
+"ok": true
+},
+{
+"t": "Fully. Care Groups always last",
+"ok": false
+},
+{
+"t": "Not at all. The evidence is worthless",
+"ok": false
+},
+{
+"t": "Only if the project is also in Mozambique",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which condition for lasting applies to this work and has no parallel in a program that teaches with pictures alone?",
+"why": "A Leader Neighbor with a broken machine can visit and cannot measure.",
+"opts": [
+{
+"t": "Someone is named, with a budget, to replace machines and keep the tablets and the Register running",
+"ok": true
+},
+{
+"t": "The community respects the volunteers",
+"ok": false
+},
+{
+"t": "The work stays within a few hours a week",
+"ok": false
+},
+{
+"t": "People were told from the start that the project would end",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Module 15, on Care Groups. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}
