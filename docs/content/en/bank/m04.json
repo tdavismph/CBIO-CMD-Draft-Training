@@ -1,0 +1,767 @@
+[
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Who leads a Care Group of Leader Neighbors?",
+"why": "Each Trainer leads one Care Group and teaches the lesson of the month.",
+"opts": [
+{
+"t": "The Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "The clinic doctor",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "The chief",
+"ok": false,
+"icon": "leader"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "What are the four words for a Leader Neighbor's work at a visit?",
+"why": "Ask, check, encourage, refer. She does not treat and she does not sell.",
+"opts": [
+{
+"t": "Ask, check, encourage, refer",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Test, treat, sell, leave",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Count, charge, pay, go",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "What does the Trainer do with the list of people sent to the clinic?",
+"why": "The Trainer goes through every open referral at every meeting, until the person has been seen.",
+"opts": [
+{
+"t": "At every meeting she asks about each one: did the person go?",
+"ok": true,
+"icon": "clipboard"
+},
+{
+"t": "She throws it away",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "She looks at it once a year",
+"ok": false,
+"icon": "calendar"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Who says that a person has diabetes?",
+"why": "Only the clinic says that a person has a condition. The Leader Neighbor checks and refers.",
+"opts": [
+{
+"t": "The health worker at the clinic",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "The Leader Neighbor",
+"ok": false,
+"icon": "volunteer"
+},
+{
+"t": "The Care Group",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "The tablet has no internet during your visits. What do you do?",
+"why": "The tablet works with no internet. It sends the visits at the Care Group meeting.",
+"opts": [
+{
+"t": "Go on working. The tablet keeps the visits and sends them later",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Stop all visits",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Throw the tablet away",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "A person has a warning sign and you have sent her to the clinic today. The tablet asks you to find internet or to phone. What do you do?",
+"why": "Urgent news does not wait. Find internet or phone, so that your Trainer and the Promoter know.",
+"opts": [
+{
+"t": "Find internet or phone now",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Wait for the next Care Group meeting",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Turn the tablet off",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "You have a problem you cannot solve. Who do you tell first?",
+"why": "There is a line of help. The Leader Neighbor tells her Trainer. The Trainer tells the Promoter.",
+"opts": [
+{
+"t": "Your Trainer. A Trainer tells her Promoter",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "A shopkeeper",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "match",
+"comp": [
+"4.1"
+],
+"q": "Which work belongs to which role?",
+"why": "Volunteers measure and refer, Trainers teach and coach, nurses supervise and test blood, and the clinic confirms and treats.",
+"pairs": [
+[
+"Leader Neighbor",
+"Visits homes to measure, counsel and refer, and leads the monthly Neighbor Group lesson"
+],
+[
+"Leader Neighbor Trainer",
+"Leads one Care Group and coaches Leader Neighbors on home visits"
+],
+[
+"Promoter",
+"A nurse who supervises the Trainers and does the blood sugar tests"
+],
+[
+"Clinic staff",
+"Confirm the condition and choose the treatment"
+]
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"4.1"
+],
+"q": "In the Ghana project, what is the general name for the role of a Leader Neighbor?",
+"why": "The Leader Neighbor does the work of a Care Group Volunteer. The Leader Neighbor Trainer does the work of a Care Group Promoter.",
+"fields": [
+{
+"pre": "Care Group",
+"post": ".",
+"ans": [
+"Volunteer",
+"volunteer"
+],
+"why": ""
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "What does a Leader Neighbor Trainer do at every Care Group meeting?",
+"why": "The Trainer reviews every open referral at each meeting until it is closed. This is how people who do not reach the clinic are found again.",
+"opts": [
+{
+"t": "Goes through each referral that is still open and asks what has happened",
+"ok": true
+},
+{
+"t": "Tests the blood sugar of each Leader Neighbor",
+"ok": false
+},
+{
+"t": "Pays the clinic for the patients it has seen",
+"ok": false
+},
+{
+"t": "Elects a new Leader Neighbor for each Neighbor Group",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "Which task may a Leader Neighbor do in the Ghana project?",
+"why": "A Leader Neighbor measures, counsels and refers. She does not diagnose, advise on medicine or take blood.",
+"opts": [
+{
+"t": "Measure blood pressure and explain the reading in plain words",
+"ok": true
+},
+{
+"t": "Tell a person that he has diabetes",
+"ok": false
+},
+{
+"t": "Advise a person to take two tablets instead of one",
+"ok": false
+},
+{
+"t": "Prick a finger for a blood sugar test",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"4.2"
+],
+"q": "In the Ghana project, which role does the finger-prick blood sugar tests?",
+"why": "Under Ghana's rules, lay volunteers may not take blood. The Promoters test at Neighbor Group meetings.",
+"fields": [
+{
+"pre": "The",
+"post": ", who is a nurse.",
+"ans": [
+"Promoter",
+"promoter",
+"Promoters"
+],
+"why": ""
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "What closes a referral in the Ghana project?",
+"why": "A Leader Neighbor cannot close a referral. It stays open until the clinic records the visit, or until a Trainer or Promoter closes it with a reason.",
+"opts": [
+{
+"t": "Clinic staff record the consultation in the Register, or a Trainer or Promoter closes it as declined or seen elsewhere",
+"ok": true
+},
+{
+"t": "The Leader Neighbor marks it closed when she has given the referral slip",
+"ok": false
+},
+{
+"t": "It closes by itself after 14 days",
+"ok": false
+},
+{
+"t": "The person phones the coordinator",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "Who is best placed to carry out the census in the Ghana plan?",
+"why": "The Neighbor Groups are formed from the census list, so the Leader Neighbors do not exist yet. Enumerators are hired for a few weeks.",
+"opts": [
+{
+"t": "Temporary enumerators working in pairs, with a survey supervisor who checks their work",
+"ok": true
+},
+{
+"t": "The clinic's doctors, between patients",
+"ok": false
+},
+{
+"t": "The Leader Neighbors, before they have been elected",
+"ok": false
+},
+{
+"t": "Nobody: the clinic's patient list is used instead",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "According to Dr. Perry, about how many hours a week is a fair request of an unpaid volunteer?",
+"paths": [
+"M",
+"N"
+],
+"why": "Three to four hours a week is described as fair. At eight hours or more it is appropriate to pay.",
+"opts": [
+{
+"t": "Three to four hours",
+"ok": true
+},
+{
+"t": "One hour",
+"ok": false
+},
+{
+"t": "Ten to twelve hours",
+"ok": false
+},
+{
+"t": "Twenty hours",
+"ok": false
+}
+],
+"lesson": "m04-l1"
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "Why does the Ghana project give Leader Neighbors a modest stipend?",
+"paths": [
+"M",
+"N"
+],
+"why": "The stipend follows from the size and kind of work. Recognition and supervision are still needed.",
+"opts": [
+{
+"t": "The work is heavier and more clinical than in most Care Group projects, and other organizations nearby already pay stipends",
+"ok": true
+},
+{
+"t": "The Care Group manual requires every volunteer to be paid",
+"ok": false
+},
+{
+"t": "Volunteers are not allowed to measure blood pressure unless they are paid",
+"ok": false
+},
+{
+"t": "The stipend replaces supervision and recognition",
+"ok": false
+}
+],
+"lesson": "m04-l1"
+},
+{
+"type": "blank",
+"comp": [
+"4.1"
+],
+"q": "In the Ghana project, about how many Leader Neighbors does one Trainer lead?",
+"why": "Each Trainer leads one Care Group of about seven Leader Neighbors. The Care Group manual allows 6 to 16 members in a group.",
+"fields": [
+{
+"pre": "About",
+"post": "Leader Neighbors in one Care Group.",
+"ans": [
+"seven",
+"7"
+],
+"why": ""
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "An area has 5,400 people and 3.6 people in each household. One Leader Neighbor serves 25 households. How many Leader Neighbors are needed?",
+"why": "5,400 / 3.6 = 1,500 households. 1,500 / 25 = 60 Leader Neighbors.",
+"fields": [
+{
+"label": "Leader Neighbors",
+"ans": 60.0,
+"tol": 0.5,
+"unit": "Leader Neighbors"
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "A project has 60 Leader Neighbors. A Care Group has 7 Leader Neighbors and one Trainer. How many Trainers are needed?",
+"why": "60 / 7 = 8.6. Round up to 9 Care Groups, with one Trainer each.",
+"fields": [
+{
+"label": "Trainers",
+"ans": 9.0,
+"tol": 0.5,
+"unit": "Trainers"
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "An area has 12,000 people. About 30 percent are aged 35 or older. How many adults will be offered a blood pressure check?",
+"why": "12,000 x 0.30 = 3,600 adults.",
+"fields": [
+{
+"label": "Adults aged 35 or older",
+"ans": 3600.0,
+"tol": 0.5,
+"unit": "adults"
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "A division gives 8.6 Care Groups. How many do you plan for?",
+"why": "Round up. If you round down, some Leader Neighbors have no Care Group and no Trainer.",
+"opts": [
+{
+"t": "9",
+"ok": true
+},
+{
+"t": "8",
+"ok": false
+},
+{
+"t": "8 full groups, and leave the remaining Leader Neighbors without a group",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"4.3"
+],
+"q": "What is the greatest number of households that should be on one Leader Neighbor's monthly list?",
+"why": "Fifteen is the limit in the Care Group criteria. The Ghana plan expects about 11 or 12.",
+"fields": [
+{
+"pre": "No more than",
+"post": "households.",
+"ans": [
+"15",
+"fifteen"
+],
+"why": ""
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"4.3"
+],
+"q": "Match each planning figure of the Ghana project to its number.",
+"why": "These are starting points from one project. Each project replaces them with its own figures after the census, and keeps inside the limits.",
+"pairs": [
+[
+"People in a household",
+"About 3.6"
+],
+[
+"Households for one Leader Neighbor",
+"About 26"
+],
+[
+"Households on the monthly list",
+"About 11 or 12"
+],
+[
+"Leader Neighbors in one Care Group",
+"About 7"
+],
+[
+"Share of the population aged 35 or older",
+"About 30 percent"
+]
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "Where does staffing start in CBIO+?",
+"why": "CBIO+ aims to reach every household, so the structure is built from the households up. If funds do not cover it, serve a smaller area fully.",
+"opts": [
+{
+"t": "From the households to be reached and the services each level gives",
+"ok": true
+},
+{
+"t": "From the amount of money that the funder has made available",
+"ok": false
+},
+{
+"t": "From the number of staff the organization already employs",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "Why can a Leader Neighbor in Ghana serve about 26 households, when the Care Group limit is 15?",
+"why": "The limit applies to households visited regularly. Screening households need far less time.",
+"opts": [
+{
+"t": "Only about 11 or 12 of the 26 are visited every month; the others get a short screening visit about three times a year",
+"ok": true
+},
+{
+"t": "Leader Neighbors in Ghana work full-time",
+"ok": false
+},
+{
+"t": "The limit of 15 does not apply to projects in cities",
+"ok": false
+},
+{
+"t": "Each household is visited only once a year",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "Homes in your area are far apart and workers travel on foot. What happens to the ratios?",
+"why": "Travel time uses up the hours. The furthest home a volunteer serves should be no more than about 45 minutes' walk from her own.",
+"opts": [
+{
+"t": "Each worker is given fewer households",
+"ok": true
+},
+{
+"t": "Each worker is given more households",
+"ok": false
+},
+{
+"t": "The ratios stay the same everywhere",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "In Ghana one Promoter supports only about four Trainers. Why so few?",
+"why": "A ratio follows from everything a person does. If testing is done by others, a Promoter can support more Trainers.",
+"opts": [
+{
+"t": "The Promoter also does every finger-prick blood sugar test, re-checks the highest readings and works with the clinic",
+"ok": true
+},
+{
+"t": "Trainers in Ghana need daily supervision",
+"ok": false
+},
+{
+"t": "Promoters are not allowed to travel",
+"ok": false
+},
+{
+"t": "The Care Group manual sets a limit of four",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]

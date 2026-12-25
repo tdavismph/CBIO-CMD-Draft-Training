@@ -55,9 +55,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m04-l1 | Who does what: the roles in a CBIO+ project | M N | not started | none |
-| m04-l2 | Building a staffing structure for a population | M N | not started | none |
-| m04-c1 | Your team: who supports you and whom you support | T L | not started | none |
+| m04-l1 | Who does what: the roles in a CBIO+ project | M N | checked | none |
+| m04-l2 | Building a staffing structure for a population | M N | checked | none |
+| m04-c1 | Your team: who supports you and whom you support | T L | checked | none |
 
 ### Module 5: Budgeting (Level 2)
 

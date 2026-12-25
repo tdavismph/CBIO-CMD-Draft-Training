@@ -79,5 +79,32 @@
   "best": 100,
   "note": "",
   "date": "2026-12-25"
+ },
+ {
+  "id": "m04-c1",
+  "ok": true,
+  "slides": 15,
+  "activities": 13,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "m04-l1",
+  "ok": true,
+  "slides": 17,
+  "activities": 15,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "m04-l2",
+  "ok": true,
+  "slides": 18,
+  "activities": 18,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
  }
 ]

@@ -1,0 +1,197 @@
+comps: 4.6
+source: Ghana project narrative, version 8, sections 4.1 and 4.2. Answers to Barbara's questions (the review of referrals at each Care Group meeting). Skills to Be Learned by Each Cadre, draft of 23 November 2026. Ghana work plan of 14 December 2026 (Care Group meetings twice a month; coaching visits; Promoters meet Trainers monthly; tablets send records through the Trainer's router).
+source: CBIO CMD flipcharts, Lesson A, "Your Work as a Leader Neighbor" (draft of November 2026): Ask, Check, Encourage, Refer; keep trust, and report; "I am not a nurse".
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9 (pp. 87 to 93): the supervisor watches work with a checklist and visits more often when a worker has difficulty; community committees help with difficult cases.
+unverified: The lesson speaks to Leader Neighbors and Trainers together and says "your Trainer or your Promoter" for the person who supports the learner. A Trainer hears the parts about Leader Neighbors as a description of the people she supports.
+unverified: The three "what if" answers (a neighbor who asks for medicine, a mistake on the tablet, a Trainer who does not come) were written for this lesson and are not taken from a source.
+unverified: The Ghana documents name congregations, the chief, the assembly member and religious leaders as partners. The lesson calls them "leaders in your community" and does not describe a health committee.
+
+== intro | Welcome
+V: icon | guide
+C: You are part of a team.
+N: Hello again. I am your guide. Last time, you learned what CBIO plus is. You learned why we visit homes.
+You do not do this work alone. You are part of a team.
+Today you will learn three things. Who supports you. Whom you support. And how news about your neighbors moves through the team.
+The names come from the project in Ghana. Your project may use other names.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Who do you tell?
+N: First, try a question. It is fine to get it wrong.
+A Leader Neighbor (Care Group Volunteer) visits a home. The man there asks if he can take half of his blood pressure tablet to make it last longer. She does not know the answer. What should she do?
+Tap one answer. The first answer is: tell him to ask the health worker, and tell her Trainer. The second answer is: tell him yes. The third answer is: say nothing.
+MCQ[4.6]: A man asks if he can take half of his tablet. What does the Leader Neighbor do?
++ {nurse} Tell him to ask the health worker, and tell her Trainer
+- {check} Tell him yes
+- {cross} Say nothing
+! A Leader Neighbor does not advise on medicine. She sends the question to the health worker and tells her Trainer. Then the team can help him.
+
+== teach | The Leader Neighbor
+V: icon | volunteer ; houses
+C: The Leader Neighbor visits and teaches.
+N: Start at the homes. The person the families see most is the Leader Neighbor.
+Her neighbors chose her. She lives among them. In Ghana she has about 26 homes.
+She does four things. The lesson for Leader Neighbors gives four words for them. Ask. Check. Encourage. Refer.
+She asks how people are, and asks about warning signs. She checks blood pressure. She encourages people to take their medicine and to use less salt. She refers a person to the clinic when the tablet says so.
+Once a month she also teaches a lesson to her group of neighbors.
+She is not a nurse. She does not name a disease. She does not change a medicine.
+
+== teach | The Trainer supports the Leader Neighbor
+V: scene | caregroup
+C: The Trainer teaches and coaches.
+N: The next person is the Leader Neighbor Trainer (Care Group Promoter). We often say Trainer.
+A Trainer leads one Care Group. In Ghana that is about seven Leader Neighbors.
+The Care Group meets two times a month. At the first meeting, the Trainer teaches the lesson of the month. Then each Leader Neighbor can teach it to her neighbors. At the second meeting, the group talks about problems.
+At every meeting, the Trainer goes through the list of people sent to the clinic. For each one she asks: did the person go? If not, why not?
+Between meetings, the Trainer walks with Leader Neighbors on home visits. She watches. She uses a list of points to look for. Then she says what went well and what to do better.
+She does this to help, not to punish.
+
+== practice | Check what you heard
+V: icon | question
+C: Why does the Trainer watch?
+N: Here is a question. Why does the Trainer watch a Leader Neighbor at a home visit? Tap one answer.
+The first answer is: to help her get better. The second answer is: to punish her.
+MCQ[4.6]: Why does the Trainer watch a Leader Neighbor at a home visit?
++ {handshake} To help her get better
+- {warning} To punish her
+! The Trainer watches to help. She says what went well and shows what to do better.
+
+== teach | The Promoter is a nurse
+V: icon | nurse ; clipboard
+C: The Promoter trains, tests and checks.
+N: The Promoter (nurse supervisor) is a nurse.
+She trains the Trainers. She meets them every month and looks at their numbers with them.
+She does the work that only a nurse may do. She comes to the Neighbor Group meeting to test blood sugar. This is a small prick on the finger. A Leader Neighbor does not do this test. A Trainer does not do it.
+When a reading is very high, the Promoter comes to check the blood pressure again within a few days.
+She also talks with the clinic. She tells the clinic how many new people are coming.
+So when you have a problem you cannot solve, there is a line of help. The Leader Neighbor tells her Trainer. The Trainer tells the Promoter.
+
+== practice | Check what you heard
+V: icon | question
+C: Who tests blood sugar?
+N: Here is a question. Who does the finger-prick test for blood sugar? Tap one answer.
+The first answer is: the Promoter, who is a nurse. The second answer is: the Leader Neighbor. The third answer is: any neighbor.
+MCQ[4.6]: Who does the finger-prick test for blood sugar?
++ {nurse} The Promoter, who is a nurse
+- {volunteer} The Leader Neighbor
+- {group} Any neighbor
+! In Ghana only a nurse may do the finger-prick test. The Promoter comes to the group meeting to do it.
+
+== teach | The clinic
+V: icon | clinic ; nurse
+C: The clinic checks again and treats.
+N: The clinic is part of your team too.
+When you refer a person, the clinic checks again. A health worker says if the person has high blood pressure or diabetes. The health worker gives the medicine and says when to come back.
+In Ghana the clinic writes this in the same Register that is on your tablet. So at your next visit you can see what the clinic found, which medicine was given, and the date of the next clinic visit.
+Then you help the person keep going. Medicine every day. Every clinic visit kept.
+
+== teach | News goes up, lessons go down
+V: steps | Lessons go down: Promoter, Trainer, Leader Neighbor, neighbors ; News goes up: the visit is saved on the tablet ; The tablet sends it at the Care Group meeting ; The Trainer and the Promoter can see it
+C: Lessons go down. News goes up.
+N: Lessons go down the line. The Promoter trains the Trainer. The Trainer teaches the Leader Neighbor. The Leader Neighbor teaches her neighbors.
+News goes up the other way. At each visit the Leader Neighbor taps the answers on her tablet and saves the visit. The tablet keeps it, even with no internet.
+At the Care Group meeting, the Trainer brings a small box that gives internet. The tablets send their visits. Now the Trainer and the Promoter can see them.
+Some news is urgent. A person has a warning sign. A person was sent to the clinic today. Then the tablet asks you to find internet or to phone. Do not wait for the meeting.
+Other news matters too. Someone has moved away. Someone has died. A new family has come. Record it, and tell your Trainer.
+
+== practice | Check what you heard
+V: icon | question
+C: A neighbor has moved away.
+N: Here is a question. A Leader Neighbor learns that a family in her group has moved away. What does she do? Tap one answer.
+The first answer is: record it on the tablet and tell her Trainer. The second answer is: keep it to herself. The third answer is: wait one year.
+MCQ[4.6]: A family in the group has moved away. What does the Leader Neighbor do?
++ {register} Record it on the tablet and tell her Trainer
+- {cross} Keep it to herself
+- {calendar} Wait one year
+! The list of homes must stay true. Record a move, a death or a new family, and tell your Trainer.
+
+== teach | Leaders and helpers in your community
+V: icon | leader ; handshake
+C: Leaders and helpers stand with you.
+N: More people stand with you.
+Leaders in your community know about the project. They told people about the count of homes. If a family will not let you visit, a leader the family trusts may help.
+In Ghana, members of the churches help too. When a person is afraid to go to the clinic alone, a helper can go with that person.
+The project is for every home. It does not matter which church or mosque a family goes to, or if they go to none. Every home is visited in the same way.
+
+== practice | Check what you heard
+V: icon | question
+C: Two more questions.
+N: Here are two more questions.
+A man was sent to the clinic. He is afraid to go alone. What can help? Tap one answer.
+The first answer is: a helper from the community goes with him. The second answer is: nothing can help. The third answer is: you give him medicine yourself.
+MCQ[4.6]: A man is afraid to go to the clinic alone. What can help?
++ {handshake} A helper from the community goes with him
+- {cross} Nothing can help
+- {warning} You give him medicine yourself
+! A helper can go with him. Tell your Trainer, so that it is written with the referral.
+
+N: Second question. Which homes does the project serve? Tap one answer.
+The first answer is: every home. The second answer is: only homes of church members.
+MCQ[4.6]: Which homes does the project serve?
++ {houses} Every home
+- {house} Only homes of church members
+! Every home is served, whatever its faith.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a neighbor asks you for medicine? || Say kindly: "I am not a nurse. I check, I share lessons and I refer. For medicine, we go to the health worker." Then help the person plan the clinic visit.
+W: What if you make a mistake on the tablet? || Tell your Trainer. Fix it together. A mistake that is told can be fixed. A mistake that is hidden can hurt someone.
+W: What if your Trainer does not come for a long time? || Send a message to your Trainer or to the Promoter. Say what help you need. Go on with your visits and your group lesson.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Listen and tap.
+N: Now check what you know. There are four questions. Listen, then tap. If you try again, you may hear different questions.
+MCQ[4.6]: Who leads a Care Group of Leader Neighbors?
++ {group} The Trainer
+- {clinic} The clinic doctor
+- {leader} The chief
+! Each Trainer leads one Care Group and teaches the lesson of the month.
+
+MCQ[4.6]: What are the four words for a Leader Neighbor's work at a visit?
++ {talk} Ask, check, encourage, refer
+- {cross} Test, treat, sell, leave
+- {money} Count, charge, pay, go
+! Ask, check, encourage, refer. She does not treat and she does not sell.
+
+MCQ[4.6]: What does the Trainer do with the list of people sent to the clinic?
++ {clipboard} At every meeting she asks about each one: did the person go?
+- {cross} She throws it away
+- {calendar} She looks at it once a year
+! The Trainer goes through every open referral at every meeting, until the person has been seen.
+
+MCQ[4.6]: Who says that a person has diabetes?
++ {clinic} The health worker at the clinic
+- {volunteer} The Leader Neighbor
+- {group} The Care Group
+! Only the clinic says that a person has a condition. The Leader Neighbor checks and refers.
+
+MCQ[4.6]: The tablet has no internet during your visits. What do you do?
++ {phone} Go on working. The tablet keeps the visits and sends them later
+- {cross} Stop all visits
+- {warning} Throw the tablet away
+! The tablet works with no internet. It sends the visits at the Care Group meeting.
+
+MCQ[4.6]: A person has a warning sign and you have sent her to the clinic today. The tablet asks you to find internet or to phone. What do you do?
++ {phone} Find internet or phone now
+- {calendar} Wait for the next Care Group meeting
+- {cross} Turn the tablet off
+! Urgent news does not wait. Find internet or phone, so that your Trainer and the Promoter know.
+
+MCQ[4.6]: You have a problem you cannot solve. Who do you tell first?
++ {handshake} Your Trainer. A Trainer tells her Promoter
+- {money} A shopkeeper
+- {cross} Nobody
+! There is a line of help. The Leader Neighbor tells her Trainer. The Trainer tells the Promoter.
+
+== jobaid | Well done
+V: icon | check
+C: Well done. You know your team.
+N: Well done. You know your team.
+Remember. The Leader Neighbor visits and teaches. The Trainer teaches and coaches. The Promoter is a nurse who trains, tests and checks. The clinic checks again and treats.
+Ask your Trainer or your Promoter for the page that shows the team.
+In your next lesson, you will learn how to enter a community with respect.

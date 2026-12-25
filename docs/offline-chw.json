@@ -1,5 +1,5 @@
 {
-"version": "d8a5faaae3",
+"version": "90ccb210f0",
 "files": [
 "./",
 "index.html",
@@ -12,6 +12,7 @@
 "img/logo-igha.jpg",
 "content/en/course.json",
 "content/en/glossary.json",
-"content/en/lessons/m01-c1.json"
+"content/en/lessons/m01-c1.json",
+"content/en/lessons/m04-c1.json"
 ]
 }

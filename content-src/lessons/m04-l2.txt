@@ -1,0 +1,296 @@
+comps: 4.3, 4.4
+source: CBIO+ Project Budget Calculator (14 December 2026), cardiometabolic disease settings and formulas: households are population divided by persons per household; Leader Neighbors are households divided by households for each Leader Neighbor; one Care Group for each Leader Neighbor Trainer; adults aged 35 or older about 30 percent of an urban population; about 3.6 persons per household in urban Ghana.
+source: Ghana project narrative, version 8, sections 4.1, 4.2 and 5 (48 Leader Neighbors, 7 Trainers, 2 Promoters for about 4,550 people; about 26 households for each Leader Neighbor; six hours a week or less). IGHA handover deck, slide 7 (about 11 or 12 patients, 15 at most, plus about 15 screening households). Answers to Barbara's questions (the Trainer's month: a little under 20.5 hours; about 10 households with high blood pressure and 2 with diabetes for each Leader Neighbor; a recheck surge in the first two months).
+source: Ghana work plan of 14 December 2026 (blood sugar screening: 48 groups, two Promoters, two or three sessions a week each, about five months for the first round).
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9, "Estimate human resource needs" (p. 94): the questions to ask, the factors that change the ratio, and the examples from Haiti and Bolivia.
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 3 and Lesson 5: no more than 15 households per volunteer; 6 to 16 volunteers in a Care Group; the furthest home about 45 minutes' walk; no more than one hour's walk to the meeting; no more than nine Care Groups per promoter.
+source: Ira Stollak's comment 2 on the outline (20 November 2026): staffing varies with how dispersed the population is and the transport available; distinguish staff paid by the implementer from in-kind staff.
+unverified: The lesson calls the Ghana figures "planning ratios". They are one project's plan, not tested standards. Whether they should be the course's starting ratios is for review.
+unverified: The Budget Calculator's default is 15 households for each Leader Neighbor, from an earlier design in which every household was visited monthly. The lesson uses the current Ghana plan of about 26 (about 11 or 12 monthly and about 15 for screening).
+unverified: The time allowed for visits in the workload check (about 45 minutes for a monthly visit, about 20 minutes for a screening visit, about 2 hours for the Neighbor Group lesson with preparation) was assumed for this lesson. No source gives these times. For review against what Leader Neighbors record.
+unverified: "One Promoter for about four Trainers" is taken from the Ghana numbers (2 Promoters, 7 Trainers), where the Promoters also do all blood sugar tests. No source gives a ratio.
+unverified: The worked example of 9,000 people, the scattered-villages scenario and its model answer were invented for this lesson.
+unverified: The MCH course has a budget slider exercise at this point. It is left out here, because the course's budget model follows the maternal and child health side of the Budget Calculator only.
+
+== intro | Welcome and recap
+V: icon | guide
+* Last lesson: the roles
+* This lesson: how many of each
+* Six steps, from population to Promoters
+* How to adjust for distance and housing density
+N: In the last lesson you learned what each role does. This lesson is about numbers. How many Leader Neighbors (Care Group Volunteers), Leader Neighbor Trainers (Care Group Promoters) and Promoters (nurse supervisors) does a population need?
+You will work through six steps, starting from the size of the population. You will use a set of planning ratios. A ratio here means the number of households or workers that one person can serve or support.
+The ratios come from the Ghana project. They are one project's plan for a crowded part of a city. They have not been tested yet. Use them as a starting point and replace them with your own.
+Then you will learn how to change the ratios when homes are far apart or when people live close together.
+At the end you will build a staffing structure for a population of nine thousand people. You will use the same numbers again in Module 5, when you prepare a budget.
+
+== try | Try it first
+V: icon | question
+N: Try this before the lesson explains it. A wrong answer costs nothing.
+An area has nine thousand people. The average household has 3.6 people. The project plans one Leader Neighbor for every 25 households.
+How many Leader Neighbors does the project need?
+MCQ[4.3]: 9,000 people, 3.6 people per household, one Leader Neighbor for every 25 households. How many Leader Neighbors?
++ 100
+- 360
+- 2,500
+! 9,000 divided by 3.6 gives 2,500 households. 2,500 divided by 25 gives 100 Leader Neighbors.
+
+== teach | Start from the households, not from the budget
+V: steps | Which services will each level give? ; How many people need them, and how often? ; How many households can one worker reach in a month? ; Is that ratio practical in this place?
+* Staffing follows from the services and the population
+* The ratio must be practical where you work
+N: Many projects start with a sum of money and ask how many workers it will pay for. CBIO plus starts from the other end. The aim is to reach every household, so staffing starts from the households.
+Ask four questions with your team.
+One. Which services will each level of worker give? For example, Leader Neighbors measure blood pressure and counsel at home. Nurses test blood sugar.
+Two. How many people need those services, and how often? In a cardiometabolic disease project this depends on the number of adults, and on how many of them have a raised reading.
+Three. How many households can one worker reach in a month, through home visits and group meetings?
+Four. Is that ratio practical in this place? A number that works in a crowded town may fail where homes are far apart.
+Only when you have a structure that can reach every household do you work out what it requires. If the result is more than you can fund, serve a smaller area well. Do not thin out the workers until they can no longer reach every home.
+The Ghana project did exactly this. Its budget was fixed. It chose a population of about 4,550 people because that was the size it could serve fully.
+
+== teach | The planning ratios
+V: icon | clipboard
+| What | Ghana planning figure | Limits and notes |
+| People in a household | 3.6 | Use your own census figure |
+| Adults aged 35 or older | 30 percent of the population | The group that is measured |
+| Households for one Leader Neighbor | About 26 | No more than 15 of them on the monthly list |
+| Households on the monthly list | About 11 or 12 of the 26 | Depends on how common raised readings are |
+| Leader Neighbors in one Care Group | About 7 | 6 to 16 |
+| Care Groups for one Trainer | 1 | Never more than 9, even if full-time |
+| Trainers for one Promoter | About 4 | The Promoter also tests blood sugar |
+N: This table gives the planning figures of the Ghana project, with the limits from the Care Group manual.
+Read the rows. A household has about 3.6 people. About 30 percent of the people are adults aged 35 or older. This is the group whose blood pressure is measured.
+One Leader Neighbor serves about 26 households. About 11 or 12 of them are on the monthly list, because a person there is in care or at risk. The rest get a screening visit about three times a year.
+The Care Group manual says a volunteer should not have more than 15 households to visit regularly. The Ghana plan keeps to this: the monthly list should not go above 15.
+A Care Group has about seven Leader Neighbors, and always between 6 and 16. One Trainer leads one Care Group. One Promoter supports about four Trainers.
+Why 26 households, when many Care Group projects use 10 to 15? Because in Ghana only part of them need a visit every month. If your project visits every household monthly, use 15 or fewer.
+The next slides apply these ratios to nine thousand people.
+
+== teach | Steps 1 and 2: households and adults
+V: steps | Population: 9,000 ; Divide by 3.6 people per household: 2,500 households ; Take 30 percent of the population: 2,700 adults aged 35 or older
+* Step 1: population divided by people per household
+* Step 2: population times the share of adults aged 35 or older
+* After the census, use the real counts
+N: Step one. Find the number of households. Divide the population by the number of people in a household. Nine thousand divided by 3.6 is 2,500 households.
+Step two. Find the number of adults who will be measured. Multiply the population by the share who are aged 35 or older. Thirty percent of nine thousand is 2,700 adults.
+Both figures are estimates before the census. Household size and the share of older adults differ from place to place. A neighborhood with many young families has fewer adults over 35 than a settled one. After the census you will know the real number of households and the real number of adults, and you will use those.
+The number of adults matters for three things. It tells you how many blood pressure readings the census team must take. It tells you how many blood sugar tests the nurses must do. And it gives you the base for every percentage you will report.
+In Ghana the figures are about 4,550 people, about 1,260 households and about 1,365 adults aged 35 or older.
+
+== teach | Step 3: Leader Neighbors
+V: steps | Households: 2,500 ; Divide by 25 households for each Leader Neighbor: 100 Leader Neighbors ; Each one's households form a Neighbor Group
+* Leader Neighbors: households divided by households for each
+* Round up, never down
+* The Register can form the groups from the census list
+N: Step three. Find the number of Leader Neighbors. Divide the households by the number one Leader Neighbor serves. With 25 households each, 2,500 divided by 25 is 100 Leader Neighbors.
+When a division does not come out even, round up. If the answer is 48 and a half, plan for 49. If you round down, some households have no Leader Neighbor, and the census-based promise is broken. A group slightly smaller than planned does no harm.
+Each Leader Neighbor's households form a Neighbor Group. The households of a group should lie close together, so that the Leader Neighbor can walk to all of them and the neighbors can walk to the monthly lesson.
+In Ghana the CMD Register does this work. When the census is complete, the Administrator presses one button, and the Register divides the households on the map into Neighbor Groups. It balances the groups by the number of adults aged 35 or older, so that no Leader Neighbor has far more people to measure than another. The groups can be redrawn if they look wrong, and are then fixed.
+The neighbors of each group then elect their Leader Neighbor.
+
+== teach | Step 4: how many households need a monthly visit
+V: steps | Households in a Neighbor Group: about 26 ; With a person in care or at risk: about 11 or 12 ; Other households, for screening: about 15
+* The monthly list depends on how common raised readings are
+* Before the census: estimate
+* After the census: the Register shows each list
+N: Step four. Estimate how many households will be on the monthly list.
+A household is on the monthly list when a person in it is in care or at risk, or is pregnant. In care means a health worker has diagnosed high blood pressure or diabetes. At risk means one raised reading, or a raised risk score for diabetes.
+Before the census you can only estimate. The Ghana plan uses these figures. Of the adults measured, about 37 percent will have raised blood pressure, and about 9 percent a raised blood sugar. Counting households and not people, about 11 or 12 households in each group of 26 are expected on the monthly list. That is a little under half.
+The share will differ in your area. Where raised blood pressure is less common, the monthly list will be shorter, and a Leader Neighbor could serve more households. Where it is more common, the list will be longer. Then you must give each Leader Neighbor fewer households, so that the monthly list stays at 15 or below.
+The list also grows over time. Screening visits find new cases. In Ghana a surge of re-checks is expected in the first two months.
+After the census the Register shows each Leader Neighbor's two lists. If one group has 20 households on the monthly list, redraw the groups.
+
+== teach | Step 5: Trainers and Care Groups
+V: steps | Leader Neighbors: 100 ; Divide by 7 in each Care Group: 14.3, so 15 Care Groups ; One Trainer for each Care Group: 15 Trainers
+* Care Groups: Leader Neighbors divided by the size of a group
+* Ghana: one Trainer leads one Care Group
+* A full-time worker could lead more
+N: Step five. Find the number of Care Groups and Trainers.
+Divide the Leader Neighbors by the number in a Care Group. One hundred divided by seven is 14.3. Round up to 15 Care Groups.
+In the Ghana plan, one Trainer leads one Care Group. So you need 15 Trainers.
+Why only one group each? The Ghana Trainer is a part-time community worker with a stipend. Her month has two Care Group meetings, coaching visits to several Leader Neighbors, and a meeting with her Promoter. That fills about 20 hours.
+The Care Group manual describes a different arrangement, in which a full-time paid worker leads several Care Groups, up to nine at most. If your project employs full-time staff at this level, you need fewer of them. You must then check that each can still coach every Leader Neighbor in the field.
+The neighboring Neighbor Groups of one Care Group form a Care Group area. Check the walking distance. No Leader Neighbor should walk more than about an hour to the Care Group meeting. In a city this is rarely a problem. In scattered villages it decides which groups can be joined.
+
+== teach | Step 6: Promoters and the coordinator
+V: cascade | 1 coordinator ; 4 Promoters ; 15 Trainers ; 100 Leader Neighbors ; 2,500 households
+* Promoters: Trainers divided by about 4
+* Check the blood sugar testing load
+* One coordinator for the project area
+N: Step six. Find the number of Promoters.
+Divide the Trainers by the number one Promoter supports. Fifteen divided by four is 3.75. Round up to four Promoters.
+The figure of four comes from Ghana, where two Promoters support seven Trainers. It is lower than the eight to ten workers for each supervisor that the CBIO manual describes. The reason is that a Promoter in Ghana does much more than supervise. She does every finger-prick test.
+So check that load too. In Ghana, about 1,300 adults are to be tested. The nurse goes to each Neighbor Group's monthly meeting to test. With 48 groups and two Promoters each doing two or three sessions a week, the first round takes about five months. In our example of nine thousand people, there are 2,700 adults and 100 groups. Four Promoters at the same pace would also need about five months.
+If your country allows volunteers to do finger-prick tests, or if testing is done at the clinic, the Promoter's load is lighter and she can support more Trainers.
+The project area has one coordinator.
+The picture shows the finished structure for nine thousand people. One coordinator. Four Promoters. Fifteen Trainers. One hundred Leader Neighbors. Two thousand five hundred households.
+Add the census team, who work for a few weeks. Add the clinic staff, who are not paid by the project.
+
+== teach | Check the workload of each Leader Neighbor
+V: formula | 12 monthly visits + 15 screening households x 3 visits / 12 months = about 16 home visits a month
+* About 12 monthly visits and about 4 screening visits
+* One Neighbor Group lesson and two Care Group meetings
+* Ghana plans six hours a week or less
+N: A ratio is only sound if one person can do the work. So check the workload.
+Take a Leader Neighbor with 12 households on the monthly list and 15 for screening.
+Each month she makes 12 monthly home visits. The 15 screening households get three visits a year each. That is 45 visits a year, or about 4 a month. So she makes about 16 home visits a month.
+Now estimate the hours. Allow about 45 minutes for a monthly visit, with the walk. Twelve of these take 9 hours. Allow about 20 minutes for a screening visit. Four of these take a little over 1 hour. The Neighbor Group lesson, with preparation, takes about 2 hours. Two Care Group meetings take about 3 and a half hours. Following up referrals takes perhaps 2 hours.
+The total is about 18 hours a month, or a little over 4 hours a week. The Ghana plan says six hours a week or less, so there is some room.
+Some households have two or three people who are due, and those visits take longer. And these visit times are this lesson's own estimate. Test them against what your Leader Neighbors record in their first months.
+If the hours come to eight or more a week, the structure is wrong. Give each Leader Neighbor fewer households.
+
+== teach | Adjust for distance and density
+V: compare | Fewer households for each worker: Homes far apart; Hills, rivers, poor paths; Travel on foot; A long monthly list || More households for each worker: Homes close together; Easy travel; A short monthly list; Good transport for supervisors
+* Scattered homes: fewer households for each worker
+* Dense housing: more households for each worker
+* A volunteer's furthest home: about 45 minutes' walk
+N: The Ghana ratios were planned for a crowded part of a city, where a Leader Neighbor walks a few minutes between homes. Your area may be different. Four things change how many households one worker can serve.
+The first is how far apart the homes are. The second is the land: hills, rivers and poor paths slow every journey. The third is how the worker travels: on foot, by bicycle or by shared taxi. The fourth is how much the worker does at each visit, and how long her monthly list is.
+Past projects show how wide the range is. In one program in Haiti, each health agent served about 250 households. In another program in Haiti, each worker served about 50 families. In Bolivia, each worker served about 275 families, helped by part-time volunteers. Each ratio fitted its place and its services.
+So when homes are scattered or travel is hard, give each Leader Neighbor and each Trainer fewer households. Twenty-six households spread over three villages is a different job from twenty-six in two streets.
+For volunteers the Care Group manual gives a simple test. The furthest home a volunteer serves should be no more than about 45 minutes' walk from her own. If it is further, give her fewer households, or choose another volunteer who lives nearer.
+Trainers and Promoters need the same care. A Promoter who needs half a day to reach one Neighbor Group meeting cannot test three groups a week.
+
+== teach | Count everyone, whoever pays
+V: icon | handshake ; clinic
+* Some people are paid or given a stipend by the project
+* Some are paid by the health service or a partner
+* Some give their time without payment
+* All of them belong in the structure
+N: A staffing structure lists everyone who does the work, not only the people the project pays.
+Sort the people into three groups.
+The first group is paid by the project. In Ghana this is the part-time coordinator, the enumerators and the survey supervisor for the weeks of the census and surveys, and the stipends of the Trainers and the Leader Neighbors.
+The second group is paid by someone else. In Ghana the Promoters are nurses whose salaries come from the health service. The clinic staff are paid by the clinic. Their work is a contribution to the project. The Budget Calculator records this kind of contribution separately, and Module 5 shows you how.
+The third group gives time without payment. Community leaders, committee members, and members of congregations who go with a referred person to the clinic are examples.
+Write all three groups into your structure, with a name beside each role where you can. If a role depends on a nurse of the health service, agree it with the district health office before you rely on it. If a role has no person, the structure has a gap.
+Remember the time needed for training and supervision. Every person in the structure must be trained and visited. One hundred Leader Neighbors need 15 Care Groups, and each Care Group meets twice a month.
+
+== teach | Five tests of a structure
+V: steps | Every household belongs to a named Leader Neighbor ; No monthly list is longer than 15 households, and the furthest home is about 45 minutes' walk ; Every Care Group has 6 to 16 Leader Neighbors ; Every Promoter can supervise her Trainers and do the testing ; A Leader Neighbor's work fits the hours agreed
+* Test your structure before you budget for it
+* Test it again after the census
+N: Before you budget for a structure, put it through five tests.
+One. Does every household belong to a named Leader Neighbor? Look at the map. No street or compound should be left between two groups.
+Two. Is any monthly list longer than 15 households, or does any Leader Neighbor have to walk more than about 45 minutes to the furthest home?
+Three. Does every Care Group have between 6 and 16 Leader Neighbors? A group of this size lets every member take part in the lesson.
+Four. Can every Promoter supervise her Trainers and still do the blood sugar tests, the re-checks and the work with the clinic?
+Five. Does a Leader Neighbor's work fit the hours agreed with her? In Ghana that is six hours a week or less. For unpaid volunteers it is three to four.
+If the structure fails a test, change it before you start.
+Then test it again after the census. The census replaces every estimate with a count. You will know the real number of households, the real number of adults and how many have a raised reading. Some groups will need to be redrawn. This is normal. The first structure is a plan. The census turns it into the real one.
+
+== practice | Practice: build a structure for 9,000 people
+V: icon | clipboard
+| Your area | Figure |
+| Population | 9,000 |
+| People in a household | 3.6 |
+| Share of adults aged 35 or older | 30 percent |
+| Households for one Leader Neighbor | 25 |
+| Leader Neighbors in one Care Group | 7 |
+| Care Groups for one Trainer | 1 |
+| Trainers for one Promoter | 4 |
+N: Now build the structure yourself. Use the figures in the table. Round up when a division does not come out even.
+CALC[4.3]: Build the staffing structure for this area.
+? Households = 2500 ~ 0.5 | households
+? Adults aged 35 or older = 2700 ~ 0.5 | adults
+? Leader Neighbors = 100 ~ 0.5 | Leader Neighbors
+? Trainers (one Care Group each) = 15 ~ 0.5 | Trainers
+? Promoters = 4 ~ 0.5 | Promoters
+! Households: 9,000 / 3.6 = 2,500. Adults: 9,000 x 0.30 = 2,700. Leader Neighbors: 2,500 / 25 = 100. Care Groups: 100 / 7 = 14.3, rounded up to 15, with one Trainer each. Promoters: 15 / 4 = 3.75, rounded up to 4.
+CALC[4.3]: A Leader Neighbor has 14 households on her monthly list and 12 screening households, each visited 3 times a year. About how many home visits does she make each month?
+? Screening visits each month (12 x 3 / 12) = 3 ~ 0.5 | visits
+? Home visits each month in all = 17 ~ 0.5 | visits
+! Screening: 12 x 3 = 36 visits a year, or 3 a month. Monthly visits: 14. Total: 14 + 3 = 17 home visits a month.
+
+== practice | Practice: adjust the structure
+V: scene | village
+N: The same nine thousand people can need very different structures. Read the case and decide.
+SCEN[4.4]: Scattered villages
+# start: Your nine thousand people live in twelve villages spread along a valley. Homes within a village are close, but villages are an hour or more apart on foot. There is no public transport. :: Promoter :: "The plan says 25 households for each Leader Neighbor, seven Leader Neighbors in a Care Group, and four Trainers for each Promoter. Do we keep those numbers here?"
+> Yes. The ratios are the standard, so keep them -> keep
+> Adjust: keep each Neighbor Group inside one village, form Care Groups from villages that are close together, and give each Promoter fewer Trainers -> lower
+> Raise the ratios, because we cannot find enough workers in the valley -> raise
+# keep (bad): The structure does not fit the land :: Some Neighbor Groups now cross between villages, and neighbors cannot walk to the monthly lesson. Some Leader Neighbors walk two hours to the Care Group meeting and stop coming. A Promoter cannot reach three group meetings a week to test blood sugar.
+# lower (good): The structure fits the land :: Each Leader Neighbor serves households in her own village. Each Care Group joins villages within an hour's walk, and some groups are smaller than seven. Each Promoter supports fewer Trainers and can still reach the group meetings. The project needs more people for the same population. If that is more than it can fund, it should begin with fewer villages.
+# raise (bad): Households are left out :: With more households for each worker and long walks between them, the furthest homes are visited least. The structure no longer reaches every household.
+MCQ[4.4]: Your project works in a crowded part of a city. Homes are side by side and a Leader Neighbor walks a few minutes between them. The census shows that only 5 households in each group of 26 need a monthly visit. What can you consider?
++ More households for each Leader Neighbor, as long as the monthly list stays at 15 or below and the hours still fit
+- Fewer households for each Leader Neighbor than in scattered villages
+- No Leader Neighbors at all, because the clinic is close
+! Where homes are close together and the monthly list is short, one Leader Neighbor can serve more households. Test the new ratio against the workload before you fix it.
+MCQ[4.4]: After the census, one Neighbor Group has 21 households on the monthly list. What should the coordinator do?
++ Redraw the groups so that no monthly list is longer than 15, adding a Leader Neighbor if needed
+- Tell the Leader Neighbor to visit each of the 21 households every second month
+- Remove 6 households from the list until other people improve
+! The monthly list should not go above 15. Every household that needs a monthly visit must get one, so the answer is to redraw the groups.
+FLIP[4.3]: Recall Module 4. Say each answer aloud before you turn the card.
+In the Ghana plan, about how many households does one Leader Neighbor serve? => About 26 => About 11 or 12 are visited monthly. The others are screened about three times a year.
+What is the limit on a Leader Neighbor's monthly list? => 15 households => This is the limit in the Care Group criteria for households visited regularly.
+Homes are far apart and workers travel on foot. What do you do to the ratios? => Give each worker fewer households => Then check that the project can fund the larger number of workers.
+What happens to the staffing structure after the census? => It is tested again and adjusted => The census replaces every estimate with a count.
+POLL: How ready are you to build a staffing structure for your own area?
+- Not yet => Work through the practice for 9,000 people again, with the job aid beside you.
+- With the job aid open => Do the six steps for your own population, using the planning ratios.
+- For my own area => Put your structure through the five tests. Then show it to a colleague.
+- Well enough to teach it => Lead your team through the six steps at the next study session.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three problems that come up when a structure meets the real world.
+W: What if the census finds many more households than you planned for? || Redo the six steps with the real count. Add Leader Neighbors, or redraw the groups. Do not ask each worker to cover more than the limits allow. If you cannot add workers, discuss with the community and the health service which area to serve first.
+W: What if nobody in a Neighbor Group will serve as Leader Neighbor? || Ask the neighbors and the community leaders why. The hours, the tablet or fear of being blamed may be the reason. In Ghana the Trainer brings the adults of the group together to choose. If the group still has no candidate, a Leader Neighbor from the next group may serve it for a time, provided her monthly list stays within the limit.
+W: What if a Promoter cannot reach all the Neighbor Group meetings to test blood sugar? || Count the sessions needed and the weeks available. Spread the first round over more months, or ask the health service for a second nurse on testing days. People who miss the nurse's visit are tested at the group's next meeting.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+CALC[4.3]: An area has 5,400 people and 3.6 people in each household. One Leader Neighbor serves 25 households. How many Leader Neighbors are needed?
+? Leader Neighbors = 60 ~ 0.5 | Leader Neighbors
+! 5,400 / 3.6 = 1,500 households. 1,500 / 25 = 60 Leader Neighbors.
+CALC[4.3]: A project has 60 Leader Neighbors. A Care Group has 7 Leader Neighbors and one Trainer. How many Trainers are needed?
+? Trainers = 9 ~ 0.5 | Trainers
+! 60 / 7 = 8.6. Round up to 9 Care Groups, with one Trainer each.
+CALC[4.3]: An area has 12,000 people. About 30 percent are aged 35 or older. How many adults will be offered a blood pressure check?
+? Adults aged 35 or older = 3600 ~ 0.5 | adults
+! 12,000 x 0.30 = 3,600 adults.
+MCQ[4.3]: A division gives 8.6 Care Groups. How many do you plan for?
++ 9
+- 8
+- 8 full groups, and leave the remaining Leader Neighbors without a group
+! Round up. If you round down, some Leader Neighbors have no Care Group and no Trainer.
+BLANK[4.3]: What is the greatest number of households that should be on one Leader Neighbor's monthly list?
+? No more than ___ households. = 15 / fifteen
+! Fifteen is the limit in the Care Group criteria. The Ghana plan expects about 11 or 12.
+MATCH[4.3]: Match each planning figure of the Ghana project to its number.
+People in a household => About 3.6
+Households for one Leader Neighbor => About 26
+Households on the monthly list => About 11 or 12
+Leader Neighbors in one Care Group => About 7
+Share of the population aged 35 or older => About 30 percent
+! These are starting points from one project. Each project replaces them with its own figures after the census, and keeps inside the limits.
+MCQ[4.3]: Where does staffing start in CBIO+?
++ From the households to be reached and the services each level gives
+- From the amount of money that the funder has made available
+- From the number of staff the organization already employs
+! CBIO+ aims to reach every household, so the structure is built from the households up. If funds do not cover it, serve a smaller area fully.
+MCQ[4.3]: Why can a Leader Neighbor in Ghana serve about 26 households, when the Care Group limit is 15?
++ Only about 11 or 12 of the 26 are visited every month; the others get a short screening visit about three times a year
+- Leader Neighbors in Ghana work full-time
+- The limit of 15 does not apply to projects in cities
+- Each household is visited only once a year
+! The limit applies to households visited regularly. Screening households need far less time.
+MCQ[4.4]: Homes in your area are far apart and workers travel on foot. What happens to the ratios?
++ Each worker is given fewer households
+- Each worker is given more households
+- The ratios stay the same everywhere
+! Travel time uses up the hours. The furthest home a volunteer serves should be no more than about 45 minutes' walk from her own.
+MCQ[4.4]: In Ghana one Promoter supports only about four Trainers. Why so few?
++ The Promoter also does every finger-prick blood sugar test, re-checks the highest readings and works with the clinic
+- Trainers in Ghana need daily supervision
+- Promoters are not allowed to travel
+- The Care Group manual sets a limit of four
+! A ratio follows from everything a person does. If testing is done by others, a Promoter can support more Trainers.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 4 has the six staffing steps on one page, with the planning ratios, the limits and the five tests.
+You have finished the lessons of Module 4. A unit test follows for the four modules of Level 1. After that, Module 5 uses your staffing structure to build a budget.

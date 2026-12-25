@@ -1,0 +1,289 @@
+comps: 4.1, 4.2, 4.5
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9, "Personnel capacity requirements" (pp. 87 to 93): the levels of workers and the duties of volunteers, health workers, supervisors, program managers and community health committees.
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 3 (criteria), Lesson 5 (five to nine Care Groups for a full-time promoter), Lesson 6 (roles and responsibilities) and Lesson 7 (volunteer motivation).
+source: CBIO Lecture Transcripts, Lecture 04 (Henry Perry), 23:45 (volunteers work three to four hours a week; at eight hours or more it is appropriate to pay). Lecture 10, 44:11 to 45:12 (an attempt to pay volunteers in one project area in Uganda failed).
+source: Ghana project narrative, version 8, sections 4.1 to 4.3 and 4.7. IGHA handover deck, December 2026, slides 6 to 8. Answers to Barbara's questions (roles; the review of referrals; equipment). Skills to Be Learned by Each Cadre, draft of 23 November 2026. Ghana work plan of 14 December 2026 (descriptions of each cadre). CBIO+ CMD Register Training (roles and their parts).
+unverified: All numbers of staff and households in this lesson are the Ghana project's plans (48 Leader Neighbors, 7 Leader Neighbor Trainers, 2 Promoters, 12 enumerators, about 26 households for each Leader Neighbor). The project has not started.
+unverified: The narrative calls the nurses "CHO / Care Group Promoters" and the Leader Neighbor Trainers "Trainers". This course gives "Care Group Promoter" as the general name for the Leader Neighbor Trainer and "nurse supervisor" for the Promoter (decision of 25 December 2026). Reviewers should confirm that this will not confuse readers of the narrative.
+unverified: The scenario on stipends applies the three-to-four-hour and eight-hour figures from Lecture 04 and the Ghana decision to a described case. No source gives a decision rule beyond those figures.
+unverified: The lesson says a community health committee "may" exist or be formed. The Ghana documents describe work with Salvation Army corps, the assembly member, the chief and Muslim leaders, and do not describe a health committee.
+
+== intro | Welcome and recap
+V: icon | guide
+* Module 3 asked whether CBIO+ fits and how to phase it
+* This lesson: the roles in a CBIO+ project
+* Who measures, who tests blood, who treats
+* How lessons go down and reports come up
+N: Welcome to Module 4. In Module 3 you asked whether CBIO plus fits your setting, what you need to start, and in what order to begin.
+This module is about people. A CBIO plus project reaches every household. No single group of workers can do that alone. The work is shared between several levels, and each level has its own job.
+In this lesson you will learn what each level does. You will learn which tasks belong to a volunteer, which to a nurse and which to the clinic, and the reason for the difference. You will also see how lessons travel down to each home, and how readings and reports travel back up.
+The roles and numbers come from the Ghana project. Ghana is the example. Your project may use other names, other numbers and a different split of tasks, as your country's rules allow.
+The next lesson uses these roles to work out how many people you need for a given population.
+
+== try | Try it first
+V: icon | question
+N: Start with a problem. A wrong answer costs nothing here.
+A project has only two nurses. The manager decides that the volunteers should do more. Each volunteer will now prick fingers to test blood sugar, tell people whether they have diabetes, and advise them which tablets to buy. The volunteers have had two days of training.
+What is the main problem with this plan?
+MCQ[4.2]: Volunteers with two days of training are asked to test blood, tell people their diagnosis and advise on tablets. What is the main problem?
++ These tasks belong to trained health workers; volunteers who diagnose and advise on medicine can harm people and may break the law
+- Volunteers will finish the work too quickly, and the nurses will have nothing to do
+- People prefer to pay a nurse, so the project will lose income
+- There is no problem, as long as the volunteers are supervised once a year
+! Each role has a limit, called its scope of practice: the tasks a person is trained and allowed to do. In the Ghana project, volunteers measure blood pressure, counsel and refer. Blood tests are done by nurses. Diagnosis and medicine belong to the clinic.
+
+== teach | The levels at a glance
+V: cascade | Coordinator or manager ; Promoters, the nurses who supervise ; Leader Neighbor Trainers ; Leader Neighbors ; Every household
+* A few staff support many volunteers
+* Each level supports the one below it
+* The clinic, community leaders and local congregations work beside every level
+N: Here is the whole structure in one picture.
+At the top is the coordinator or manager. In Ghana this is a part-time field coordinator.
+The coordinator works with the Promoters (nurse supervisors). In Ghana there are two. They are nurses of the health service.
+Each Promoter supports several Leader Neighbor Trainers (Care Group Promoters). In Ghana there are seven Trainers.
+Each Trainer leads one Care Group of about seven Leader Neighbors (Care Group Volunteers). In Ghana there are 48 Leader Neighbors.
+Each Leader Neighbor serves the households near her or his home. In Ghana that is about 26 households, called a Neighbor Group.
+The shape is a triangle. A few people at the top reach many people at the bottom, because each level supports the next. In Ghana, about 58 people serve about 1,260 households.
+Three groups stand beside this line and work with every level. They are the staff of the clinic, the community's leaders, and local groups such as congregations.
+For a short time at the start there is one more team: the people who carry out the census. The next slides take each role in turn.
+
+== teach | The Leader Neighbor
+V: icon | volunteer ; houses
+* Chosen by the neighbors she or he will serve
+* Leads the monthly Neighbor Group lesson
+* Visits homes: measures, counsels, refers
+* Keeps the household list up to date
+* Not a nurse: no diagnosis, no advice on medicine
+N: The Leader Neighbor is the person families see most often.
+A Leader Neighbor lives in the Neighbor Group she or he serves. In Ghana the adults aged 35 or older in the group elect their Leader Neighbor from among themselves. A Leader Neighbor may be a woman or a man. She or he does not need to have high blood pressure or diabetes.
+The work has four parts.
+One. A group lesson each month. In the first half of the month the Leader Neighbor teaches the month's lesson to the neighbors who are in care or at risk, and their family members. She uses pictures on her tablet.
+Two. Home visits. She visits each of those households once a month. She asks about warning signs, measures blood pressure, asks about medicine, shares the counselling pages that fit, and agrees one or two small actions. The tablet tells her when to refer. She visits the other households about three times a year to measure again.
+Three. Following referrals. She goes back to a person who was referred, to learn whether the person went, and why not.
+Four. Keeping the list. She records a new household, a move, a death, a pregnancy.
+There are things she does not do. She does not say that a person has a disease. She does not advise on doses, and she never tells anyone to stop a medicine. She does not prick a finger.
+In Ghana this work is planned at six hours a week or less.
+
+== teach | The Leader Neighbor Trainer
+V: scene | caregroup
+* Leads one Care Group and teaches each lesson first
+* Goes with Leader Neighbors on home visits and coaches them
+* Reviews every open referral at each meeting
+* Reports to the Promoter each month
+N: The Leader Neighbor Trainer is the link between the volunteers and the nurses. From here on I will often say Trainer.
+In Ghana a Trainer is a community worker at the level of the country's Community Health Volunteers. She leads one Care Group of about seven Leader Neighbors. Her work follows a rhythm of two weeks.
+In the first week she prepares and leads the Care Group meeting. There are two meetings a month, each of 90 to 120 minutes. At the first meeting of the month she teaches the month's lesson, so that each Leader Neighbor can teach it to her neighbors. At the second she leads a discussion of problems. At both she opens the list of referrals and goes through each one that is still open. Has the person gone to the clinic? If not, why not, and what will be done?
+In the other week she goes into the field. She accompanies two to four Leader Neighbors on home visits. She watches with a checklist, checks how blood pressure is taken, and gives feedback at once.
+She must be able to do everything a Leader Neighbor does, well enough to teach it and correct it.
+She also carries a small router, so that the Leader Neighbors' tablets can send their records when the group meets. And once a month she meets her Promoter to go through her reports.
+This is about 20 hours a month. It is more than a volunteer's task, and in Ghana the Trainer receives a larger stipend, health insurance for her family, and a work kit.
+
+== teach | Why Leader Neighbors receive a stipend in Ghana
+V: compare | Usual Care Group volunteer: Three to four hours a week; Teaches and reports; Recognized, not paid || Leader Neighbor in Ghana: Up to six hours a week; Measures, uses a tablet, follows referrals; Recognized, and a modest stipend
+* If you do not pay, you must keep the job small
+* Heavier and more clinical work is a reason to pay
+* Recognition matters in both cases
+N: In most Care Group projects, volunteers are not paid. The Ghana project pays a modest stipend. A manager should understand both choices.
+The usual rule comes from the size of the job. A Care Group volunteer works about three to four hours a week, close to her own home. Dr. Perry says that is a fair amount to ask. If the work grows to eight hours a week or more, it is appropriate to pay. So the rule runs both ways. If you do not pay, you must keep the job small.
+There is also a warning from experience. In one project area in Uganda, an organization tried paying volunteers a small sum for each lesson. Other community members asked why they were not paid for attending. Rumors spread about how much the volunteers received. The payments had to stop.
+Why did Ghana decide differently? The handover notes give three reasons. The work of a Leader Neighbor is heavier and more clinical than passing on a lesson. Visits are concentrated on households at risk, so fewer Leader Neighbors are needed and each does more. And other organizations in the area already pay stipends, which made unpaid work hard to ask for.
+The project treats this as something to test. In its last three months the stipend steps down to a lower level that local sources could keep paying, to see whether the Leader Neighbors continue.
+Payment is not the only thing that keeps people working. The Care Group manual names three: feeling connected, feeling valued and feeling effective. The Ghana plan adds a badge and T-shirt, a yearly gift and a public event of recognition. Module 15 returns to this.
+
+== teach | The Promoter
+V: icon | nurse ; clipboard
+* A nurse of the health service
+* Trains and supervises the Trainers
+* Checks the highest blood pressure readings again
+* Does every finger-prick blood sugar test
+* Manages the link with the clinic
+N: The Promoter is a nurse. In Ghana the two Promoters are Community Health Officers. A Community Health Officer is a nurse who works at the community level of Ghana's health service. Their salaries are paid by the health service, not by the project.
+The Promoter has five kinds of work.
+She trains the Trainers. This includes the first lessons, a practical session on blood pressure, waist, weight and the tablet, and a check of skills.
+She supervises the Trainers. She meets them each month, goes through the Register's reports with them, and sometimes watches them at work with the checklist.
+She confirms readings. When a person who has never been diagnosed has a first reading of 160 over 100 or more, the Promoter measures again within seven days.
+She tests blood sugar. Every adult aged 35 or older is offered a finger-prick test. The Promoter does these at the monthly meetings of the Neighbor Groups, and repeats raised results on another morning before the person has eaten. In Ghana this takes most of the time she gives to the project.
+She manages the link with the clinic. She agrees with clinic staff how many new patients can be seen each week, and she follows problems such as a medicine that is out of stock.
+A Promoter also needs to know the first response to an emergency, and to low blood sugar.
+
+== teach | The coordinator, and the Administrator of the Register
+V: icon | clipboard ; chart
+* Runs the project day to day
+* Sets up the Register: map, settings, accounts, groups
+* Uses the data to decide and to adjust the plan
+* Keeps the relationship with the health service and funders
+N: Each project has one person who runs it day to day. In Ghana this is a part-time field coordinator. A larger project would have a full-time manager, and perhaps coordinators for each area.
+The coordinator makes sure the project is reaching its goals. This is not done from a desk. The coordinator visits the field, joins some training sessions and some home visits, and makes spot checks. The coordinator reviews the results of the checklists and makes sure problems are followed up. With the Promoters, the coordinator uses the data to make decisions and to change the plan when results fall short.
+The coordinator also keeps the relationships that the project depends on: with the health service, with the clinic, with community leaders and with funders.
+The CMD Register has a role called the Administrator. The Administrator sets the project's start date and its map area, creates a sign-in for each worker, forms the Neighbor Groups and Care Group areas after the census, and exports the data. In a small project the coordinator may be the Administrator. Another member of staff may hold the role instead. Either way, somebody must be named, and somebody else must be able to step in.
+One more Register role is the Translator, who checks the counselling pages in each local language.
+
+== teach | The census team
+V: icon | clipboard ; map
+* Enumerators work in pairs for a few weeks
+* A survey supervisor checks their work and walks the boundary
+* They take the first blood pressure reading
+* They also carry out the household surveys
+N: The census needs its own team for a short time.
+An enumerator is a person hired to carry out census and survey interviews. In Ghana twelve enumerators work in six pairs, in shifts of three hours, on late afternoons and at weekends when people are at home. They register every household and list everyone in it. For each adult aged 35 or older who agrees, they measure blood pressure, waist and height, and ask a short set of questions.
+A survey supervisor supports them. She walks the edge of the project area with a tablet before the census, so that the boundary is on the map. During the census she checks the records each day. It is best if the survey supervisor is independent of the volunteers, because her work is to check quality.
+The same team carries out the household survey at the start and at the end of the project. Module 10 covers that survey.
+Why not use the Leader Neighbors for the census? In Ghana they have not yet been chosen. The Neighbor Groups are formed from the census list, and each group then elects its Leader Neighbor. A project that already has volunteers might decide otherwise.
+
+== teach | Clinic staff
+V: icon | clinic ; nurse
+* Confirm the condition and treat
+* Record the visit, which closes the referral
+* See each patient's home readings and Leader Neighbor
+N: Clinic staff are not employed by the project, and the project cannot work without them.
+They do what nobody else in the structure may do. They confirm that a person has high blood pressure or diabetes. They choose and adjust the medicine. They arrange laboratory tests and set the date of the next review.
+In Ghana the clinics belong to the Salvation Army, and medicines are covered by the national health insurance for people who are enrolled.
+The Ghana project gives clinic staff their own sign-in to the Register. When a referred person arrives, staff record the visit: the reading at the clinic, any result, whether the condition was confirmed, the medicines and the next review date. Recording the visit closes the referral. At her next home visit, the Leader Neighbor sees this information on her tablet. Clinic staff can also see which Leader Neighbor and which Trainer serve each patient.
+This is a real difference from many projects, where the community team and the clinic keep separate records and neither knows what the other has done.
+Clinic staff have a short track of their own in the Register training. Module 16 covers the work with the clinic.
+
+== teach | Community leaders, committees and congregations
+V: icon | leader ; handshake
+* Leaders open the door to the census and the visits
+* A health committee, where one exists, reviews results
+* Local groups give volunteers, meeting places and companions
+N: A CBIO plus project is a partnership with the community. The CBIO manual describes a community health committee, whose members are chosen by the community. The committee supports the workers and helps solve hard cases. It takes part in reviewing how the work is going. It shares results with the whole community, and it speaks to local officials to ask for resources. Where no committee exists, a project can help the community form one.
+The Ghana documents describe a wider circle of partners. Before the census, the project meets the elected assembly member, the local chief, and religious leaders, both Christian and Muslim. Their support raises the number of households that agree to take part.
+The local congregations of the Salvation Army, called corps, have several parts in the plan. Many volunteers come from them. Their halls are used for meetings, training and screening. Their members go with referred people to the clinic, as companions. And they host support groups, cooking demonstrations and walking groups that are open to everyone.
+One rule goes with this. Service is open to every household whatever its faith, and no check or visit is ever tied to attending a church.
+Whatever form the partnership takes in your setting, community members should be more than receivers of visits. They choose their Leader Neighbors, they see the results, and they help decide what to change.
+
+== teach | How information moves
+V: steps | Down: the Promoter trains the Trainers ; The Trainer teaches the Leader Neighbors ; Each Leader Neighbor teaches her Neighbor Group ; Up: readings and events are recorded at each visit ; Tablets send their records at Care Group meetings ; The clinic records each consultation ; The coordinator and Promoters analyze, then share results
+* Lessons travel down
+* Readings, referrals and events travel up
+* Results go back to the community
+N: Information moves through the structure in two directions.
+Lessons travel down. The Promoters train the Trainers. Each Trainer teaches the month's lesson to her Care Group. Each Leader Neighbor teaches her Neighbor Group and repeats the main points at home visits. So within a month, one lesson can reach every household with a person in care or at risk.
+Records travel up. At each visit the Leader Neighbor records what she finds on her tablet: the readings, the answers about medicine, a referral, a death or a move. The tablet works with no connection. In Ghana it sends its records about twice a month, through the Trainer's router at the Care Group meeting. If something urgent has not been sent, the Register asks the Leader Neighbor to find a connection or to phone.
+The clinic adds its part when a referred person is seen.
+The Trainer sees the figures for her Care Group. The Promoter sees all the Care Groups she supervises. The coordinator sees the whole project.
+Then the results go back. The project shares its results with community leaders and the community, and reports monthly totals to the health service. Individual records are never shared in this way.
+If one link in this line is weak, lessons do not arrive and people are lost. That is why each level supervises the next.
+
+== practice | Practice: match each role to its work
+V: icon | question
+N: Match each role to the work that belongs to it. Then sort some tasks by who may do them.
+MATCH[4.1]: Match each role to its work.
+Leader Neighbor => Leads the monthly Neighbor Group lesson and visits homes to measure, counsel and refer
+Leader Neighbor Trainer => Leads the Care Group meeting, coaches on home visits and reviews every open referral
+Promoter => Trains and supervises the Trainers, re-checks the highest readings and does the blood sugar tests
+Coordinator => Runs the project day to day and uses the data to adjust the plan
+Enumerator => Registers every household at the census and takes the first blood pressure reading
+Clinic staff => Confirm the condition, treat, and record the visit, which closes the referral
+! Each level has its own work. Volunteers measure, counsel and refer. Nurses test blood and supervise. The clinic confirms and treats.
+
+SORT[4.2]: In the Ghana project, who may do each task?
+@ Leader Neighbor | Promoter (a nurse) | Clinic staff
+A: Measure blood pressure with an automatic machine
+A: Measure waist and weight in private
+A: Explain a raised reading in plain words, without naming a disease
+B: Prick a finger to test blood sugar
+B: Measure again within seven days after a first reading of 160 over 100 or more
+C: Say that a person has high blood pressure or diabetes
+C: Choose or change a medicine
+! Steps that do not involve blood are done by volunteers. Blood tests are done by nurses. Diagnosis and treatment belong to the clinic. These limits follow Ghana's rules, and your country's rules may differ.
+
+== practice | Practice: a stipend, or not?
+V: icon | question
+N: Now a decision for coordinators and managers. Read the case and choose.
+SCEN[4.5|M]: Stipend or no stipend
+# start: You are planning a project in a town. Each volunteer will lead a monthly group lesson, visit about 12 households each month, measure blood pressure, record on a tablet and follow referrals. You estimate five to six hours a week. A colleague says: :: Colleague :: "Care Group volunteers are never paid. That is the model. Let us keep it pure."
+> Agree, and plan the full task with no payment and no reduction in the work. -> a
+> Count the hours and the kind of work, and compare with Dr. Perry's guidance before deciding. -> b
+> Pay each volunteer for every home visit recorded on the tablet. -> c
+# a (bad): The job is too large for unpaid work. :: Three to four hours a week is described as fair for a volunteer. You are asking for more, and for more skilled work. Volunteers are likely to drop out, or to visit fewer homes than they report.
+# c (bad): Payment for each visit brings its own harm. :: Paying by the visit rewards the number of visits recorded, not their quality. It invites visits that are recorded and never made.
+# b: You count five to six hours a week of fairly skilled work. Your colleague asks: :: Colleague :: "So what are the options?"
+> Either reduce the task to about three or four hours and keep it unpaid, or keep the task and give a modest regular stipend, with recognition in both cases. Decide with the partner organization, and plan now how the stipend could continue after the project. -> b1
+> Pay the volunteers a full salary equal to a nurse's. -> b2
+# b2 (bad): This is no longer a volunteer structure. :: A full salary for every volunteer would multiply the budget and could not be continued by local sources. It would also change who applies for the role.
+# b1 (good): You have set out the real choice. :: The rule runs both ways: if you do not pay, keep the job small; if the job is larger and more clinical, a modest stipend is fair. The Ghana project chose the stipend, and plans to test whether a lower rate that local sources can pay keeps volunteers working.
+
+MCQ[4.1]: In the Ghana project, who elects a Leader Neighbor?
++ The adults aged 35 or older of the Neighbor Group she or he will serve
+- The clinic manager
+- The donor
+- The enumerators
+! A Leader Neighbor is chosen by the neighbors she or he will serve, from among themselves.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three problems that coordinators and Promoters meet.
+W: What if a Leader Neighbor starts advising people on their tablets? || Correct it at once and kindly. Explain again what the role is: measure, counsel on the lesson pages, refer. Questions about medicine go to the health worker. The Trainer watches for this on coaching visits, and it is an item on the checklist.
+W: What if one Trainer is much weaker than the others? || The Promoter visits that Trainer more often and uses the checklist to find the exact gap. Pairing the Trainer with a stronger one for a few weeks also helps. Module 17 covers supportive supervision.
+W: What if a Leader Neighbor's own blood pressure is raised? || This will happen, since Leader Neighbors are adults from the same community. In Ghana the Register has a short "My own check" for the Leader Neighbor, and her Trainer acts as a second pair of eyes. A raised reading is referred like anyone else's. Handle it privately.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MATCH[4.1]: Which work belongs to which role?
+Leader Neighbor => Visits homes to measure, counsel and refer, and leads the monthly Neighbor Group lesson
+Leader Neighbor Trainer => Leads one Care Group and coaches Leader Neighbors on home visits
+Promoter => A nurse who supervises the Trainers and does the blood sugar tests
+Clinic staff => Confirm the condition and choose the treatment
+! Volunteers measure and refer, Trainers teach and coach, nurses supervise and test blood, and the clinic confirms and treats.
+
+BLANK[4.1]: In the Ghana project, what is the general name for the role of a Leader Neighbor?
+? Care Group ___. = Volunteer / volunteer
+! The Leader Neighbor does the work of a Care Group Volunteer. The Leader Neighbor Trainer does the work of a Care Group Promoter.
+
+MCQ[4.1]: What does a Leader Neighbor Trainer do at every Care Group meeting?
++ Goes through each referral that is still open and asks what has happened
+- Tests the blood sugar of each Leader Neighbor
+- Pays the clinic for the patients it has seen
+- Elects a new Leader Neighbor for each Neighbor Group
+! The Trainer reviews every open referral at each meeting until it is closed. This is how people who do not reach the clinic are found again.
+
+MCQ[4.2]: Which task may a Leader Neighbor do in the Ghana project?
++ Measure blood pressure and explain the reading in plain words
+- Tell a person that he has diabetes
+- Advise a person to take two tablets instead of one
+- Prick a finger for a blood sugar test
+! A Leader Neighbor measures, counsels and refers. She does not diagnose, advise on medicine or take blood.
+
+BLANK[4.2]: In the Ghana project, which role does the finger-prick blood sugar tests?
+? The ___, who is a nurse. = Promoter / promoter / Promoters
+! Under Ghana's rules, lay volunteers may not take blood. The Promoters test at Neighbor Group meetings.
+
+MCQ[4.2]: What closes a referral in the Ghana project?
++ Clinic staff record the consultation in the Register, or a Trainer or Promoter closes it as declined or seen elsewhere
+- The Leader Neighbor marks it closed when she has given the referral slip
+- It closes by itself after 14 days
+- The person phones the coordinator
+! A Leader Neighbor cannot close a referral. It stays open until the clinic records the visit, or until a Trainer or Promoter closes it with a reason.
+
+MCQ[4.2]: Who is best placed to carry out the census in the Ghana plan?
++ Temporary enumerators working in pairs, with a survey supervisor who checks their work
+- The clinic's doctors, between patients
+- The Leader Neighbors, before they have been elected
+- Nobody: the clinic's patient list is used instead
+! The Neighbor Groups are formed from the census list, so the Leader Neighbors do not exist yet. Enumerators are hired for a few weeks.
+
+MCQ[4.5|M]: According to Dr. Perry, about how many hours a week is a fair request of an unpaid volunteer?
++ Three to four hours
+- One hour
+- Ten to twelve hours
+- Twenty hours
+! Three to four hours a week is described as fair. At eight hours or more it is appropriate to pay.
+
+MCQ[4.5|M]: Why does the Ghana project give Leader Neighbors a modest stipend?
++ The work is heavier and more clinical than in most Care Group projects, and other organizations nearby already pay stipends
+- The Care Group manual requires every volunteer to be paid
+- Volunteers are not allowed to measure blood pressure unless they are paid
+- The stipend replaces supervision and recognition
+! The stipend follows from the size and kind of work. Recognition and supervision are still needed.
+
+BLANK[4.1]: In the Ghana project, about how many Leader Neighbors does one Trainer lead?
+? About ___ Leader Neighbors in one Care Group. = seven / 7
+! Each Trainer leads one Care Group of about seven Leader Neighbors. The Care Group manual allows 6 to 16 members in a group.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 4 has a one-page table of the roles: who each person is, what each does, who supports them, and what each may and may not do. It also has the staffing steps from the next lesson.
+In the next lesson you will use these roles to build a staffing structure for a population.

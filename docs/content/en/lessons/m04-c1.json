@@ -1,0 +1,591 @@
+{
+"id": "m04-c1",
+"comps": [
+"4.6"
+],
+"sources": [
+"Ghana project narrative, version 8, sections 4.1 and 4.2. Answers to Barbara's questions (the review of referrals at each Care Group meeting). Skills to Be Learned by Each Cadre, draft of 23 November 2026. Ghana work plan of 14 December 2026 (Care Group meetings twice a month; coaching visits; Promoters meet Trainers monthly; tablets send records through the Trainer's router).",
+"CBIO CMD flipcharts, Lesson A, \"Your Work as a Leader Neighbor\" (draft of November 2026): Ask, Check, Encourage, Refer; keep trust, and report; \"I am not a nurse\".",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9 (pp. 87 to 93): the supervisor watches work with a checklist and visits more often when a worker has difficulty; community committees help with difficult cases."
+],
+"unverified": [
+"The lesson speaks to Leader Neighbors and Trainers together and says \"your Trainer or your Promoter\" for the person who supports the learner. A Trainer hears the parts about Leader Neighbors as a description of the people she supports.",
+"The three \"what if\" answers (a neighbor who asks for medicine, a mistake on the tablet, a Trainer who does not come) were written for this lesson and are not taken from a source.",
+"The Ghana documents name congregations, the chief, the assembly member and religious leaders as partners. The lesson calls them \"leaders in your community\" and does not describe a health committee."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "You are part of a team.",
+"nar": "Hello again. I am your guide. Last time, you learned what CBIO plus is. You learned why we visit homes.\nYou do not do this work alone. You are part of a team.\nToday you will learn three things. Who supports you. Whom you support. And how news about your neighbors moves through the team.\nThe names come from the project in Ghana. Your project may use other names.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "A man asks if he can take half of his tablet. What does the Leader Neighbor do?",
+"why": "A Leader Neighbor does not advise on medicine. She sends the question to the health worker and tells her Trainer. Then the team can help him.",
+"opts": [
+{
+"t": "Tell him to ask the health worker, and tell her Trainer",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Tell him yes",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "Say nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who do you tell?",
+"nar": "First, try a question. It is fine to get it wrong.\nA Leader Neighbor (Care Group Volunteer) visits a home. The man there asks if he can take half of his blood pressure tablet to make it last longer. She does not know the answer. What should she do?\nTap one answer. The first answer is: tell him to ask the health worker, and tell her Trainer. The second answer is: tell him yes. The third answer is: say nothing."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The Leader Neighbor",
+"visual": {
+"type": "icon",
+"args": [
+"volunteer ; houses"
+]
+},
+"cap": "The Leader Neighbor visits and teaches.",
+"nar": "Start at the homes. The person the families see most is the Leader Neighbor.\nHer neighbors chose her. She lives among them. In Ghana she has about 26 homes.\nShe does four things. The lesson for Leader Neighbors gives four words for them. Ask. Check. Encourage. Refer.\nShe asks how people are, and asks about warning signs. She checks blood pressure. She encourages people to take their medicine and to use less salt. She refers a person to the clinic when the tablet says so.\nOnce a month she also teaches a lesson to her group of neighbors.\nShe is not a nurse. She does not name a disease. She does not change a medicine."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The Trainer supports the Leader Neighbor",
+"visual": {
+"type": "scene",
+"args": [
+"caregroup"
+]
+},
+"cap": "The Trainer teaches and coaches.",
+"nar": "The next person is the Leader Neighbor Trainer (Care Group Promoter). We often say Trainer.\nA Trainer leads one Care Group. In Ghana that is about seven Leader Neighbors.\nThe Care Group meets two times a month. At the first meeting, the Trainer teaches the lesson of the month. Then each Leader Neighbor can teach it to her neighbors. At the second meeting, the group talks about problems.\nAt every meeting, the Trainer goes through the list of people sent to the clinic. For each one she asks: did the person go? If not, why not?\nBetween meetings, the Trainer walks with Leader Neighbors on home visits. She watches. She uses a list of points to look for. Then she says what went well and what to do better.\nShe does this to help, not to punish."
+},
+{
+"id": "s05",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Why does the Trainer watch a Leader Neighbor at a home visit?",
+"why": "The Trainer watches to help. She says what went well and shows what to do better.",
+"opts": [
+{
+"t": "To help her get better",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "To punish her",
+"ok": false,
+"icon": "warning"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Why does the Trainer watch?",
+"nar": "Here is a question. Why does the Trainer watch a Leader Neighbor at a home visit? Tap one answer.\nThe first answer is: to help her get better. The second answer is: to punish her."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "The Promoter is a nurse",
+"visual": {
+"type": "icon",
+"args": [
+"nurse ; clipboard"
+]
+},
+"cap": "The Promoter trains, tests and checks.",
+"nar": "The Promoter (nurse supervisor) is a nurse.\nShe trains the Trainers. She meets them every month and looks at their numbers with them.\nShe does the work that only a nurse may do. She comes to the Neighbor Group meeting to test blood sugar. This is a small prick on the finger. A Leader Neighbor does not do this test. A Trainer does not do it.\nWhen a reading is very high, the Promoter comes to check the blood pressure again within a few days.\nShe also talks with the clinic. She tells the clinic how many new people are coming.\nSo when you have a problem you cannot solve, there is a line of help. The Leader Neighbor tells her Trainer. The Trainer tells the Promoter."
+},
+{
+"id": "s07",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Who does the finger-prick test for blood sugar?",
+"why": "In Ghana only a nurse may do the finger-prick test. The Promoter comes to the group meeting to do it.",
+"opts": [
+{
+"t": "The Promoter, who is a nurse",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "The Leader Neighbor",
+"ok": false,
+"icon": "volunteer"
+},
+{
+"t": "Any neighbor",
+"ok": false,
+"icon": "group"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who tests blood sugar?",
+"nar": "Here is a question. Who does the finger-prick test for blood sugar? Tap one answer.\nThe first answer is: the Promoter, who is a nurse. The second answer is: the Leader Neighbor. The third answer is: any neighbor."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "The clinic",
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; nurse"
+]
+},
+"cap": "The clinic checks again and treats.",
+"nar": "The clinic is part of your team too.\nWhen you refer a person, the clinic checks again. A health worker says if the person has high blood pressure or diabetes. The health worker gives the medicine and says when to come back.\nIn Ghana the clinic writes this in the same Register that is on your tablet. So at your next visit you can see what the clinic found, which medicine was given, and the date of the next clinic visit.\nThen you help the person keep going. Medicine every day. Every clinic visit kept."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "News goes up, lessons go down",
+"visual": {
+"type": "steps",
+"args": [
+"Lessons go down: Promoter, Trainer, Leader Neighbor, neighbors ; News goes up: the visit is saved on the tablet ; The tablet sends it at the Care Group meeting ; The Trainer and the Promoter can see it"
+]
+},
+"cap": "Lessons go down. News goes up.",
+"nar": "Lessons go down the line. The Promoter trains the Trainer. The Trainer teaches the Leader Neighbor. The Leader Neighbor teaches her neighbors.\nNews goes up the other way. At each visit the Leader Neighbor taps the answers on her tablet and saves the visit. The tablet keeps it, even with no internet.\nAt the Care Group meeting, the Trainer brings a small box that gives internet. The tablets send their visits. Now the Trainer and the Promoter can see them.\nSome news is urgent. A person has a warning sign. A person was sent to the clinic today. Then the tablet asks you to find internet or to phone. Do not wait for the meeting.\nOther news matters too. Someone has moved away. Someone has died. A new family has come. Record it, and tell your Trainer."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "A family in the group has moved away. What does the Leader Neighbor do?",
+"why": "The list of homes must stay true. Record a move, a death or a new family, and tell your Trainer.",
+"opts": [
+{
+"t": "Record it on the tablet and tell her Trainer",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Keep it to herself",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Wait one year",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A neighbor has moved away.",
+"nar": "Here is a question. A Leader Neighbor learns that a family in her group has moved away. What does she do? Tap one answer.\nThe first answer is: record it on the tablet and tell her Trainer. The second answer is: keep it to herself. The third answer is: wait one year."
+},
+{
+"id": "s11",
+"sec": "teach",
+"title": "Leaders and helpers in your community",
+"visual": {
+"type": "icon",
+"args": [
+"leader ; handshake"
+]
+},
+"cap": "Leaders and helpers stand with you.",
+"nar": "More people stand with you.\nLeaders in your community know about the project. They told people about the count of homes. If a family will not let you visit, a leader the family trusts may help.\nIn Ghana, members of the churches help too. When a person is afraid to go to the clinic alone, a helper can go with that person.\nThe project is for every home. It does not matter which church or mosque a family goes to, or if they go to none. Every home is visited in the same way."
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "A man is afraid to go to the clinic alone. What can help?",
+"why": "A helper can go with him. Tell your Trainer, so that it is written with the referral.",
+"opts": [
+{
+"t": "A helper from the community goes with him",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Nothing can help",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "You give him medicine yourself",
+"ok": false,
+"icon": "warning"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Which homes does the project serve?",
+"why": "Every home is served, whatever its faith.",
+"opts": [
+{
+"t": "Every home",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Only homes of church members",
+"ok": false,
+"icon": "house"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Two more questions.",
+"nar": "Here are two more questions.\nA man was sent to the clinic. He is afraid to go alone. What can help? Tap one answer.\nThe first answer is: a helper from the community goes with him. The second answer is: nothing can help. The third answer is: you give him medicine yourself.\nSecond question. Which homes does the project serve? Tap one answer.\nThe first answer is: every home. The second answer is: only homes of church members."
+},
+{
+"id": "s13",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a neighbor asks you for medicine?",
+"a": "Say kindly: \"I am not a nurse. I check, I share lessons and I refer. For medicine, we go to the health worker.\" Then help the person plan the clinic visit."
+},
+{
+"q": "What if you make a mistake on the tablet?",
+"a": "Tell your Trainer. Fix it together. A mistake that is told can be fixed. A mistake that is hidden can hurt someone."
+},
+{
+"q": "What if your Trainer does not come for a long time?",
+"a": "Send a message to your Trainer or to the Promoter. Say what help you need. Go on with your visits and your group lesson."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s14",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Who leads a Care Group of Leader Neighbors?",
+"why": "Each Trainer leads one Care Group and teaches the lesson of the month.",
+"opts": [
+{
+"t": "The Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "The clinic doctor",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "The chief",
+"ok": false,
+"icon": "leader"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "What are the four words for a Leader Neighbor's work at a visit?",
+"why": "Ask, check, encourage, refer. She does not treat and she does not sell.",
+"opts": [
+{
+"t": "Ask, check, encourage, refer",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Test, treat, sell, leave",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Count, charge, pay, go",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "What does the Trainer do with the list of people sent to the clinic?",
+"why": "The Trainer goes through every open referral at every meeting, until the person has been seen.",
+"opts": [
+{
+"t": "At every meeting she asks about each one: did the person go?",
+"ok": true,
+"icon": "clipboard"
+},
+{
+"t": "She throws it away",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "She looks at it once a year",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Who says that a person has diabetes?",
+"why": "Only the clinic says that a person has a condition. The Leader Neighbor checks and refers.",
+"opts": [
+{
+"t": "The health worker at the clinic",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "The Leader Neighbor",
+"ok": false,
+"icon": "volunteer"
+},
+{
+"t": "The Care Group",
+"ok": false,
+"icon": "group"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "The tablet has no internet during your visits. What do you do?",
+"why": "The tablet works with no internet. It sends the visits at the Care Group meeting.",
+"opts": [
+{
+"t": "Go on working. The tablet keeps the visits and sends them later",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Stop all visits",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Throw the tablet away",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "A person has a warning sign and you have sent her to the clinic today. The tablet asks you to find internet or to phone. What do you do?",
+"why": "Urgent news does not wait. Find internet or phone, so that your Trainer and the Promoter know.",
+"opts": [
+{
+"t": "Find internet or phone now",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Wait for the next Care Group meeting",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Turn the tablet off",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "You have a problem you cannot solve. Who do you tell first?",
+"why": "There is a line of help. The Leader Neighbor tells her Trainer. The Trainer tells the Promoter.",
+"opts": [
+{
+"t": "Your Trainer. A Trainer tells her Promoter",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "A shopkeeper",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Listen and tap.",
+"nar": "Now check what you know. There are four questions. Listen, then tap. If you try again, you may hear different questions."
+},
+{
+"id": "s15",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Well done. You know your team.",
+"nar": "Well done. You know your team.\nRemember. The Leader Neighbor visits and teaches. The Trainer teaches and coaches. The Promoter is a nurse who trains, tests and checks. The clinic checks again and treats.\nAsk your Trainer or your Promoter for the page that shows the team.\nIn your next lesson, you will learn how to enter a community with respect."
+}
+],
+"module": 4,
+"title": "Your team: who supports you and whom you support",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1160
+}
