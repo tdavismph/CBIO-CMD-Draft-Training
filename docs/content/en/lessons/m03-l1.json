@@ -183,7 +183,7 @@
 "houses ; talk"
 ]
 },
-"nar": "\"It cannot be done at scale.\" The panel thought it was not practical to expand. Since then, as you saw in Module 2, visiting every home has been done across Bangladesh and Ethiopia and for decades in Brazil and Costa Rica. Be honest about the limit: the full method, with its repeated community diagnosis, has not yet been used at that scale.\n\"Volunteers should not be measuring blood pressure.\" This is a fair concern, and the answer has three parts. Community workers with short training measured blood pressure reliably in the trials in South Asia and Nepal. In the Ghana design, volunteers measure and refer only. They do not diagnose and do not advise on medicine. Anything that involves blood is done by a nurse. And supervisors watch the technique with a checklist.\n\"Paying volunteers creates expense and dependency.\" Dr. Perry recalls that in the early 1980s people found routine home visits laughable because of the staff they needed. Care Group projects showed that volunteers can share the work for a few hours a week. The Ghana project pays a modest stipend because the work is heavier. Whether volunteers continue at a lower rate that local sources can pay is one of the things it will test.\n\"Home visits are intrusive.\" Ramiro Llanque answers from experience. For health staff, a visit is a chance to learn how a family lives. For the family, it is a chance to raise concerns. Visits are made with permission. In Ghana the person is asked for consent at the census and again at the first home visit, and may stop the visits at any time. Module 6 covers how to ask."
+"nar": "\"It cannot be done at scale.\" The panel thought it was not practical to expand. Since then, as you saw in Module 2, visiting every home has been done across Bangladesh and Ethiopia and for decades in Brazil and Costa Rica. Be honest about the limit: the full method, with its repeated community diagnosis, has not yet been used at that scale.\n\"Volunteers should not be measuring blood pressure.\" This is a fair concern, and the answer has three parts. Community workers with short training measured blood pressure reliably in the trials in South Asia and Nepal. In the Ghana design, volunteers measure and refer only. They do not diagnose and do not advise on medicine. Anything that involves blood is done by a nurse. And supervisors watch the technique with a checklist.\n\"Paying volunteers creates expense and dependency.\" Dr. Perry recalls that in the early 1980s people found routine home visits laughable because of the staff they needed. Care Group projects showed that volunteers can share the work for a few hours a week. The Ghana project pays a modest stipend because the work is heavier. Who could keep paying it after the project is a question the project has still to answer.\n\"Home visits are intrusive.\" Ramiro Llanque answers from experience. For health staff, a visit is a chance to learn how a family lives. For the family, it is a chance to raise concerns. Visits are made with permission. In Ghana the person is asked for consent at the census and again at the first home visit, and may stop the visits at any time. Module 6 covers how to ask."
 },
 {
 "id": "s09",
@@ -392,7 +392,7 @@
 "whatif": [
 {
 "q": "What if our funding is for 18 months but we hope for more?",
-"a": "Be honest with the community about what is certain. Plan so that what is built can continue without you. The Ghana project gives one pattern: treatment stays with existing clinics and the health insurance, so it does not stop when the project ends; local congregations are asked to carry volunteer recognition; and at the end the stipend continues for three months at a lower level that local sources could keep paying. Lesson 3 of this module and Module 19 return to this."
+"a": "Be honest with the community about what is certain. Plan so that what is built can continue without you. The Ghana project gives one pattern: treatment stays with existing clinics and the health insurance, so it does not stop when the project ends; and local congregations are asked to carry volunteer recognition. Lesson 3 of this module and Module 19 return to this."
 },
 {
 "q": "What if part of our population is stable and part moves often?",
@@ -657,5 +657,5 @@
 "M"
 ],
 "kind": "std",
-"words": 1884
+"words": 1881
 }

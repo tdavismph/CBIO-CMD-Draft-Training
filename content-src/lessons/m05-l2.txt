@@ -5,7 +5,7 @@ unverified: The judgments "real saving" and "false saving" for each change in sc
 unverified: The MCH course's budget slider exercise is left out of this lesson.
 source: CBIO+ Project Budget Calculator (cbio-igh/CBIOtools, main branch, calculator dated 25 December 2026), the tab "Cardiometabolic (Hypertension)". Its default settings follow the Ghana plan. Every result in this lesson was read from the calculator on 25 December 2026 with the settings stated on the slide (`qa/_bc.mjs` in the course repository repeats the runs).
 unverified: All changes are given as percentages of the calculator's total at its placeholder prices. Prices differ between settings and from year to year, so the percentages will differ with local prices. The lesson gives no amounts of money.
-unverified: In scenario 3, "12 months in all" was run with 6 months of the full Leader Neighbor stipend and 9 months of Trainer stipend and Promoter support, and "30 months" with 24 and 27. The combination that reaches about one tenth (Care Groups of 10 and an area of 3,900 people) was found by trial in the calculator: 10.4 percent lower.
+unverified: In scenario 3, "12 months in all" was run with 6 months of Leader Neighbor stipend and 9 months of Trainer stipend and Promoter support, and "30 months" with 24 and 27. The combination that reaches about one tenth (Care Groups of 10 and an area of 3,900 people) was found by trial in the calculator: 10.4 percent lower.
 
 == intro | Welcome and recap
 V: icon | guide
@@ -88,9 +88,9 @@ V: icon | houses ; clipboard
 N: Scenario two is the calculator's own example. It follows the Ghana plan, so you have nothing to enter.
 Press Reset to defaults and choose Cardiometabolic.
 Read the Program shape panel. It shows 4,550 people in 1,264 households, 48 Leader Neighbors, 7 Trainers, 2 Promoters, 1 coordinator and 1,365 adults aged 35 or older. It shows 58 tablets and 58 blood pressure machines, 1,297 first blood sugar tests, and 12 enumerators in 6 pairs.
-Now read the categories, as shares of the cash before the reserve. Stipends and staff are about 37 percent. Equipment is about 24 percent. The census and the surveys are 8 percent, the study visit 7 percent, blood sugar testing 7 percent, running costs 5 percent, training 4 percent, kits 3 percent, community activities 2 percent and support for the clinic 2 percent.
-Read By year. A little over eight tenths of the cash falls in the first year: about 83 percent.
-Read the panel Stipends, staff and recognition. Leader Neighbors receive the full stipend for 12 months. Trainers receive a stipend and a transport allowance for 15 months. When those 15 months end, the other running costs stop, and the Leader Neighbor stipend alone continues for 3 more months at a lower level.
+Now read the categories, as shares of the cash before the reserve. Stipends and staff are about 36 percent. Equipment is about 25 percent. The census and the surveys are 8 percent, the study visit 7 percent, blood sugar testing 7 percent, running costs 5 percent, training 4 percent, kits 3 percent, community activities 2 percent and support for the clinic 2 percent.
+Read By year. A little over eight tenths of the cash falls in the first year: about 84 percent.
+Read the panel Stipends, staff and recognition. Leader Neighbors receive a stipend for 12 months. Trainers receive a stipend and a transport allowance for 15 months.
 These are the Ghana project's choices at the Ghana project's prices. Treat them as an example of a complete budget, not as a standard.
 CALC[5.3]: In scenario 2, how many households would be on a monthly list if each of the 48 Leader Neighbors has 12 such households?
 ? Households on a monthly list (48 x 12) = 576 ~ 0.5 | households
@@ -100,7 +100,7 @@ MCQ[5.3]: In scenario 2, why does a little over eight tenths of the cash fall in
 - The calculator makes an error with 18 months
 - Stipends are paid only in the first year
 - Prices are higher in the first year
-! Equipment, the census, training, the first survey and the study visit all come once. The second year holds six months of running costs, the three months of lower stipend and the survey at the end.
+! Equipment, the census, training, the first survey and the study visit all come once. The second year holds six months of running costs and the survey at the end.
 
 == teach | Quality limits come before savings
 V: steps | No more than 15 households on a Leader Neighbor's monthly list ; 6 to 16 Leader Neighbors in each Care Group ; A machine in the hands of every Leader Neighbor on visit days ; Every Trainer can coach every Leader Neighbor ; Enough months of treatment to see control ; A way to measure the result
@@ -129,7 +129,7 @@ V: icon | scale ; chart
 | No survey at the start or the end | 3 percent lower |
 N: Scenario three is the one managers meet most often. Your plan is scenario two. The funding will cover only about nine tenths of it. You must bring the total down by about one tenth.
 Press Reset to defaults and write down the total. Then test each change in the table, one at a time. After each test, put the input back before the next. The table shows what you should find.
-For the shorter project, set the length to 12 months, the full Leader Neighbor stipend to 6 months, and the Trainer stipend and the Promoter support to 9 months each.
+For the shorter project, set the length to 12 months, the Leader Neighbor stipend to 6 months, and the Trainer stipend and the Promoter support to 9 months each.
 Now judge each change against the limits.
 Forty households for each Leader Neighbor saves the most. It also puts about 18 households on each monthly list. That breaks the first limit. It is a false saving.
 Twelve months in all leaves about six months of home visits. That is too short to see control. False.
@@ -156,7 +156,7 @@ V: compare | Real: A smaller area served well; Ratios moved inside their limits;
 N: Look at what the third scenario showed.
 The two largest savings in the table were false. They broke a limit.
 The real savings were modest. A smaller area saved less than its share of the people, because some costs are fixed. This cuts both ways. A somewhat larger area costs less than its share. If your fixed costs are already paid, serving more people is good value, as long as you add the Leader Neighbors and Trainers they need.
-Length works in a similar way. Run scenario two for 30 months instead of 18, with the full Leader Neighbor stipend for 24 months and the Trainer stipend and Promoter support for 27. The total rises by about a third, for twice the months of home visits. The costs that come once are already paid. If a funder asks what a second year would cost, this is your answer.
+Length works in a similar way. Run scenario two for 30 months instead of 18, with the Leader Neighbor stipend for 24 months and the Trainer stipend and Promoter support for 27. The total rises by about a third, for twice the months of home visits. The costs that come once are already paid. If a funder asks what a second year would cost, this is your answer.
 Local prices matter. The prices in the calculator are placeholders. A lower local quotation for tablets is a real saving.
 Support in kind is a real saving for the project, as long as it is agreed in writing and shown in the budget.
 Never cut the things that tell you whether the project works: supervision, the survey at the start and the end, and the review of referrals.
@@ -219,7 +219,7 @@ MCQ[5.3]: In scenario 2, about how much of the cash falls in the first year?
 - About half
 - About one third
 - All of it
-! About 83 percent. Costs that come once are placed in year 1, and the second year holds only six months of running costs and the costs of the end.
+! About 84 percent. Costs that come once are placed in year 1, and the second year holds only six months of running costs and the last survey.
 
 CALC[5.3]: A scenario shows 1,620 adults aged 35 or older and a planned share of 95 percent tested for blood sugar. How many tests is that?
 ? First tests = 1539 ~ 1 | tests

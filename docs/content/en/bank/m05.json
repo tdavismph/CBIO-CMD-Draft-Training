@@ -5,7 +5,7 @@
 "5.1"
 ],
 "q": "In the calculator's example for a cardiometabolic disease project, about how much of the cash budget is spent once, at the start?",
-"why": "About 55 percent. Equipment, the census, first training, the first survey and the study visit are all spent once.",
+"why": "About 56 percent. Equipment, the census, first training, the first survey and the study visit are all spent once.",
 "opts": [
 {
 "t": "A little over half",
@@ -34,7 +34,7 @@
 "comp": [
 "5.1"
 ],
-"q": "In the cardiometabolic example, stipends and staff are the largest group, at about 37 percent of the cash budget. Why would the share for people be far larger if everything were counted?",
+"q": "In the cardiometabolic example, stipends and staff are the largest group, at about 36 percent of the cash budget. Why would the share for people be far larger if everything were counted?",
 "why": "Once the value of the nurses' time and the clinic's work is counted, people are far the largest part.",
 "opts": [
 {
@@ -407,7 +407,7 @@
 "5.3"
 ],
 "q": "In scenario 2, about how much of the cash falls in the first year?",
-"why": "About 83 percent. Costs that come once are placed in year 1, and the second year holds only six months of running costs and the costs of the end.",
+"why": "About 84 percent. Costs that come once are placed in year 1, and the second year holds only six months of running costs and the last survey.",
 "opts": [
 {
 "t": "A little over eight tenths",

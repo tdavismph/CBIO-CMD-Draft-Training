@@ -227,7 +227,7 @@ const SETUP_MCHN = [
 ];
 const SETUP_CMD = [
   {id:"c_months", label:"Project duration (months)", type:"int", val:18, min:6, max:60, step:1,
-    info:"The Ghana demonstration runs 18 months: about 5 to set up (February to June 2027), 12 of home visits and group meetings (July 2027 to June 2028), then the final survey and report. One-time costs fall in Year 1. The final survey and the reduced stipend fall in the last year. Other running costs are spread evenly over the months."}
+    info:"The Ghana demonstration runs 18 months: about 5 to set up (February to June 2027), 12 of home visits and group meetings (July 2027 to June 2028), then the final survey and report. One-time costs fall in Year 1. The final survey falls in the last year. Other running costs are spread evenly over the months."}
 ];
 
 /* ---------- MCHN field configuration ---------- */
@@ -421,13 +421,8 @@ const CMD_FIELDS = [
 
   {sec:"Stipends, staff & recognition", note:"Leader Neighbors get a modest stipend; Leader Neighbor Trainers get a slightly larger one.", collapsed:true, items:[
     {id:"c_lnStipend", label:"Leader Neighbor stipend, per month", type:"money", val:15.22, min:0, max:200, step:.01, help:"Ghana plan: GHS 175 at 11.5 to the dollar."},
-    {id:"c_lnMonths", label:"Months the full Leader Neighbor stipend runs", type:"int", val:12, min:0, max:48, step:1,
-      info:"The Ghana plan has 15 stipend months: 12 at the full rate, then 3 at the lower rate."},
-    {id:"c_lnLow", label:"Leader Neighbor stipend at the lower rate, per month", type:"money", val:4.35, min:0, max:200, step:.01, help:"Ghana plan: GHS 50. Used for the last months and for any months after the project."},
-    {id:"c_lnLowMonths", label:"Months at the lower rate, at the end of the project", type:"int", val:3, min:0, max:24, step:1,
-      info:"In the last three months the stipend steps down to a rate that local sources could keep paying. This tests whether volunteers continue before outside funding ends."},
-    {id:"c_lnPostMonths", label:"Months at the lower rate after the project ends", type:"int", val:0, min:0, max:24, step:1,
-      info:"Zero in the Ghana plan. If you enter months here, the money must be set aside before the project closes, so the cost falls in the last project year."},
+    {id:"c_lnMonths", label:"Months the Leader Neighbor stipend runs", type:"int", val:12, min:0, max:48, step:1,
+      info:"The Ghana plan has 12 stipend months, for the 12 months of home visits and group meetings."},
     {id:"c_lmtStipend", label:"Leader Neighbor Trainer stipend, per month", type:"money", val:17.18, min:0, max:200, step:.01, help:"Ghana plan: about GHS 200."},
     {id:"c_stipendMonths", label:"Months the Leader Neighbor Trainer stipend and transport allowance run", type:"int", val:15, min:1, max:48, step:1},
     {id:"c_lmtTransport", label:"Leader Neighbor Trainer transport allowance, per month", type:"money", val:5.22, min:0, max:200, step:.01, help:"Ghana plan: GHS 60 for shared taxis and trotros, in place of a bicycle."},
@@ -782,9 +777,7 @@ function modelCMD(){
     drv("retests","Repeat tests for each raised result",V.c_dmRetests,"num");
   }
   drv("months","Project months (total)",durMonths,"int");
-  drv("lnMonths","Leader Neighbor stipend months, full rate",V.c_lnMonths,"int");
-  drv("lnLowMonths","Leader Neighbor stipend months, lower rate, at the end of the project",V.c_lnLowMonths,"int");
-  drv("lnPostMonths","Leader Neighbor stipend months, lower rate, after the project",V.c_lnPostMonths,"int");
+  drv("lnMonths","Leader Neighbor stipend months",V.c_lnMonths,"int");
   drv("stipMonths","Leader Neighbor Trainer stipend and transport months",V.c_stipendMonths,"int");
   drv("choMonths","Months of Promoter field support, airtime and router data",V.c_choMonths,"int");
   drv("pairs","Enumerator pairs",V.c_enumPairs,"int");
@@ -807,8 +800,6 @@ function modelCMD(){
 
   // Stipends & staff (recurring)
   push("Stipends & staff","Leader Neighbor stipend","LN-month",V.c_lnStipend,LMs*V.c_lnMonths,false,"org","{LN}*{lnMonths}");
-  push("Stipends & staff","Leader Neighbor stipend, lower rate, last months of the project","LN-month",V.c_lnLow,LMs*V.c_lnLowMonths,false,"org","{LN}*{lnLowMonths}",false,true);
-  push("Stipends & staff","Leader Neighbor sustainability stipend, after the project","LN-month",V.c_lnLow,LMs*V.c_lnPostMonths,false,"org","{LN}*{lnPostMonths}",false,true);
   push("Stipends & staff","Leader Neighbor Trainer stipend","LNT-month",V.c_lmtStipend,LMTs*V.c_stipendMonths,false,"org","{LNT}*{stipMonths}");
   push("Stipends & staff","Leader Neighbor Trainer transport allowance","LNT-month",V.c_lmtTransport,LMTs*V.c_stipendMonths,false,"org","{LNT}*{stipMonths}");
   push("Stipends & staff","Leader Neighbor Trainer health-insurance cover (self + family)","LNT",V.c_nhis,LMTs,false,"org","{LNT}");

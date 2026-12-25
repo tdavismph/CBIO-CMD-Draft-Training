@@ -87,7 +87,7 @@ N: In most Care Group projects, volunteers are not paid. The Ghana project pays 
 The usual rule comes from the size of the job. A Care Group volunteer works about three to four hours a week, close to her own home. Dr. Perry says that is a fair amount to ask. If the work grows to eight hours a week or more, it is appropriate to pay. So the rule runs both ways. If you do not pay, you must keep the job small.
 There is also a warning from experience. In one project area in Uganda, an organization tried paying volunteers a small sum for each lesson. Other community members asked why they were not paid for attending. Rumors spread about how much the volunteers received. The payments had to stop.
 Why did Ghana decide differently? The handover notes give three reasons. The work of a Leader Neighbor is heavier and more clinical than passing on a lesson. Visits are concentrated on households at risk, so fewer Leader Neighbors are needed and each does more. And other organizations in the area already pay stipends, which made unpaid work hard to ask for.
-The project treats this as something to test. After the full stipend ends, a lower one continues for three months, at a level that local sources could keep paying, to see whether the Leader Neighbors continue.
+A stipend raises a question that the project has still to answer: who could keep paying it when the grant ends? The plan asks local congregations to carry recognition afterward.
 Payment is not the only thing that keeps people working. The Care Group manual names three: feeling connected, feeling valued and feeling effective. The Ghana plan adds a badge and T-shirt, a yearly gift and a public event of recognition. Module 15 returns to this.
 
 == teach | The Promoter
@@ -203,7 +203,7 @@ SCEN[4.5|M]: Stipend or no stipend
 > Either reduce the task to about three or four hours and keep it unpaid, or keep the task and give a modest regular stipend, with recognition in both cases. Decide with the partner organization, and plan now how the stipend could continue after the project. -> b1
 > Pay the volunteers a full salary equal to a nurse's. -> b2
 # b2 (bad): This is no longer a volunteer structure. :: A full salary for every volunteer would multiply the budget and could not be continued by local sources. It would also change who applies for the role.
-# b1 (good): You have set out the real choice. :: The rule runs both ways: if you do not pay, keep the job small; if the job is larger and more clinical, a modest stipend is fair. The Ghana project chose the stipend, and plans to test whether a lower rate that local sources can pay keeps volunteers working.
+# b1 (good): You have set out the real choice. :: The rule runs both ways: if you do not pay, keep the job small; if the job is larger and more clinical, a modest stipend is fair. The Ghana project chose the stipend. It will then have to plan how the work can go on when the grant ends.
 
 MCQ[4.1]: In the Ghana project, who elects a Leader Neighbor?
 + The adults aged 35 or older of the Neighbor Group she or he will serve

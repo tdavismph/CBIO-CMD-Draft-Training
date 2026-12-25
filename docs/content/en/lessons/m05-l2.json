@@ -13,7 +13,7 @@
 "The judgments \"real saving\" and \"false saving\" for each change in scenario 3 are the course's own, reasoned from the limits in Module 4 and from the purpose of the project. For review.",
 "The MCH course's budget slider exercise is left out of this lesson.",
 "All changes are given as percentages of the calculator's total at its placeholder prices. Prices differ between settings and from year to year, so the percentages will differ with local prices. The lesson gives no amounts of money.",
-"In scenario 3, \"12 months in all\" was run with 6 months of the full Leader Neighbor stipend and 9 months of Trainer stipend and Promoter support, and \"30 months\" with 24 and 27. The combination that reaches about one tenth (Care Groups of 10 and an area of 3,900 people) was found by trial in the calculator: 10.4 percent lower."
+"In scenario 3, \"12 months in all\" was run with 6 months of Leader Neighbor stipend and 9 months of Trainer stipend and Promoter support, and \"30 months\" with 24 and 27. The combination that reaches about one tenth (Care Groups of 10 and an area of 3,900 people) was found by trial in the calculator: 10.4 percent lower."
 ],
 "slides": [
 {
@@ -176,7 +176,7 @@
 "5.3"
 ],
 "q": "In scenario 2, why does a little over eight tenths of the cash fall in the first year?",
-"why": "Equipment, the census, training, the first survey and the study visit all come once. The second year holds six months of running costs, the three months of lower stipend and the survey at the end.",
+"why": "Equipment, the census, training, the first survey and the study visit all come once. The second year holds six months of running costs and the survey at the end.",
 "opts": [
 {
 "t": "Costs that come once are placed in year 1, and the project runs only six months into year 2",
@@ -241,7 +241,7 @@
 "12, in 6 pairs"
 ]
 ],
-"nar": "Scenario two is the calculator's own example. It follows the Ghana plan, so you have nothing to enter.\nPress Reset to defaults and choose Cardiometabolic.\nRead the Program shape panel. It shows 4,550 people in 1,264 households, 48 Leader Neighbors, 7 Trainers, 2 Promoters, 1 coordinator and 1,365 adults aged 35 or older. It shows 58 tablets and 58 blood pressure machines, 1,297 first blood sugar tests, and 12 enumerators in 6 pairs.\nNow read the categories, as shares of the cash before the reserve. Stipends and staff are about 37 percent. Equipment is about 24 percent. The census and the surveys are 8 percent, the study visit 7 percent, blood sugar testing 7 percent, running costs 5 percent, training 4 percent, kits 3 percent, community activities 2 percent and support for the clinic 2 percent.\nRead By year. A little over eight tenths of the cash falls in the first year: about 83 percent.\nRead the panel Stipends, staff and recognition. Leader Neighbors receive the full stipend for 12 months. Trainers receive a stipend and a transport allowance for 15 months. When those 15 months end, the other running costs stop, and the Leader Neighbor stipend alone continues for 3 more months at a lower level.\nThese are the Ghana project's choices at the Ghana project's prices. Treat them as an example of a complete budget, not as a standard."
+"nar": "Scenario two is the calculator's own example. It follows the Ghana plan, so you have nothing to enter.\nPress Reset to defaults and choose Cardiometabolic.\nRead the Program shape panel. It shows 4,550 people in 1,264 households, 48 Leader Neighbors, 7 Trainers, 2 Promoters, 1 coordinator and 1,365 adults aged 35 or older. It shows 58 tablets and 58 blood pressure machines, 1,297 first blood sugar tests, and 12 enumerators in 6 pairs.\nNow read the categories, as shares of the cash before the reserve. Stipends and staff are about 36 percent. Equipment is about 25 percent. The census and the surveys are 8 percent, the study visit 7 percent, blood sugar testing 7 percent, running costs 5 percent, training 4 percent, kits 3 percent, community activities 2 percent and support for the clinic 2 percent.\nRead By year. A little over eight tenths of the cash falls in the first year: about 84 percent.\nRead the panel Stipends, staff and recognition. Leader Neighbors receive a stipend for 12 months. Trainers receive a stipend and a transport allowance for 15 months.\nThese are the Ghana project's choices at the Ghana project's prices. Treat them as an example of a complete budget, not as a standard."
 },
 {
 "id": "s07",
@@ -352,7 +352,7 @@
 "3 percent lower"
 ]
 ],
-"nar": "Scenario three is the one managers meet most often. Your plan is scenario two. The funding will cover only about nine tenths of it. You must bring the total down by about one tenth.\nPress Reset to defaults and write down the total. Then test each change in the table, one at a time. After each test, put the input back before the next. The table shows what you should find.\nFor the shorter project, set the length to 12 months, the full Leader Neighbor stipend to 6 months, and the Trainer stipend and the Promoter support to 9 months each.\nNow judge each change against the limits.\nForty households for each Leader Neighbor saves the most. It also puts about 18 households on each monthly list. That breaks the first limit. It is a false saving.\nTwelve months in all leaves about six months of home visits. That is too short to see control. False.\nNo survey saves little and leaves the project unable to show its result. False.\nSharing machines saves little and delays visits. A poor saving.\nNo blood sugar testing saves 7 percent, and changes what the project is. It would no longer find diabetes. That is a decision about purpose, to take with your partners, and not a budget trick.\nThree changes stay inside the limits. A Care Group of 10 is allowed, if the Trainer's hours still fit. A smaller area is always allowed. And the study visit could be replaced by advice at a distance, if your team already has experience.\nA Care Group of 10 with an area of 3,900 people, about one seventh smaller, brings the total down by about one tenth."
+"nar": "Scenario three is the one managers meet most often. Your plan is scenario two. The funding will cover only about nine tenths of it. You must bring the total down by about one tenth.\nPress Reset to defaults and write down the total. Then test each change in the table, one at a time. After each test, put the input back before the next. The table shows what you should find.\nFor the shorter project, set the length to 12 months, the Leader Neighbor stipend to 6 months, and the Trainer stipend and the Promoter support to 9 months each.\nNow judge each change against the limits.\nForty households for each Leader Neighbor saves the most. It also puts about 18 households on each monthly list. That breaks the first limit. It is a false saving.\nTwelve months in all leaves about six months of home visits. That is too short to see control. False.\nNo survey saves little and leaves the project unable to show its result. False.\nSharing machines saves little and delays visits. A poor saving.\nNo blood sugar testing saves 7 percent, and changes what the project is. It would no longer find diabetes. That is a decision about purpose, to take with your partners, and not a budget trick.\nThree changes stay inside the limits. A Care Group of 10 is allowed, if the Trainer's hours still fit. A smaller area is always allowed. And the study visit could be replaced by advice at a distance, if your team already has experience.\nA Care Group of 10 with an area of 3,900 people, about one seventh smaller, brings the total down by about one tenth."
 },
 {
 "id": "s09",
@@ -371,7 +371,7 @@
 "False: Monthly lists above 15; Machines that people must wait for; Supervision travel removed; Surveys removed; A project too short to show control"
 ]
 },
-"nar": "Look at what the third scenario showed.\nThe two largest savings in the table were false. They broke a limit.\nThe real savings were modest. A smaller area saved less than its share of the people, because some costs are fixed. This cuts both ways. A somewhat larger area costs less than its share. If your fixed costs are already paid, serving more people is good value, as long as you add the Leader Neighbors and Trainers they need.\nLength works in a similar way. Run scenario two for 30 months instead of 18, with the full Leader Neighbor stipend for 24 months and the Trainer stipend and Promoter support for 27. The total rises by about a third, for twice the months of home visits. The costs that come once are already paid. If a funder asks what a second year would cost, this is your answer.\nLocal prices matter. The prices in the calculator are placeholders. A lower local quotation for tablets is a real saving.\nSupport in kind is a real saving for the project, as long as it is agreed in writing and shown in the budget.\nNever cut the things that tell you whether the project works: supervision, the survey at the start and the end, and the review of referrals."
+"nar": "Look at what the third scenario showed.\nThe two largest savings in the table were false. They broke a limit.\nThe real savings were modest. A smaller area saved less than its share of the people, because some costs are fixed. This cuts both ways. A somewhat larger area costs less than its share. If your fixed costs are already paid, serving more people is good value, as long as you add the Leader Neighbors and Trainers they need.\nLength works in a similar way. Run scenario two for 30 months instead of 18, with the Leader Neighbor stipend for 24 months and the Trainer stipend and Promoter support for 27. The total rises by about a third, for twice the months of home visits. The costs that come once are already paid. If a funder asks what a second year would cost, this is your answer.\nLocal prices matter. The prices in the calculator are placeholders. A lower local quotation for tablets is a real saving.\nSupport in kind is a real saving for the project, as long as it is agreed in writing and shown in the budget.\nNever cut the things that tell you whether the project works: supervision, the survey at the start and the end, and the review of referrals."
 },
 {
 "id": "s10",
@@ -595,7 +595,7 @@
 "5.3"
 ],
 "q": "In scenario 2, about how much of the cash falls in the first year?",
-"why": "About 83 percent. Costs that come once are placed in year 1, and the second year holds only six months of running costs and the costs of the end.",
+"why": "About 84 percent. Costs that come once are placed in year 1, and the second year holds only six months of running costs and the last survey.",
 "opts": [
 {
 "t": "A little over eight tenths",
@@ -800,5 +800,5 @@
 "M"
 ],
 "kind": "data",
-"words": 1919
+"words": 1891
 }
