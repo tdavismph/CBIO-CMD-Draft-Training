@@ -8,14 +8,14 @@
 "sources": [
 "Ira Stollak's comments on the outline (20 November 2026): comment 2 (staff is always the dominant cost category and the main limiting factor; separate staff paid by the implementer from in-kind staff); comment 6 (budget for the baseline and for continuing formative research; KPC surveys are costly); comment 13 (a budget for each task, such as the census: enumerators, transport and training).",
 "Tom Davis's notes of the meeting of 20 November 2026, in the outline document: after download, add what is missing, for example per diems, other materials and a line for exchange-rate losses.",
-"Ghana project narrative, version 8, sections 4.1, 4.3 and 6 (what the project pays for and what is given in kind; equipment; confirmatory tests paid by the project; an 8 percent reserve for exchange-rate changes). Answers to Barbara's questions (equipment for each worker; census enumerators).",
+"Ghana project narrative, version 8, sections 4.1, 4.3 and 6 (what the project pays for and what is given in kind; equipment; confirmatory tests paid by the project; an 8 percent reserve for exchange-rate changes). The project's answers to a reviewer's questions, December 2026 (equipment for each worker; census enumerators).",
 "Module 4 of this course: planning ratios and the six steps.",
 "CBIO+ Project Budget Calculator (cbio-igh/CBIOtools, main branch, calculator dated 25 December 2026), the tab \"Cardiometabolic (Hypertension)\": input panels, formulas, cost categories, and the results it shows for its default settings, which follow the Ghana plan (run on 25 December 2026 with qa/_bc.mjs: 4,550 people, 18 months, 1,264 households, 48 Leader Neighbors, 7 Trainers, 2 Promoters, 1,365 adults aged 35 or older, 58 tablets, 58 blood pressure machines, 12 enumerators)."
 ],
 "unverified": [
 "The shares of the budget by category, the share spent once (56 percent) and the share of cash in the first year (84 percent) are the calculator's results for its default cardiometabolic settings on 25 December 2026. They are planning figures, not results from a real project. The prices behind them are placeholders: prices differ between settings and from year to year, and the shares change when the prices change.",
 "The calculator's default settings follow the Ghana plan (project narrative, version 8, and the budget of 24 November 2026), as stated by the project lead on 25 December 2026. The course did not compare the calculator line by line with the budget workbook.",
-"The checklist of lines to confirm combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes, the calculator's own lines and the Ghana budget history described in the answers to Barbara's questions.",
+"The checklist of lines to confirm combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes, the calculator's own lines and the Ghana budget history described in the project's answers to a reviewer's questions.",
 "The lesson gives no amounts of money, following the rule for this course. Learners see amounts inside the calculator itself. The MCH course's budget slider exercise is left out."
 ],
 "slides": [

@@ -190,7 +190,7 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 
 - The shares of the budget by category, the share spent once (56 percent) and the share of cash in the first year (84 percent) are the calculator's results for its default cardiometabolic settings on 25 December 2026. They are planning figures, not results from a real project. The prices behind them are placeholders: prices differ between settings and from year to year, and the shares change when the prices change.
 - The calculator's default settings follow the Ghana plan (project narrative, version 8, and the budget of 24 November 2026), as stated by the project lead on 25 December 2026. The course did not compare the calculator line by line with the budget workbook.
-- The checklist of lines to confirm combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes, the calculator's own lines and the Ghana budget history described in the answers to Barbara's questions.
+- The checklist of lines to confirm combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes, the calculator's own lines and the Ghana budget history described in the project's answers to a reviewer's questions.
 - The lesson gives no amounts of money, following the rule for this course. Learners see amounts inside the calculator itself. The MCH course's budget slider exercise is left out.
 
 **m05-l2 Three scenarios in the Budget Calculator**
