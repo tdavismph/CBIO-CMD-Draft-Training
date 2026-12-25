@@ -1,0 +1,837 @@
+{
+"id": "m16-l2",
+"comps": [
+"16.3",
+"16.6"
+],
+"sources": [
+"World Health Organization. Quality health services, fact sheet: quality health services should be effective, safe and people-centred, where people-centred means care that responds to individual preferences, needs and values.",
+"Stollak I. The Community Birthing Center: definition and description (Curamericas Global, January 2018; project document), section 5: respectful care as rights (as listed by the White Ribbon Alliance), the indicators of respectful care, and the advice that the people served should define respectful care for themselves, through formative research.",
+"The Values Behind CBIO+ (course document): professionals learn first from patients and community members; humility; asking permission before each activity. Ira Stollak's notes on the asynchronous training: the components of respectful maternal care.",
+"CMD Register, build 0.64, and the CMD Register Training: the consent read at the census and its three answers (Yes, Census only, No); the home visit checklist (asked who may stay before speaking about readings or medicines; explained the reading in plain words; asked about each medicine without scolding; asked the reasons before counselling; measured waist and weight in private; stayed within her role); the list of reasons for not going to the facility; pulse surveys; the Census map, on which conditions are shown only to the Administrator, the Promoters and the clinic.",
+"Ghana work plan of 14 December 2026 and project narrative, version 8: community entry with Salvation Army corps officers, the assembly member, the chief, and imams and other Muslim leaders; corps members who go with referred adults to the clinic; drafts of the materials in Twi and Hausa awaiting review; the survey question on use of a traditional healer or herbal remedy."
+],
+"unverified": [
+"The rights were written for care at birth. Applying them to care for long-term conditions, and the six components of respectful care in this lesson, are the course's own adaptation. No document read for the course defines respectful care for high blood pressure or diabetes. For the project lead, Ira Stollak and a clinician to accept or change.",
+"The list of what drives people away from care (scolding, readings spoken aloud, long waits, no explanation) is drawn from the Register's list of reasons and from general experience. It is not from a study in Ghana. The project's own pulse surveys and formative research should replace it.",
+"The guidance on herbal remedies (a Leader Neighbor neither forbids nor approves them, and encourages the person to tell the clinic what is being taken) is the course's own. Some remedies can affect blood pressure, blood sugar or the action of medicines. For clinical review.",
+"The cases in the practice and the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Why people stay away from a clinic that is near",
+"Six components of respectful care",
+"Respect in the home as well as at the clinic",
+"Faith leaders and healers as partners"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you saw six places where people are lost from care. This lesson is about one cause that runs through several of them: the way people are treated.\nA woman in labor meets the health service for a day or two. A person with high blood pressure or diabetes must meet it every month or two, for life. One visit that leaves a person ashamed can end years of treatment.\nSo respectful care is not a courtesy added to good care. It decides whether people come, and whether they come back.\nThe World Health Organization puts it in its own terms. Quality care is effective, safe, and people-centred: it responds to a person's preferences, needs and values.\nYou will learn what respectful care means for long-term conditions, how to find out whether it is being given, and how to work with the faith leaders and healers whom people already trust."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "A clinic is near and the medicines are covered. Of 40 people referred, 14 went, and several did not return. What is the most likely reason?",
+"why": "Distance and price are not the barrier here. Ask people what they have experienced or heard about the clinic.",
+"opts": [
+{
+"t": "Something about what a visit costs people, or how they are treated there, keeps them away",
+"ok": true
+},
+{
+"t": "These people care less about their health than about their work",
+"ok": false
+},
+{
+"t": "Fifteen minutes is too far for a person who feels well",
+"ok": false
+},
+{
+"t": "Treatment at home with herbs is safer than treatment at a clinic",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA clinic is fifteen minutes' walk from a neighborhood. The medicines are covered by health insurance. Of forty people referred there in three months, fourteen went. Several of those did not go back for their review. What is the most likely reason?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What drives people away",
+"points": [
+"One bad story travels through a neighborhood",
+"A person who feels well needs little reason to stay away",
+"A person must come back for life"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Scolded for missing tablets or coming late ; Readings and conditions spoken aloud before others ; A day's earnings lost in the queue ; Numbers given with no explanation ; Blamed for weight, food or herbs ; A different clinician each time, and no review date ; Sent away without the medicine"
+]
+},
+"nar": "Ask people why they stopped going to a clinic, and you will hear things like these.\nI was scolded. For missing tablets, for coming late, for coming without my card.\nMy reading was called out in front of the whole bench.\nI waited from six until two, and lost the day's earnings. Then I was told to come back next week.\nThey told me a number and nothing else. Nobody said what it means or what I should do.\nThey told me I am fat, and that my food is the problem, and they laughed at the herbs my mother gives me.\nEach time it is a new face, and I begin my story again.\nThey wrote the medicine and the pharmacy had none.\nThe Register's list of reasons for not going to a facility has two lines for this: long waits or poor treatment at the facility, and fear of the result or of the facility.\nThree things make this weigh more heavily than in other kinds of care.\nThe person feels well. Someone in pain will put up with a hard visit. Someone who feels well needs very little reason to stay away.\nThe person must come back, every month or two, for life.\nAnd stories travel. One account of a scolding, told at the market, keeps a street away."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Six components of respectful care",
+"visual": {
+"type": "steps",
+"args": [
+"1. Treated with respect, never scolded ; 2. Told the truth in plain words, in the person's language ; 3. Privacy for readings and conditions ; 4. A say in the plan, and the right to refuse ; 5. Family included, when the person wishes ; 6. Time, faith and customs respected"
+]
+},
+"table": [
+[
+"Component",
+"In the Ghana design"
+],
+[
+"Respect, no scolding",
+"The visit checklist asks whether she asked about each medicine without scolding"
+],
+[
+"Plain words",
+"She explains each reading in plain words. Materials are being prepared in Twi and Hausa"
+],
+[
+"Privacy",
+"She asks who may stay before speaking about readings. Waist and weight are measured in private"
+],
+[
+"A say",
+"Each adult answers Yes, Census only, or No. The person chooses the small action"
+],
+[
+"Family",
+"She invites the person who cooks. A companion can go to the clinic"
+],
+[
+"Time, faith, customs",
+"Visits at hours when people are home. Faith leaders take part from the start"
+]
+],
+"nar": "What does respectful care look like for a long-term condition? This course proposes six components. They are adapted from the components used for care at birth, and they are for your project to test and change.\nOne. The person is treated with respect and never scolded. A missed tablet is a matter to understand, not a fault to punish. The Register's checklist for a home visit asks whether the Leader Neighbor (Care Group Volunteer) asked about each medicine without scolding, and whether she asked the reasons before she counselled.\nTwo. The person is told the truth in plain words, in a language he or she speaks. What the number is. What it means. What happens next.\nThree. Privacy. Readings, conditions and medicines are not spoken of in front of others unless the person agrees. The checklist asks whether she asked who may stay. Waist and weight are measured in private.\nFour. A say in the plan. The person agrees to be measured, and may refuse. At the census each adult answers yes, census only, or no. At a visit, the person chooses the small action to try. Nobody is pressed.\nFive. Family is included when the person wishes it. The one who cooks, the one who reminds, the one who pays for the journey.\nSix. The person's time, faith and customs are respected. Visits come at hours when people are at home. The clinic's hours and queue take account of people who work. Prayer and belief are not mocked.\nNone of the six needs costly equipment. They need a decision, some changes to how a clinic day is arranged, and staff who are trained and supported to work this way."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The rights behind them",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; handshake"
+]
+},
+"table": [
+[
+"Every person receiving care has the right to"
+],
+[
+"Be free from harm and ill treatment"
+],
+[
+"Information, consent, refusal, and respect for his or her choices"
+],
+[
+"Privacy and confidentiality"
+],
+[
+"Dignity and respect"
+],
+[
+"Equal care, without discrimination"
+],
+[
+"The best care that can be given"
+],
+[
+"Liberty: no coercion"
+]
+],
+"nar": "Behind the six components stands a list of rights. The document that defines the community birthing center takes it from the White Ribbon Alliance, a movement for safe motherhood. The list was written for women in childbirth. Nothing in it belongs to childbirth alone.\nEvery person has the right to be free from harm and ill treatment.\nTo be given information, to consent or refuse, and to have his or her choices respected.\nTo privacy and confidentiality.\nTo be treated with dignity and respect.\nTo equal care, without discrimination: whatever the person's people, language, faith, age, poverty or weight.\nTo the best care that can be given.\nAnd to liberty: no coercion.\nWhy state these as rights? Because it changes the question. The question is no longer whether staff are being kind enough. It is whether a person is receiving what he or she is owed.\nThe right to refuse deserves a word. A person may decline to be measured, decline a referral, or decide not to take a medicine. The team's task is to make sure the person understands the choice, to record it, to leave the door open, and to ask again another day. It is not to wear the person down.\nBe fair to staff as well. A nurse who sees eighty people in a morning, with half the medicines out of stock, is herself being treated without respect. Rudeness often grows from exhaustion and fear of blame. Respectful care needs a clinic that respects its staff: enough of them, working as a team, supervised with support."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Respect begins in the home",
+"points": [
+"She knows things about her neighbors that few others know",
+"The map shows conditions only to the nurses and the clinic",
+"At a group lesson, nobody's result is spoken aloud"
+],
+"visual": {
+"type": "compare",
+"args": [
+"A neighbor who can be trusted: Asks who may stay; Keeps what she learns to herself; Tells a result to the person only; Does not blame",
+"",
+"A neighbor who cannot: Speaks of a reading at the market; Calls out results at the group lesson; Tells a wife her husband's diagnosis; Scolds"
+]
+},
+"nar": "It is easy to speak of respect as the clinic's duty. In this design it begins much closer.\nA Leader Neighbor lives among the people she visits. She comes to know who has high blood pressure, who has diabetes, who has stopped the tablets, and whose husband objects. Few other people in the neighborhood know these things. If she speaks of them at the market, the program is finished in that street.\nSo confidentiality is part of her work from the first day. What she learns in a home stays there, except for what she records and what she tells her Trainer and the nurse.\nThe Register is built on the same rule. On the Census map, colors for conditions are shown only to the Administrator, the Promoters (nurse supervisors) and the clinic. A Leader Neighbor's map shows only which households she visits monthly and which for screening.\nThe group lesson needs the same care. It gathers people in care and their families, so everyone present knows why the others are there. Even so, nobody's reading is spoken aloud, and the nurse gives each blood sugar result to the person alone.\nWithin a household, too. A wife is not told her husband's diagnosis unless he agrees. This is why the visit begins by asking who may stay.\nThe Leader Neighbor Trainer (Care Group Promoter) watches for all of this when she observes a visit, and the checklist gives her the words."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Finding out whether care is respectful",
+"points": [
+"The people served define good care, with the staff",
+"The question is asked by someone who was not the person's nurse",
+"What is measured is kept up"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Ask the community what good care means to them ; Agree a short list with the clinic's staff ; Ask people in care, at home, after a clinic visit ; Count the answers ; Show the result to staff and to community leaders, and act"
+]
+},
+"nar": "How does a program know whether care is respectful? It cannot rely on the opinion of its own staff, or of the clinic's.\nFirst, ask the community what good care means to them. The birthing center document advises this for care at birth: let the people served define respectful care for themselves, and then adjust the service. What matters differs from place to place. In one place it is the waiting. In another it is being spoken to in one's own language. In another it is privacy.\nSecond, agree a short list with the clinic's staff: five or six points that a person can answer about a visit.\nThird, ask. Here the design has an advantage. The Leader Neighbor visits each person in care at home every month, and she is not the person's nurse. The Register's pulse survey puts one question to everyone in care for a few weeks. The last time you went to the clinic, how long did you wait? Were you told what your reading means? Did you get all of your medicine? Were you treated with respect?\nFourth, count the answers, clinic by clinic.\nFifth, show the result to the clinic's staff and to community leaders, and act on what it shows.\nAsk about the community team in the same way. A Promoter or a Trainer can ask a few households how their Leader Neighbor treats them, and whether they feel that their affairs are kept private."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Faith leaders, healers and herbs",
+"points": [
+"Many people use both",
+"A Leader Neighbor neither forbids nor approves a remedy",
+"She encourages the person to tell the clinic what is being taken"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Pushed aside: Told that herbs and prayer are ignorance, The person hides what is taken, The healer or pastor advises against the clinic",
+"",
+"Brought in: Leaders are met before the work begins, They say in public that prayer and medicine go together, The person tells the clinic what is taken, Members go with people to the clinic"
+]
+},
+"nar": "In the Register's lists, one reason appears for not going to the clinic and again for not taking medicine: the person prefers herbs or prayer.\nA program can answer this in two ways.\nIt can treat herbs and prayer as ignorance. Then the person stops mentioning them, and goes on using them. The pastor, the imam or the herbalist hears that the project despises what he offers, and advises people accordingly.\nOr it can bring these people in. In programs for mothers, the traditional birth attendant was once told to stop. The community birthing center gave her a role, and she became its strongest supporter. The same reasoning applies here.\nThe Ghana project meets the officers of the Salvation Army congregations, the assembly member, the chief, and the imams and other Muslim leaders before the census begins. Congregations lend halls, and their members go with referred people to the clinic. A respected leader who says in public that prayer and medicine go together does more than many home visits.\nAt the home visit, a Leader Neighbor neither forbids a remedy nor approves it. She has no training to judge it. She listens without mocking. She explains that the clinic's medicine works only on the days it is taken. And she encourages the person to tell the clinic everything that is being taken, since some remedies can change how a medicine acts.\nThe baseline survey asks how many people use a traditional healer or a herbal remedy. Use the answer to judge how much of this work there is to do."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: respectful or not?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"16.3"
+],
+"q": "Respectful care, or not?",
+"why": "Respect, plain words, privacy, a say in the plan, family when the person wishes, and regard for time, faith and customs.",
+"cats": [
+"Respectful care",
+"Not respectful care"
+],
+"items": [
+[
+"The nurse tells a man his reading quietly, and explains what it means",
+0
+],
+[
+"The Leader Neighbor asks who may stay before she speaks about medicines",
+0
+],
+[
+"A woman who declines a referral is thanked, and asked again another day",
+0
+],
+[
+"The clinic keeps one morning a week when working people are seen first",
+0
+],
+[
+"A clerk calls out each person's blood pressure to the waiting bench",
+1
+],
+[
+"A woman is told that her weight is her own fault",
+1
+],
+[
+"A Leader Neighbor tells a wife that her husband has stopped his tablets",
+1
+],
+[
+"A man who uses herbs is told that he is ignorant",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "How does disrespectful care lead to strokes?",
+"why": "The harm comes through lost care. A person who feels well needs little reason to stay away.",
+"opts": [
+{
+"t": "People stay away or stop their medicine, and their blood pressure rises again without any sign",
+"ok": true
+},
+{
+"t": "It does not. Rude staff are unpleasant, and have no effect on health",
+"ok": false
+},
+{
+"t": "Scolding raises blood pressure for life",
+"ok": false
+},
+{
+"t": "It makes medicines stop working",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A man tells his Leader Neighbor that he takes a herbal drink for his blood pressure, along with his tablets. What does she do?",
+"why": "She neither forbids nor approves a remedy, and she never advises on medicine. The clinic needs to know everything he takes.",
+"opts": [
+{
+"t": "Listens without mocking, and encourages him to tell the clinic what he is taking",
+"ok": true
+},
+{
+"t": "Tells him to stop the herbal drink at once",
+"ok": false
+},
+{
+"t": "Tells him the herbal drink is good, and that he may take fewer tablets",
+"ok": false
+},
+{
+"t": "Reports him to his pastor",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each practice."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: a clinic that people avoid",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"16.3"
+],
+"q": "An empty review day",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "People told their Leader Neighbors: \"You wait all day.\" \"They shout your number.\" \"She said I was wasting her medicine.\" The nurse in charge is defensive.",
+"who": "The nurse in charge",
+"say": "\"We follow the rules. These people come late, they do not take what we give, and then they blame us.\"",
+"ch": [
+[
+"\"You are two nurses for this whole area, and now we send you more people. That is hard. May I share what people told us, and could we look together at what might be changed at no cost?\"",
+"together"
+],
+[
+"\"People say you shout at them. This must stop.\"",
+"accuse"
+]
+]
+},
+"accuse": {
+"id": "accuse",
+"end": "bad",
+"title": "The door closes",
+"text": "The nurse refuses to meet again and complains to the district. Nothing changes at the clinic, and the neighborhood hears that the project has quarrelled with the nurses."
+},
+"together": {
+"id": "together",
+"ctx": "She listens. She says that referred people arrive at any hour, in the middle of the child clinic, and that she has no room in which to speak to anyone alone.",
+"who": "The nurse in charge",
+"say": "\"And when they have not taken the tablets, what am I to say? Well done?\"",
+"ch": [
+[
+"\"Could we try one fixed morning each week for referred people, so that they are seen together and quickly? Readings told at the desk and not across the room. And for a missed tablet, one question first: what made it hard? Our Leader Neighbors record those reasons. I can bring them to you each month.\"",
+"good"
+],
+[
+"\"Then we will tell people to come earlier, and to take their tablets.\"",
+"out"
+]
+]
+},
+"out": {
+"id": "out",
+"end": "bad",
+"title": "Nothing has changed for the people",
+"text": "The project urges people to go. Those who do are treated as before, and say so. The number seen does not rise."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "Agreed changes, checked with the people",
+"text": "The clinic sets a fixed morning. Readings are given at the desk. The Promoter brings the recorded reasons each month. Six weeks later the pulse survey is repeated: waits are shorter, and fewer people report being scolded. More of those referred are seen in time."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"clinic"
+]
+},
+"nar": "You are a Promoter. Few of the people your Leader Neighbors refer are seen at one clinic. You have the answers from a pulse survey. Choose what you say to the nurse in charge."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a person's belief or remedy could cause harm, such as stopping all medicine during a fast or for a healer's cure?",
+"a": "Listen first, and do not mock. Explain what the clinic's medicine does and that it works only while it is taken. Encourage the person to speak with the clinic before stopping anything. Ask a respected faith leader to help. Tell the Promoter, who may visit. Record the reason."
+},
+{
+"q": "What if a family member insists on staying, and the person seems unwilling to speak?",
+"a": "Do the parts of the visit that are not private. Find a reason to see the person alone, or come back at another time. Do not speak of readings or medicines in front of someone the person has not agreed to."
+},
+{
+"q": "What if clinic staff say respectful care takes too much time?",
+"a": "Ask which part. A greeting and a sentence of explanation take seconds. A reading given at the desk takes no longer than one called across the room. If the real problem is too few staff or too many people on one morning, that is a matter for those in charge and for the plan in lesson 5."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Which of these is one of the six components of respectful care in this lesson?",
+"why": "The six: respect without scolding, plain words, privacy, a say in the plan, family when the person wishes, and regard for time, faith and customs.",
+"opts": [
+{
+"t": "Privacy for readings and conditions",
+"ok": true
+},
+{
+"t": "A small fee at each visit",
+"ok": false
+},
+{
+"t": "A scolding for each missed tablet",
+"ok": false
+},
+{
+"t": "A different clinician at each visit",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Why does respectful care matter even more for long-term conditions than for a single illness?",
+"why": "Someone in pain will put up with a hard visit. Someone who feels well needs little reason to stay away.",
+"opts": [
+{
+"t": "The person feels well and must keep coming back for life, so one bad visit can end years of treatment",
+"ok": true
+},
+{
+"t": "People with long-term conditions are more easily offended than other people",
+"ok": false
+},
+{
+"t": "Long-term conditions are less serious, so comfort matters more than treatment",
+"ok": false
+},
+{
+"t": "It does not matter more",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "By the World Health Organization's description, what does people-centred care respond to?",
+"why": "Quality care is effective, safe and people-centred.",
+"opts": [
+{
+"t": "A person's preferences, needs and values",
+"ok": true
+},
+{
+"t": "The clinic's opening hours",
+"ok": false
+},
+{
+"t": "The funder's indicators",
+"ok": false
+},
+{
+"t": "The cheapest medicine",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Which is a right of every person receiving care?",
+"why": "Also freedom from harm, privacy, dignity, equal care, the best care possible, and liberty.",
+"opts": [
+{
+"t": "To be given information, and to consent or refuse",
+"ok": true
+},
+{
+"t": "To be measured without being asked",
+"ok": false
+},
+{
+"t": "To be told a relative's diagnosis",
+"ok": false
+},
+{
+"t": "To be seen only if a family member agrees",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "A person declines a referral after it has been explained. What does the Leader Neighbor do?",
+"why": "The right to refuse is real. The task is to make sure the choice is understood. It is not to wear the person down.",
+"opts": [
+{
+"t": "Records it, leaves the door open, and asks again another day",
+"ok": true
+},
+{
+"t": "Returns every day until the person agrees",
+"ok": false
+},
+{
+"t": "Tells the neighbors, so that they can persuade the person",
+"ok": false
+},
+{
+"t": "Removes the person from her list",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "What does a Leader Neighbor ask before she speaks about readings or medicines in a home?",
+"why": "A wife is not told her husband's diagnosis unless he agrees.",
+"opts": [
+{
+"t": "Who may stay",
+"ok": true
+},
+{
+"t": "Who earns the most",
+"ok": false
+},
+{
+"t": "Who owns the house",
+"ok": false
+},
+{
+"t": "Nothing. The family should hear everything",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "On the Register's maps, who can see which households have a person with a condition?",
+"why": "A Leader Neighbor's map shows only which of her households are visited monthly and which for screening.",
+"opts": [
+{
+"t": "The Administrator, the Promoters and the clinic",
+"ok": true
+},
+{
+"t": "Every Leader Neighbor, for every household",
+"ok": false
+},
+{
+"t": "Anyone with a tablet",
+"ok": false
+},
+{
+"t": "The community leaders",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Who is well placed to ask a person how the clinic treated him or her?",
+"why": "The person must be free to answer honestly. The pulse survey puts one question through the home visits.",
+"opts": [
+{
+"t": "The Leader Neighbor, at home, since she is not the person's nurse",
+"ok": true
+},
+{
+"t": "The nurse who saw the person, before the person leaves the room",
+"ok": false
+},
+{
+"t": "The clerk, in front of the queue",
+"ok": false
+},
+{
+"t": "No one. People will complain if they wish",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Who defines what good care means in a place?",
+"why": "What matters most differs from place to place: the waiting, the language, the privacy.",
+"opts": [
+{
+"t": "The people served and the health staff together",
+"ok": true
+},
+{
+"t": "The funder, in its guidelines",
+"ok": false
+},
+{
+"t": "The health staff, by themselves",
+"ok": false
+},
+{
+"t": "A textbook",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "A nurse sees eighty people in a morning with half the medicines out of stock, and is short with them. What does this lesson say?",
+"why": "Rudeness often grows from exhaustion and fear of blame.",
+"opts": [
+{
+"t": "Respectful care needs a clinic that respects its staff: enough of them, working as a team, with support",
+"ok": true
+},
+{
+"t": "Rudeness is a fault of character, and she should be dismissed",
+"ok": false
+},
+{
+"t": "Rudeness does not matter in a nurse who is skilled",
+"ok": false
+},
+{
+"t": "People should stop coming on busy mornings",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "Why does the Ghana project meet faith leaders before the census begins?",
+"why": "A leader who says in public that prayer and medicine go together does more than many home visits.",
+"opts": [
+{
+"t": "People trust them, and when they are included they encourage people to be checked and to take their medicine",
+"ok": true
+},
+{
+"t": "To ask them to pay for the tablets",
+"ok": false
+},
+{
+"t": "So that they can diagnose high blood pressure",
+"ok": false
+},
+{
+"t": "There is no reason beyond courtesy",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A project tells people that herbs and prayer are ignorance. What is likely?",
+"why": "A healer or leader who is pushed aside works against the program.",
+"opts": [
+{
+"t": "People hide what they take, and trusted leaders advise against the clinic",
+"ok": true
+},
+{
+"t": "Everyone stops using herbs",
+"ok": false
+},
+{
+"t": "More people come to the clinic",
+"ok": false
+},
+{
+"t": "Nothing changes",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "What does a Leader Neighbor say about a herbal remedy?",
+"why": "She has no training to judge a remedy, and she never advises on medicine.",
+"opts": [
+{
+"t": "She neither forbids nor approves it, and encourages the person to tell the clinic what is being taken",
+"ok": true
+},
+{
+"t": "She forbids it",
+"ok": false
+},
+{
+"t": "She recommends it in place of tablets",
+"ok": false
+},
+{
+"t": "She tells the person to halve the tablets while taking it",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "How do congregations help a referred person in the Ghana design?",
+"why": "A companion makes a first visit to a clinic far easier.",
+"opts": [
+{
+"t": "A member can go with the person to the clinic",
+"ok": true
+},
+{
+"t": "They decide who may be referred",
+"ok": false
+},
+{
+"t": "They keep the person's readings",
+"ok": false
+},
+{
+"t": "They sell the medicine",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 16 has the six components, the seven rights and questions for a pulse survey on how people were treated.\nIn the next lesson you will assess the local clinic: what it can offer, and what a visit costs a family."
+}
+],
+"module": 16,
+"title": "Respectful care for people with long-term conditions",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1800
+}

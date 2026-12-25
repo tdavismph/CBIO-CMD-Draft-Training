@@ -383,5 +383,439 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Which of these is one of the six components of respectful care in this lesson?",
+"why": "The six: respect without scolding, plain words, privacy, a say in the plan, family when the person wishes, and regard for time, faith and customs.",
+"opts": [
+{
+"t": "Privacy for readings and conditions",
+"ok": true
+},
+{
+"t": "A small fee at each visit",
+"ok": false
+},
+{
+"t": "A scolding for each missed tablet",
+"ok": false
+},
+{
+"t": "A different clinician at each visit",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Why does respectful care matter even more for long-term conditions than for a single illness?",
+"why": "Someone in pain will put up with a hard visit. Someone who feels well needs little reason to stay away.",
+"opts": [
+{
+"t": "The person feels well and must keep coming back for life, so one bad visit can end years of treatment",
+"ok": true
+},
+{
+"t": "People with long-term conditions are more easily offended than other people",
+"ok": false
+},
+{
+"t": "Long-term conditions are less serious, so comfort matters more than treatment",
+"ok": false
+},
+{
+"t": "It does not matter more",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "By the World Health Organization's description, what does people-centred care respond to?",
+"why": "Quality care is effective, safe and people-centred.",
+"opts": [
+{
+"t": "A person's preferences, needs and values",
+"ok": true
+},
+{
+"t": "The clinic's opening hours",
+"ok": false
+},
+{
+"t": "The funder's indicators",
+"ok": false
+},
+{
+"t": "The cheapest medicine",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Which is a right of every person receiving care?",
+"why": "Also freedom from harm, privacy, dignity, equal care, the best care possible, and liberty.",
+"opts": [
+{
+"t": "To be given information, and to consent or refuse",
+"ok": true
+},
+{
+"t": "To be measured without being asked",
+"ok": false
+},
+{
+"t": "To be told a relative's diagnosis",
+"ok": false
+},
+{
+"t": "To be seen only if a family member agrees",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "A person declines a referral after it has been explained. What does the Leader Neighbor do?",
+"why": "The right to refuse is real. The task is to make sure the choice is understood. It is not to wear the person down.",
+"opts": [
+{
+"t": "Records it, leaves the door open, and asks again another day",
+"ok": true
+},
+{
+"t": "Returns every day until the person agrees",
+"ok": false
+},
+{
+"t": "Tells the neighbors, so that they can persuade the person",
+"ok": false
+},
+{
+"t": "Removes the person from her list",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "What does a Leader Neighbor ask before she speaks about readings or medicines in a home?",
+"why": "A wife is not told her husband's diagnosis unless he agrees.",
+"opts": [
+{
+"t": "Who may stay",
+"ok": true
+},
+{
+"t": "Who earns the most",
+"ok": false
+},
+{
+"t": "Who owns the house",
+"ok": false
+},
+{
+"t": "Nothing. The family should hear everything",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "On the Register's maps, who can see which households have a person with a condition?",
+"why": "A Leader Neighbor's map shows only which of her households are visited monthly and which for screening.",
+"opts": [
+{
+"t": "The Administrator, the Promoters and the clinic",
+"ok": true
+},
+{
+"t": "Every Leader Neighbor, for every household",
+"ok": false
+},
+{
+"t": "Anyone with a tablet",
+"ok": false
+},
+{
+"t": "The community leaders",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Who is well placed to ask a person how the clinic treated him or her?",
+"why": "The person must be free to answer honestly. The pulse survey puts one question through the home visits.",
+"opts": [
+{
+"t": "The Leader Neighbor, at home, since she is not the person's nurse",
+"ok": true
+},
+{
+"t": "The nurse who saw the person, before the person leaves the room",
+"ok": false
+},
+{
+"t": "The clerk, in front of the queue",
+"ok": false
+},
+{
+"t": "No one. People will complain if they wish",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Who defines what good care means in a place?",
+"why": "What matters most differs from place to place: the waiting, the language, the privacy.",
+"opts": [
+{
+"t": "The people served and the health staff together",
+"ok": true
+},
+{
+"t": "The funder, in its guidelines",
+"ok": false
+},
+{
+"t": "The health staff, by themselves",
+"ok": false
+},
+{
+"t": "A textbook",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "A nurse sees eighty people in a morning with half the medicines out of stock, and is short with them. What does this lesson say?",
+"why": "Rudeness often grows from exhaustion and fear of blame.",
+"opts": [
+{
+"t": "Respectful care needs a clinic that respects its staff: enough of them, working as a team, with support",
+"ok": true
+},
+{
+"t": "Rudeness is a fault of character, and she should be dismissed",
+"ok": false
+},
+{
+"t": "Rudeness does not matter in a nurse who is skilled",
+"ok": false
+},
+{
+"t": "People should stop coming on busy mornings",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "Why does the Ghana project meet faith leaders before the census begins?",
+"why": "A leader who says in public that prayer and medicine go together does more than many home visits.",
+"opts": [
+{
+"t": "People trust them, and when they are included they encourage people to be checked and to take their medicine",
+"ok": true
+},
+{
+"t": "To ask them to pay for the tablets",
+"ok": false
+},
+{
+"t": "So that they can diagnose high blood pressure",
+"ok": false
+},
+{
+"t": "There is no reason beyond courtesy",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A project tells people that herbs and prayer are ignorance. What is likely?",
+"why": "A healer or leader who is pushed aside works against the program.",
+"opts": [
+{
+"t": "People hide what they take, and trusted leaders advise against the clinic",
+"ok": true
+},
+{
+"t": "Everyone stops using herbs",
+"ok": false
+},
+{
+"t": "More people come to the clinic",
+"ok": false
+},
+{
+"t": "Nothing changes",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "What does a Leader Neighbor say about a herbal remedy?",
+"why": "She has no training to judge a remedy, and she never advises on medicine.",
+"opts": [
+{
+"t": "She neither forbids nor approves it, and encourages the person to tell the clinic what is being taken",
+"ok": true
+},
+{
+"t": "She forbids it",
+"ok": false
+},
+{
+"t": "She recommends it in place of tablets",
+"ok": false
+},
+{
+"t": "She tells the person to halve the tablets while taking it",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "How do congregations help a referred person in the Ghana design?",
+"why": "A companion makes a first visit to a clinic far easier.",
+"opts": [
+{
+"t": "A member can go with the person to the clinic",
+"ok": true
+},
+{
+"t": "They decide who may be referred",
+"ok": false
+},
+{
+"t": "They keep the person's readings",
+"ok": false
+},
+{
+"t": "They sell the medicine",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
 }
 ]
