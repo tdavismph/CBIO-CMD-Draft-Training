@@ -43,5 +43,14 @@
  },
  "step3": {
   "status": "done"
+ },
+ "m05-l1": {
+  "status": "checked"
+ },
+ "m05-l2": {
+  "status": "checked"
+ },
+ "m05-l3": {
+  "status": "checked"
  }
 }

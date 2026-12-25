@@ -1,0 +1,255 @@
+comps: 5.1, 5.2, 5.5
+source: CBIO+ Project Budget Calculator (tdavismph/CBIOtools, version of 14 December 2026), the tab "Cardiometabolic (Hypertension)": input panels, formulas, cost categories, and the results it shows for its default settings (run on 25 December 2026: 3,400 people, 16 months).
+source: Ira Stollak's comments on the outline (20 November 2026): comment 2 (staff is always the dominant cost category and the main limiting factor; separate staff paid by the implementer from in-kind staff); comment 6 (budget for the baseline and for continuing formative research; KPC surveys are costly); comment 13 (a budget for each task, such as the census: enumerators, transport and training).
+source: Tom Davis's notes of the meeting of 20 November 2026, in the outline document: after download, add what is missing, for example per diems, other materials and a line for exchange-rate losses.
+source: Ghana project narrative, version 8, sections 4.1, 4.3 and 6 (what the project pays for and what is given in kind; equipment; confirmatory tests paid by the project; an 8 percent reserve for exchange-rate changes). Answers to Barbara's questions (equipment for each worker; census enumerators).
+source: Module 4 of this course: planning ratios and the six steps.
+unverified: The shares of the budget by category are the calculator's results for its default cardiometabolic settings on 14 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.
+unverified: The calculator's cardiometabolic tab reflects an earlier design of the Ghana project: 15 households for each Leader Neighbor, no stipend for Leader Neighbors, one blood pressure machine for every four volunteers, and blood sugar testing switched off. The current plan differs on each point. The lesson tells the learner to change the inputs and to add lines after download. The calculator itself should be updated; this is flagged for the project lead.
+unverified: The list of items that first budgets leave out combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes, the calculator's own lines and the Ghana budget history described in the answers to Barbara's questions.
+unverified: The lesson gives no amounts of money, following the rule for this course. Learners see amounts inside the calculator itself. The MCH course's budget slider exercise is left out.
+
+== intro | Welcome and recap
+V: icon | guide
+* Module 4 gave you a staffing structure
+* This module turns it into a budget
+* This lesson: what makes a CBIO+ budget large or small
+* No prices here. Prices are local. You will enter your own
+N: Welcome to Module 5. This module is for coordinators and managers.
+In Module 4 you built a staffing structure for a population. You counted households, adults, Leader Neighbors (Care Group Volunteers), Leader Neighbor Trainers (Care Group Promoters) and Promoters (nurse supervisors).
+This module turns that structure into a budget. You will use a tool made for the purpose, the CBIO plus Budget Calculator. It has two tabs. One is for maternal and child health. The other is called Cardiometabolic, and it is the one you will use.
+There are three lessons. In this one you learn what makes a budget for this kind of project large or small. In the next you run three scenarios in the calculator. In the third you download the budget as a spreadsheet and add what the calculator does not include.
+I will not give you prices. Prices differ from country to country and from year to year. The calculator holds example prices, and you will replace them with your own.
+
+== try | Try it first
+V: icon | question
+N: Try this first. A wrong answer costs nothing.
+Think about a small project like the one in Ghana. Nurses are paid by the health service. The clinic and the medicines are paid for by the clinic and the health insurance. Volunteers receive small stipends or none. The project buys a tablet and a blood pressure machine for each worker, runs a census, trains people, and runs two surveys. It lasts 16 to 18 months.
+Which statement about its budget do you think is true?
+MCQ[5.1]: In a short project where nurses and clinical care are paid by others, which is true of the project's own budget?
++ More than half of it is spent once, at the start, on things such as equipment, the census, training and the first survey
+- Almost all of it is spent on monthly salaries
+- Almost all of it is spent on medicines
+- Equal amounts are spent in every month
+! In the calculator's example for a cardiometabolic disease project, about six tenths of the cash budget is spent once. A short project with unpaid or low-paid volunteers and borrowed nurses is heavy at the start.
+
+== teach | What the budget is made of
+V: bars | Stipends and staff = 28 ; Equipment = 25 ; Community activities = 14 ; Study visit for staff = 13 ; Training and census = 9 ; Volunteer kits = 8 ; Surveys = 3 | percent of the cash budget, calculator defaults
+* Stipends and staff are the largest group, and equipment is close behind
+* Nurses, clinical care and medicines are outside the cash budget
+* The picture changes with the length of the project
+N: Ira Stollak has prepared budgets for many CBIO plus projects. He says two things about staff. Staff is always the largest category in the budget. And staff is the hardest limit on what a project can do.
+The chart shows the calculator's result for its example cardiometabolic disease project: 3,400 people over 16 months. Stipends and staff are the largest group, at about 28 percent. Equipment is close behind at 25 percent. Community activities take 14 percent, a study visit for staff 13 percent, training and the census 9 percent, kits for volunteers 8 percent, and surveys 3 percent.
+Why is staff not further ahead? Three reasons.
+First, the costliest people are not in the cash budget at all. The nurses are paid by the health service. The clinic staff are paid by the clinic.
+Second, the project is short. Stipends are paid for about a year. Equipment is bought once, whatever the length.
+Third, in the calculator's example the Leader Neighbors receive a kit and recognition but no stipend. The Ghana project later decided to pay them a modest stipend. That raises the share for staff.
+So Ira's rule still holds once you count everyone. If you added the value of the nurses' time and the clinic's work, people would be far the largest part. Keep this in mind when a partner says the project is cheap. It is cheap for the project because others carry most of the cost.
+
+== teach | The inputs, in four groups
+V: steps | Size: population, people in a household, share of adults aged 35 or older ; Structure: households for each Leader Neighbor, Leader Neighbors for each Trainer, Promoters, coordinators ; Parts of the project switched on or off ; Prices, length of the project and a reserve
+* The calculator asks for about sixty figures
+* Most can stay at the example value at first
+* A few decide most of the result
+N: The calculator has many inputs. They fall into four groups.
+The first group is size. How many people live in the area? How many people are in a household? What share of the people are adults aged 35 or older? These give the number of households and the number of adults to be measured.
+The second group is structure. How many households does one Leader Neighbor serve? How many Leader Neighbors are in one Care Group, with one Trainer? How many Promoters are there, and how many coordinators? How many volunteers share one blood pressure machine?
+The third group is the parts of the project. Each can be switched on or off: blood pressure screening and referral, the diabetes risk questions, counselling and records on a tablet, community activities, the household survey at the start and the end, and a study visit for staff to an experienced partner. Blood sugar testing has its own switch.
+The fourth group is prices, the length of the project in months, and a reserve.
+You do not need to change sixty figures to get a useful first answer. Change the population, the households for each Leader Neighbor, the switches and the length. Then replace the prices that are multiplied by many people or many months.
+
+== teach | From people to numbers of staff and equipment
+V: steps | Households = population divided by people in a household ; Leader Neighbors = households divided by households for each ; Trainers = Leader Neighbors divided by the size of a Care Group ; Adults to measure = population times the share aged 35 or older ; Tablets = Leader Neighbors + Trainers + spares ; Blood pressure machines = volunteers divided by the number who share one
+* The calculator uses the same steps as Module 4
+* It rounds up at each step
+* Check its numbers against your own
+N: The calculator works out the number of people with the steps you learned in Module 4.
+It divides the population by the people in a household to get households. It divides households by the households for each Leader Neighbor to get Leader Neighbors. It divides Leader Neighbors by the size of a Care Group to get Trainers. Promoters and coordinators are numbers you enter yourself.
+It rounds up at each step, as you learned to do.
+Then it counts equipment from the people. Each Leader Neighbor and each Trainer has a tablet, and a few spares are added. Blood pressure machines are counted from the number of volunteers who share one.
+Here the calculator's example settings are older than the Ghana plan, and you should know the differences.
+The example has 15 households for each Leader Neighbor. The Ghana plan now has about 26, because only some are visited monthly. Enter your own figure.
+The example has four volunteers sharing one machine. The Ghana plan now gives a machine to every Leader Neighbor, Trainer and Promoter, so that nobody waits for a machine on a visit day. Enter 1 if you plan the same.
+Always look at the box called Program shape before you look at any total. It lists the households, Leader Neighbors, Trainers, adults, tablets and machines the calculator has worked out. If these do not match your structure from Module 4, find out why before you go on.
+
+== teach | Costs that come once, and costs that come every month
+V: compare | Once, mostly at the start: Census; First training; Tablets, machines, scales and kits; Baseline survey; Study visit; Community entry || Every month or year: Stipends and the coordinator's pay; Support for the Promoters' field work; Airtime and local transport; Refresher training; Meetings and recognition; The survey at the end
+* The first months carry the set-up
+* In the example, about six tenths of the cash is spent once
+* A longer project spreads the set-up over more months
+N: Some costs come once. Others come every month. A manager needs to see the difference, because it decides how the budget is spread over time.
+The costs that come once are the census, the first training of every level, the equipment, the kits, the first household survey, the meetings for community entry, and the study visit. The calculator places these in the first year.
+The costs that come every month are stipends, the coordinator's pay, support for the Promoters' field work, airtime and local transport. Refresher training, community meetings, the recognition event and the survey at the end also belong to the running costs.
+In the calculator's example, about six tenths of the cash is spent once.
+This has three consequences.
+The first months need most of the money. If funds arrive late, the census and the training wait, and the whole plan moves.
+A second year costs much less than the first. Once the tablets are bought and the people are trained, the running costs are mostly stipends. This is the strongest argument to put to a funder for continuing a project that works.
+And equipment must be looked after. A lost tablet or a broken machine is not in the running costs. Plan a few spares, and agree who keeps the equipment when the project ends.
+
+== teach | Who pays: three columns
+V: icon | handshake ; clinic
+* Your organization
+* The Alliance, where it supports a project
+* Support in kind, shown apart from the cash total
+N: The calculator splits the budget by who pays. It has three columns.
+The first is your own organization. This holds what you pay for from your own funds and grants.
+The second is the Impact Global Health Alliance. Where the Alliance supports a project, this column holds what it pays for. In the Ghana plan it pays for part of the tablets and for hosting the study visit.
+The third is support in kind. This means things the project uses without paying for them. In a cardiometabolic disease project it is large. It includes the salaries of the nurses who act as Promoters, the clinic's care of every referred patient, the medicines paid through health insurance, technical advice from partners, and the Register app itself. In Ghana, congregations also lend their halls.
+The calculator shows support in kind as a separate note. It does not add it to the cash total. Enter an honest estimate all the same. A funder who sees only the cash total may think the whole service costs that much. The health service that later takes on the work needs to know the true size of what it is taking on.
+There is a second reason. Everything in kind is a promise by someone else. If the health service moves a nurse, or the clinic runs out of medicine, the project stops working however sound its cash budget is. List each item in kind with the name of the person who agreed to it.
+
+== teach | Prices, length and the reserve
+V: icon | clipboard ; calendar
+* Replace example prices with your own, starting with stipends and tablets
+* Set the real length of the project
+* Keep a reserve for price rises and exchange-rate losses
+N: Now the fourth group of inputs.
+Prices. Every price in the calculator can be changed. The example prices come from the budgets of Alliance partners and from past proposals. They are planning figures, not quotations. Replace them with local figures. Begin with the prices that are multiplied by many people or many months: stipends, and the price of a tablet. In the Ghana budget, one corrected quotation for the tablet changed the total by a noticeable amount, because it was multiplied by 58 tablets.
+Length. Set the number of months. The calculator also asks for how many months stipends are paid, because field work starts some months after the project does. In Ghana the project lasts 18 months, and home visits run for 12 of them.
+The reserve. The calculator adds a percentage to all cash lines as a reserve. A reserve is money set aside for costs that turn out higher than planned. The example is 8 percent, and the Ghana budget uses the same figure for changes in the exchange rate. The exchange rate is the price of one currency in another. If your grant is in one currency and your costs are in another, the rate can move against you during the project. A reserve protects the stipends in the last months.
+Do not use the reserve to hide things you forgot. The next slide lists what first budgets often leave out.
+
+== teach | What first budgets leave out
+V: steps | Stipends for every level that is paid ; The census as a task: enumerators, their training, their equipment ; Blood sugar testing: meters, strips, safe disposal, repeat tests ; Confirmatory laboratory tests ; Supervision travel, airtime and routers ; Refresher training ; Surveys and formative research ; Exchange-rate losses
+* Budget each large task on its own
+* Testing supplies are easy to forget
+* Check what health insurance does not cover
+N: First budgets often leave things out. Here are the items to check for a cardiometabolic disease project.
+Stipends at every level. The calculator's example pays a stipend to Trainers only. If your Leader Neighbors receive one, as in the current Ghana plan, add that line. With many Leader Neighbors over many months it will be one of the largest in the budget.
+The census as a task. Ira Stollak advises a budget for each large task. For the census, count the enumerators, the days or shifts, their training, and their equipment. The Ghana plan uses twelve enumerators in pairs and gives each pair a measure for height.
+Blood sugar testing. Switch it on if the project tests. Count a meter and kit for each nurse, a strip and lancet for each person tested, repeat tests for raised results, and safe boxes for used needles.
+Confirmatory tests. In Ghana the health insurance does not pay for the laboratory test that confirms diabetes at that level of clinic, so the project pays. Ask what insurance covers before you finish the budget.
+Supervision. Trainers and Promoters need airtime, local transport, and in Ghana a small router for each Trainer.
+Refresher training, after the first course.
+Surveys and formative research. Plan a household survey at the start and one at the end. If you plan a Barrier Analysis study, give it its own line.
+And the reserve for exchange-rate losses, which you have just met.
+
+== practice | Practice: work out the staff and equipment by hand
+V: icon | clipboard
+| Your area | Figure |
+| Population | 5,400 |
+| People in a household | 3.6 |
+| Share aged 35 or older | 30 percent |
+| Households for one Leader Neighbor | 25 |
+| Leader Neighbors for one Trainer | 7 |
+| Promoters | 2 |
+| Spare tablets | 2 |
+| Volunteers sharing one blood pressure machine | 1 |
+N: Work out the staff and equipment for this area by hand, as the calculator would. Round up at each step. In the next lesson you will check an answer like this in the calculator itself.
+CALC[5.2]: Work out the staff and equipment for this area.
+? Households = 1500 ~ 0.5 | households
+? Leader Neighbors = 60 ~ 0.5 | Leader Neighbors
+? Trainers = 9 ~ 0.5 | Trainers
+? Adults aged 35 or older = 1620 ~ 0.5 | adults
+? Tablets (Leader Neighbors + Trainers + spares) = 71 ~ 0.5 | tablets
+! Households: 5,400 / 3.6 = 1,500. Leader Neighbors: 1,500 / 25 = 60. Trainers: 60 / 7 = 8.6, rounded up to 9. Adults: 5,400 x 0.30 = 1,620. Tablets: 60 + 9 + 2 = 71.
+SORT[5.1]: Is each cost spent once, or does it come every month or year?
+@ Spent once | Every month or year
+A: Tablets and blood pressure machines
+A: The census
+A: The first training of Trainers
+A: The study visit to an experienced partner
+B: Stipends
+B: Airtime for Trainers and Promoters
+B: Refresher training
+B: The coordinator's pay
+! Equipment, the census, first training and the study visit are spent once. Stipends, airtime, refresher training and pay continue for as long as the project runs.
+
+== practice | Practice: what did the budget forget?
+V: icon | question
+N: A colleague shows you her first budget. Read the list and decide what is missing.
+MCQ[5.5]: A budget for a project like Ghana's lists: tablets, blood pressure machines, stipends for Trainers, the first training, community meetings, and two household surveys. The project will test blood sugar and will pay Leader Neighbors a small stipend. Which group of items is missing?
++ Leader Neighbor stipends, the census, blood sugar testing supplies with confirmatory tests, and a reserve
+- A second set of tablets, a second set of machines and a third survey
+- Salaries for the clinic's doctors and the price of all medicines
+- Nothing is missing
+! The census is a task with its own costs. Testing needs meters, strips and safe disposal, and raised results need a confirmatory test. Stipends for 48 or more people over a year are a large line. A reserve protects the last months. The clinic's staff and medicines are support in kind, not cash lines.
+MCQ[5.1]: A partner says: "This project serves 4,500 people for a very small cash budget. Any district could copy it for the same amount." What should you point out?
++ The cash budget leaves out the nurses, the clinic's care and the medicines, which others pay for; a district that copies it must have those too
+- The partner is right, and nothing needs to be added
+- The cash budget is too small because the volunteers are overpaid
+- Districts cannot run projects of this kind
+! Support in kind is shown apart from the cash total. It is real cost carried by someone, and a copy of the project needs it as much as the original.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations managers meet when they prepare a budget.
+W: What if you do not know local prices yet? || Leave the example prices in place and mark the budget as a first estimate. Then get real quotations for the items that are multiplied most: stipends, tablets, blood pressure machines and test strips. Replace the others as you learn them.
+W: What if the health service will provide nurses as Promoters? || Enter their value as support in kind. It is shown apart from the cash total, so that anyone who reads the budget sees the true size of the project. Agree in writing how many days a month the nurses will give, because blood sugar testing depends on it.
+W: What if the budget is larger than the funding? || Do not thin out the workers until they cannot reach every home, and do not cut the equipment each worker needs. Serve a smaller population fully. The Ghana project chose its population in this way. The next lesson shows other choices and what each one gives up.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+BLANK[5.1]: In the calculator's example for a cardiometabolic disease project, about how much of the cash budget is spent once, at the start?
+? About ___ tenths. = six / 6
+! About six tenths. Equipment, the census, first training, the first survey and the study visit are all spent once.
+
+MCQ[5.1]: Why is the share for stipends and staff smaller in the cardiometabolic example than Ira Stollak's rule would suggest?
++ The nurses and clinic staff are paid by others and are outside the cash budget, and the project is short
+- Staff are not important in this kind of project
+- The calculator contains an error
+- Volunteers buy their own tablets
+! Once the value of the nurses' time and the clinic's work is counted, people are again far the largest part.
+
+MCQ[5.1]: What does a second year of the same project cost, compared with the first?
++ Much less, because equipment, the census and first training are not repeated
+- The same
+- Much more, because stipends double each year
+- Nothing
+! Costs that come once fall in the first year. This is a strong argument for continuing a project that works.
+
+MATCH[5.1]: Match each column of the calculator to what it holds.
+Your organization => What you pay for from your own funds and grants
+The Alliance => What the Alliance pays for, such as part of the tablets or hosting a study visit
+In kind => Nurses' salaries, clinical care and medicines given by the health service, the clinic or insurance
+! Cash is split between your organization and the Alliance. Support in kind is shown apart.
+
+BLANK[5.1]: What is the money called that is set aside for costs that turn out higher than planned?
+? A ___. = reserve / contingency
+! The calculator adds a percentage to all cash lines as a reserve. In Ghana it covers changes in the exchange rate.
+
+CALC[5.2]: An area has 7,200 people and 3.6 people in each household. One Leader Neighbor serves 24 households. How many Leader Neighbors does the calculator work out?
+? Leader Neighbors = 84 ~ 0.5 | Leader Neighbors
+! 7,200 / 3.6 = 2,000 households. 2,000 / 24 = 83.3, rounded up to 84.
+
+CALC[5.2]: A project has 84 Leader Neighbors, 12 Trainers and 3 spare tablets. How many tablets?
+? Tablets = 99 ~ 0.5 | tablets
+! 84 + 12 + 3 = 99 tablets.
+
+CALC[5.2]: A project has 50 Leader Neighbors and 8 Trainers. Four volunteers share one blood pressure machine. How many machines? Round up.
+? Blood pressure machines = 15 ~ 0.5 | machines
+! 50 + 8 = 58 volunteers. 58 / 4 = 14.5, rounded up to 15. With one machine each, the answer would be 58.
+
+MCQ[5.2]: Before you look at any total in the calculator, what should you check?
++ The box "Program shape", to see that the numbers of households, Leader Neighbors, Trainers and equipment match your own structure
+- The colour of the chart
+- The date on your computer
+- Nothing. The total is all that matters
+! A total built on the wrong structure is wrong. Check the people and equipment first.
+
+MCQ[5.5]: Your project will pay Leader Neighbors a modest stipend. The calculator's example has a stipend line for Trainers only. What do you do?
++ Add a line for Leader Neighbor stipends after download, with the number of Leader Neighbors and the months of field work
+- Leave it out, since the calculator does not have it
+- Take the money from the reserve each month
+- Reduce the number of Leader Neighbors to zero
+! The calculator is a starting point. Lines it lacks are added in the spreadsheet, as the next lessons show.
+
+MCQ[5.5]: Health insurance in your country pays for medicines but not for the laboratory test that confirms diabetes. What follows for the budget?
++ Add a line for confirmatory tests, or people with raised results will not be diagnosed
+- Nothing. People can stay unconfirmed
+- Remove blood sugar testing from the clinic
+- Ask volunteers to confirm diabetes at home
+! The Ghana project pays for the confirmatory test for this reason. Always ask what insurance covers.
+
+MCQ[5.5]: Which of these is support in kind, not a cash line?
++ The salary of a health service nurse who acts as Promoter
+- Stipends paid to Trainers by the project
+- Tablets bought by the project
+- Enumerators hired for the census
+! Support in kind is what the project uses without paying for it. It is shown apart from the cash total.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 5 lists the four groups of inputs, the costs that come once and those that come every month, and the items that first budgets leave out.
+In the next lesson you will open the Budget Calculator and run three scenarios.

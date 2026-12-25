@@ -1,0 +1,929 @@
+[
+{
+"type": "blank",
+"comp": [
+"5.1"
+],
+"q": "In the calculator's example for a cardiometabolic disease project, about how much of the cash budget is spent once, at the start?",
+"why": "About six tenths. Equipment, the census, first training, the first survey and the study visit are all spent once.",
+"fields": [
+{
+"pre": "About",
+"post": "tenths.",
+"ans": [
+"six",
+"6"
+],
+"why": ""
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Why is the share for stipends and staff smaller in the cardiometabolic example than Ira Stollak's rule would suggest?",
+"why": "Once the value of the nurses' time and the clinic's work is counted, people are again far the largest part.",
+"opts": [
+{
+"t": "The nurses and clinic staff are paid by others and are outside the cash budget, and the project is short",
+"ok": true
+},
+{
+"t": "Staff are not important in this kind of project",
+"ok": false
+},
+{
+"t": "The calculator contains an error",
+"ok": false
+},
+{
+"t": "Volunteers buy their own tablets",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "What does a second year of the same project cost, compared with the first?",
+"why": "Costs that come once fall in the first year. This is a strong argument for continuing a project that works.",
+"opts": [
+{
+"t": "Much less, because equipment, the census and first training are not repeated",
+"ok": true
+},
+{
+"t": "The same",
+"ok": false
+},
+{
+"t": "Much more, because stipends double each year",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "match",
+"comp": [
+"5.1"
+],
+"q": "Match each column of the calculator to what it holds.",
+"why": "Cash is split between your organization and the Alliance. Support in kind is shown apart.",
+"pairs": [
+[
+"Your organization",
+"What you pay for from your own funds and grants"
+],
+[
+"The Alliance",
+"What the Alliance pays for, such as part of the tablets or hosting a study visit"
+],
+[
+"In kind",
+"Nurses' salaries, clinical care and medicines given by the health service, the clinic or insurance"
+]
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"5.1"
+],
+"q": "What is the money called that is set aside for costs that turn out higher than planned?",
+"why": "The calculator adds a percentage to all cash lines as a reserve. In Ghana it covers changes in the exchange rate.",
+"fields": [
+{
+"pre": "A",
+"post": ".",
+"ans": [
+"reserve",
+"contingency"
+],
+"why": ""
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "An area has 7,200 people and 3.6 people in each household. One Leader Neighbor serves 24 households. How many Leader Neighbors does the calculator work out?",
+"why": "7,200 / 3.6 = 2,000 households. 2,000 / 24 = 83.3, rounded up to 84.",
+"fields": [
+{
+"label": "Leader Neighbors",
+"ans": 84.0,
+"tol": 0.5,
+"unit": "Leader Neighbors"
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "A project has 84 Leader Neighbors, 12 Trainers and 3 spare tablets. How many tablets?",
+"why": "84 + 12 + 3 = 99 tablets.",
+"fields": [
+{
+"label": "Tablets",
+"ans": 99.0,
+"tol": 0.5,
+"unit": "tablets"
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "A project has 50 Leader Neighbors and 8 Trainers. Four volunteers share one blood pressure machine. How many machines? Round up.",
+"why": "50 + 8 = 58 volunteers. 58 / 4 = 14.5, rounded up to 15. With one machine each, the answer would be 58.",
+"fields": [
+{
+"label": "Blood pressure machines",
+"ans": 15.0,
+"tol": 0.5,
+"unit": "machines"
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.2"
+],
+"q": "Before you look at any total in the calculator, what should you check?",
+"why": "A total built on the wrong structure is wrong. Check the people and equipment first.",
+"opts": [
+{
+"t": "The box \"Program shape\", to see that the numbers of households, Leader Neighbors, Trainers and equipment match your own structure",
+"ok": true
+},
+{
+"t": "The colour of the chart",
+"ok": false
+},
+{
+"t": "The date on your computer",
+"ok": false
+},
+{
+"t": "Nothing. The total is all that matters",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Your project will pay Leader Neighbors a modest stipend. The calculator's example has a stipend line for Trainers only. What do you do?",
+"why": "The calculator is a starting point. Lines it lacks are added in the spreadsheet, as the next lessons show.",
+"opts": [
+{
+"t": "Add a line for Leader Neighbor stipends after download, with the number of Leader Neighbors and the months of field work",
+"ok": true
+},
+{
+"t": "Leave it out, since the calculator does not have it",
+"ok": false
+},
+{
+"t": "Take the money from the reserve each month",
+"ok": false
+},
+{
+"t": "Reduce the number of Leader Neighbors to zero",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Health insurance in your country pays for medicines but not for the laboratory test that confirms diabetes. What follows for the budget?",
+"why": "The Ghana project pays for the confirmatory test for this reason. Always ask what insurance covers.",
+"opts": [
+{
+"t": "Add a line for confirmatory tests, or people with raised results will not be diagnosed",
+"ok": true
+},
+{
+"t": "Nothing. People can stay unconfirmed",
+"ok": false
+},
+{
+"t": "Remove blood sugar testing from the clinic",
+"ok": false
+},
+{
+"t": "Ask volunteers to confirm diabetes at home",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Which of these is support in kind, not a cash line?",
+"why": "Support in kind is what the project uses without paying for it. It is shown apart from the cash total.",
+"opts": [
+{
+"t": "The salary of a health service nurse who acts as Promoter",
+"ok": true
+},
+{
+"t": "Stipends paid to Trainers by the project",
+"ok": false
+},
+{
+"t": "Tablets bought by the project",
+"ok": false
+},
+{
+"t": "Enumerators hired for the census",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "match",
+"comp": [
+"5.3"
+],
+"q": "Match each results panel to what it shows.",
+"why": "Read Program shape first. The estimates of impact are plans, not results.",
+"pairs": [
+[
+"Program shape",
+"Households, Leader Neighbors, Trainers, adults, tablets and machines"
+],
+[
+"Budget by category",
+"The total for each group of costs, the reserve and the total"
+],
+[
+"By funder",
+"Your organization, the Alliance, and support in kind as a note"
+],
+[
+"By year",
+"How the cash falls across the years"
+],
+[
+"Estimated impact",
+"A planning estimate of people measured, found, treated and controlled"
+]
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"5.3"
+],
+"q": "Which button returns every figure in the calculator to the example?",
+"why": "Press it before each scenario, so that no change is left over from the last one.",
+"fields": [
+{
+"pre": "\"Reset to",
+"post": "\".",
+"ans": [
+"defaults",
+"default"
+],
+"why": ""
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "The calculator shows 49 Leader Neighbors for 1,264 households at 26 each. The Ghana plan has 48. Why the difference?",
+"why": "The calculator rounds up at each step. A plan may accept a few groups slightly larger than the planning figure.",
+"opts": [
+{
+"t": "1,264 divided by 26 is 48.6, and the calculator rounds up",
+"ok": true
+},
+{
+"t": "The calculator adds one spare Leader Neighbor",
+"ok": false
+},
+{
+"t": "The plan forgot one Neighbor Group",
+"ok": false
+},
+{
+"t": "The calculator counts the coordinator as a Leader Neighbor",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"5.3"
+],
+"q": "In scenario 2, about how much of the cash falls in the first year?",
+"why": "Costs that come once are placed in year 1, and the second year holds only six months of running costs.",
+"fields": [
+{
+"pre": "Nearly",
+"post": "tenths.",
+"ans": [
+"nine",
+"9"
+],
+"why": ""
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.3"
+],
+"q": "A scenario shows 1,620 adults aged 35 or older and a planned share of 95 percent tested for blood sugar. How many tests is that?",
+"why": "1,620 x 0.95 = 1,539 first tests. Repeat tests for raised results come on top.",
+"fields": [
+{
+"label": "First tests",
+"ans": 1539.0,
+"tol": 1.0,
+"unit": "tests"
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.3"
+],
+"q": "The total for one scenario is 100 units. A change makes it 6 percent lower, and a second change makes the new total 4 percent lower again. What is the total, to the nearest unit?",
+"why": "100 x 0.94 = 94. 94 x 0.96 = 90.2, or about 90.",
+"fields": [
+{
+"label": "Total after both changes",
+"ans": 90.0,
+"tol": 0.6,
+"unit": "units"
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Which change is a false saving?",
+"why": "A monthly list above 15 breaks the first limit. The other three stay inside the limits.",
+"opts": [
+{
+"t": "Forty households for each Leader Neighbor, which puts about 18 on each monthly list",
+"ok": true
+},
+{
+"t": "A Care Group of 10 Leader Neighbors, with the Trainer's hours checked",
+"ok": false
+},
+{
+"t": "An area that is somewhat smaller and fully served",
+"ok": false
+},
+{
+"t": "A local price for tablets that is lower than the example",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Why does a smaller area save less than its share of the population?",
+"why": "Only the lines that follow the number of Leader Neighbors and adults become smaller.",
+"opts": [
+{
+"t": "Many costs are fixed: the coordinator, the study visit, the surveys, community entry",
+"ok": true
+},
+{
+"t": "Smaller areas have higher prices",
+"ok": false
+},
+{
+"t": "The calculator adds a penalty for small projects",
+"ok": false
+},
+{
+"t": "Leader Neighbors in small areas are paid more",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "A funder offers to pay for 12 more months of field work. About how much does the total rise in the calculator's figures?",
+"why": "The costs that come once are already paid. A longer project mostly adds stipends and other running costs.",
+"opts": [
+{
+"t": "By less than a quarter",
+"ok": true
+},
+{
+"t": "It doubles",
+"ok": false
+},
+{
+"t": "It rises by two thirds",
+"ok": false
+},
+{
+"t": "It does not rise at all",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Removing blood sugar testing lowers the total by about 7 percent. How should this option be treated?",
+"why": "Without testing, the project no longer finds diabetes. That changes what it is for.",
+"opts": [
+{
+"t": "As a decision about the purpose of the project, to take with partners, and not as a simple saving",
+"ok": true
+},
+{
+"t": "As the first cut to make, without discussion",
+"ok": false
+},
+{
+"t": "As a false saving, because it breaks the limit of 15",
+"ok": false
+},
+{
+"t": "As impossible, because the calculator does not allow it",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Which of these should never be cut to make a budget fit?",
+"why": "A project that cannot see its own results cannot improve or be defended.",
+"opts": [
+{
+"t": "Supervision, the surveys and the review of referrals, which show whether the project works",
+"ok": true
+},
+{
+"t": "The example prices",
+"ok": false
+},
+{
+"t": "The number of scenarios tested",
+"ok": false
+},
+{
+"t": "The colour of the T-shirts",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "match",
+"comp": [
+"5.6"
+],
+"q": "Match each part of the Budget sheet to what it holds.",
+"why": "Change only the blue figures. The calculated rows follow from them.",
+"pairs": [
+[
+"Heading",
+"Organization, area, country, scenario and date"
+],
+[
+"Calculation drivers",
+"Population, structure, share of adults aged 35 or older, length, reserve rate and exchange rate"
+],
+[
+"Blue figures",
+"Inputs that you may change"
+],
+[
+"\"Calculated\" rows",
+"Households, communities and staff at each level, which you do not type over"
+]
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"5.6"
+],
+"q": "How is the cost of one line worked out?",
+"why": "Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.",
+"fields": [
+{
+"pre": "Unit cost, times number of units, times",
+"post": ".",
+"ans": [
+"years"
+],
+"why": ""
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "What is the Settings sheet for?",
+"why": "The Settings sheet is the record of your assumptions. Its values are fixed copies.",
+"opts": [
+{
+"t": "It records every setting chosen in the calculator on the day of the download",
+"ok": true
+},
+{
+"t": "It holds the funder's signature and the date on which the budget was approved",
+"ok": false
+},
+{
+"t": "It recalculates the whole budget each month from the latest exchange rate",
+"ok": false
+},
+{
+"t": "It lists the names of the Trainers and coordinators who are paid from the budget",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "You want fewer Trainers in the budget, by making each Care Group larger. What do you change?",
+"why": "Change the input. The number of Trainers, and every line that depends on it, will follow. Then check that a Care Group still has 6 to 16 members.",
+"opts": [
+{
+"t": "The blue input for Leader Neighbors for each Trainer",
+"ok": true
+},
+{
+"t": "The calculated row for the number of Trainers",
+"ok": false
+},
+{
+"t": "The subtotal for stipends and staff at the foot of the category",
+"ok": false
+},
+{
+"t": "The name of the scenario on the Settings sheet",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "Where should a new row be inserted?",
+"why": "Inside the category, the subtotal can include the new row. Check the subtotal's range afterwards.",
+"opts": [
+{
+"t": "Between two existing lines of the category it belongs to",
+"ok": true
+},
+{
+"t": "Below the grand total, at the foot of the sheet",
+"ok": false
+},
+{
+"t": "On the Settings sheet, under the last setting",
+"ok": false
+},
+{
+"t": "Above the heading of the first category",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "A line does not apply to your project. What is a sound way to remove it?",
+"why": "A line set to zero stays visible and costs nothing. A reader can see that it was considered.",
+"opts": [
+{
+"t": "Set its unit cost to zero, or switch the item off in the calculator before downloading",
+"ok": true
+},
+{
+"t": "Type zero over the line's total, and over the grand total at the bottom",
+"ok": false
+},
+{
+"t": "Delete the Settings sheet, so that the item is no longer listed in the file",
+"ok": false
+},
+{
+"t": "Change the name of the line to \"not needed\", and leave its cost in the total",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "Why save a copy with the date in its name?",
+"why": "Budgets change many times. Dated copies let you answer questions about earlier versions.",
+"opts": [
+{
+"t": "So that you can show what changed and when",
+"ok": true
+},
+{
+"t": "Because a spreadsheet stops working after a year",
+"ok": false
+},
+{
+"t": "So that the funder cannot open an old version",
+"ok": false
+},
+{
+"t": "To make the file smaller and quicker to send",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Which of these would you add to the downloaded budget, if your staff travel for supervision and training?",
+"why": "A per diem is a daily allowance for staff who travel. The calculator has no line for it, so you add one.",
+"opts": [
+{
+"t": "Per diems",
+"ok": true
+},
+{
+"t": "A second reserve",
+"ok": false
+},
+{
+"t": "Salaries for the clinic's doctors",
+"ok": false
+},
+{
+"t": "A new census every month",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"5.5"
+],
+"q": "What does a task budget for the census contain?",
+"why": "Each large task can have its own small budget. Its total comes into the main budget as one line.",
+"fields": [
+{
+"pre": "The enumerators, their training and their",
+"post": ".",
+"ans": [
+"transport",
+"travel"
+],
+"why": ""
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "After the census, the real number of households is higher than the estimate. What do you do with the budget?",
+"why": "The budget is a plan. Update it when you learn something real, and deal openly with what the change means.",
+"opts": [
+{
+"t": "Enter the real number, see what changes, and discuss the result with the funder if needed",
+"ok": true
+},
+{
+"t": "Leave the budget as it is until the project ends, and explain the difference in the final report",
+"ok": false
+},
+{
+"t": "Enter the real number, and reduce the stipends until the total is the same as it was before",
+"ok": false
+},
+{
+"t": "Keep the estimate in the budget, and pay for the extra households from the reserve",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "Spending on supervision travel is far below the plan after six months. What should a manager ask first?",
+"why": "Underspending on supervision or training often means the work is not being done. Check the activity before you count the saving.",
+"opts": [
+{
+"t": "Are supervision visits being made?",
+"ok": true
+},
+{
+"t": "How can the saving be moved to another line?",
+"ok": false
+},
+{
+"t": "Should the Promoters be thanked for saving money?",
+"ok": false
+},
+{
+"t": "Should the line be removed?",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+}
+]
