@@ -1,0 +1,274 @@
+comps: 16.7, 16.8
+source: CMD Register, build 0.64, and the CMD Register Training, lessons 4.1, 4.1a, 4.2 and 4.7: blood sugar sessions planned by the Promoter at each Neighbor Group's monthly meeting; who is tested; what a raised, very high or low result leads to; the report of a medicine out of stock, the time allowed for the Promoter to ask at the dispensary (the same day for insulin, 2 days for a person who has had a stroke or heart attack, 3 days for other medicines), the answers she can record, and the table of reports by medicine and month (three or more for one medicine in a month are raised with the person in charge).
+source: Ghana work plan of 14 December 2026, project narrative, version 8, and skills by cadre: finger-prick tests are done by the Promoters, because lay volunteers may not draw blood under Ghanaian rules; infection prevention and sharps disposal are Promoter skills; a raised result is repeated fasting at a weekly morning session, and a second raised result is referred for a laboratory test, which the project pays for; planning estimates (about 1,297 adults tested, about 117 with a raised result); monthly totals for the district.
+source: CBIO+ Project Budget Calculator, Cardiometabolic tab (calculator dated 25 December 2026): a testing kit for each Promoter, a strip and lancet for each person tested, repeat tests for raised results, and confirmatory laboratory tests. Lessons m16-l1, m16-l3 and m16-l4 of this course.
+unverified: The blood sugar values (in mmol/L) and what follows each are the CMD Register's working rules of December 2026. Clinical staff in Ghana have not yet reviewed them. A finger-prick result is a screening result and never a diagnosis.
+unverified: The points on safe testing (clean hands, gloves, a new lancet for each person, a sharps container, strips in date) are general good practice, written for this course. The national infection prevention rules and the meter's own instructions take precedence. For clinical review.
+unverified: The monthly meeting with the clinic and its four pages are the course's own proposal. The Ghana documents say that the Promoters manage the link with the clinic and do not set out a meeting. For the project lead and the clinic to settle.
+unverified: The tables in the practice are invented.
+
+== intro | Welcome back
+V: icon | guide
+* Who tests blood sugar, where, and why there
+* What each result leads to
+* What happens when the clinic has no medicine
+* A monthly plan made with the clinic
+N: Welcome back. This is the last lesson of Module 16 for coordinators, managers and Promoters (nurse supervisors).
+You have seen where people are lost, how they should be treated, what a clinic needs, and how a referral travels. Three matters remain, and each sits on the line between the community and the clinic.
+The first is blood sugar. A Leader Neighbor (Care Group Volunteer) may not test it, so a nurse must come to the people.
+The second is the supply of medicine. Nothing undoes this work faster than an empty shelf.
+The third is a plan. The project and the clinic need a regular hour together, with the same pages in front of them.
+LINK: Open the CMD Register Training | https://tdavismph.github.io/CMD-Register-Training/
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+At a home visit, a woman with high blood pressure says she has taken no tablets for nine days, because the dispensary had none. What does the Leader Neighbor's tablet show?
+MCQ[16.8]: A woman has had no tablets for nine days because the dispensary had none. What does the tablet show?
++ No referral. A report goes to the Promoter, who asks at the dispensary
+- A routine referral back to the same clinic, within fourteen days
+- An emergency referral, the same day, whatever her reading
+- Nothing. Missing medicine is not recorded on the tablet
+! Sending her back to an empty shelf would cost her a morning and change nothing. The supply is the health service's to put right, and the Promoter asks on her behalf.
+
+== teach | Who tests blood sugar, and where
+V: steps | Every adult aged 35 or older with no diabetes diagnosis and no result ; Tested by the Promoter, a nurse ; At the monthly meeting of the person's own Neighbor Group ; One person at a time, during the lesson ; Each result told to the person alone
+* Volunteers measure blood pressure, waist and weight
+* Blood is handled by a nurse
+* The nurse goes to the people
+N: Finding diabetes needs a drop of blood. In the Ghana design that sets a limit: under Ghana's rules, a volunteer may not draw blood. So the work is divided. Leader Neighbors measure blood pressure, waist and weight. The Promoter, who is a nurse, does every finger-prick test.
+Who is tested? Every adult aged 35 or older who has no diagnosis of diabetes and no result yet.
+Where? The plan could have sent everyone to the clinic. It does the opposite. The nurse goes to the monthly meeting of each Neighbor Group, at the group's own meeting place. Nobody has far to walk. The Leader Neighbor invites each person herself, at home.
+How? The Promoter plans each session in the Register, which shows every group with its meeting place, its next meeting and the number of people not yet tested. When she saves a session, the Leader Neighbor receives a notice with the people to invite, and her Leader Neighbor Trainer (Care Group Promoter) has a task to phone her if her tablet has not connected.
+On the day, the Leader Neighbor teaches her lesson. The Promoter tests people one at a time, to one side. Neighbors who are not in care come for the last half hour. Each result is told to the person alone.
+With two or three sessions a week, a Promoter reaches every Neighbor Group in about four to five months. Finger-prick testing takes most of the time the Promoters give to the project. A program in a country with other rules might train volunteers to test. The reasoning stays the same: bring the test to the people, and keep it in trained hands.
+
+== teach | What each result leads to
+V: icon | clipboard
+| Result, in mmol/L | What follows |
+| Fasting below 7.0, or not fasting below 11.1 | Not raised. Tested again in a later year |
+| Fasting 7.0 or more, or not fasting 11.1 or more | Raised. Repeated fasting at a weekly morning session |
+| Raised a second time | Referred for a laboratory test |
+| 18.0 or more, or 11.1 or more with a danger sign | Referred the same day |
+| Below 3.9 | Low. Sugar is given now |
+| Below 3.0 | Sugar is given, and the person is referred the same day |
+* One raised result is not a diagnosis
+* The laboratory confirms. The clinician diagnoses
+* Very high and very low results are emergencies
+N: A finger-prick result is a screening result. It sorts people. It does not diagnose anyone.
+The Register's working rules use two thresholds, depending on whether the person has eaten. Fasting, a result of 7.0 or more is raised. Not fasting, 11.1 or more is raised.
+A first raised result leads to a second test, fasting, at a morning session held each week. Many people will be normal the second time.
+A second raised result is referred for a laboratory test. The laboratory confirms, and the clinician makes the diagnosis. In Ghana the health insurance does not cover that laboratory test at this level of clinic, so the project pays for it. Without that, the path would end here for anyone who could not pay.
+Two results cannot wait. A very high one, 18.0 or more, or a raised one with a danger sign, is referred the same day. A low one, below 3.9, needs sugar at once, and below 3.0 the person is also referred the same day. A Promoter must know these first responses before her first session.
+How many people is this? The Ghana plan expects about 1,297 adults to be tested, and about 117 to have a raised result. About half of those would be people not known to have diabetes. These are planning estimates.
+These values are the Register's working rules. They are for a clinician to review before the work begins.
+
+== teach | Testing safely, and counting supplies
+V: steps | Clean hands, and gloves ; A new lancet for each person ; Used lancets and strips into a sharps container at once ; Strips in date, and kept as the maker says ; The full container goes back to the clinic
+| Supply | Count |
+| A testing kit | One for each Promoter |
+| Strips and lancets | One for each person tested, and one for each repeat test |
+| Laboratory tests | One for each person raised a second time |
+* A session in a hall is still a clinical procedure
+* Expired strips give wrong results
+* Agree with the clinic where the sharps go
+N: A test in a church hall is still a clinical procedure, and it needs the same care as in a clinic.
+Clean hands and gloves. A new lancet for each person, never used twice. The used lancet and strip go straight into a sharps container, which is a closed box made for the purpose. The container never sits open among people at a meeting.
+Strips matter more than people expect. Strips that are out of date, or that have been left open in the heat, give wrong results. A wrong result sends a well person for tests, or sends a sick person home.
+Agree with the clinic, before the first session, where full sharps containers go. They return to the clinic and leave by its own route for clinical waste.
+Then count the supplies. The Budget Calculator does this in the way the table shows. A testing kit for each Promoter. A strip and a lancet for each person tested, and again for each repeat test. A laboratory test for each person who is raised a second time.
+Run out of strips half way through the Neighbor Groups, and the last groups are never tested. So the Promoter counts her stock before each week, and the coordinator orders long before it is low.
+
+== teach | When the clinic has no medicine
+V: cascade | A person says the dispensary had none ; The Leader Neighbor records that reason ; The Promoter asks at the dispensary ; She records the answer: in stock, expected by a date, or not known ; The Leader Neighbor passes the answer on
+| Who is waiting | The Promoter asks within |
+| A person on insulin | The same day |
+| A person who has had a stroke or heart attack | 2 days |
+| Anyone else | 3 days |
+* Not a referral, and not the person's fault
+* The Promoter never suggests another medicine or dose
+* Three reports for one medicine in a month go to the person in charge
+N: Now the supply of medicine. You saw in lesson 1 that "the facility or pharmacy did not have it" is on the Register's list of reasons for not taking medicine. It is a different kind of reason from the others. The person did everything right.
+The Register treats it differently. It makes no referral. It sends a report to the Promoter.
+The Promoter asks at the dispensary whether the medicine is in stock and, if not, when it is expected. The Register tells her how soon she must ask. The same day for a person on insulin. Within two days for a person who has had a stroke or a heart attack. Within three days for anyone else. If the Leader Neighbor's tablet cannot connect in time, she phones her Trainer, who phones the Promoter.
+The Promoter records the answer. In stock. Expected by a date. Or not known. The answer appears on the Leader Neighbor's Today list, and she passes it on. If the answer was a date, the Register asks the Promoter to check again on that day.
+One rule is firm. The Promoter never suggests another medicine or a change of dose, though she is a nurse. If the dispensary has none and cannot say when more will come, she tells the clinician, who decides what the person should do meanwhile.
+The Register also counts. A table shows the reports for each medicine, month by month. Three or more for one medicine in a month are a matter to raise with the person in charge of the facility.
+That table is one of the most useful things the community can give a clinic. A dispensary knows what is on its shelf. It does not know how many people went home without.
+
+== teach | A monthly hour with the clinic
+V: steps | Referrals: seen, seen in time, still open, and the reasons ; Medicine: reports of out of stock, by medicine ; Reviews: people whose review date has passed ; Experience: what people say about waiting and how they were treated ; Agree two or three actions, with a name beside each
+| Page | Who brings it | What it can change |
+| Referrals report | The Promoter | The days and hours for referred people |
+| Out of stock table | The Promoter | The clinic's order, and what the district is told |
+| Overdue reviews | The clinic | Who is visited first by the Leader Neighbors |
+| Pulse survey | The Promoter | How the queue and the reading are handled |
+* The same pages, every month
+* The clinic's result as much as the project's
+* Totals go to the district. Names do not
+N: Everything in this module comes together in one habit: a regular hour with the people in charge of the clinic. This course suggests once a month, with four pages on the table.
+The referrals report, from the last lesson. How many were seen, how many in time, how many are still open, and the reasons people gave.
+The out of stock table. Which medicines, how often.
+The overdue reviews. The clinic's list of people in care is in order of review date, with those overdue marked. Agree which of them the Leader Neighbors should visit first.
+What people say. The answers from a pulse survey about waiting, about being told what a reading means, about being treated with respect.
+Add one figure that helps the clinic order its supply: how many people are now on treatment for each condition, and how many more are expected next month. A clinic that knows what is coming can ask for what it needs.
+End each meeting with two or three actions, a name beside each, and begin the next by asking what happened.
+The Promoter is the natural person to lead this. She is a nurse of the same health service, and she also knows the Care Groups. The coordinator joins when a decision needs the project's money or the district's attention.
+Send the district the monthly totals it has asked for: adults measured, raised readings, referrals made and completed. Totals only. Individual records stay in the Register.
+This hour will outlast the project if it is useful to the clinic. That is the test of it.
+
+== practice | Practice: what follows each result?
+V: icon | question
+N: A Promoter is testing at a Neighbor Group meeting. Sort each result by what follows.
+SORT[16.7]: Sort each finger-prick result by what follows.
+@ Repeat fasting at a morning session | Refer the same day | Not raised
+A: Fasting, 7.8, feeling well
+A: Not fasting, 12.4, feeling well
+B: Not fasting, 19.2
+B: 2.8, after sugar has been given
+C: Fasting, 5.6
+C: Not fasting, 8.9
+! Fasting 7.0 or more, or not fasting 11.1 or more, is raised and is repeated. 18.0 or more, and anything below 3.0, cannot wait.
+CALC[16.7]: A project has 48 Neighbor Groups. Two Promoters hold 3 blood sugar sessions a week between them, one Neighbor Group at each. How many weeks until every group has had a session?
+? Weeks = 16 ~ 0.5 | weeks
+! 48 / 3 = 16 weeks, or about four months. At 2 sessions a week it would take 24 weeks.
+CALC[16.7]: A project expects to test 1,300 adults. It expects 9 percent to have a raised result, and plans one repeat test for each of them. How many strips are needed in all?
+? Strips needed = 1417 ~ 1 | strips
+! 1,300 first tests. 9 percent of 1,300 is 117 repeat tests. 1,300 + 117 = 1,417 strips, before any spare.
+
+== practice | Practice: the out of stock table
+V: icon | chart
+| Reports of medicine out of stock | March | April | May |
+| Medicine A, for blood pressure | 1 | 4 | 7 |
+| Medicine B, for blood pressure | 0 | 1 | 0 |
+| Medicine C, for diabetes | 2 | 2 | 3 |
+| Insulin | 0 | 0 | 1 |
+N: Here is a Promoter's table for three months. Answer the questions.
+MCQ[16.8]: Which line should the Promoter have asked about on the very day it was reported?
++ Insulin, the one report in May
+- Medicine A, the seven reports in May
+- Medicine B, the one report in April
+- Medicine C, the three reports in May
+! The same day for insulin. Within two days for a person who has had a stroke or heart attack, and three days for others.
+MCQ[16.8]: Which medicines should be raised with the person in charge of the facility after the May figures?
++ Medicine A and Medicine C, each with three or more reports in the month
+- Medicine B only, since it is the least reported
+- None, since supply is the district's business
+- All four, whatever the number of reports
+! Three or more reports for one medicine in a month. Medicine A has also risen for three months, which points to a growing gap between people on treatment and supply.
+MCQ[16.8]: A man's medicine has been out of stock for two weeks and the dispensary cannot say when it will come. He asks the Promoter whether he should take his wife's tablets meanwhile. What does she do?
++ Tells him not to, and takes the question to the clinician that day
+- Agrees, since any tablet for blood pressure is better than none
+- Suggests half a dose of his wife's tablets, to make them last
+- Tells him to wait, and raises it at next month's meeting
+! She never suggests another medicine or a change of dose. The clinician decides what he should do meanwhile.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if many people do not come to the fasting morning session for their second test? || Ask why. The hour may be too late for people who work, or fasting may be hard for someone who rises at four. Move the session earlier, or closer. The Leader Neighbor reminds each person the day before. A raised first result with no second test is a person lost at the second step.
+W: What if the meter gives results that the Promoter does not trust? || Stop testing with it. Check the date on the strips and how they were stored. Test the meter with its control solution if it has one. Ask the clinic to compare it with theirs. Do not record results from a meter in doubt.
+W: What if the clinic's in-charge has no time for a monthly meeting? || Make it short and useful: twenty minutes, four pages, at a time the clinic chooses. Bring something the clinic needs, such as the number of people on each medicine for its next order. If it still cannot be held, send the pages and ask for one answer on each.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+CALC[16.7]: A project has 60 Neighbor Groups. Its Promoters hold 3 blood sugar sessions a week, one group at each. How many weeks until every group has had a session?
+? Weeks = 20 ~ 0.5 | weeks
+! 60 / 3 = 20 weeks.
+
+CALC[16.7]: A project will test 2,000 adults and expects 8 percent to need a repeat test. How many strips are needed, before any spare?
+? Strips needed = 2160 ~ 1 | strips
+! 2,000 + 160 = 2,160 strips.
+
+MCQ[16.7]: In the Ghana design, who does the finger-prick tests?
++ The Promoters, who are nurses
+- The Leader Neighbors, at home visits
+- The Trainers, at Care Group meetings
+- The enumerators, during the census
+! Under Ghana's rules a volunteer may not draw blood. Volunteers measure blood pressure, waist and weight.
+
+MCQ[16.7]: Where are people tested?
++ At the monthly meeting of their own Neighbor Group
+- Only at the district hospital laboratory
+- At the Promoter's own home
+- At the market, on any day
+! The nurse goes to the people. Nobody has far to walk, and the Leader Neighbor invites each person.
+
+MCQ[16.7]: A woman's first finger-prick result, fasting, is 7.6. She feels well. What follows?
++ A second test, fasting, at a weekly morning session
+- A diagnosis of diabetes, and medicine the same day
+- An emergency referral, the same day
+- Nothing, until next year's test
+! One raised result is not a diagnosis. Many people are normal the second time.
+
+MCQ[16.7]: A second fasting result is also raised. What follows?
++ Referral for a laboratory test, which confirms before a clinician diagnoses
+- A third and a fourth finger-prick test
+- Advice from the Leader Neighbor on which medicine to take
+- Removal from the list of people to test
+! The laboratory confirms. In Ghana the project pays for this test, since insurance does not cover it at that level.
+
+MCQ[16.7]: A result is 2.7. What does the Promoter do?
++ Gives sugar at once, and refers the person the same day
+- Repeats the test in a week
+- Tells the person to fast for longer
+- Records it and continues with the next person
+! Below 3.9 is low, and sugar is given now. Below 3.0 the person is also referred the same day.
+
+MCQ[16.7]: What happens to a used lancet?
++ It goes straight into a sharps container, and is never used again
+- It is wiped and kept for the next person
+- It is wrapped in paper and left in the hall's bin
+- It is given to the person to take home
+! A new lancet for each person. Full containers go back to the clinic.
+
+MCQ[16.8]: A person has no medicine because the clinic had none. What does the Register make of this?
++ A report to the Promoter, and no referral
+- A routine referral back to the clinic
+- A note that the person is not following treatment
+- An emergency referral
+! The person did everything right. The supply is the health service's to put right.
+
+MATCH[16.8]: Match each person to how soon the Promoter must ask at the dispensary.
+A person on insulin => The same day
+A person who has had a stroke or heart attack => Within 2 days
+Anyone else on medicine => Within 3 days
+! The Register tells the Leader Neighbor and the Promoter how soon.
+
+MCQ[16.8]: The dispensary has none of a medicine and cannot say when more will come. What does the Promoter do?
++ Tells the clinician, who decides what the person should do meanwhile
+- Suggests a similar medicine from a private pharmacy
+- Tells the person to take half the usual dose
+- Closes the report, since nothing can be done
+! She never suggests another medicine or a change of dose.
+
+BLANK[16.8]: How many reports for one medicine in a month are a matter to raise with the person in charge of the facility?
+? ___ or more. = 3 | three
+! The Register's table counts the reports for each medicine by month.
+
+MCQ[16.8]: Why is the out of stock table useful to the clinic itself?
++ A dispensary knows what is on its shelf, and does not know how many people went home without
+- It shows which nurse is to blame for each gap
+- It replaces the clinic's own stock records
+- It lets the project order medicine in place of the clinic
+! Bring it to the monthly meeting, with the number of people now on each medicine.
+
+MCQ[16.8]: What goes to the district each month from the project's records?
++ Totals only, such as adults measured, raised readings and referrals completed
+- The name and reading of every person measured
+- Each Leader Neighbor's checklist scores
+- Nothing at all
+! Individual records stay in the Register. The agreement with the district says which totals it wants.
+
+MCQ[16.8]: What should each monthly meeting with the clinic end with?
++ Two or three actions, with a name beside each
+- A vote on which nurse worked hardest
+- A new target for the number of referrals
+- A promise to meet less often
+! Begin the next meeting by asking what happened.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 16 has the table of blood sugar results, the steps for safe testing, the times for asking at the dispensary, and the four pages for the monthly meeting.
+This is the end of Module 16 for coordinators, managers and Promoters. Unit test 7 follows.

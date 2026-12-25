@@ -1631,5 +1631,438 @@
 "M",
 "N"
 ]
+},
+{
+"type": "calc",
+"comp": [
+"16.7"
+],
+"q": "A project has 60 Neighbor Groups. Its Promoters hold 3 blood sugar sessions a week, one group at each. How many weeks until every group has had a session?",
+"why": "60 / 3 = 20 weeks.",
+"fields": [
+{
+"label": "Weeks",
+"ans": 20.0,
+"tol": 0.5,
+"unit": "weeks"
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.7"
+],
+"q": "A project will test 2,000 adults and expects 8 percent to need a repeat test. How many strips are needed, before any spare?",
+"why": "2,000 + 160 = 2,160 strips.",
+"fields": [
+{
+"label": "Strips needed",
+"ans": 2160.0,
+"tol": 1.0,
+"unit": "strips"
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "In the Ghana design, who does the finger-prick tests?",
+"why": "Under Ghana's rules a volunteer may not draw blood. Volunteers measure blood pressure, waist and weight.",
+"opts": [
+{
+"t": "The Promoters, who are nurses",
+"ok": true
+},
+{
+"t": "The Leader Neighbors, at home visits",
+"ok": false
+},
+{
+"t": "The Trainers, at Care Group meetings",
+"ok": false
+},
+{
+"t": "The enumerators, during the census",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "Where are people tested?",
+"why": "The nurse goes to the people. Nobody has far to walk, and the Leader Neighbor invites each person.",
+"opts": [
+{
+"t": "At the monthly meeting of their own Neighbor Group",
+"ok": true
+},
+{
+"t": "Only at the district hospital laboratory",
+"ok": false
+},
+{
+"t": "At the Promoter's own home",
+"ok": false
+},
+{
+"t": "At the market, on any day",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "A woman's first finger-prick result, fasting, is 7.6. She feels well. What follows?",
+"why": "One raised result is not a diagnosis. Many people are normal the second time.",
+"opts": [
+{
+"t": "A second test, fasting, at a weekly morning session",
+"ok": true
+},
+{
+"t": "A diagnosis of diabetes, and medicine the same day",
+"ok": false
+},
+{
+"t": "An emergency referral, the same day",
+"ok": false
+},
+{
+"t": "Nothing, until next year's test",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "A second fasting result is also raised. What follows?",
+"why": "The laboratory confirms. In Ghana the project pays for this test, since insurance does not cover it at that level.",
+"opts": [
+{
+"t": "Referral for a laboratory test, which confirms before a clinician diagnoses",
+"ok": true
+},
+{
+"t": "A third and a fourth finger-prick test",
+"ok": false
+},
+{
+"t": "Advice from the Leader Neighbor on which medicine to take",
+"ok": false
+},
+{
+"t": "Removal from the list of people to test",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "A result is 2.7. What does the Promoter do?",
+"why": "Below 3.9 is low, and sugar is given now. Below 3.0 the person is also referred the same day.",
+"opts": [
+{
+"t": "Gives sugar at once, and refers the person the same day",
+"ok": true
+},
+{
+"t": "Repeats the test in a week",
+"ok": false
+},
+{
+"t": "Tells the person to fast for longer",
+"ok": false
+},
+{
+"t": "Records it and continues with the next person",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What happens to a used lancet?",
+"why": "A new lancet for each person. Full containers go back to the clinic.",
+"opts": [
+{
+"t": "It goes straight into a sharps container, and is never used again",
+"ok": true
+},
+{
+"t": "It is wiped and kept for the next person",
+"ok": false
+},
+{
+"t": "It is wrapped in paper and left in the hall's bin",
+"ok": false
+},
+{
+"t": "It is given to the person to take home",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "A person has no medicine because the clinic had none. What does the Register make of this?",
+"why": "The person did everything right. The supply is the health service's to put right.",
+"opts": [
+{
+"t": "A report to the Promoter, and no referral",
+"ok": true
+},
+{
+"t": "A routine referral back to the clinic",
+"ok": false
+},
+{
+"t": "A note that the person is not following treatment",
+"ok": false
+},
+{
+"t": "An emergency referral",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"16.8"
+],
+"q": "Match each person to how soon the Promoter must ask at the dispensary.",
+"why": "The Register tells the Leader Neighbor and the Promoter how soon.",
+"pairs": [
+[
+"A person on insulin",
+"The same day"
+],
+[
+"A person who has had a stroke or heart attack",
+"Within 2 days"
+],
+[
+"Anyone else on medicine",
+"Within 3 days"
+]
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "The dispensary has none of a medicine and cannot say when more will come. What does the Promoter do?",
+"why": "She never suggests another medicine or a change of dose.",
+"opts": [
+{
+"t": "Tells the clinician, who decides what the person should do meanwhile",
+"ok": true
+},
+{
+"t": "Suggests a similar medicine from a private pharmacy",
+"ok": false
+},
+{
+"t": "Tells the person to take half the usual dose",
+"ok": false
+},
+{
+"t": "Closes the report, since nothing can be done",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"16.8"
+],
+"q": "How many reports for one medicine in a month are a matter to raise with the person in charge of the facility?",
+"why": "The Register's table counts the reports for each medicine by month.",
+"fields": [
+{
+"pre": "",
+"post": "or more.",
+"ans": [
+"3 | three"
+],
+"why": ""
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "Why is the out of stock table useful to the clinic itself?",
+"why": "Bring it to the monthly meeting, with the number of people now on each medicine.",
+"opts": [
+{
+"t": "A dispensary knows what is on its shelf, and does not know how many people went home without",
+"ok": true
+},
+{
+"t": "It shows which nurse is to blame for each gap",
+"ok": false
+},
+{
+"t": "It replaces the clinic's own stock records",
+"ok": false
+},
+{
+"t": "It lets the project order medicine in place of the clinic",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "What goes to the district each month from the project's records?",
+"why": "Individual records stay in the Register. The agreement with the district says which totals it wants.",
+"opts": [
+{
+"t": "Totals only, such as adults measured, raised readings and referrals completed",
+"ok": true
+},
+{
+"t": "The name and reading of every person measured",
+"ok": false
+},
+{
+"t": "Each Leader Neighbor's checklist scores",
+"ok": false
+},
+{
+"t": "Nothing at all",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "What should each monthly meeting with the clinic end with?",
+"why": "Begin the next meeting by asking what happened.",
+"opts": [
+{
+"t": "Two or three actions, with a name beside each",
+"ok": true
+},
+{
+"t": "A vote on which nurse worked hardest",
+"ok": false
+},
+{
+"t": "A new target for the number of referrals",
+"ok": false
+},
+{
+"t": "A promise to meet less often",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
 }
 ]
