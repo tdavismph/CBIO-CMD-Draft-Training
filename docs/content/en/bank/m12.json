@@ -1,0 +1,468 @@
+[
+{
+"type": "match",
+"comp": [
+"12.1"
+],
+"q": "Match each term from the guide to its meaning.",
+"why": "The inquiry learns from the first kind of family. What they already do is affordable, accepted, and can be seen to work.",
+"pairs": [
+[
+"Positive deviant family",
+"A poor family, by local standards, whose child is well nourished"
+],
+[
+"Negative deviant family",
+"A family that is not poor, whose child is malnourished"
+],
+[
+"Wealth ranking",
+"The community decides what counts as poor, with signs that fit the place"
+]
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.1"
+],
+"q": "Why does the method look inside the community for solutions?",
+"why": "Solutions found in the community tend to last.",
+"opts": [
+{
+"t": "What ordinary households here already do is affordable, accepted, and can be seen to work",
+"ok": true
+},
+{
+"t": "Advice from outside is always wrong for a community",
+"ok": false
+},
+{
+"t": "An inquiry inside the community costs nothing at all",
+"ok": false
+},
+{
+"t": "The guide does not allow outside experts to take part",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.1"
+],
+"q": "For which problem was the Positive Deviance Inquiry developed?",
+"why": "Its use for high blood pressure and diabetes in households is this course's proposal, and has not been tested.",
+"opts": [
+{
+"t": "Child malnutrition",
+"ok": true
+},
+{
+"t": "High blood pressure in adults",
+"ok": false
+},
+{
+"t": "Malaria in pregnancy",
+"ok": false
+},
+{
+"t": "Road injuries",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.1"
+],
+"q": "Why can an inquiry in households not tell a clinic how to treat?",
+"why": "The inquiry looks only for practices within a household's reach.",
+"opts": [
+{
+"t": "Control also depends on the medicine and dose, which the clinician chooses",
+"ok": true
+},
+{
+"t": "Households never tell the truth about medicine",
+"ok": false
+},
+{
+"t": "Clinics are not allowed to read reports",
+"ok": false
+},
+{
+"t": "The guide forbids contact with clinics",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.2"
+],
+"q": "In the guide, why is a first-born or only child left out when choosing positive deviant families?",
+"why": "The family must be typical, without a special advantage.",
+"opts": [
+{
+"t": "One child is easier to feed and care for, so the family is not comparable with most",
+"ok": true
+},
+{
+"t": "First-born children are rarely well nourished",
+"ok": false
+},
+{
+"t": "The method is meant for large families only",
+"ok": false
+},
+{
+"t": "An only child is not weighed",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.2"
+],
+"q": "An ordinary household has a person under control whose daughter, a nurse, brings the medicine each month. Is it a positive deviant household?",
+"why": "The method looks for what a household achieves with what everyone has.",
+"opts": [
+{
+"t": "No. The nurse in the family is an advantage that others lack",
+"ok": true
+},
+{
+"t": "Yes. The person is under control and the household is ordinary",
+"ok": false
+},
+{
+"t": "Yes, if the daughter agrees to take part",
+"ok": false
+},
+{
+"t": "Yes, but only in months when she is away",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.2"
+],
+"q": "Who decides what counts as \"poor\" in the wealth ranking?",
+"why": "In Mali the sign was livestock. In Guatemala it was footwear.",
+"opts": [
+{
+"t": "The community, with signs that fit the place",
+"ok": true
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "A national poverty line only",
+"ok": false
+},
+{
+"t": "The interviewer, by looking at the house",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.2"
+],
+"q": "What must happen before a team visits a household found through the Register?",
+"why": "A condition is private. The Register is used only as people agreed.",
+"opts": [
+{
+"t": "The household is asked for permission, and neighbors are not told why it was chosen",
+"ok": true
+},
+{
+"t": "The household's name is announced at a community meeting",
+"ok": false
+},
+{
+"t": "The household's readings are shown to its neighbors",
+"ok": false
+},
+{
+"t": "Nothing. The Register gives the team the right to visit",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "order",
+"comp": [
+"12.3"
+],
+"q": "Put the steps in order.",
+"why": "Decide, prepare, visit, analyse, and act.",
+"steps": [
+"Decide whether the method fits, with the community's leaders",
+"List who has succeeded, and rank households by wealth",
+"Identify positive deviant households",
+"Visit homes at mealtimes",
+"List the practices that every household could do",
+"Share the findings and put them to use"
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.3"
+],
+"q": "Why are the home visits timed for the cooking and eating of a meal?",
+"why": "People describe what they think they do. The team needs to watch.",
+"opts": [
+{
+"t": "So that the team can see what is done, not only hear what is said",
+"ok": true
+},
+{
+"t": "So that the team can share the meal",
+"ok": false
+},
+{
+"t": "Because people are away at other times",
+"ok": false
+},
+{
+"t": "So that the visit is short",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.3"
+],
+"q": "What does a Positive Deviance Inquiry produce?",
+"why": "The list is built from several households and shaped into lessons, visits and cooking sessions.",
+"opts": [
+{
+"t": "A short list of local practices that successful ordinary households use, and that every household could use",
+"ok": true
+},
+{
+"t": "A rate of control for the community, to compare with others",
+"ok": false
+},
+{
+"t": "A list of households to blame for poor results",
+"ok": false
+},
+{
+"t": "A diet plan drawn up by experts for every community alike",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.3"
+],
+"q": "After the list of practices is made, which test is applied?",
+"why": "A practice that only a few could afford is set aside.",
+"opts": [
+{
+"t": "Could every household in the community do this?",
+"ok": true
+},
+{
+"t": "Is it the practice the staff expected?",
+"ok": false
+},
+{
+"t": "Is it used in the capital?",
+"ok": false
+},
+{
+"t": "Is it the most expensive?",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.4"
+],
+"q": "A clinic has had no blood pressure medicine for five months. Is this the time for an inquiry there?",
+"why": "The method looks for what ordinary households can do with what is at hand.",
+"opts": [
+{
+"t": "No. What people need is not within reach. Put the supply right first",
+"ok": true
+},
+{
+"t": "Yes. The shortage will show who copes best",
+"ok": false
+},
+{
+"t": "Yes, if only better-off households are visited",
+"ok": false
+},
+{
+"t": "Yes, since inquiries need no medicine",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.4"
+],
+"q": "Home visits began last month. Why wait before an inquiry?",
+"why": "The method needs households that have clearly succeeded.",
+"opts": [
+{
+"t": "Nobody has yet been under control for long enough to learn from",
+"ok": true
+},
+{
+"t": "The Register cannot list households in its first year",
+"ok": false
+},
+{
+"t": "The guide forbids inquiries in new projects",
+"ok": false
+},
+{
+"t": "Leaders are never ready in the first month",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.4"
+],
+"q": "Why does a census-based project have an advantage in preparing an inquiry?",
+"why": "In the guide, teams had to weigh every child first.",
+"opts": [
+{
+"t": "Every adult's readings are already recorded, so those who have succeeded can be found",
+"ok": true
+},
+{
+"t": "It has more vehicles and staff than other projects",
+"ok": false
+},
+{
+"t": "It does not need the community's leaders again",
+"ok": false
+},
+{
+"t": "Its Register already describes each home, so no visits are needed",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.4"
+],
+"q": "How sure can a team be of what six household visits show?",
+"why": "Try each practice, watch the figures, and use a Barrier Analysis where it helps.",
+"opts": [
+{
+"t": "They give ideas to try and watch, not proof",
+"ok": true
+},
+{
+"t": "They prove what works for everyone",
+"ok": false
+},
+{
+"t": "They replace the survey",
+"ok": false
+},
+{
+"t": "They show nothing at all",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+}
+]

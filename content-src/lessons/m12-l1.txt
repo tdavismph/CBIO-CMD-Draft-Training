@@ -1,0 +1,310 @@
+comps: 12.1, 12.2, 12.3, 12.4
+source: CORE Group Nutrition Working Group. Positive Deviance/Hearth: A Resource Guide for Sustainably Rehabilitating Malnourished Children. Washington, DC, 2003. Chapters 1 to 5 (to about page 130): what positive deviance is; when the approach fits; the steps; wealth ranking by the community's own signs; how positive deviant families are identified and which are left out; the home visits of the inquiry; analysis; sharing results; Hearth sessions in brief; examples from several countries.
+source: Ira Stollak's Zoom meeting transcript, 25 November 2026, 17:32 to 17:37: one lesson can only introduce positive deviance (Ira Stollak); a positive deviance study in Mozambique found that treated water set the well-nourished children apart, and the project added work on water and hygiene (Tom Davis).
+source: Marsh DR, Schroeder DG, Dearden KA, Sternin J, Sternin M. The power of positive deviance. BMJ 2004;329:1177-1179 (the approach in general: people who achieve an unexpected good outcome despite high risk). Improving Regional Blood Pressure Control: a Positive Deviance Tiered Intensity Approach. Journal of General Internal Medicine 2021;36(6):1591-1597, doi:10.1007/s11606-020-06480-z (the approach applied to blood pressure control across health systems: the practices of the best-performing system were shared, and control rose from 67 to 74 percent over four years). Both were found by web search on 25 December 2026 and read in summary only.
+source: CMD Register, build 0.65: each person's readings over time; the report by Care Group and the page Care Groups compared. Ghana work plan of 14 December 2026: cooking demonstrations and support groups hosted by congregations.
+unverified: The CORE Group guide was read through a reading tool, in three parts and in paraphrase, to about page 130. Figures to check against the guide: at least four positive deviant and two negative deviant families visited; teams of two or three; visits of no more than two hours; under a week for the inquiry.
+unverified: The guide is about child malnutrition. Everything in this lesson that applies the method to adults with high blood pressure or diabetes was written for this course: the definition of a positive deviant household, the list of households to leave out, the four kinds of practice to look at, the questions for deciding whether an inquiry fits, and the examples. No study was read of a Positive Deviance Inquiry in households for these conditions. This lesson needs review by Tom Davis and Ira Stollak, and by a clinician, before anyone acts on it.
+unverified: Blood pressure control depends on the medicine and the dose as well as on what a household does. The lesson says so, and limits the inquiry to practices within a household's reach. That limit is the course's own.
+unverified: The neighborhood of "Adom Junction", its six households and the scenario in the practice are invented.
+
+== intro | Welcome
+V: icon | guide
+* An add-on module, in one lesson
+* Some people keep their blood pressure under control with no more than their neighbors have
+* How to find out what they do
+* When an inquiry is worth doing
+N: Welcome to Module 12. This is an add-on module for coordinators and managers. It has one lesson, and one lesson can only introduce the subject.
+In almost every poor community, a few families do better than their neighbors with the same means. What are they doing?
+A Positive Deviance Inquiry is a way to find out. It was developed for child malnutrition, where it looks for poor families whose children are growing well.
+This lesson explains the method as its guide describes it. Then it asks how the same reasoning could serve a project on high blood pressure and diabetes. That second part is this course's own proposal. It has not been tested, and it is marked as such wherever it appears.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+In a neighborhood, most people on medicine for high blood pressure are still not under control. A project wants to know what helps. Whom should it learn from first?
+MCQ[12.1]: Most people on medicine in a neighborhood are not under control. Whom should the project learn from first?
++ Ordinary households there in which a person has stayed under control
+- A specialist from the teaching hospital
+- The richest households in the neighborhood
+- The households where control is worst
+! Ordinary households that succeed have found something that works with what everyone has. The richest can do things others cannot afford.
+
+== teach | The idea
+V: compare | Brought from outside: May cost more than families have, May not fit local foods and customs, Stops when the project leaves || Found inside the community: Already affordable here, Already accepted here, Neighbors can see that it works
+* "Deviant" means only: different from most
+* "Positive": the difference is a good one
+* The answer is already in the community
+N: The word "deviant" simply means different from most. A positive deviant is a person whose unusual practice gives a better result than the neighbors get, with the same means and the same risks.
+In child nutrition, where the method began, the positive deviant family is a poor family, by the village's own standard, whose child is well nourished.
+The idea behind the method is that some solutions already exist in the community. They only need to be found. The guide to the method argues that such solutions last longer than those brought in from outside. They are already affordable here. They are already acceptable here. And neighbors can see with their own eyes that they work.
+The findings are often surprising. In Vietnam, poor families with well-nourished children were adding tiny shrimps and greens gathered free from the rice fields. In Mali, a child who ate from his own bowl did better than a child who shared the family plate.
+Sometimes the difference is not what anyone expected. In one project in Mozambique, Tom Davis reports, the families whose children were growing well were the ones who treated their drinking water. The project added work on water and hygiene to its plan.
+The same reasoning has been used well beyond nutrition. One published example is close to this work. A group of health systems in the United States found the one among them with the best blood pressure control, learned what it did, and shared those practices. Control across the group rose from 67 to 74 percent in four years. That study looked at clinics. This lesson asks the question of households.
+
+== teach | The same question for this work
+V: steps | Who has stayed under control, with no more than the neighbors have? ; What do they do each day that others do not? ; Could every household do the same? ; How do we share it?
+| In child nutrition | In this work, as this course proposes |
+| A poor family whose child is well nourished | An ordinary household in which a person on treatment has stayed under control |
+| What the child is fed, and how | How the medicine is taken, how food is cooked, how the person gets to the clinic |
+| Every child is weighed | Every adult's readings are already in the Register |
+* This table is the course's own proposal
+* Control also depends on the medicine and the dose
+* Look only for what a household can do
+N: How might the idea apply here? This slide is the course's own proposal.
+A positive deviant household would be an ordinary household, no better off than its neighbors, in which a person with high blood pressure has stayed under control for many months. Or a person with diabetes whose clinic results are good.
+The inquiry would ask what that household does each day that others do not. Where are the tablets kept? Who reminds? How is the food seasoned? How does the person get to the clinic, and what happens when the tablets run out?
+One caution comes first. Blood pressure control does not depend on the household alone. It depends on the medicine and the dose, which the clinician chooses. A person may be under control because the condition is mild, or because the first medicine happened to suit. So an inquiry of this kind cannot say how to treat. It can only find practices within a household's reach that help people stay on treatment and live with it.
+The same question can be asked one level up, with no home visits at all. The Register's page Care Groups compared shows which Care Group has the best results under the same conditions. What does its Leader Neighbor Trainer (Care Group Promoter) do that others do not? Within it, is there a Leader Neighbor (Care Group Volunteer) whose neighbors reach the clinic more often than anyone else's? A visit to their work may teach more than any outside adviser.
+A census-based project has an advantage that the guide's authors had to work for. They weighed every child. Here, every adult's readings are already recorded.
+
+== teach | When an inquiry is worth doing
+V: steps | Are many people affected? ; Is what they need within reach locally? ; Are the community's leaders committed? ; Can everyone be measured and followed?
+| It fits where | It does not fit where |
+| Many people are affected | Few people are affected |
+| What is needed can be had locally by ordinary households | What is needed cannot be had at all, such as medicine that the clinic never has |
+| Leaders and households want it | Leaders are not committed |
+| Some households have clearly succeeded | Almost nobody has |
+* The guide's own tests, in its own field
+* Fitted to this work by the course
+N: The method does not suit every place. The first chapter of the guide helps a manager decide. For child nutrition, it asks four things.
+Are many children malnourished? The guide suggests at least thirty of every hundred, counting mild cases. Where there are few, the effort is better spent elsewhere.
+Is affordable food to be had locally? The method looks for what poor families can do with what is at hand. Where there is too little at hand, it does not fit.
+Are the leaders committed? The guide is blunt: if the community's leaders do not want it, do not begin.
+Can every child be weighed and followed?
+Fitted to this work, the same four tests might read as follows.
+Are many people affected? In most places, yes. More than three adults in ten have high blood pressure, and few are under control.
+Is what people need within reach? If the clinic has no medicine for months, no household practice will bring control, and the inquiry would be unfair to everyone. Put the supply right first.
+Are the leaders committed?
+Can everyone be measured and followed? With a census and a Register, yes.
+A fifth test belongs to any positive deviance study. Are there households that have clearly succeeded? In the first months of a project there may be none. The inquiry belongs later, when some people have been under control for half a year or more.
+
+== teach | Finding the households
+V: steps | List people on treatment who have stayed under control ; Rank households by wealth, with the community's own signs ; Keep ordinary households ; Remove those with a special advantage ; Ask each household's permission
+| Positive deviant household | Left out |
+| Ordinary or poor, by the neighborhood's standard | A household with help others lack, such as a relative who is a nurse |
+| A person on treatment, under control for six months or more | A person whose pressure was only slightly raised at the start |
+| Typical of the neighborhood in work and means | A person treated privately, at a cost few could pay |
+N: How are the households found? In the guide, the team weighs every child and then ranks every household by wealth. The community sets the signs of being poor, since they differ from place to place. In Mali the sign was livestock. In Guatemala it was footwear. Poor families whose child is well nourished are the candidates.
+Then the team removes those with a special advantage. The guide leaves out a first-born or only child, families who receive food from a program, and families helped by a wealthy relative. The family should be typical of the village.
+The team also looks for the opposite case: families who are not poor, and whose child is malnourished. The guide calls them negative deviants. They show that money alone is not the answer.
+For this work, the course proposes the same steps. From the Register, list the people on treatment who have been under control at several visits, over six months or more. With community members, rank the households by the neighborhood's own signs. Keep the ordinary ones. Leave out a household with a nurse in the family, a person treated privately at a cost few could pay, and a person whose pressure was only slightly raised at the start.
+For comparison, look for better-off households in which a person on treatment is still not under control.
+Two rules of respect. Never tell a household that it is a positive or a negative deviant. The guide suggests speaking of "model behaviors". And here a second rule applies: a condition is private. The Register may be used to find households only as people agreed, each household is asked for permission, and neighbors are never told why one house was visited and another was not.
+
+== teach | The inquiry
+V: icon | houses ; listen
+| What the team looks at | Examples |
+| Medicine | Where it is kept, when it is taken, who reminds, what happens when it runs out |
+| Food and drink | Who cooks, what goes into the pot, salt and cubes at the table, sweet drinks |
+| The day | Walking, work, rest, tobacco and alcohol |
+| The clinic and support | How the person gets there, who goes along, the insurance card, family and faith |
+* At least four positive deviant households, and at least two for comparison
+* Two or three visitors, at the time of cooking and eating
+* Watch, as well as ask
+N: The inquiry itself is a set of home visits.
+In the guide, the team visits at least four positive deviant families. It also visits at least two families for comparison.
+The team includes community members together with project staff. They are trained for up to two days, with practice.
+Two or three people make each visit, each with one task: one asks, one watches, one writes. More than three crowd a home.
+The visit is timed for the preparation of a meal and the eating of it, and lasts no more than two hours. This matters. People describe what they think they do. The team needs to see what is done. How many cubes go into the pot? Is salt on the table? Where are the tablets, and are they taken while the team is there?
+The guide's team looks at four kinds of practice for a child: feeding, caring, hygiene and health care. For this work the course proposes four of its own: medicine, food and drink, the day, and the clinic and support. The table gives examples.
+The visitors come as learners. They do not teach during the visit, and they set their own theories aside. They ask the person in care, and also the one who cooks and the one who reminds.
+In the guide, the whole inquiry, with training, visits and a day to bring the findings together, takes less than a week.
+
+== teach | From findings to action
+V: steps | List what the positive deviant households do ; Keep what several of them do, and the others do not ; Keep only what every household could do ; Show the findings to the community, without names ; Use them in group lessons, home visits and cooking sessions
+* A picture built from several households
+* How a food is prepared may matter as much as the food
+* A handful of households gives ideas to test, not proof
+N: After the visits, the team sits down with all its notes.
+It lists what the positive deviant households do. It keeps the practices that several of them share, and that the comparison households do not. The differences can be small. The guide notes that the same vegetable may help in one home because it is chopped fine enough for a small child to eat. Here it might be a stew seasoned with smoked fish and herbs in place of cubes, or tablets kept beside the kettle.
+Then comes a test. Could every household in the community do this? A practice that depends on something only a few have is set aside.
+What remains is a short list of local practices: a picture built from several households, not the habits of one.
+The team shows the findings to the community, and the community discusses what to do. No household is named.
+In the guide's full method, the next step is called Hearth. Caregivers of malnourished children meet in a neighbor's home for twelve days, cook together with the foods the inquiry found, and feed the children. This course does not propose Hearth for adults. But the idea behind it fits what the Ghana plan already has: cooking demonstrations and support groups, hosted by congregations. A recipe that neighbors already cook, shown by the neighbor who cooks it, is the kind of thing an inquiry can supply.
+Be modest about what was found. Six households are not a study. They give ideas, and each idea is then tried and watched. A Barrier Analysis, from Module 11, can test whether a practice really sets Doers apart.
+Two cautions from the guide. Do an inquiry in each community, since foods and customs differ. And repeat it in another season, when different foods are to be had.
+
+== practice | Practice: find the positive deviant households
+V: icon | family
+| Household | Standing | The person on treatment | Other facts |
+| A | Ordinary | Under control for 8 months | Sells at the market, like many |
+| B | Ordinary | Under control for 7 months | A daughter is a nurse and brings the medicine |
+| C | Well off | Under control for a year | Owns two shops |
+| D | Ordinary | Under control for 9 months | Sees a private doctor, paid by an uncle abroad |
+| E | Well off | Not under control | Owns taxis |
+| F | Poor | Under control for 10 months | Farms, like many |
+N: In the neighborhood of Adom Junction, community members have ranked the households, and the Register shows who is under control. Here are six households that agreed to take part. Sort them.
+SORT[12.2]: Sort the six households of Adom Junction.
+@ Visit as a positive deviant household | Visit for comparison | Leave out
+A: Household A: ordinary, under control for 8 months, typical work
+A: Household F: poor, under control for 10 months, typical work
+B: Household E: well off, not under control
+C: Household B: ordinary, under control, a daughter who is a nurse brings the medicine
+C: Household C: well off, under control
+C: Household D: ordinary, under control, a private doctor paid from abroad
+! A positive deviant household is ordinary, typical, and has succeeded without a special advantage. A nurse in the family and money from abroad are advantages. A well-off household where control has not been reached is the comparison.
+MCQ[12.2]: Only two households in Adom Junction qualify. The guide asks for at least four. What should the team do?
++ Join the inquiry with a closely linked neighborhood, and look again at the lists
+- Count Household D as well, to make up the number
+- Visit each of the two twice, at different meals
+- Add the shop owner's household and one other
+! The guide allows closely linked communities to share an inquiry. Do not loosen the rules that make a household comparable to its neighbors.
+MATCH[12.3]: Match each kind of practice to what the team looks at.
+Medicine => Where it is kept, when it is taken, who reminds
+Food and drink => Who cooks, what goes into the pot, salt at the table
+The day => Walking, work, rest, tobacco and alcohol
+The clinic and support => How the person gets there, who goes along, the insurance card
+! These four are the course's own proposal for this work. The guide's four, for a child, are feeding, caring, hygiene and health care.
+
+== practice | Practice: is an inquiry worth doing here?
+V: scene | meeting
+N: You coordinate projects in three areas. A funder has heard of positive deviance and asks you to use it everywhere. Choose what you do.
+SCEN[12.4]: Three areas
+# start: In Area 1, home visits have run for a year, the clinic has medicine, about a quarter of the people on treatment are under control, and the leaders want to know what helps. In Area 2, the clinic has had no blood pressure medicine for five months. In Area 3, home visits began last month. :: The funder's officer :: "Positive deviance works. Do it in all three areas this quarter."
+> "It fits Area 1 well. Let me go through why it does not fit the other two yet, and what we would do there." -> explain
+> "Certainly. All three areas, starting next month." -> all
+# all (bad): Effort in the wrong places :: In Area 2 the team finds almost nobody under control, because there is no medicine. In Area 3 nobody has been on treatment long enough to say. A quarter goes by before Area 1, where there was something to learn, is reached.
+# explain: You explain that the method needs households that have clearly succeeded, and the means to succeed within reach. :: The funder's officer :: "Then in Area 1, can your nurse simply write the advice? It would save the week of visits."
+> "The visits are the method. They show us what ordinary households here already do, and the community sees it for itself. We will ask each household's permission, and name nobody." -> good
+> "Yes. The nurse will write advice for all of Area 1." -> advice
+# advice (bad): Good advice that few can follow :: The advice names foods and routines that fit the nurse's own life. People listen at the group lesson, and at home they return to what they can manage. The practices that neighbors had already found were never looked for.
+# good (good): The inquiry where it fits :: In Area 1, small teams of staff and community members visit households at mealtimes, with permission. The findings go into group lessons and the congregations' cooking sessions, with no names. For Area 2, you take the empty shelf to the district. In Area 3, you wait until there is something to learn from.
+FLIP[12.1]: Recall Module 12. Say each answer aloud before you turn the card.
+In child nutrition, what is a positive deviant family? => A poor family whose child is well nourished => Poor by the standard of its own village.
+Why does the method look inside the community for solutions? => What ordinary households there already do is affordable, accepted, and can be seen to work => Nothing from outside is needed.
+Why are the home visits timed for the cooking and eating of a meal? => So that the team can see what is done => Not only hear what is said.
+Which test is applied to the list of practices? => Could every household in the community do this? => A practice that only some can afford is left out.
+POLL: How ready are you to decide whether a Positive Deviance Inquiry fits your area?
+- Not yet => Look again at the table of where an inquiry fits and where it does not.
+- I could judge whether it fits => Check your own figures and your clinic's supply against that table.
+- I could help find the households => Repeat the practice on finding the positive deviant households.
+- I could lead an inquiry => Obtain the CORE Group guide, and plan the steps with someone who has used the method.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a household asks why the team wants to watch a meal? || Say that the team is learning how households here manage their health day by day, and that it is visiting several homes. Do not say that the household is a model, or that it is a poor example. Do not say who else is being visited.
+W: What if the team finds a remedy or a food that staff doubt? || Look more closely before setting it aside or passing it on. Note how it is prepared and used. Ask a clinician. Nothing that replaces the clinic's medicine goes on the list.
+W: What if the best results all come from one Leader Neighbor's group? || That is a finding too. Go and see how she works: how she takes a reading, how she plans clinic visits with people, how she follows up. Ask her to show the others at a Care Group meeting.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MATCH[12.1]: Match each term from the guide to its meaning.
+Positive deviant family => A poor family, by local standards, whose child is well nourished
+Negative deviant family => A family that is not poor, whose child is malnourished
+Wealth ranking => The community decides what counts as poor, with signs that fit the place
+! The inquiry learns from the first kind of family. What they already do is affordable, accepted, and can be seen to work.
+
+MCQ[12.1]: Why does the method look inside the community for solutions?
++ What ordinary households here already do is affordable, accepted, and can be seen to work
+- Advice from outside is always wrong for a community
+- An inquiry inside the community costs nothing at all
+- The guide does not allow outside experts to take part
+! Solutions found in the community tend to last.
+
+MCQ[12.1]: For which problem was the Positive Deviance Inquiry developed?
++ Child malnutrition
+- High blood pressure in adults
+- Malaria in pregnancy
+- Road injuries
+! Its use for high blood pressure and diabetes in households is this course's proposal, and has not been tested.
+
+MCQ[12.1]: Why can an inquiry in households not tell a clinic how to treat?
++ Control also depends on the medicine and dose, which the clinician chooses
+- Households never tell the truth about medicine
+- Clinics are not allowed to read reports
+- The guide forbids contact with clinics
+! The inquiry looks only for practices within a household's reach.
+
+MCQ[12.2]: In the guide, why is a first-born or only child left out when choosing positive deviant families?
++ One child is easier to feed and care for, so the family is not comparable with most
+- First-born children are rarely well nourished
+- The method is meant for large families only
+- An only child is not weighed
+! The family must be typical, without a special advantage.
+
+MCQ[12.2]: An ordinary household has a person under control whose daughter, a nurse, brings the medicine each month. Is it a positive deviant household?
++ No. The nurse in the family is an advantage that others lack
+- Yes. The person is under control and the household is ordinary
+- Yes, if the daughter agrees to take part
+- Yes, but only in months when she is away
+! The method looks for what a household achieves with what everyone has.
+
+MCQ[12.2]: Who decides what counts as "poor" in the wealth ranking?
++ The community, with signs that fit the place
+- The funder
+- A national poverty line only
+- The interviewer, by looking at the house
+! In Mali the sign was livestock. In Guatemala it was footwear.
+
+MCQ[12.2]: What must happen before a team visits a household found through the Register?
++ The household is asked for permission, and neighbors are not told why it was chosen
+- The household's name is announced at a community meeting
+- The household's readings are shown to its neighbors
+- Nothing. The Register gives the team the right to visit
+! A condition is private. The Register is used only as people agreed.
+
+ORDER[12.3]: Put the steps in order.
+Decide whether the method fits, with the community's leaders
+List who has succeeded, and rank households by wealth
+Identify positive deviant households
+Visit homes at mealtimes
+List the practices that every household could do
+Share the findings and put them to use
+! Decide, prepare, visit, analyse, and act.
+
+MCQ[12.3]: Why are the home visits timed for the cooking and eating of a meal?
++ So that the team can see what is done, not only hear what is said
+- So that the team can share the meal
+- Because people are away at other times
+- So that the visit is short
+! People describe what they think they do. The team needs to watch.
+
+MCQ[12.3]: What does a Positive Deviance Inquiry produce?
++ A short list of local practices that successful ordinary households use, and that every household could use
+- A rate of control for the community, to compare with others
+- A list of households to blame for poor results
+- A diet plan drawn up by experts for every community alike
+! The list is built from several households and shaped into lessons, visits and cooking sessions.
+
+MCQ[12.3]: After the list of practices is made, which test is applied?
++ Could every household in the community do this?
+- Is it the practice the staff expected?
+- Is it used in the capital?
+- Is it the most expensive?
+! A practice that only a few could afford is set aside.
+
+MCQ[12.4]: A clinic has had no blood pressure medicine for five months. Is this the time for an inquiry there?
++ No. What people need is not within reach. Put the supply right first
+- Yes. The shortage will show who copes best
+- Yes, if only better-off households are visited
+- Yes, since inquiries need no medicine
+! The method looks for what ordinary households can do with what is at hand.
+
+MCQ[12.4]: Home visits began last month. Why wait before an inquiry?
++ Nobody has yet been under control for long enough to learn from
+- The Register cannot list households in its first year
+- The guide forbids inquiries in new projects
+- Leaders are never ready in the first month
+! The method needs households that have clearly succeeded.
+
+MCQ[12.4]: Why does a census-based project have an advantage in preparing an inquiry?
++ Every adult's readings are already recorded, so those who have succeeded can be found
+- It has more vehicles and staff than other projects
+- It does not need the community's leaders again
+- Its Register already describes each home, so no visits are needed
+! In the guide, teams had to weigh every child first.
+
+MCQ[12.4]: How sure can a team be of what six household visits show?
++ They give ideas to try and watch, not proof
+- They prove what works for everyone
+- They replace the survey
+- They show nothing at all
+! Try each practice, watch the figures, and use a Barrier Analysis where it helps.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 12 has the questions for deciding whether an inquiry fits, the rules for choosing households, and the steps of the inquiry.
+The team study guide helps you decide whether to plan one. For the full method as it was developed, obtain the CORE Group guide, which holds the forms.

@@ -755,7 +755,11 @@
 "M"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1887,
+"audio": [],
+"bankModule": 12
 }
 ]
 },
@@ -2504,5 +2508,5 @@
 ]
 }
 },
-"version": "1f9f7f1d0b"
+"version": "c6e32d76bb"
 }

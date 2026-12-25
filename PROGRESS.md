@@ -235,7 +235,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m12-l1 | Positive Deviance Inquiry | M | not started | none |
+| m12-l1 | Positive Deviance Inquiry | M | checked | none |
 
 ## Other pieces
 
