@@ -215,8 +215,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m20-l1 | Final assessment for coordinators, managers and Promoters | M N | not started | none |
-| m20-c1 | Final check for Leader Neighbor Trainers and Leader Neighbors | T L | not started | none |
+| m20-l1 | Final assessment for coordinators, managers and Promoters | M N | checked | none |
+| m20-c1 | Final check for Leader Neighbor Trainers and Leader Neighbors | T L | checked | none |
 
 ### Module 11: Barrier Analysis (Level 3, optional)
 

@@ -1,0 +1,85 @@
+{
+"id": "m20-c1",
+"comps": [],
+"sources": [
+"Course assessment plan: ten spoken questions drawn from the short lessons, with a pass standard of 80 percent. The list of supervised practice checklists built into this course."
+],
+"unverified": [
+"The pass standard and the supervised practice checklists are default decisions of this draft. They need the agreement of CBIO-IGH and IGHA."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Your final check",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Your final check",
+"nar": "Welcome. You have come to the end of the course. Well done.\nThis lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).\nYou have learned about the map and the count of every home. You have learned the warning signs. You have learned how to take a blood pressure, and the steps of a home visit. You have learned how to lead your group lesson, how to help a person reach the clinic, and how to use your own numbers.\nNow there is one last check."
+},
+{
+"id": "s02",
+"sec": "teach",
+"title": "Ten questions",
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Ten questions. Listen, then tap.",
+"nar": "The final check has ten questions. They come from the lessons you have done.\nIt works like the checks at the end of each lesson. Listen to the question. Listen to the answers. Then tap the answer you think is best.\nYou have one try at each question. Then you will hear if it was right, and why."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "To pass",
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Eight right out of ten",
+"nar": "To pass, you need eight right answers out of ten.\nDo not worry if you do not pass the first time. You can try again right away. The questions will change.\nIf a question is hard, go back and listen to that lesson again."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Your work is watched too",
+"visual": {
+"type": "icon",
+"args": [
+"clipboard ; handshake"
+]
+},
+"cap": "Someone will watch you work",
+"nar": "Some things cannot be shown on a tablet.\nSo someone will also watch you at work. For a Leader Neighbor it is her Trainer. For a Trainer it is the nurse, who is called the Promoter (nurse supervisor) in the Register.\nShe will watch you greet a household. She will watch you take a blood pressure. She will watch a home visit, and your group lesson. She will see how you record a serious event.\nShe has a list. She marks each step yes or no. Then she tells you what you did well, and one thing to do better.\nThis is not to catch you out. It is to help you grow."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "After the check",
+"visual": {
+"type": "icon",
+"args": [
+"heart"
+]
+},
+"cap": "Keep learning. Keep visiting.",
+"nar": "When you pass, you can get a paper that says you finished the course. Ask your Trainer to help you print it.\nYou can come back to any lesson at any time.\nYour tablet has its own training too, called the Register Training. It shows each page of the Register, one step at a time.\nThank you for the work you do for your neighbors. Every visit matters.\nTap Next to start the final check."
+}
+],
+"module": 20,
+"title": "Final check for Leader Neighbor Trainers and Leader Neighbors",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 383
+}

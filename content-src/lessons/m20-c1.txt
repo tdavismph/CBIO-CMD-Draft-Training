@@ -1,0 +1,43 @@
+comps:
+source: Course assessment plan: ten spoken questions drawn from the short lessons, with a pass standard of 80 percent. The list of supervised practice checklists built into this course.
+unverified: The pass standard and the supervised practice checklists are default decisions of this draft. They need the agreement of CBIO-IGH and IGHA.
+
+== intro | Your final check
+V: icon | guide
+C: Your final check
+N: Welcome. You have come to the end of the course. Well done.
+This lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).
+You have learned about the map and the count of every home. You have learned the warning signs. You have learned how to take a blood pressure, and the steps of a home visit. You have learned how to lead your group lesson, how to help a person reach the clinic, and how to use your own numbers.
+Now there is one last check.
+
+== teach | Ten questions
+V: icon | question
+C: Ten questions. Listen, then tap.
+N: The final check has ten questions. They come from the lessons you have done.
+It works like the checks at the end of each lesson. Listen to the question. Listen to the answers. Then tap the answer you think is best.
+You have one try at each question. Then you will hear if it was right, and why.
+
+== teach | To pass
+V: icon | check
+C: Eight right out of ten
+N: To pass, you need eight right answers out of ten.
+Do not worry if you do not pass the first time. You can try again right away. The questions will change.
+If a question is hard, go back and listen to that lesson again.
+
+== teach | Your work is watched too
+V: icon | clipboard ; handshake
+C: Someone will watch you work
+N: Some things cannot be shown on a tablet.
+So someone will also watch you at work. For a Leader Neighbor it is her Trainer. For a Trainer it is the nurse, who is called the Promoter (nurse supervisor) in the Register.
+She will watch you greet a household. She will watch you take a blood pressure. She will watch a home visit, and your group lesson. She will see how you record a serious event.
+She has a list. She marks each step yes or no. Then she tells you what you did well, and one thing to do better.
+This is not to catch you out. It is to help you grow.
+
+== teach | After the check
+V: icon | heart
+C: Keep learning. Keep visiting.
+N: When you pass, you can get a paper that says you finished the course. Ask your Trainer to help you print it.
+You can come back to any lesson at any time.
+Your tablet has its own training too, called the Register Training. It shows each page of the Register, one step at a time.
+Thank you for the work you do for your neighbors. Every visit matters.
+Tap Next to start the final check.

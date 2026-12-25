@@ -1,0 +1,163 @@
+{
+"id": "m20-l1",
+"comps": [],
+"sources": [
+"Course assessment plan, which follows the course outline of 28 November 2026 (\"Assessment and certificates\") and Ira Stollak's notes on the asynchronous training. The list of supervised practice checklists is the one built into this course (content-src/checklists.json)."
+],
+"unverified": [
+"The pass standard of 80 percent, the two levels of the practitioner certificate and the list of supervised practice checklists are default decisions of this draft (DECISIONS.md). They need the agreement of CBIO-IGH and IGHA.",
+"The rule that a practice checklist is passed with 80 percent and with every line marked \"must\" answered yes is carried over from the first CBIO+ course. The checklists themselves have not been tried with learners.",
+"The advice on what to do after the course was written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "The final assessment",
+"points": [
+"Twenty questions from your whole path",
+"One try at each question",
+"Pass with 80 percent",
+"Then your certificate"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to the last module of the core course.\nYou have worked through the principles of CBIO plus, the steps of setting up a program, the census, the baseline, home visits, Care Groups, the work with the clinic, supervision and the review of data. Coordinators and managers have also looked at the budget, the handover and the final evaluation.\nThis short lesson explains the final assessment and the certificates. It has no questions of its own. When you reach the end, the final assessment opens."
+},
+{
+"id": "s02",
+"sec": "teach",
+"title": "What the final assessment covers",
+"points": [
+"Drawn from every module in your path",
+"A Promoter is not asked a coordinator's questions",
+"Paper and pencil for calculations"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Ten questions of knowledge, from the lessons in your path ; Ten situations, from the unit tests in your path ; Add-on modules, if you chose them"
+]
+},
+"nar": "The final assessment has twenty questions.\nTen are questions of knowledge. They are drawn from the question banks of every module in your path.\nTen are situations, like those in the unit tests. In each one you choose what you would do, or work out a figure.\nThe questions fit your role. A Promoter (nurse supervisor) is not asked the questions meant for coordinators and managers only. If you chose an add-on module, Barrier Analysis or the Positive Deviance Inquiry, some questions may come from it.\nKeep paper and a pencil beside you. Some questions need a calculation."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "How it works",
+"points": [
+"No time limit",
+"Your score stays on this device"
+],
+"visual": {
+"type": "steps",
+"args": [
+"One try at each question ; The correct answer and the reason are shown after each ; Pass with 80 percent ; If you do not pass, try again with different questions"
+]
+},
+"nar": "You have one try at each question. After each answer, you see whether it was correct, and the reason.\nThere is no time limit. Read each question with care.\nYou pass with eighty percent or more.\nIf you do not pass, you may try again at once. You will see different questions. Before you do, look at which questions you missed, and return to those lessons.\nYour answers and your score stay on this device. Nothing is sent to anyone."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The certificates",
+"points": [
+"Made on this device as a PDF",
+"Marked DRAFT in this version of the course",
+"Add-on modules are named on the certificate"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Introduction to CBIO plus: Level 1 lessons and unit test 1 ; Practitioner, level one: all core lessons, unit tests and the final assessment ; Practitioner, level two: level one, and supervised practice in the field"
+]
+},
+"nar": "The course gives three certificates.\nThe first is the Introduction to CBIO plus. You earn it when you have passed the Level 1 lessons in your path and the first unit test.\nThe second is the Practitioner certificate, level one. You earn it when you have passed every core lesson and unit test in your path, and the final assessment. It shows knowledge and decisions demonstrated online.\nThe third is the Practitioner certificate, level two. It adds supervised practice in the field, which the next slide explains.\nAdd-on modules that you have completed are named on the certificate.\nEach certificate is made on this device as a PDF. In this version of the course, every certificate is marked DRAFT.\nThis course teaches the cardiometabolic version of CBIO plus, with Ghana as its example. The certificate says what you have learned. It does not license anyone to measure blood pressure, to test blood sugar or to treat. Each country's health service decides who may do those things."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Supervised practice",
+"points": [
+"A supervisor observes the real task",
+"Each line is marked yes or no",
+"Pass: 80 percent, with every \"must\" line marked yes"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard ; handshake"
+]
+},
+"table": [
+[
+"Checklist",
+"Who is observed"
+],
+[
+"A. Introducing the program at a home",
+"Promoter, Trainer, Leader Neighbor"
+],
+[
+"B. Measuring blood pressure and waist",
+"Promoter, Trainer, Leader Neighbor"
+],
+[
+"C. Monthly home visit with the Register",
+"Trainer, Leader Neighbor"
+],
+[
+"D. Reporting an event, a death or a move",
+"Trainer, Leader Neighbor"
+],
+[
+"E. Review interview after a death or serious event",
+"Promoter"
+],
+[
+"F. Leading a group lesson",
+"Trainer, Leader Neighbor"
+],
+[
+"G. Supervision feedback",
+"Promoter, Trainer"
+]
+],
+"nar": "Some skills cannot be shown on a screen. A blood pressure reading, a home visit, a talk with a grieving family: these have to be seen.\nFor the level two certificate, a supervisor observes you at the real task, or with a practice household, and marks a checklist. Each line is marked yes or no. The score is worked out as you learned in Module 17. You pass a checklist with eighty percent, and with every line marked \"must\" answered yes.\nThe table shows the checklists and who is observed with each. Leader Neighbor Trainers (Care Group Promoters) and Leader Neighbors (Care Group Volunteers) are observed on most of them, since they do most of the work in homes. In this draft there is no practice checklist for coordinators and managers.\nThe supervisor enters the score on the page called Supervised practice.\nThese course checklists are short, and are for the certificate. They do not replace the Register's two checklists, which Trainers and Promoters use all year.\nThe printed checklists are on the Materials page. The role-play kits there let a team rehearse before going to real households."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "After the course",
+"points": [
+"The course is a beginning",
+"Ghana was the example. Your project's own decisions come from your team"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Keep the job aids where you work ; Use the team study guides to adapt the course to your project ; Rehearse with the role-play kits ; Work through the CMD Register Training for your role ; Tell us what was unclear or wrong"
+]
+},
+"nar": "A course is a beginning. The work is in the communities.\nKeep the job aids where you work. Each is two pages, made to be printed.\nUse the team study guides. Each one turns a module into decisions for your own project: your ratios, your visit schedule, your calendar of meetings. Ghana's plan was the example throughout. Yours may differ in who measures, who tests blood sugar, how often people are visited, and what the clinic can offer.\nRehearse with the role-play kits before each new activity.\nIf your project uses the CMD Register, work through the Register Training for your role. It teaches each screen, step by step, in a practice copy.\nCome back to any lesson when you need it. Your progress is kept on this device.\nAnd tell the course team what was unclear, or wrong, or missing. This is a draft, and it will be corrected with what learners report.\nWhen you select Next, the final assessment opens. Take your time.",
+"links": [
+{
+"t": "Open the CMD Register Training",
+"u": "https://tdavismph.github.io/CMD-Register-Training/"
+}
+]
+}
+],
+"module": 20,
+"title": "Final assessment for coordinators, managers and Promoters",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 782
+}

@@ -278,5 +278,35 @@
   "best": 30,
   "note": "",
   "date": "2026-12-25"
+ },
+ {
+  "id": "final",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 20,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "final",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 20,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "final",
+  "role": "C",
+  "mode": "right answers",
+  "ok": false,
+  "items": 0,
+  "best": null,
+  "note": "no items shown; not passed (best undefined);",
+  "date": "2026-12-25"
  }
 ]
