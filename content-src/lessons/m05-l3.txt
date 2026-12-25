@@ -1,6 +1,4 @@
 comps: 5.5, 5.6
-source: CBIO+ Project Budget Calculator (version of 25 December 2026): the "Download Excel budget" and "Save this page" buttons, and the README of the CBIOtools repository, which describes the workbook.
-source: The sample workbook for 2,400 households published with the calculator: the layout of the Budget sheet (drivers, line items, subtotals, reserve, total, total in local currency, in-kind note) and of the Settings sheet.
 source: Tom Davis's notes of the meeting of 20 November 2026, in the outline document: download the spreadsheet and change what needs to change, for example add per diems, add other materials and add a line for exchange-rate losses.
 source: Ira Stollak's comments on the outline: comment 4 (a staff skill inventory shows which tasks need outside help); comment 6 (budget for the baseline and continuing formative research); comment 13 (a budget for each task, such as the census, linked to the overall budget).
 source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9: the manager reviews financial reports so that resources are used in line with the goals.
@@ -10,9 +8,10 @@ unverified: The advice to update the budget after the census and at the end of e
 unverified: The assignment is checked by the learner against a model answer. No reviewer sees it.
 unverified: The advice to compare spending with the budget each quarter, and to treat underspending as a sign to look into, was written for this lesson. Chapter 9 of the 2005 manual says only that financial reports are reviewed against goals.
 unverified: The lesson says "the Alliance" where the workbook's column reads "Cost to IGHA", and uses plain words for some other labels on the sheet.
-source: The workbook downloaded from the calculator's Cardiometabolic tab (drivers: population, persons per household, households per Leader Neighbor, Leader Neighbors per Trainer, Promoters, coordinators, tablets, share of adults aged 35 or older, blood pressure machines, months, stipend months, reserve rate). Ghana project narrative, version 8, section 6, and the answers to Barbara's questions (lines the Ghana budget added: Leader Neighbor stipends, census enumerators in pairs, a blood pressure machine for each worker, confirmatory tests).
-unverified: The description of the workbook follows the MCH lesson, which was written from a download of the maternal and child health tab. The Cardiometabolic download was not opened during this build; the list of its drivers is taken from the calculator's code. A reviewer should download it once and compare.
 unverified: The MCH course's budget slider exercise and its references are left out of this lesson.
+source: CBIO+ Project Budget Calculator (cbio-igh/CBIOtools, main branch, calculator dated 25 December 2026): the "Download Excel budget" and "Save this page" buttons, and the README of the CBIOtools repository, which describes the workbook.
+source: The workbook downloaded from the calculator's Cardiometabolic tab at its default settings on 25 December 2026 (`qa/_bcx.mjs` in the course repository repeats the download): two sheets, Budget and Settings; the heading and the two notes under it; 37 calculation drivers; seven columns (line item, unit cost, unit, number of units, cost to the implementing organization, cost to IGHA, total cost); ten categories, each with a subtotal; the subtotal, the reserve on the organization's lines, the total, the total in local currency and the in-kind note.
+unverified: The workbook was read with a script and recalculated in LibreOffice, where its total equalled the calculator's total on screen. It was not opened in Excel. The prices in it are placeholders from a draft budget, and differ between settings and from year to year.
 
 == intro | Welcome and recap
 V: icon | guide
@@ -45,6 +44,7 @@ LINK: Open the Budget Calculator | tools/budget-calculator/index.html
 N: Start in the calculator, with your scenario on the screen.
 First give the scenario a name. Use a name that says what it is, such as the area and the number of years. The name is written into the file.
 Then press Download Excel budget. Your browser saves a workbook. A workbook is a spreadsheet file with more than one sheet. This one has two: Budget and Settings.
+A note near the top of the Budget sheet says that the prices are placeholders. They differ between settings and change from year to year. Replace them with your own before you use the budget.
 Also press Save this page. This saves a copy of the calculator itself, with your figures already in it. When you open that copy later, you can go on testing changes from where you stopped. Keep it beside the workbook.
 There are two more buttons. Copy summary puts a short text version of the result on your clipboard, to paste into a message. Print makes a paper or PDF copy.
 Nothing you enter is sent anywhere. The calculation runs in your browser.
@@ -53,45 +53,47 @@ Nothing you enter is sent anywhere. The calculation runs in your browser.
 V: icon | clipboard
 | Part of the sheet | What it holds |
 | Heading | Organization, area, country, scenario and date |
-| Calculation drivers | Population, structure, share of adults aged 35 or older, length, reserve rate, exchange rate |
+| Calculation drivers | Population, structure, equipment shared, months of each stipend, the pace of the census, reserve rate, exchange rate |
 | Blue figures | Inputs you may change |
-| "Calculated" rows | Households, communities, staff at each level. Do not type over these |
+| Black figures marked "calculated" | Households, Leader Neighbors, Trainers, tablets, adults, machines. Do not type over these |
 N: Open the Budget sheet. The top of the sheet has a heading with the organization, the area, the country, the name of the scenario and the date.
-Below it is a block called Calculation drivers. A driver is an input that other figures depend on. Here you find the population, the people in a household, the households for each Leader Neighbor, the Leader Neighbors for each Leader Neighbor Trainer (Care Group Promoter), the number of Promoters (nurse supervisors) and coordinators, the spare tablets, the share of adults aged 35 or older, the number of volunteers who share one blood pressure machine, the length of the project, the months of stipends, the rate of the reserve and the exchange rate.
+Below it is a block called Calculation drivers. A driver is an input that other figures depend on. There are about three dozen. Here you find the population, the people in a household, the households for each Leader Neighbor, the Leader Neighbors for each Leader Neighbor Trainer (Care Group Promoter), the number of Promoters (nurse supervisors) and coordinators, the spare tablets, the share of adults aged 35 or older, and the number of people who share one blood pressure machine.
+You also find the shares used for blood sugar testing. You find the length of the project, and the months of each stipend: the full Leader Neighbor stipend, the lower one at the end, and the Trainer stipend. You find the drivers of the census: the pairs of enumerators, the households a pair completes in a three-hour shift, and the extra shifts for return visits. Last come the rate of the reserve and the exchange rate.
 Figures in blue are inputs. You may change them.
-Other rows in this block are marked as calculated. They hold the households, the Leader Neighbors, the Trainers, the tablets, the adults aged 35 or older and the blood pressure machines. Each is a formula built from the blue inputs. A formula is an instruction that tells the spreadsheet to work a figure out. Do not type over a calculated row. If you do, the formula is gone and the figure will no longer follow your inputs.
+Figures in black are calculated. They hold the households, the Leader Neighbors, the Trainers, the tablets, the adults aged 35 or older, the people who measure blood pressure and the machines. Each is a formula built from the blue inputs. A formula is an instruction that tells the spreadsheet to work a figure out. Do not type over a calculated figure. If you do, the formula is gone and the figure will no longer follow your inputs.
 This is the answer to the opening problem. To have forty Leader Neighbors, change a blue input. Do not type forty anywhere.
 
 == teach | The Budget sheet: the lines
-V: formula | Unit cost, times number of units, times years, gives the cost of a line
-* Each line has a unit cost, a unit, a number of units and a number of years
+V: formula | Unit cost, times number of units, gives the cost of a line
+* Each line has a unit cost, a unit and a number of units
 * Costs are split between your organization and the Alliance
 * Each category ends with a subtotal
 N: Below the drivers comes the budget itself.
-Each line has the name of the item, its unit cost, the unit, the number of units and the number of years. The unit says what is being counted: one Trainer for one month, one tablet, one person tested, one round of a survey.
-The cost of a line is the unit cost, times the number of units, times the number of years. For a line that comes once, the number of years is one.
-The number of units is usually a formula that points to a driver. The line for Trainer stipends takes the number of Trainers times the months of stipends. The line for waist tapes takes Leader Neighbors plus Trainers. This is why one change at the top moves many lines.
-The unit cost is a plain figure. Here you type your own local price.
+Each line has the name of the item, its unit cost, the unit and the number of units. The unit says what is being counted: one Leader Neighbor for one month, one tablet, one adult tested, one enumerator for one shift.
+The cost of a line is the unit cost times the number of units. For pay, the months are already inside the number of units. Forty-eight Leader Neighbors for twelve months are 576 units.
+The number of units is usually a formula that points to the drivers. The line for Trainer stipends takes the number of Trainers times the months of their stipend. The line for waist tapes takes one for each person who measures blood pressure. The line for the census takes the households, divided by the households a pair completes in a shift, with the extra shifts added, times two enumerators. This is why one change at the top moves many lines.
+For a single payment, such as a recognition event, the number of units is a blue 1.
+The unit cost is a plain figure in blue. Here you type your own local price.
 Two columns hold the cost: one for your organization and one for the Alliance. A third adds them.
-Lines are grouped into the categories you saw in the calculator. Each category ends with a subtotal. Below the last category come the subtotal of everything, the reserve, the total, and the total in your own currency. At the very bottom is a note for support in kind, which is not part of the total.
+Lines are grouped into the categories you saw in the calculator. Each category ends with a subtotal. Below the last category come the subtotal of everything, the reserve, the total, and the total in your own currency. The reserve is worked out on your organization's column only. At the very bottom is a note for support in kind, which is not part of the total.
 
 == teach | The Settings sheet
 V: icon | register
 * A record of every setting on the day of the download
 * Fixed values. They do not change when you edit the Budget sheet
 * Keep it as the record of your assumptions
-N: The second sheet is called Settings. It lists every setting that was chosen in the calculator on the day of the download: the size of the project, every ratio, every switch and every price.
+N: The second sheet is called Settings. It begins with the Program shape as the calculator showed it. Then it lists every setting that was chosen in the calculator on the day of the download: the size of the project, every ratio, every switch and every price.
 These are fixed values. They are copies. They do not change when you edit the Budget sheet.
 Why keep them? A budget rests on assumptions. An assumption is something you take as true in order to plan, such as 3.6 people in a household. Six months later, someone will ask why the budget has sixty Leader Neighbors, or which stipend was used. The Settings sheet answers. It also lets a colleague set up the calculator again in exactly the same way.
 Do not edit this sheet. If you change your assumptions, go back to the calculator, make the change there, and download a new workbook with a new date. Or change the blue inputs on the Budget sheet and write a note of what you changed and why.
 
 == teach | Adapt the budget in six steps
-V: steps | Replace example prices with local prices ; Remove what you do not need ; Add what is missing ; Add your organization's account codes ; Check the totals ; Save a dated copy
+V: steps | Replace placeholder prices with local prices ; Remove what you do not need ; Add what is missing ; Add your organization's account codes ; Check the totals ; Save a dated copy
 * Work in this order
 * Change one thing at a time
 * Look at the total after each change
 N: Now make the budget your own. Work in six steps.
-One. Prices. Go down the unit cost column and replace each example price with a local one. Begin with pay, training and transport.
+One. Prices. Go down the unit cost column and replace each placeholder price with a local one. Begin with stipends, tablets and blood pressure machines, which are multiplied by many people or many months.
 Two. Remove what you do not need. If a line does not apply, set its unit cost to zero. Do not type over the number of units, which is usually a formula. The line stays visible, so a reader can see that you considered it. It is better still to switch the item off in the calculator before you download.
 Three. Add what is missing. The next slide shows how.
 Four. Account codes. Your organization or your funder may group costs in their own way. Add a column beside the line items and write the code for each line. Then your finance officer can sort the lines into the format the funder requires.
@@ -100,16 +102,16 @@ Six. Save a copy with the date in its name. Keep earlier copies. When figures ar
 Change one thing at a time, and look at the total after each change. If the total moves in a way you did not expect, undo the change and find out why.
 
 == teach | Add a line
-V: steps | Find the category the new cost belongs to ; Insert a new row between two lines of that category ; Enter the name, unit cost, unit, number of units and years ; Copy the cost formulas from the row above ; Check that the category's subtotal includes the new row
-* Common additions: per diems, materials your organization requires, a task budget for the census
+V: steps | Find the category the new cost belongs to ; Insert a new row between two lines of that category ; Enter the name, unit cost, unit and number of units ; Copy the cost formulas from the row above ; Check that the category's subtotal includes the new row
+* Common additions: per diems, materials your organization requires, a fuller budget for a large task
 * Insert the row inside the category, not below its last line
 * Then check the subtotal
 N: The calculator cannot know every cost of your organization. Here are additions that managers often need.
 Per diems. A per diem is a daily allowance paid to staff who travel, for example Promoters on field visits or staff at a training course.
 Materials that your organization requires, such as printed referral slips, paper summaries or teaching pictures in a local language.
-A fuller budget for a task. Ira Stollak suggests a small budget for each large task. For the census this means the enumerators, their training and their transport. You can build it on a new sheet and bring its total into the main budget as one line.
+A fuller budget for a task. Ira Stollak suggests a small budget for each large task. The calculator already builds one for the census: the pairs of enumerators, their shifts, their training and a supervisor. You can do the same for another task, such as the central training: the room, the meals and the travel. Build it on a new sheet and bring its total into the main budget as one line.
 Outside help. List the tasks in the plan and ask which your own staff can do. A survey may need hired enumerators. A study may need a person with special skills.
-To add a line, find the category it belongs to. Insert a new row between two existing lines of that category. Do not add it below the last line, because the subtotal may not include it there. Enter the name, the unit cost, the unit, the number of units and the years. Copy the cost formulas from the row above.
+To add a line, find the category it belongs to. Insert a new row between two existing lines of that category. Do not add it below the last line, because the subtotal may not include it there. Enter the name, the unit cost, the unit and the number of units. Copy the cost formulas from the row above.
 Then click on the subtotal of the category and check that its range covers your new row. Last, check that the total has risen by the cost of the new line.
 
 == teach | Keep the budget alive
@@ -128,12 +130,12 @@ Share the main figures with the people who need them: your finance officer, your
 V: icon | question
 N: Put four of the steps for adapting the budget in order. Then answer one question.
 ORDER[5.6]: Put these four steps for adapting the downloaded budget in order.
-1. Replace example prices with local prices
+1. Replace placeholder prices with local prices
 2. Remove lines you do not need and add lines that are missing
 3. Check the totals and the staff numbers
 4. Save a copy with the date in its name
 ! Prices come first, because every later judgment depends on them. Checking comes after all changes, and a dated copy records the result. Removing lines, adding lines and adding account codes can be done in any order in between.
-MCQ[5.6]: You add a line for Leader Neighbor stipends below the last line of its category. The total does not change. What is the most likely reason?
+MCQ[5.6]: You add a line for per diems below the last line of its category. The total does not change. What is the most likely reason?
 + The category's subtotal does not include the new row
 - Per diems are free
 - The reserve has absorbed the cost
@@ -148,7 +150,7 @@ When you have finished, write a short note in the box. Say which three prices yo
 Then compare your note with the model answer and tick the points you covered. Your note stays on this device.
 ASSIGN[5.6]: Write a short note on how you adapted the downloaded budget for your own project.
 min: 60
-= A good note names three prices that were replaced and gives the source of each new figure, for example a quotation from a supplier for tablets or blood pressure machines, the partner organization's rate for stipends, or the district health office. It names at least one added line, such as stipends for Leader Neighbors, confirmatory laboratory tests or per diems for supervision, says which category it was placed in, and says that the subtotal and the total were checked after adding it. It names at least one line that was set to zero or switched off, with the reason, for example that the team needs no study visit because it has run Care Groups before. It gives the number of Leader Neighbors, Trainers and Promoters shown at the top of the sheet and says whether they match a hand count. It says that no calculated cell was typed over, and that the file was saved with a date. It gives no reason to believe that a quality limit was broken, such as more than 15 households on a monthly list.
+= A good note names three prices that were replaced and gives the source of each new figure, for example a quotation from a supplier for tablets or blood pressure machines, the partner organization's rate for stipends, or the district health office. It names at least one added line, such as per diems for supervision, printed materials in a local language, or the room and meals for a training course, says which category it was placed in, and says that the subtotal and the total were checked after adding it. It names at least one line that was set to zero or switched off, with the reason, for example that the team needs no study visit because it has run Care Groups before. It gives the number of Leader Neighbors, Trainers and Promoters shown at the top of the sheet and says whether they match a hand count. It says that no calculated cell was typed over, and that the file was saved with a date. It gives no reason to believe that a quality limit was broken, such as more than 15 households on a monthly list.
 - I named three prices I replaced and where each new figure came from
 - I added at least one line, in the right category
 - I checked that the subtotal and the total include the new line
@@ -157,14 +159,14 @@ min: 60
 - I did not type over any calculated cell
 - I saved the file with a date in its name
 FLIP[5.1]: Recall Module 5. Say each answer aloud before you turn the card.
-In a short project with nurses and care given in kind, how much of the cash is spent once? => About six tenths, in the calculator's example => Equipment, the census, first training, the first survey and the study visit.
-Why does a smaller area save less than its share of the population? => Many costs are fixed => The coordinator, the surveys, the study visit and community entry do not shrink.
+In a short project with nurses and care given in kind, how much of the cash is spent once? => A little over half, in the calculator's example => Equipment, the census, first training, the first survey and the study visit.
+Why does a smaller area save less than its share of the population? => Some costs are fixed => The coordinator, the survey interviews, the study visit and community entry do not shrink.
 Funding covers nine tenths of your plan. What is the soundest first step? => Plan for a somewhat smaller area, and keep every ratio inside its limits => Show the funder the full plan and the reduced plan side by side.
 What do first budgets for this kind of project often leave out? => Stipends for every paid level, the census as a task, testing supplies, confirmatory tests and a reserve => The reserve covers costs you cannot foresee and exchange-rate losses.
 POLL: How ready are you to prepare a budget for your own project?
 - Not yet => Open the calculator and repeat the three scenarios of lesson 2.
 - With the calculator open => Enter your own population and structure. Read the Program shape panel first.
-- With local prices => Download the Excel budget and replace the example prices with your own.
+- With local prices => Download the Excel budget and replace the placeholder prices with your own.
 - Ready to show a funder => Prepare the full plan and a reduced plan side by side. Say plainly what the reduced plan leaves out.
 
 == whatif | What if?
@@ -179,13 +181,13 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MATCH[5.6]: Match each part of the Budget sheet to what it holds.
 Heading => Organization, area, country, scenario and date
-Calculation drivers => Population, structure, share of adults aged 35 or older, length, reserve rate and exchange rate
+Calculation drivers => Population, structure, months of each stipend, the pace of the census, reserve rate and exchange rate
 Blue figures => Inputs that you may change
-"Calculated" rows => Households, communities and staff at each level, which you do not type over
-! Change only the blue figures. The calculated rows follow from them.
-BLANK[5.6]: How is the cost of one line worked out?
-? Unit cost, times number of units, times ___. = years
-! Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.
+Black figures marked "calculated" => Households, Leader Neighbors, Trainers, tablets and machines, which you do not type over
+! Change only the blue figures. The calculated figures follow from them.
+BLANK[5.6]: How is the cost of one line worked out in the Cardiometabolic workbook?
+? Unit cost, times number of ___. = units | unit
+! Each line multiplies its price by its quantity. For pay, the months are inside the number of units: 7 Trainers for 15 months are 105 units.
 MCQ[5.6]: What is the Settings sheet for?
 + It records every setting chosen in the calculator on the day of the download
 - It holds the funder's signature and the date on which the budget was approved
@@ -194,7 +196,7 @@ MCQ[5.6]: What is the Settings sheet for?
 ! The Settings sheet is the record of your assumptions. Its values are fixed copies.
 MCQ[5.6]: You want fewer Trainers in the budget, by making each Care Group larger. What do you change?
 + The blue input for Leader Neighbors for each Trainer
-- The calculated row for the number of Trainers
+- The calculated figure for the number of Trainers
 - The subtotal for stipends and staff at the foot of the category
 - The name of the scenario on the Settings sheet
 ! Change the input. The number of Trainers, and every line that depends on it, will follow. Then check that a Care Group still has 6 to 16 members.
@@ -222,9 +224,12 @@ MCQ[5.5]: Which of these would you add to the downloaded budget, if your staff t
 - Salaries for the clinic's doctors
 - A new census every month
 ! A per diem is a daily allowance for staff who travel. The calculator has no line for it, so you add one.
-BLANK[5.5]: What does a task budget for the census contain?
-? The enumerators, their training and their ___. = transport / travel
-! Each large task can have its own small budget. Its total comes into the main budget as one line.
+MCQ[5.5]: What does the calculator count for the census, as a task with its own lines?
++ The pairs of enumerators, the shifts they work, their training and a supervisor
+- Only the price of the tablets
+- The salaries of the clinic's staff
+- Nothing. The census has no cost
+! Each large task can have its own small budget. For a task the calculator does not cover, build one on a new sheet and bring its total into the main budget as one line.
 MCQ[5.6]: After the census, the real number of households is higher than the estimate. What do you do with the budget?
 + Enter the real number, see what changes, and discuss the result with the funder if needed
 - Leave the budget as it is until the project ends, and explain the difference in the final report

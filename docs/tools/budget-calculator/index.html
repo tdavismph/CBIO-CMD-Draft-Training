@@ -203,8 +203,8 @@
   <footer>
     <h4>Where the default figures come from</h4>
     <ul>
-      <li><strong>Structure and ratios.</strong> Maternal-child defaults follow IGHA/KIKOP practice: 5 persons per household, ~100 households per community with one paid/stipended CHW/CHV each, Care Group Volunteers (CGVs, volunteer mother-to-mother educators) covering 8&ndash;12 enrolled women, ~10 CGVs per Care Group, and 1&ndash;2 Care Groups per paid promoter. CHWs/CHVs make eleven scheduled 60-minute home visits per mother from the second trimester to the child's second birthday. Cardiometabolic defaults follow an urban NGO&ndash;IGHA hypertension demonstration: 3.6 urban persons per household, 15 households per Leader Neighbor, and seven Leader Neighbors per Leader Neighbor Trainer (one Care Group).</li>
-      <li><strong>Unit costs.</strong> Drawn from four IGHA partner budgets for 2025&ndash;2026, past project proposals and an earlier IGHA CBIO+ budgeting tool. Default salaries and stipends are fully loaded where the source budget loaded them.</li>
+      <li><strong>Structure and ratios.</strong> Maternal-child defaults follow IGHA/KIKOP practice: 5 persons per household, ~100 households per community with one paid/stipended CHW/CHV each, Care Group Volunteers (CGVs, volunteer mother-to-mother educators) covering 8&ndash;12 enrolled women, ~10 CGVs per Care Group, and 1&ndash;2 Care Groups per paid promoter. CHWs/CHVs make eleven scheduled 60-minute home visits per mother from the second trimester to the child's second birthday. Cardiometabolic defaults follow the planned hypertension and diabetes demonstration in Accra, Ghana (February 2027 to July 2028): 4,550 people, 3.6 persons per household, about 26 households per Leader Neighbor (11 or 12 on monthly visits, 15 at most, and about 15 on screening visits about three times a year), and seven Leader Neighbors per Leader Neighbor Trainer (one Care Group).</li>
+      <li><strong>Unit costs.</strong> Drawn from four IGHA partner budgets for 2025&ndash;2026, past project proposals and an earlier IGHA CBIO+ budgeting tool. Default salaries and stipends are fully loaded where the source budget loaded them. Cardiometabolic prices come from the draft Ghana budget of 24 November 2026. They are placeholders: prices differ between settings and change from year to year.</li>
       <li><strong>Setup vs. recurring.</strong> One-time costs (census, initial training, tablets, equipment, and any Community Birthing Center / Casa Materna construction) are placed in the first year; recurring costs (stipends, supplies, refreshers, monitoring) repeat each year and are pro-rated in the first year by the setup fraction you set.</li>
       <li><strong>In-kind.</strong> Government or partner salaries, clinical care, medicines, and platform licensing that a project uses without paying cash are shown as a memo and are not added into the cash total.</li>
     </ul>
@@ -226,8 +226,8 @@ const SETUP_MCHN = [
     info:"One-time start-up costs (census, initial training, equipment, any birthing-center construction) fall in Year 1; recurring costs — salaries, stipends, supplies, monitoring — repeat every year. Three years matches the WAM/Kisii design."}
 ];
 const SETUP_CMD = [
-  {id:"c_months", label:"Project duration (months)", type:"int", val:16, min:6, max:60, step:1,
-    info:"A cardiometabolic demonstration commonly runs about 16 months: roughly 4 to set up and 12 of active implementation. One-time costs fall in Year 1; the year-by-year table splits the project across calendar years."}
+  {id:"c_months", label:"Project duration (months)", type:"int", val:18, min:6, max:60, step:1,
+    info:"The Ghana demonstration runs 18 months: about 5 to set up (February to June 2027), 12 of home visits and group meetings (July 2027 to June 2028), then the final survey and report. One-time costs fall in Year 1. The final survey and the reduced stipend fall in the last year. Other running costs are spread evenly over the months."}
 ];
 
 /* ---------- MCHN field configuration ---------- */
@@ -363,45 +363,46 @@ const MCHN_FIELDS = [
 /* ---------- CMD (hypertension) field configuration ---------- */
 const CMD_FIELDS = [
   {sec:"Reach and structure", note:"Population and the Care Group cascade that sizes the project.", items:[
-    {id:"c_pop", label:"Catchment population", type:"int", val:3400, min:500, max:100000, step:100},
+    {id:"c_pop", label:"Catchment population", type:"int", val:4550, min:500, max:100000, step:50},
     {id:"c_perHH", label:"Persons per household", type:"num", val:3.6, min:2, max:8, step:.1, help:"Urban Ghana census average is about 3.6."},
-    {id:"c_hhPerLM", label:"Households per Leader Neighbor (LN)", type:"int", val:15, min:5, max:40, step:1,
-      info:"Leader Neighbors (LNs) each cover a cluster of neighbouring households: home visits, tablet counselling, blood-pressure measurement, and referral. Fifteen suits dense urban settlement."},
+    {id:"c_hhPerLM", label:"Households per Leader Neighbor (LN)", type:"num", val:26.4, min:5, max:40, step:.1,
+      info:"Each Leader Neighbor (LN) serves about 26 households. About 11 or 12 (15 at most) have a person who has, or is at risk of, high blood pressure or diabetes, and are visited every month. About 15 others are visited about three times a year, mainly to measure blood pressure again. || The default is 26.4 so that the Ghana population gives the 48 Leader Neighbors in the plan. If every household is to be visited monthly, use about 15."},
     {id:"c_lmPerLMT", label:"Leader Neighbors per Leader Neighbor Trainer (= Care Group size)", type:"int", val:7, min:4, max:14, step:1,
-      info:"Each Leader Neighbor Trainer (LNT) leads one Care Group of about seven Leader Neighbors, meeting every two weeks, and receives a stipend, health-insurance cover, and a work-support kit."},
+      info:"Each Leader Neighbor Trainer (LNT) leads one Care Group of about seven Leader Neighbors, meets them every two weeks, and coaches them on home visits in between. A Trainer receives a stipend, health-insurance cover, a transport allowance and a work-support kit."},
     {id:"c_pct35", label:"Adults aged 35+ (screening denominator)", type:"pct", val:30, min:10, max:60, step:1,
       info:"Screening and treatment concentrate on adults 35 and older, where cardiovascular risk and yield are highest. About 30% of an urban population."},
-    {id:"c_promoters", label:"CHOs / Promoters (in-kind)", type:"int", val:2, min:0, max:10, step:1,
-      info:"Community Health Officers (CHOs) or nurses who act as Promoters: they train and supervise the Leader Neighbor Trainers and do the confirmatory measurements. Their salaries are contributed in-kind."},
+    {id:"c_promoters", label:"Promoters (CHOs, in-kind)", type:"int", val:2, min:0, max:10, step:1,
+      info:"Promoters are nurses or Community Health Officers (CHOs). They train and supervise the Leader Neighbor Trainers, repeat high blood pressure readings, and do all finger-prick blood sugar tests. Their salaries are contributed in-kind."},
     {id:"c_coordinators", label:"Field coordinators (paid, part-time)", type:"num", val:1, min:0, max:6, step:1},
-    {id:"c_volPerMonitor", label:"Volunteers sharing one blood-pressure monitor", type:"int", val:4, min:1, max:12, step:1,
-      info:"An automated cuff is shared, one per four volunteers, to keep equipment cost down."},
-    {id:"c_spareTablets", label:"Spare tablets", type:"int", val:2, min:0, max:10, step:1}
+    {id:"c_volPerMonitor", label:"People sharing one blood-pressure monitor", type:"int", val:1, min:1, max:12, step:1,
+      info:"1 means that every Leader Neighbor, Trainer, Promoter and field coordinator has a monitor. The enumerators borrow monitors from this stock for the census, so buy them before it starts."},
+    {id:"c_spareTablets", label:"Spare tablets", type:"int", val:1, min:0, max:10, step:1,
+      info:"Every Leader Neighbor, Trainer and Promoter has a tablet. Spares are extra, and the field coordinator can use one. The enumerator pairs and the Survey supervisor use tablets from this stock during the census, before the volunteers receive them. For the final survey, tablets are lent back."}
   ]},
 
   {sec:"Interventions", note:"Switch the components on or off.", items:[
     {id:"c_bpScreen", label:"Blood-pressure screening & referral", type:"toggle", val:1,
-      info:"Leader Neighbors measure blood pressure with a shared automated cuff and refer elevated readings to the CHO / Promoter and the facility for confirmation and treatment."},
+      info:"Leader Neighbors measure blood pressure with an automated monitor and refer raised readings to the Promoter (CHO) and the clinic for confirmation and treatment."},
     {id:"c_adrs", label:"Verbal diabetes-risk screening (ADRS)", type:"toggle", val:1,
-      info:"The African Diabetes Risk Score is administered verbally with waist and weight measures; high scorers are referred for a blood-glucose test. Adds waist tapes and scales. Blood-glucose testing itself is a separate toggle under supplies."},
+      info:"The African Diabetes Risk Score (ADRS) is asked aloud, with waist and weight measured. Adds waist tapes, scales and height measures. Finger-prick blood sugar testing has its own switch, under equipment and supplies."},
     {id:"c_tabletCounsel", label:"Tablet-based counselling and data capture", type:"toggle", val:1,
-      info:"Each Leader Neighbor and Leader Neighbor Trainer carries a tablet with a counselling and register app, so each household gets tailored advice and screening data is captured as a by-product. Tablets are budgeted below. The Meaningful app licence row is kept in the budget with zero users; enter a number of users only if the project will pay for licences."},
+      info:"Each Leader Neighbor, Trainer and Promoter carries a tablet with the CBIO CMD Register, which holds the counselling pages and records each visit. Each Trainer carries a portable router so that the tablets can send their records. The Meaningful app licence row is kept in the budget with zero users; enter a number of users only if the project will pay for licences."},
     {id:"c_norms", label:"Community norm-building activities", type:"toggle", val:1, help:"Group meetings and community actions on diet, salt, and activity — refreshments, recognition events, sensitization."},
-    {id:"c_kpc", label:"KPC household survey (baseline & endline)", type:"toggle", val:1, help:"Measures behaviour change and blood-pressure control."},
-    {id:"c_kenyaTrain", label:"Onboarding training at a Center of Excellence", type:"toggle", val:1,
-      info:"Sending staff to an IGHA partner for a Care Group and cardiometabolic training, plus in-country hosting. A one-time cost for a partner new to CBIO+."}
+    {id:"c_kpc", label:"KPC household survey (baseline & endline)", type:"toggle", val:1, help:"Knowledge, Practice and Coverage (KPC) survey by the enumerator pairs. Measures behaviour change and blood-pressure control."},
+    {id:"c_kenyaTrain", label:"Study visit to a Center of Excellence", type:"toggle", val:1,
+      info:"Staff spend ten days with an experienced CBIO+ partner. In the Ghana plan, two Salvation Army Ghana staff visit KIKOP in Kenya. IGHA pays for hosting and the implementing organization pays for flights. A one-time cost for a partner new to CBIO+."}
   ]},
 
-  {sec:"Estimated impact (optional)", note:"The hypertension case-finding and control funnel, plus optional cardiovascular events averted.", items:[
-    {id:"c_screenRate", label:"Share of adults 35+ actually screened for high BP", type:"pct", val:90, min:0, max:100, step:5,
+  {sec:"Estimated impact (optional)", note:"The steps from screening to control for hypertension and diabetes, plus optional cardiovascular events averted.", items:[
+    {id:"c_screenRate", label:"Share of adults 35+ actually screened for high BP", type:"pct", val:95, min:0, max:100, step:5,
       info:"The share of the 35+ population the program screens for high blood pressure. Comparable demonstrations target 90–95%. Requires blood-pressure screening to be switched on above."},
     {id:"c_htnPrev", label:"Hypertension prevalence among adults 35+", type:"pct", val:37, min:5, max:70, step:1,
       info:"Share of screened adults 35+ with elevated blood pressure. Urban Ghana runs about 37%, and up to ~47% among the urban poor."},
     {id:"c_undiagnosed", label:"Share of hypertensives previously undiagnosed", type:"pct", val:50, min:0, max:100, step:5,
       info:"The case-finding gap — hypertensives who did not know their status. Up to ~70% are unaware in some urban populations; ~50% is a mid estimate."},
-    {id:"c_treatStart", label:"Newly identified who start & stay on treatment", type:"pct", val:60, min:0, max:100, step:5,
+    {id:"c_treatStart", label:"Newly identified who start & stay on treatment", type:"pct", val:70, min:0, max:100, step:5,
       info:"Newly diagnosed hypertensives who start treatment and are retained to first follow-up, via referral to facilities. Comparable projects target 60–70%."},
-    {id:"c_controlRate", label:"Treated hypertensives reaching BP control (<140/90)", type:"pct", val:45, min:0, max:100, step:5,
+    {id:"c_controlRate", label:"Treated hypertensives reaching BP control (<140/90)", type:"pct", val:55, min:0, max:100, step:5,
       info:"Treated hypertensives whose blood pressure is controlled below 140/90 by endline. Comparable projects target 45–55%."},
     {id:"c_cvBaseRate", label:"Annual major CV event rate in uncontrolled hypertensives", type:"pct", val:2.5, min:0, max:10, step:.5,
       info:"Assumed annual rate of major cardiovascular events (stroke, heart attack) among uncontrolled hypertensives aged 35+ — roughly 1.5–3% per year depending on age and baseline risk. This is a planning assumption, not a measured local rate; set it to 0 to report only the control funnel."},
@@ -410,46 +411,62 @@ const CMD_FIELDS = [
     {id:"c_benefitYears", label:"Years of sustained control counted", type:"int", val:3, min:1, max:15, step:1,
       info:"Years over which each newly controlled person is assumed to keep control and accrue reduced risk. Benefits continue only while control is sustained, which depends on the health system after the project."},
     {id:"c_dalyPerCV", label:"DALYs per cardiovascular event averted", type:"num", val:10, min:0, max:30, step:1,
-      info:"A DALY (disability-adjusted life year) is one lost year of healthy life. A major cardiovascular event averts roughly 5–15 DALYs depending on fatality and disability; 10 is a mid planning value."}
+      info:"A DALY (disability-adjusted life year) is one lost year of healthy life. A major cardiovascular event averts roughly 5–15 DALYs depending on fatality and disability; 10 is a mid planning value."},
+    {id:"c_dmPos", label:"Adults tested whose first blood sugar reading is raised", type:"pct", val:9, min:0, max:50, step:1, dep:"c_diabetesLab",
+      info:"The Ghana plan expects about 9%. This also sets the number of repeat tests and laboratory tests in the budget."},
+    {id:"c_dmUndiag", label:"Share of those not known to have diabetes before", type:"pct", val:50, min:0, max:100, step:5, dep:"c_diabetesLab"},
+    {id:"c_dmStart", label:"New diabetes cases who start & stay on treatment", type:"pct", val:70, min:0, max:100, step:5, dep:"c_diabetesLab"},
+    {id:"c_dmControl", label:"Treated diabetes cases reaching blood sugar control", type:"pct", val:50, min:0, max:100, step:5, dep:"c_diabetesLab"}
   ]},
 
-  {sec:"Stipends, staff & recognition", note:"Leader Neighbors get support in kind; Leader Neighbor Trainers get a small stipend.", collapsed:true, items:[
-    {id:"c_lmtStipend", label:"Leader Neighbor Trainer stipend, per month", type:"money", val:20, min:0, max:200, step:5},
-    {id:"c_stipendMonths", label:"Months the Leader Neighbor Trainer stipend runs", type:"int", val:13, min:1, max:48, step:1},
+  {sec:"Stipends, staff & recognition", note:"Leader Neighbors get a modest stipend; Leader Neighbor Trainers get a slightly larger one.", collapsed:true, items:[
+    {id:"c_lnStipend", label:"Leader Neighbor stipend, per month", type:"money", val:15.22, min:0, max:200, step:.01, help:"Ghana plan: GHS 175 at 11.5 to the dollar."},
+    {id:"c_lnMonths", label:"Months the full Leader Neighbor stipend runs", type:"int", val:12, min:0, max:48, step:1,
+      info:"The Ghana plan has 15 stipend months: 12 at the full rate, then 3 at the lower rate."},
+    {id:"c_lnLow", label:"Leader Neighbor stipend at the lower rate, per month", type:"money", val:4.35, min:0, max:200, step:.01, help:"Ghana plan: GHS 50. Used for the last months and for any months after the project."},
+    {id:"c_lnLowMonths", label:"Months at the lower rate, at the end of the project", type:"int", val:3, min:0, max:24, step:1,
+      info:"In the last three months the stipend steps down to a rate that local sources could keep paying. This tests whether volunteers continue before outside funding ends."},
+    {id:"c_lnPostMonths", label:"Months at the lower rate after the project ends", type:"int", val:0, min:0, max:24, step:1,
+      info:"Zero in the Ghana plan. If you enter months here, the money must be set aside before the project closes, so the cost falls in the last project year."},
+    {id:"c_lmtStipend", label:"Leader Neighbor Trainer stipend, per month", type:"money", val:17.18, min:0, max:200, step:.01, help:"Ghana plan: about GHS 200."},
+    {id:"c_stipendMonths", label:"Months the Leader Neighbor Trainer stipend and transport allowance run", type:"int", val:15, min:1, max:48, step:1},
+    {id:"c_lmtTransport", label:"Leader Neighbor Trainer transport allowance, per month", type:"money", val:5.22, min:0, max:200, step:.01, help:"Ghana plan: GHS 60 for shared taxis and trotros, in place of a bicycle."},
     {id:"c_nhis", label:"Health-insurance premium per Leader Neighbor Trainer (self + family)", type:"money", val:15, min:0, max:200, step:5,
-      info:"Enrolment in a national or community health-insurance scheme for the Leader Neighbor Trainer and family, as a non-cash-salary benefit."},
-    {id:"c_coordSal", label:"Field coordinator, per month", type:"money", val:350, min:0, max:4000, step:25, dep:"c_coordinators"},
-    {id:"c_choSupport", label:"CHO / Promoter field support, per CHO-month", type:"money", val:30, min:0, max:400, step:5},
-    {id:"c_choMonths", label:"Months of CHO / Promoter field support", type:"int", val:13, min:1, max:48, step:1},
-    {id:"c_recognition", label:"Recognition & awards (lump sum)", type:"money", val:600, min:0, max:6000, step:50}
+      info:"Enrolment in a national or community health-insurance scheme for the Leader Neighbor Trainer and family, as a non-cash-salary benefit. Paid once here; check whether a second year must be paid."},
+    {id:"c_coordSal", label:"Field coordinator, per month", type:"money", val:240, min:0, max:4000, step:10, dep:"c_coordinators"},
+    {id:"c_choSupport", label:"Promoter (CHO) field support, per Promoter per month", type:"money", val:30, min:0, max:400, step:5},
+    {id:"c_choMonths", label:"Months of Promoter field support, airtime and router data", type:"int", val:15, min:1, max:48, step:1},
+    {id:"c_recognition", label:"Recognition & awards (lump sum)", type:"money", val:555, min:0, max:6000, step:5}
   ]},
 
   {sec:"Volunteer kits, screening equipment & supplies", note:"Per-volunteer support, shared measurement gear, and consumable supplies.", collapsed:true, items:[
-    {id:"c_tablet", label:"Tablet (per Leader Neighbor / Leader Neighbor Trainer)", type:"money", val:100, min:0, max:600, step:10, dep:"c_tabletCounsel"},
-    {id:"c_ighaTablets", label:"— of which funded by IGHA (rest by the org)", type:"int", val:31, min:0, max:400, step:1, dep:"c_tabletCounsel"},
+    {id:"c_tablet", label:"Tablet (Leader Neighbors, Trainers, Promoters, spares)", type:"money", val:140, min:0, max:600, step:10, dep:"c_tabletCounsel"},
+    {id:"c_ighaTablets", label:"— of which funded by IGHA (rest by the org)", type:"int", val:33, min:0, max:400, step:1, dep:"c_tabletCounsel"},
+    {id:"c_router", label:"Portable router for syncing tablets, each (one per Trainer)", type:"money", val:30, min:0, max:300, step:5, dep:"c_tabletCounsel", help:"Not in the Ghana budget. Pocket 4G routers were advertised in Ghana at about GHS 165 to 450 ($14 to $39) in December 2026."},
+    {id:"c_dataBundle", label:"Data bundle, per router per month", type:"money", val:5, min:0, max:100, step:1, dep:"c_tabletCounsel", help:"Not in the Ghana budget. About GHS 57. Check bundle prices with the local networks."},
     {id:"c_meaningfulUser", label:"Meaningful app licence, per user per year", type:"money", val:180, min:0, max:600, step:10, dep:"c_tabletCounsel",
       info:"Annual per-user licence price for IGHA's Meaningful data platform. The row stays in the budget, and costs nothing until a number of users is entered in the next field."},
     {id:"c_meaningfulUsers", label:"Meaningful app licences, number of users", type:"int", val:0, min:0, max:500, step:1, dep:"c_tabletCounsel",
       info:"Starts at zero. Enter the number of users only if the project will pay for Meaningful licences."},
-    {id:"c_lmtKit", label:"Leader Neighbor Trainer work-support kit (bicycle, boots, torch, bag, phone)", type:"money", val:173, min:0, max:600, step:10},
+    {id:"c_lmtKit", label:"Leader Neighbor Trainer work-support kit (raincoat, boots, torch, bag)", type:"money", val:86, min:0, max:600, step:1,
+      help:"The Ghana budget had $173 with a bicycle. This is $87 less, the price of a cheap used adult bicycle in Accra (GHS 1,000, December 2026)."},
     {id:"c_lmtID", label:"Leader Neighbor Trainer ID (T-shirt + badge)", type:"money", val:6, min:0, max:60, step:1},
     {id:"c_lmKit", label:"Leader Neighbor kit (yearly gift, badge, T-shirt)", type:"money", val:16, min:0, max:120, step:2},
-    {id:"c_bpMonitor", label:"Blood-pressure monitor (shared)", type:"money", val:30, min:0, max:200, step:5, dep:"c_bpScreen"},
-    {id:"c_largeCuff", label:"Large-adult cuffs (lump sum)", type:"money", val:80, min:0, max:600, step:10, dep:"c_bpScreen"},
-    {id:"c_batteries", label:"Monitor batteries, per set", type:"money", val:4, min:0, max:40, step:1, dep:"c_bpScreen"},
-    {id:"c_waistTape", label:"Waist tape (ADRS), per volunteer", type:"money", val:2, min:0, max:30, step:1, dep:"c_adrs"},
+    {id:"c_bpMonitor", label:"Blood-pressure monitor, each", type:"money", val:38, min:0, max:200, step:1, dep:"c_bpScreen"},
+    {id:"c_largeCuff", label:"Extra cuffs in other sizes, such as large adult (lump sum)", type:"money", val:80, min:0, max:600, step:10, dep:"c_bpScreen", help:"The standard cuff comes with the monitor."},
+    {id:"c_batteries", label:"Monitor batteries, per set", type:"money", val:5, min:0, max:40, step:1, dep:"c_bpScreen"},
+    {id:"c_waistTape", label:"Waist tape, one per person who has a monitor", type:"money", val:2, min:0, max:30, step:1, dep:"c_adrs"},
     {id:"c_scale", label:"Weighing scale (shared, per Care Group)", type:"money", val:35, min:0, max:200, step:5, dep:"c_adrs"},
-    {id:"c_heightBoard", label:"Height board (shared, per Care Group)", type:"money", val:15, min:0, max:120, step:5, dep:"c_adrs"},
-    {id:"c_diabetesLab", label:"Blood-glucose (diabetes) testing & supplies", type:"toggle", val:0, dep:"c_adrs",
-      info:"Off by default: the ADRS is a verbal screen, and confirmatory testing is usually done by government clinical staff. Turn on when the project itself funds point-of-care blood-glucose testing beyond what a typical government programme covers. The three cost lines below cover a full field kit: (1) a per-station durable kit — glucometer(s) with spare batteries, lancing device, insulated cooler box for strips, reusable sharps container; (2) per-test consumables — strip, single-use lancet, alcohol swab, gauze, glove; (3) per-station safety, waste and quality-control — control solution, biohazard bags and sharps disposal, hand sanitizer and clean water. PLANNING PLACEHOLDER COSTS: the supplies list you provided names the items, not prices, so the defaults below are placeholders — replace them."},
-    {id:"c_gluTestShare", label:"Share of adults 35+ getting a blood-glucose test", type:"pct", val:20, min:0, max:100, step:5, dep:"c_diabetesLab",
-      info:"The higher-risk share flagged by the ADRS and given a point-of-care glucose test. Placeholder — set from your own risk-score distribution."},
-    {id:"c_dmKit", label:"Testing-station kit per Care Group (meter + spare batteries, lancing device, cooler box, sharps container)", type:"money", val:90, min:0, max:600, step:10, dep:"c_diabetesLab",
-      info:"Durable per-station equipment, one per Care Group. Placeholder cost."},
-    {id:"c_dmPerTest", label:"Consumables per test (strip, lancet, swab, gauze, glove)", type:"money", val:0.9, min:0, max:10, step:.1, dep:"c_diabetesLab",
-      info:"Per-person consumable cost. Placeholder — replace with your negotiated bulk price."},
-    {id:"c_dmWaste", label:"Safety, waste & QC per station (control solution, sharps/biohazard disposal, sanitizer, clean water)", type:"money", val:120, min:0, max:2000, step:10, dep:"c_diabetesLab",
-      info:"Per-Care-Group allowance for the non-negotiable safety and waste items and quality-control solution. Placeholder cost."}
+    {id:"c_heightBoard", label:"Portable height measure (stadiometer), one per enumerator pair", type:"money", val:50, min:0, max:300, step:5, dep:"c_adrs", help:"Adult height is measured once, during the census."},
+    {id:"c_diabetesLab", label:"Blood sugar (diabetes) testing", type:"toggle", val:1, dep:"c_adrs",
+      info:"The Promoters do a finger-prick test for adults aged 35 or older at Neighbor Group meetings. A raised result is repeated fasting. If it is still raised, the person has a laboratory test at the clinic, paid for by the project where health insurance does not cover it. Turn this off if another programme does and pays for all testing."},
+    {id:"c_gluTestShare", label:"Share of adults 35+ getting a blood sugar test", type:"pct", val:95, min:0, max:100, step:5, dep:"c_diabetesLab"},
+    {id:"c_dmKit", label:"Testing kit per Promoter (meters, control solution, sharps boxes, training)", type:"money", val:200, min:0, max:2000, step:10, dep:"c_diabetesLab", help:"The Ghana budget has one sum of $400 for the two Promoters."},
+    {id:"c_dmPerTest", label:"Supplies per test (strip, lancet, swab)", type:"money", val:.55, min:0, max:10, step:.05, dep:"c_diabetesLab"},
+    {id:"c_dmRetests", label:"Repeat tests budgeted for each raised result", type:"num", val:2, min:0, max:5, step:.5, dep:"c_diabetesLab",
+      info:"The Ghana budget allows two tests for each expected raised result, which also covers borderline results. The share with a raised result is set under Estimated impact."},
+    {id:"c_dmLab", label:"Confirmatory laboratory test, each (HbA1c or venous glucose)", type:"money", val:17.09, min:0, max:200, step:.01, dep:"c_diabetesLab",
+      info:"Budgeted for every raised first result, which is an upper limit because some repeat tests will be normal. The Ghana budget has one sum of $2,000, which is $17.09 for each of 117 people."}
   ]},
 
   {sec:"Training, census & community", note:"Set-up activities and recurring community costs.", collapsed:true, items:[
@@ -458,29 +475,42 @@ const CMD_FIELDS = [
     {id:"c_lmMaterials", label:"Leader Neighbor in-village training materials, per Leader Neighbor", type:"money", val:8, min:0, max:80, step:1},
     {id:"c_trainSupplies", label:"Training supplies (lump sum)", type:"money", val:200, min:0, max:3000, step:50},
     {id:"c_refresherC", label:"Refresher trainings (lump sum)", type:"money", val:250, min:0, max:4000, step:50},
-    {id:"c_dayLaborC", label:"Census enumeration, per enumerator-day", type:"money", val:10, min:0, max:60, step:1,
-      help:"Enumerators work in pairs. A census that also measures blood pressure, height and waist is planned at 8 households a day for each pair, plus one day in five for call-backs."},
-    {id:"c_entryC", label:"Community entry & sensitization (lump sum)", type:"money", val:700, min:0, max:6000, step:50},
-    {id:"c_refreshC", label:"Community meeting refreshments (lump sum)", type:"money", val:500, min:0, max:6000, step:50, dep:"c_norms"},
+    {id:"c_entryC", label:"Community entry & sensitization (lump sum)", type:"money", val:400, min:0, max:6000, step:50},
+    {id:"c_refreshC", label:"Community meeting refreshments (lump sum)", type:"money", val:400, min:0, max:6000, step:50, dep:"c_norms"},
     {id:"c_durbar", label:"Community durbar / recognition event (lump sum)", type:"money", val:300, min:0, max:4000, step:50, dep:"c_norms"},
-    {id:"c_kpcBase", label:"KPC baseline survey (lump sum)", type:"money", val:300, min:0, max:6000, step:50, dep:"c_kpc"},
-    {id:"c_kpcEnd", label:"KPC endline survey (lump sum)", type:"money", val:600, min:0, max:8000, step:50, dep:"c_kpc"},
     {id:"c_printing", label:"Printing & forms (lump sum)", type:"money", val:300, min:0, max:4000, step:50},
-    {id:"c_coordTransport", label:"Coordinator local transport, per month", type:"money", val:80, min:0, max:1000, step:10, dep:"c_coordinators"},
+    {id:"c_coordTransport", label:"Coordinator local transport, per month", type:"money", val:50, min:0, max:1000, step:10, dep:"c_coordinators"},
     {id:"c_airtime", label:"Airtime, per phone per month", type:"money", val:5, min:0, max:60, step:1},
-    {id:"c_saFacility", label:"Facility HTN strengthening (lump sum)", type:"money", val:1200, min:0, max:12000, step:100}
+    {id:"c_saFacility", label:"Clinic strengthening for hypertension and diabetes (lump sum)", type:"money", val:1152, min:0, max:12000, step:1}
+  ]},
+
+  {sec:"Census and surveys", note:"Enumerators work in pairs and are paid for each 3-hour shift.", collapsed:true, items:[
+    {id:"c_enumPairs", label:"Enumerator pairs", type:"int", val:6, min:1, max:60, step:1},
+    {id:"c_shiftPay", label:"Pay per enumerator for each 3-hour shift", type:"money", val:5, min:0, max:60, step:.5,
+      info:"All enumerator work here is counted in 3-hour shifts. If some shifts are 4 hours long, a pair covers a third more households in each and is paid a third more, so the total does not change and the census takes fewer days."},
+    {id:"c_hhPerShift", label:"Households a pair completes in a 3-hour shift", type:"num", val:10, min:2, max:30, step:.5,
+      info:"The Ghana budget plans 10. Each pair lists the household and, for each adult aged 35 or older, measures blood pressure, height and waist and asks the diabetes risk questions. Ten in three hours is 18 minutes a household, which is fast: check it in the practice shifts."},
+    {id:"c_callback", label:"Extra shifts for return visits to absent adults", type:"pct", val:10, min:0, max:50, step:5},
+    {id:"c_enumTrainDays", label:"Enumerator training, days (paid as two shifts a day)", type:"int", val:2, min:0, max:10, step:1},
+    {id:"c_supPct", label:"Survey supervisor pay above the enumerator rate", type:"pct", val:20, min:0, max:200, step:5,
+      info:"One supervisor works the same shifts as the enumerator pairs: training, the census with the baseline survey, and the endline survey. At 20% above $5 the rate is $6 for each 3-hour shift. Walking the project boundary before the census is not counted."},
+    {id:"c_kpcN", label:"KPC survey interviews, each round", type:"int", val:300, min:0, max:3000, step:10, dep:"c_kpc"},
+    {id:"c_kpcMin", label:"Minutes per KPC interview", type:"int", val:35, min:5, max:120, step:5, dep:"c_kpc",
+      info:"The baseline interviews are done by the enumerator pairs during the census, in extra time. The same pairs do the endline survey in about three weeks. The cost covers interview time only, so allow more if sampled homes are far apart."},
+    {id:"c_formative", label:"Formative research, 2 to 3 Barrier Analysis studies (enumerator time, lump sum)", type:"money", val:700, min:0, max:10000, step:50,
+      info:"A Barrier Analysis is a short survey that compares people who do a behaviour with people who do not, to find what helps and what gets in the way. The studies follow the baseline survey."}
   ]},
 
   {sec:"Onboarding, reserves & in-kind", note:"One-time onboarding, contingency, and memo items.", collapsed:true, items:[
-    {id:"c_kenyaHost", label:"Center-of-Excellence hosting, per staff (10 days)", type:"money", val:1200, min:0, max:8000, step:100, dep:"c_kenyaTrain"},
-    {id:"c_flights", label:"Flights to the Center of Excellence, per staff", type:"money", val:900, min:0, max:6000, step:100, dep:"c_kenyaTrain"},
-    {id:"c_nStaffTrain", label:"Staff sent for onboarding training", type:"int", val:2, min:0, max:10, step:1, dep:"c_kenyaTrain"},
+    {id:"c_kenyaHost", label:"Center-of-Excellence hosting, per staff (10 days, paid by IGHA)", type:"money", val:700, min:0, max:8000, step:100, dep:"c_kenyaTrain"},
+    {id:"c_flights", label:"Flights to the Center of Excellence, per staff (paid by the org)", type:"money", val:900, min:0, max:6000, step:100, dep:"c_kenyaTrain"},
+    {id:"c_nStaffTrain", label:"Staff sent on the study visit", type:"int", val:2, min:0, max:10, step:1, dep:"c_kenyaTrain"},
     {id:"c_travelInc", label:"Travel incidentals (visas, transfers)", type:"money", val:200, min:0, max:3000, step:50, dep:"c_kenyaTrain"},
-    {id:"c_contPctC", label:"Contingency / foreign-exchange reserve", type:"pct", val:8, min:0, max:20, step:1, help:"Applied to cash lines (org + IGHA)."},
+    {id:"c_contPctC", label:"Contingency / foreign-exchange reserve", type:"pct", val:8, min:0, max:20, step:1, help:"Applied to the implementing organization's lines only. IGHA's lines are one-time costs in dollars."},
     {id:"c_meaningfulMemo", label:"IGHA technical oversight, per year (memo)", type:"money", val:0, min:0, max:100000, step:500,
       info:"Senior technical oversight IGHA provides without cash charge. Enter an estimated annual value to show as a memo; it is not added to the cash total. The Meaningful app licence row above starts at zero users."},
     {id:"c_govInkindC", label:"Government / clinical in-kind, per year (memo)", type:"money", val:0, min:0, max:200000, step:1000,
-      info:"Clinical care, confirmatory testing, medicines through government health insurance, and CHO / Promoter salaries the project uses without paying cash. Memo only."}
+      info:"Clinical care, medicines through government health insurance, and Promoter (CHO) salaries the project uses without paying cash. Memo only."}
   ]}
 ];
 
@@ -518,6 +548,7 @@ const line = (label,value,cls) => '<div class="line '+(cls||"")+'"><span>'+label
  *  funder in {"org","igha"}; in-kind lines live in inkind[].
  * ============================================================= */
 
+const PRICE_NOTE="The prices are placeholders from a draft budget for Accra, Ghana (November 2026). Prices differ between settings and change from year to year. Replace them with your own local prices before you use this budget.";
 const CE = x => "ROUNDUP(MAX(0,"+x+"-0.000000001),0)";   // same rounding-up rule as ceil() above, as a spreadsheet formula
 
 function modelMCHN(){
@@ -689,109 +720,148 @@ function modelCMD(){
   const HH=pop/perHH;
   const LMs=ceil(HH/V.c_hhPerLM);            // Leader Neighbors
   const LMTs=ceil(LMs/V.c_lmPerLMT);         // Leader Neighbor Trainers (one Care Group each)
-  const careGroups=LMTs;
-  const promoters=V.c_promoters;             // CHOs / Promoters (in-kind)
+  const promoters=V.c_promoters;             // Promoters (CHOs, in-kind)
   const coordinators=V.c_coordinators;
   const adults35=pop*V.c_pct35/100;
-  const volunteers=LMs+LMTs;
-  const totalTablets=V.c_tabletCounsel?(LMs+LMTs+V.c_spareTablets):0;
+  const measurers=LMs+LMTs+promoters+ceil(coordinators);   // everyone who takes blood pressure
+  const totalTablets=V.c_tabletCounsel?(LMs+LMTs+promoters+V.c_spareTablets):0;
   const ighaTablets=Math.min(V.c_ighaTablets,totalTablets);
   const orgTablets=totalTablets-ighaTablets;
-  const monitors=V.c_bpScreen?ceil(volunteers/V.c_volPerMonitor):0;
+  const monitors=V.c_bpScreen?ceil(measurers/V.c_volPerMonitor):0;
   const durMonths=V.c_months;
+  const dmOn=!!(V.c_adrs && V.c_diabetesLab);
+  const gluTests=dmOn?ceil(adults35*V.c_gluTestShare/100):0;
+  const gluRaised=ceil(gluTests*V.c_dmPos/100);            // raised on the first finger-prick test
+  // enumerator work, in 3-hour shifts for a pair
+  const censusShifts=ceil(HH/V.c_hhPerShift*(1+V.c_callback/100));
+  const kpcShifts=V.c_kpc?ceil(V.c_kpcN*V.c_kpcMin/180):0;
+  const shiftsPerPair=ceil((censusShifts+kpcShifts)/V.c_enumPairs);
+  const supRate=V.c_shiftPay*(1+V.c_supPct/100);
 
   S["Catchment population"]=numf(pop);
   S["Households"]=numf(HH);
   S["Leader Neighbors"]=numf(LMs);
   S["Leader Neighbor Trainers / Care Groups"]=numf(LMTs);
-  S["CHOs / Promoters (in-kind)"]=numf(promoters);
+  S["Promoters (CHOs, in-kind)"]=numf(promoters);
   S["Field coordinators"]=numf(coordinators,0);
   S["Adults 35+ (screening target)"]=numf(adults35);
   if(totalTablets) S["Tablets"]=numf(totalTablets)+"  (IGHA "+numf(ighaTablets)+" / org "+numf(orgTablets)+")";
   if(monitors) S["BP monitors"]=numf(monitors);
+  if(dmOn) S["Blood sugar tests (first test)"]=numf(gluTests);
+  S["Enumerators"]=numf(V.c_enumPairs*2)+"  ("+numf(V.c_enumPairs)+" pairs)";
+  S["3-hour shifts per pair, census"+(V.c_kpc?" and baseline survey":"")]=numf(shiftsPerPair);
 
   // drivers: the main parameters shown at the top of the Excel budget. f = spreadsheet formula ({key} = another driver).
   const D=[]; const drv=(k,label,v,fmt,note,f)=>D.push({k,label,v,fmt:fmt||"int",note:note||"",f:f||""});
   drv("pop","Population (catchment)",pop,"int","people");
   drv("perHH","Persons per household",perHH,"num","census average");
   drv("HH","Households",HH,"int","calculated","{pop}/{perHH}");
-  drv("hhPerLN","Households per Leader Neighbor",V.c_hhPerLM,"int");
+  drv("hhPerLN","Households per Leader Neighbor",V.c_hhPerLM,"num","11 or 12 visited monthly, the others about three times a year");
   drv("LN","Leader Neighbors (LNs)",LMs,"int","calculated: frontline volunteers",CE("{HH}/{hhPerLN}"));
   drv("lnPerLNT","Leader Neighbors per Leader Neighbor Trainer (1 Care Group per LNT)",V.c_lmPerLMT,"int","Care Group size");
   drv("LNT","Leader Neighbor Trainers (LNTs)",LMTs,"int","calculated",CE("{LN}/{lnPerLNT}"));
-  drv("CHO","CHOs / Promoters (in-kind)",promoters,"int");
+  drv("CHO","Promoters (CHOs, in-kind)",promoters,"int");
   drv("coord","Field coordinators",coordinators,"num");
   if(V.c_tabletCounsel){
     drv("spare","Spare tablets",V.c_spareTablets,"int");
-    drv("tablets","Total tablets",totalTablets,"int","calculated","{LN}+{LNT}+{spare}");
+    drv("tablets","Total tablets",totalTablets,"int","calculated: LNs, LNTs, Promoters and spares","{LN}+{LNT}+{CHO}+{spare}");
     drv("ighaTab","Tablets funded by IGHA (rest by the organization)",V.c_ighaTablets,"int");
   }
   drv("pct35","% adults aged 35+",V.c_pct35/100,"pct","screening target");
   drv("adults","Adults aged 35+",adults35,"int","calculated","{pop}*{pct35}");
+  drv("measurers","People who measure blood pressure",measurers,"int","calculated: LNs, LNTs, Promoters and field coordinators","{LN}+{LNT}+{CHO}+"+CE("{coord}"));
   if(V.c_bpScreen){
-    drv("volPerMon","Volunteers sharing one blood-pressure monitor",V.c_volPerMonitor,"int");
-    drv("monitors","Blood-pressure monitors",monitors,"int","calculated",CE("({LN}+{LNT})/{volPerMon}"));
+    drv("volPerMon","People sharing one blood-pressure monitor",V.c_volPerMonitor,"int");
+    drv("monitors","Blood-pressure monitors",monitors,"int","calculated",CE("{measurers}/{volPerMon}"));
+  }
+  if(dmOn){
+    drv("gluShare","Share of adults 35+ given a blood sugar test",V.c_gluTestShare/100,"pct");
+    drv("gluTests","Adults tested for blood sugar",gluTests,"int","calculated",CE("{adults}*{gluShare}"));
+    drv("gluPos","Share with a raised first result",V.c_dmPos/100,"pct");
+    drv("gluRaised","Adults with a raised first result",gluRaised,"int","calculated",CE("{gluTests}*{gluPos}"));
+    drv("retests","Repeat tests for each raised result",V.c_dmRetests,"num");
   }
   drv("months","Project months (total)",durMonths,"int");
-  drv("stipMonths","Leader Neighbor Trainer stipend months",V.c_stipendMonths,"int");
-  drv("choMonths","CHO / Promoter field-support months",V.c_choMonths,"int");
-  if(V.c_adrs && V.c_diabetesLab) drv("gluShare","Share of adults 35+ given a blood-glucose test",V.c_gluTestShare/100,"pct");
+  drv("lnMonths","Leader Neighbor stipend months, full rate",V.c_lnMonths,"int");
+  drv("lnLowMonths","Leader Neighbor stipend months, lower rate, at the end of the project",V.c_lnLowMonths,"int");
+  drv("lnPostMonths","Leader Neighbor stipend months, lower rate, after the project",V.c_lnPostMonths,"int");
+  drv("stipMonths","Leader Neighbor Trainer stipend and transport months",V.c_stipendMonths,"int");
+  drv("choMonths","Months of Promoter field support, airtime and router data",V.c_choMonths,"int");
+  drv("pairs","Enumerator pairs",V.c_enumPairs,"int");
+  drv("hhShift","Households a pair completes in a 3-hour shift",V.c_hhPerShift,"num");
+  drv("callback","Extra shifts for return visits",V.c_callback/100,"pct");
+  drv("enumDays","Enumerator training days",V.c_enumTrainDays,"int","two shifts a day");
+  if(V.c_kpc){
+    drv("kpcN","KPC survey interviews, each round",V.c_kpcN,"int");
+    drv("kpcMin","Minutes per KPC interview",V.c_kpcMin,"int");
+  }
   if(V.c_tabletCounsel) drv("mUsers","Meaningful app licences (number of users)",V.c_meaningfulUsers,"int","starts at zero; enter the number of users if licences will be paid");
-  drv("contRate","Contingency / FOREX reserve rate",V.c_contPctC/100,"pct","applied to all cash lines");
+  drv("contRate","Contingency / FOREX reserve rate",V.c_contPctC/100,"pct","applied to the implementing organization's lines only");
   const qStaff="({LNT}+{CHO}+"+CE("{coord}")+")";
+  const staff=LMTs+promoters+ceil(coordinators);
 
   const L=[], IK=[];
   // CMD quantities already embed the project's months, so each line is a full-project total (lineYears=1).
-  // qf = spreadsheet formula for the number of units; keep = show the row even when it is zero.
-  const push=(cat,label,unit,cost,qty,oneTime,funder,qf,keep)=>{ if((qty>0&&cost>0)||keep) L.push({cat,label,unit,cost,qty,lineYears:1,total:cost*qty,oneTime:!!oneTime,funder:funder||"org",qf:qf||""}); };
+  // qf = spreadsheet formula for the number of units; keep = show the row even when it is zero; atEnd = the cost falls in the last project year.
+  const push=(cat,label,unit,cost,qty,oneTime,funder,qf,keep,atEnd)=>{ if((qty>0&&cost>0)||keep) L.push({cat,label,unit,cost,qty,lineYears:1,total:cost*qty,oneTime:!!oneTime,funder:funder||"org",qf:qf||"",atEnd:!!atEnd}); };
 
   // Stipends & staff (recurring)
+  push("Stipends & staff","Leader Neighbor stipend","LN-month",V.c_lnStipend,LMs*V.c_lnMonths,false,"org","{LN}*{lnMonths}");
+  push("Stipends & staff","Leader Neighbor stipend, lower rate, last months of the project","LN-month",V.c_lnLow,LMs*V.c_lnLowMonths,false,"org","{LN}*{lnLowMonths}",false,true);
+  push("Stipends & staff","Leader Neighbor sustainability stipend, after the project","LN-month",V.c_lnLow,LMs*V.c_lnPostMonths,false,"org","{LN}*{lnPostMonths}",false,true);
   push("Stipends & staff","Leader Neighbor Trainer stipend","LNT-month",V.c_lmtStipend,LMTs*V.c_stipendMonths,false,"org","{LNT}*{stipMonths}");
+  push("Stipends & staff","Leader Neighbor Trainer transport allowance","LNT-month",V.c_lmtTransport,LMTs*V.c_stipendMonths,false,"org","{LNT}*{stipMonths}");
   push("Stipends & staff","Leader Neighbor Trainer health-insurance cover (self + family)","LNT",V.c_nhis,LMTs,false,"org","{LNT}");
   if(coordinators>0) push("Stipends & staff","Field coordinator (part-time)","coord-month",V.c_coordSal,coordinators*durMonths,false,"org","{coord}*{months}");
-  push("Stipends & staff","CHO / Promoter field support","CHO-month",V.c_choSupport,promoters*V.c_choMonths,false,"org","{CHO}*{choMonths}");
+  push("Stipends & staff","Promoter (CHO) field support","Promoter-month",V.c_choSupport,promoters*V.c_choMonths,false,"org","{CHO}*{choMonths}");
   push("Stipends & staff","Recognition & awards","lump",V.c_recognition,1,false,"org");
 
   // Volunteer kits & support (one-time)
   push("Volunteer kits","Leader Neighbor kits (gift, badge, T-shirt)","LN",V.c_lmKit,LMs,true,"org","{LN}");
-  push("Volunteer kits","Leader Neighbor Trainer work-support kits (bike, boots, torch, bag, phone)","LNT",V.c_lmtKit,LMTs,true,"org","{LNT}");
+  push("Volunteer kits","Leader Neighbor Trainer work-support kits (raincoat, boots, torch, bag)","LNT",V.c_lmtKit,LMTs,true,"org","{LNT}");
   push("Volunteer kits","Leader Neighbor Trainer IDs (T-shirt + badge)","LNT",V.c_lmtID,LMTs,true,"org","{LNT}");
 
   // Tablets (one-time), split funders
   if(totalTablets){
     push("Equipment","Tablets (organization share)","tablet",V.c_tablet,orgTablets,true,"org","{tablets}-MIN({ighaTab},{tablets})");
     push("Equipment","Tablets (IGHA share)","tablet",V.c_tablet,ighaTablets,true,"igha","MIN({ighaTab},{tablets})");
+    push("Equipment","Portable routers for syncing tablets","router",V.c_router,LMTs,true,"org","{LNT}");
   }
   // Screening equipment (one-time)
   if(V.c_bpScreen){
-    push("Equipment","Blood-pressure monitors (1 per "+V.c_volPerMonitor+" volunteers)","monitor",V.c_bpMonitor,monitors,true,"org","{monitors}");
-    push("Equipment","Large-adult cuffs","lump",V.c_largeCuff,1,true,"org");
+    push("Equipment","Blood-pressure monitors ("+(V.c_volPerMonitor===1?"1 each: LNs, LNTs, Promoters, coordinator":"1 per "+V.c_volPerMonitor+" people")+")","monitor",V.c_bpMonitor,monitors,true,"org","{monitors}");
+    push("Equipment","Extra cuffs in other sizes","lump",V.c_largeCuff,1,true,"org");
     push("Equipment","Monitor batteries","set",V.c_batteries,monitors,true,"org","{monitors}");
   }
   if(V.c_adrs){
-    push("Equipment","Waist tapes (ADRS)","tape",V.c_waistTape,volunteers,true,"org","{LN}+{LNT}");
-    push("Equipment","Weighing scales (shared)","scale",V.c_scale,LMTs,true,"org","{LNT}");
-    push("Equipment","Height boards (shared)","board",V.c_heightBoard,LMTs,true,"org","{LNT}");
+    push("Equipment","Waist tapes","tape",V.c_waistTape,measurers,true,"org","{measurers}");
+    push("Equipment","Weighing scales (one per Care Group)","scale",V.c_scale,LMTs,true,"org","{LNT}");
+    push("Equipment","Portable height measures (one per enumerator pair)","unit",V.c_heightBoard,V.c_enumPairs,true,"org","{pairs}");
   }
-  if(V.c_adrs && V.c_diabetesLab){
-    const gluTests = adults35*(V.c_gluTestShare/100);
-    push("Supplies","Diabetes testing-station kits (meter, spare batteries, lancing device, cooler box, sharps container)","Care Group",V.c_dmKit,LMTs,true,"org","{LNT}");
-    push("Supplies","Blood-glucose test consumables (strip, lancet, swab, gauze, glove)","person tested",V.c_dmPerTest,gluTests,true,"org","{adults}*{gluShare}");
-    push("Supplies","Safety, waste & QC supplies (control solution, sharps/biohazard disposal, sanitizer)","Care Group",V.c_dmWaste,LMTs,true,"org","{LNT}");
-  }
-  // Meaningful app licences: the row is kept, with zero users until a number is entered
-  if(V.c_tabletCounsel){
-    push("Community activities","Meaningful app licences","user-year",V.c_meaningfulUser,V.c_meaningfulUsers*(durMonths/12),false,"org","{mUsers}*{months}/12",true);
+  if(dmOn){
+    push("Blood sugar testing","Testing kits (meters, control solution, sharps boxes, training)","Promoter",V.c_dmKit,promoters,true,"org","{CHO}");
+    push("Blood sugar testing","First test: strip, lancet, swab","adult tested",V.c_dmPerTest,gluTests,true,"org","{gluTests}");
+    push("Blood sugar testing","Repeat tests for raised or borderline results","test",V.c_dmPerTest,gluRaised*V.c_dmRetests,true,"org","{gluRaised}*{retests}");
+    push("Blood sugar testing","Confirmatory laboratory tests (HbA1c or venous glucose)","test",V.c_dmLab,gluRaised,true,"org","{gluRaised}");
   }
 
-  // Training & census (one-time)
-  const trainees=LMTs+promoters+ceil(coordinators);
-  push("Training & census","Central training ("+V.c_trainDays+" days)","person-day",V.c_centralTrain,trainees*V.c_trainDays,true,"org",qStaff+"*"+V.c_trainDays);
-  push("Training & census","Leader Neighbor in-village training materials","LN",V.c_lmMaterials,LMs,true,"org","{LN}");
-  push("Training & census","Training supplies","lump",V.c_trainSupplies,1,true,"org");
-  push("Training & census","Refresher trainings","lump",V.c_refresherC,1,false,"org");
-  push("Training & census","Census enumeration (pairs; 8 HH per pair a day, plus 1 day in 5 for call-backs)","person-day",V.c_dayLaborC,ceil(HH/8*1.2)*2,true,"org",CE("{HH}/8*1.2")+"*2");
-  push("Training & census","Printing & forms","lump",V.c_printing,1,true,"org");
+  // Training (one-time)
+  push("Training","Central training of Trainers, Promoters and coordinator ("+V.c_trainDays+" days)","person-day",V.c_centralTrain,staff*V.c_trainDays,true,"org",qStaff+"*"+V.c_trainDays);
+  push("Training","Leader Neighbor in-village training materials","LN",V.c_lmMaterials,LMs,true,"org","{LN}");
+  push("Training","Training supplies","lump",V.c_trainSupplies,1,true,"org");
+  push("Training","Refresher trainings","lump",V.c_refresherC,1,false,"org");
+  push("Training","Printing & forms","lump",V.c_printing,1,true,"org");
+
+  // Census and surveys: enumerators are paid per person for each 3-hour shift
+  const CS="Census & surveys";
+  push(CS,"Enumerator training ("+V.c_enumTrainDays+" days, two shifts a day)","person-shift",V.c_shiftPay,V.c_enumPairs*2*V.c_enumTrainDays*2,true,"org","{pairs}*2*{enumDays}*2");
+  push(CS,"Census with measurements, including return visits","person-shift",V.c_shiftPay,censusShifts*2,true,"org",CE("{HH}/{hhShift}*(1+{callback})")+"*2");
+  if(V.c_kpc) push(CS,"KPC baseline survey, interviews during the census","person-shift",V.c_shiftPay,kpcShifts*2,true,"org",CE("{kpcN}*{kpcMin}/180")+"*2");
+  push(CS,"Formative research (2 to 3 Barrier Analysis studies)","lump",V.c_formative,1,true,"org");
+  if(V.c_kpc) push(CS,"KPC endline survey, interviews","person-shift",V.c_shiftPay,kpcShifts*2,false,"org",CE("{kpcN}*{kpcMin}/180")+"*2",false,true);
+  const qKpc=CE("{kpcN}*{kpcMin}/180");
+  push(CS,"Survey supervisor, training and census (enumerator rate + "+V.c_supPct+"%)","shift",supRate,V.c_enumTrainDays*2+shiftsPerPair,true,"org","{enumDays}*2+"+CE("("+CE("{HH}/{hhShift}*(1+{callback})")+(V.c_kpc?"+"+qKpc:"")+")/{pairs}"));
+  if(V.c_kpc) push(CS,"Survey supervisor, endline survey (enumerator rate + "+V.c_supPct+"%)","shift",supRate,ceil(kpcShifts/V.c_enumPairs),false,"org",CE(qKpc+"/{pairs}"),false,true);
 
   // Community (one-time + recurring)
   push("Community activities","Community entry & sensitization","lump",V.c_entryC,1,true,"org");
@@ -799,26 +869,25 @@ function modelCMD(){
     push("Community activities","Community meeting refreshments","lump",V.c_refreshC,1,false,"org");
     push("Community activities","Community durbar / recognition","lump",V.c_durbar,1,false,"org");
   }
-  push("Community activities","Coordinator local transport","coord-month",V.c_coordTransport,coordinators*durMonths,false,"org","{coord}*{months}");
-  push("Community activities","Airtime (LNTs, CHOs, coordinator)","phone-month",V.c_airtime,(LMTs+promoters+ceil(coordinators))*durMonths,false,"org",qStaff+"*{months}");
-  push("Community activities","Facility HTN strengthening","lump",V.c_saFacility,1,true,"org");
-
-  // Screening supplies / measurement
-  if(V.c_kpc){
-    push("Monitoring & evaluation","KPC baseline survey","lump",V.c_kpcBase,1,true,"org");
-    push("Monitoring & evaluation","KPC endline survey","lump",V.c_kpcEnd,1,false,"org");
+  push("Running costs","Coordinator local transport","coord-month",V.c_coordTransport,coordinators*durMonths,false,"org","{coord}*{months}");
+  push("Running costs","Airtime (LNTs, Promoters, coordinator)","phone-month",V.c_airtime,staff*V.c_choMonths,false,"org",qStaff+"*{choMonths}");
+  if(V.c_tabletCounsel){
+    push("Running costs","Data bundles for syncing (per router)","router-month",V.c_dataBundle,LMTs*V.c_choMonths,false,"org","{LNT}*{choMonths}");
+    // Meaningful app licences: the row is kept, with zero users until a number is entered
+    push("Running costs","Meaningful app licences","user-year",V.c_meaningfulUser,V.c_meaningfulUsers*(durMonths/12),false,"org","{mUsers}*{months}/12",true);
   }
+  push("Clinic support","Clinic strengthening for hypertension and diabetes","lump",V.c_saFacility,1,true,"org");
 
-  // Onboarding (one-time, IGHA hosting)
+  // Study visit (one-time; IGHA pays hosting)
   if(V.c_kenyaTrain){
-    push("Onboarding","Center-of-Excellence hosting (10 days)","staff",V.c_kenyaHost,V.c_nStaffTrain,true,"igha");
-    push("Onboarding","Flights to Center of Excellence","staff",V.c_flights,V.c_nStaffTrain,true,"org");
-    push("Onboarding","Travel incidentals","lump",V.c_travelInc,1,true,"org");
+    push("Study visit","Center-of-Excellence hosting (10 days)","staff",V.c_kenyaHost,V.c_nStaffTrain,true,"igha");
+    push("Study visit","Flights to Center of Excellence","staff",V.c_flights,V.c_nStaffTrain,true,"org");
+    push("Study visit","Travel incidentals","lump",V.c_travelInc,1,true,"org");
   }
 
   // in-kind memos
   if(V.c_meaningfulMemo>0) IK.push({label:"IGHA technical oversight",unit:"year",cost:V.c_meaningfulMemo,qty:1,total:V.c_meaningfulMemo,oneTime:false});
-  if(V.c_govInkindC>0) IK.push({label:"Clinical care, confirmatory testing & medicines; CHO / Promoter salaries",unit:"year",cost:V.c_govInkindC,qty:1,total:V.c_govInkindC,oneTime:false});
+  if(V.c_govInkindC>0) IK.push({label:"Clinical care & medicines; Promoter (CHO) salaries",unit:"year",cost:V.c_govInkindC,qty:1,total:V.c_govInkindC,oneTime:false});
 
   // impact estimate: hypertension case-finding & control funnel + CV events averted
   const bpOn=!!V.c_bpScreen;
@@ -829,11 +898,13 @@ function modelCMD(){
   const controlled=started*V.c_controlRate/100;
   const cvEvents=controlled*(V.c_cvBaseRate/100)*(V.c_cvRRR/100)*V.c_benefitYears;
   const dalys=cvEvents*V.c_dalyPerCV;
-  const impact={bpOn, screened, elevated, newlyIdentified, started, controlled, cvEvents, dalys,
+  // diabetes: tested -> raised -> new -> treated -> controlled
+  const dmNew=gluRaised*V.c_dmUndiag/100, dmStarted=dmNew*V.c_dmStart/100, dmControlled=dmStarted*V.c_dmControl/100;
+  const impact={dmOn, dmTested:gluTests, dmRaised:gluRaised, dmNew, dmStarted, dmControlled, bpOn, screened, elevated, newlyIdentified, started, controlled, cvEvents, dalys,
     benefitYears:V.c_benefitYears, dalyPerCV:V.c_dalyPerCV, cvOn:V.c_cvBaseRate>0};
 
   return {shape:S, lines:L, inkind:IK, drivers:D, durMonths, contPct:V.c_contPctC,
-          pop, directBen:adults35, HH, years:durMonths/12, impact, contBase:"cash"};
+          pop, directBen:adults35, HH, years:durMonths/12, impact, contBase:"org"};
 }
 
 /* ============================================================= *
@@ -852,16 +923,18 @@ function aggregate(m){
   });
 
   // one-time vs recurring split (full-project amounts)
-  let oneTimeOrg=0,oneTimeIgha=0,recurOrg=0,recurIgha=0;
+  let oneTimeOrg=0,oneTimeIgha=0,recurOrg=0,recurIgha=0,endOrg=0,endIgha=0;
   m.lines.forEach(l=>{
     const isI=l.funder==="igha";
-    if(l.oneTime){ if(isI) oneTimeIgha+=l.total; else oneTimeOrg+=l.total; }
+    if(l.atEnd){ if(isI) endIgha+=l.total; else endOrg+=l.total; }   // falls in the last project year
+    else if(l.oneTime){ if(isI) oneTimeIgha+=l.total; else oneTimeOrg+=l.total; }
     else { if(isI) recurIgha+=l.total; else recurOrg+=l.total; }
   });
 
   const cashPre = org+igha;
-  const cont = cashPre*(m.contPct/100);
-  const contOrg = cashPre>0 ? cont*(org/cashPre) : cont;
+  const orgOnly = m.contBase==="org";                // reserve on the organization's lines only
+  const cont = (orgOnly?org:cashPre)*(m.contPct/100);
+  const contOrg = orgOnly ? cont : (cashPre>0 ? cont*(org/cashPre) : cont);
   const contIgha = cont - contOrg;
   const orgTot=org+contOrg, ighaTot=igha+contIgha, cashTot=cashPre+cont;
 
@@ -873,14 +946,14 @@ function aggregate(m){
   for(let y=1;y<=nYears;y++){
     const monthsInYear = Math.min(12, durMonths-12*(y-1));
     const rf = monthsInYear/durMonths;              // share of recurring in this year
-    const o=(y===1?oneTimeOrg:0)+recurOrg*rf;
-    const i=(y===1?oneTimeIgha:0)+recurIgha*rf;
-    const base=o+i, c=base*(m.contPct/100);
+    const o=(y===1?oneTimeOrg:0)+recurOrg*rf+(y===nYears?endOrg:0);
+    const i=(y===1?oneTimeIgha:0)+recurIgha*rf+(y===nYears?endIgha:0);
+    const base=o+i, c=(orgOnly?o:base)*(m.contPct/100);
     yearRows.push({y, org:o, igha:i, cont:c, total:base+c});
   }
 
   return {years:yearsFrac, nYears, org:orgTot, igha:ighaTot, orgPre:org, ighaPre:igha,
-          cash:cashTot, cont, inkind:inkindTotal, cats, yearRows, cashPre, contPct:m.contPct};
+          cash:cashTot, cont, inkind:inkindTotal, cats, yearRows, cashPre, contPct:m.contPct, contOrgOnly:orgOnly};
 }
 
 /* ============================================================= *
@@ -909,7 +982,8 @@ function buildForm(){
   host.innerHTML="";
   const setup=ALLSETS[TYPE].setup, fields=ALLSETS[TYPE].fields;
   // Setup/duration card first
-  let s='<details class="card" open><summary><h2>Project period</h2><span class="cardnote">Project length. One-time start-up costs load into Year 1; recurring costs repeat each year.</span></summary><div class="fields">';
+  let s=TYPE==="CMD"?'<div class="callout" style="margin:0 0 15px"><strong>Prices are placeholders.</strong> '+esc(PRICE_NOTE)+'</div>':"";
+  s+='<details class="card" open><summary><h2>Project period</h2><span class="cardnote">Project length. One-time start-up costs load into Year 1; recurring costs repeat each year.</span></summary><div class="fields">';
   setup.forEach(f=>s+=fieldHTML(f)); s+='</div></details>';
   fields.forEach(sec=>{
     s+='<details class="card"'+(sec.collapsed?'':' open')+'><summary><h2>'+sec.sec+'</h2><span class="cardnote">'+sec.note+'</span></summary><div class="fields">';
@@ -1006,7 +1080,7 @@ function compute(){
   const catOrder=Object.keys(A.cats);
   let ct=""; catOrder.forEach(c=>{ ct+='<div class="line"><span>'+c+'</span><span class="v">'+money(A.cats[c])+'</span></div>'; });
   ct+='<div class="line sub"><span>Subtotal (before contingency)</span><span class="v">'+money(A.cashPre)+'</span></div>';
-  ct+='<div class="line"><span>Contingency / FOREX ('+A.contPct+'%)</span><span class="v">'+money(A.cont)+'</span></div>';
+  ct+='<div class="line"><span>Contingency / FOREX ('+A.contPct+'%'+(A.contOrgOnly?' of the organization\'s lines':'')+')</span><span class="v">'+money(A.cont)+'</span></div>';
   ct+='<div class="line total"><span>Total cash budget</span><span class="v">'+money(A.cash)+'</span></div>';
   document.getElementById("cats").innerHTML=ct;
 
@@ -1088,6 +1162,13 @@ function compute(){
           h+='<div class="stat"><span>Cost per CV event averted</span><span class="v">'+money(A.cash/im.cvEvents)+'</span></div>';
           h+='<div class="stat"><span>Cost per DALY averted</span><span class="v">'+money(A.cash/im.dalys)+'</span></div>';
         }
+      }
+      if(im.dmOn){
+        h+=line("Adults 35+ tested for blood sugar", numf(im.dmTested), "sub");
+        h+=line("Raised first result", numf(im.dmRaised));
+        h+=line("New diabetes cases", numf(im.dmNew));
+        h+=line("Started &amp; retained on treatment", numf(im.dmStarted));
+        h+=line("Reaching blood sugar control", numf(im.dmControlled));
       }
       h+='<div class="callout">The funnel (screened → found → diagnosed → treated → controlled) is high-confidence. Cardiovascular events averted rest on assumed event rates and are illustrative; they count newly-diagnosed people brought to control only, so gains among already-diagnosed patients are additional and uncounted. Sustained control depends on the health system after the project.</div>';
     }
@@ -1184,8 +1265,10 @@ function summaryText(m,A){
     L.push("  Reaching BP control (<140/90): "+numf(im.controlled));
     if(im.cvOn){ L.push("  Cardiovascular events averted (illustrative): "+numf(im.cvEvents,1)); L.push("  DALYs averted: "+numf(im.dalys,0)); }
     if(im.controlled>0) L.push("  Cost per person brought to control: "+money(A.cash/im.controlled));
+    if(im.dmOn) L.push("  Diabetes: "+numf(im.dmTested)+" tested, "+numf(im.dmRaised)+" raised, "+numf(im.dmNew)+" new, "+numf(im.dmStarted)+" treated, "+numf(im.dmControlled)+" controlled");
   }
   L.push("");
+  if(TYPE==="CMD") L.push(PRICE_NOTE);
   L.push("Planning-level draft from the CBIO+ Project Budget Calculator. Verify local wages, ratios, and prices before submitting.");
   return L.join("\n");
 }
@@ -1366,6 +1449,7 @@ function exportXLSX(){
   rows.push([T("Scenario",1),T(nameEl().value.trim())]);
   rows.push([T("Last updated",1),T(todayText())]);
   rows.push([T("Blue figures are inputs you can change. Black figures are calculated from them, so the budget updates when an input changes.")]);
+  if(!isM) rows.push([T(PRICE_NOTE,1)]);
   rows.push([]);
   rows.push([T("CALCULATION DRIVERS",5),T("Value",5),T("Note",5)]);
   const drivers=m.drivers.concat([{k:"fx",label:"Exchange rate ("+(IDENT.cur||"local currency")+" per US$)",v:IDENT.fx||0,fmt:"num",note:"enter a rate to show the total in local currency",f:""}]);
@@ -1417,7 +1501,7 @@ function exportXLSX(){
   const rCont=rows.length+1;
   const cr=blank(); cr[0]=T("Contingency / FOREX reserve (rate is set in the drivers above)");
   cr[cOrg]=F(ref.contRate+"*"+CL(cOrg)+rSub, A.org-A.orgPre, 2);
-  cr[cIgha]=F(ref.contRate+"*"+CL(cIgha)+rSub, A.igha-A.ighaPre, 2);
+  cr[cIgha]=A.contOrgOnly ? N(0,2) : F(ref.contRate+"*"+CL(cIgha)+rSub, A.igha-A.ighaPre, 2);
   cr[cTot]=F(CL(cOrg)+rCont+"+"+CL(cIgha)+rCont, A.cont, 2);
   rows.push(cr);
   const rTot=rows.length+1;
@@ -1484,6 +1568,7 @@ function exportXLSX(){
     arows.push([T("Reaching BP control (<140/90)"),N(Math.round(im.controlled),12)]);
     if(im.cvOn){ arows.push([T("Cardiovascular events averted (illustrative)"),N(Math.round(im.cvEvents*10)/10,6)]); arows.push([T("DALYs averted ("+im.dalyPerCV+" per event)"),N(Math.round(im.dalys),12)]); }
     if(im.controlled>0) arows.push([T("Cost per person brought to control"),cur(A.cash/im.controlled)]);
+    if(im.dmOn) [["Adults 35+ tested for blood sugar",im.dmTested],["Raised first blood sugar result",im.dmRaised],["New diabetes cases",im.dmNew],["Diabetes: started & retained on treatment",im.dmStarted],["Diabetes: reaching blood sugar control",im.dmControlled]].forEach(x=>arows.push([T(x[0]),N(Math.round(x[1]),12)]));
   }
   arows.push([]);
   arows.push([T("Planning-level draft from the CBIO+ Project Budget Calculator. Verify local wages, ratios, and prices before submitting.")]);
