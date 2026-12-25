@@ -1,0 +1,271 @@
+comps: 19.1, 19.2, 19.3
+source: CBIO Lecture Transcripts, Lecture 05, 36:43 (KIKOP, Kenya): the government must be involved because the project will not be there for ever. Lecture 10, 29:45 to 45:12 (Tom Davis, Henry Perry and speakers from Guatemala and Kenya): two studies in Mozambique that found volunteers still at work years after projects ended; what keeps volunteers engaged; telling volunteers from the start that the project will leave; what a Ministry needs in order to support Care Groups. Lecture 03, 25:17 (Mali): nothing done in parallel, and work co-owned with the Ministry.
+source: Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper (draft of 27 September 2026), as used in Modules 2 and 3: Montero, Bolivia, funded by the town government, the Ministry of Health and local income; the Ministry of Health providing about one third of the support of the project in Kisii, Kenya.
+source: Sillan D. CBIO Methodology Trainers Guide (2004), Module 5, Session A, "Scaling Up": going to scale gradually with monitoring; sharing monthly reports with the health facility and the district; avoiding a parallel system; the Bolivian Ministry's experience of trying to copy the model; a streamlined version.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4: time-limited, renewable written agreements with communities and with the Ministry of Health; local contributions.
+source: Ghana work plan of 14 December 2026 and project narrative, version 8: a demonstration of 18 months; the Promoters are nurses of the health service, whose time is contributed in kind; the clinic records in the same Register; congregations are asked to carry volunteer recognition and help with insurance premiums afterward, and to host support groups, cooking demonstrations and walking groups; agreed monthly totals go to the district, never individual records; the Leader Neighbor stipend is paid by the grant for the 12 months of field work.
+unverified: No source read describes, step by step, the handover of a census-based project for high blood pressure and diabetes to a health service. The table of what continues and who carries it, the three tests of what a district can take over, the parts of a handover plan and the three phases were written for this course. For review by people who have handed projects over.
+unverified: The Mozambique findings (93 percent of volunteers still visiting after about two and a half and four and a half years) are as told in Lecture 10, and concern unpaid volunteers in programs for mothers and children. The published studies were not read. No study was found of what remains after a project of this kind for long-term conditions.
+unverified: What the lesson says about the Leader Neighbor stipend after the grant (that who could carry any support afterward is an open question for the project and its partners) follows the project lead's decision of 25 December 2026. The lesson gives no amounts.
+unverified: The statement about the Bolivian Ministry (one doctor and one nurse for an area of 32,000 people) is from the 2004 trainers guide and describes that time.
+unverified: The suggestion that a clinician may agree a lighter schedule of visits for people whose blood pressure is controlled is the course's own, for clinical review. The case of the "Kalemba" district in the practice and the assignment is invented.
+
+== intro | Welcome
+V: icon | guide
+* A project has an end. The need does not
+* What should go on, and who will carry it
+* What a district health office can take over
+* A handover plan
+N: Welcome to Module 19. This module is for coordinators and managers.
+Every project has a last day. The people it found will still have high blood pressure the day after. They will need their medicine next month, and next year.
+A manager in Kenya put it this way. We need to involve the government, because we might not be there for ever, and they need to continue with this.
+This module has two lessons. This one is about what should go on after the project, who will carry each part, and how to plan the handover to the health service. The second covers the protection of household data and the final evaluation.
+One idea runs through this lesson. Handover is not something done in the last three months. It begins in the first. In a project of eighteen months, like Ghana's, the first month and the last are never far apart.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+An eighteen-month project is entering its last three months. Its coordinator now visits the district health office for the first time, to ask it to take over the support of forty-eight volunteers, their blood pressure machines and tablets, and the Register. What is the most likely answer?
+MCQ[19.3]: In its last three months, a project asks the district for the first time to take over 48 volunteers, their equipment and the Register. What is the likely answer?
++ The district has no staff time, budget or plan for them, and cannot
+- The district agrees at once, since the volunteers are trained
+- The district takes the tablets, and thanks the volunteers
+- The district agrees, and asks for forty-eight more volunteers
+! A health office plans its staff and budget years ahead. What was never part of its plan cannot be added in three months.
+
+== teach | Begin with the end
+V: steps | At the start: agree with the health service what the project is for, and what may continue ; During: work inside the health system, not beside it ; From the middle: hand over one part at a time ; At the end: the health service and the communities are already doing the work
+* A written agreement from the first months
+* Nothing done in parallel
+* Shared reports, shared reviews, shared credit
+N: The 2005 manual asks for a written agreement with the Ministry of Health before work begins. It is for a set time, and can be renewed. That first agreement is the place to ask the question that most projects leave to the end. If this works, what will continue, and who will carry it?
+Then work inside the health system, not beside it. A project in Mali describes its rule: nothing was done in parallel. Its studies were written together with colleagues from the Ministry. In its words, the work was co-owned. When the results came, they belonged to the Ministry too.
+The 2004 trainers guide gives two practical habits. Share your monthly reports with the local health facility and with the district. And do not build a second system of records beside the health service's. Collect each figure once, and share it.
+The Ghana design has several such habits built in. The Promoters (nurse supervisors) are nurses of the health service, and their time is the service's own contribution. The clinic's staff record in the same Register as the Leader Neighbors (Care Group Volunteers). The district receives the monthly totals it has asked for. And the review of serious events has someone from the clinic at the table.
+Each of these is a piece of handover, done early. By the last months, the health service is not being asked to adopt a stranger. It is being asked to go on with work it already knows.
+
+== teach | What should go on, and who can carry it
+V: icon | handshake ; group
+| What should go on | Who can carry it |
+| Treatment, review and the supply of medicine | The clinic and the health service |
+| Home visits and readings for people in care | Leader Neighbors, if someone supports them and the machines work |
+| Monthly lessons and Care Group meetings | Leader Neighbors and Trainers, with a nurse's support |
+| Blood sugar testing | The health service's nurses |
+| Supervision, and the review of events and figures | The clinic and the district |
+| Support groups, companions, help with insurance | Congregations and community groups |
+| Machines, batteries, strips, tablets, the Register | Someone named, with a budget |
+* Not everything will continue
+* Decide what matters most
+* Each part needs someone who has agreed to carry it
+N: What should go on after the project? Not everything can. So the first step is to decide what matters most, and to find for each part someone who has agreed to carry it.
+The table is a starting list, written for this course.
+Treatment comes first. Medicine, review visits and the supply at the dispensary belong to the clinic and the health service, and were theirs from the start. If these hold, most of what the project found is protected.
+Home visits and readings. Leader Neighbors live among the people they serve, and that does not end. But in the Ghana design they receive a modest stipend, paid by the grant for the twelve months of field work. Whether they go on afterward, and with what support from whom, is an open question that the project and its partners must answer before the last day.
+Lessons and Care Group meetings. The Leader Neighbor Trainers (Care Group Promoters) lead the Care Groups now, and their stipend also comes from the grant. Afterward someone must lead and bring new material, which calls for a little of a nurse's time.
+Blood sugar testing stays with nurses.
+Supervision and the review of data belong with the clinic and the district.
+Support groups, companions for the journey to the clinic and help with insurance cards belong to the community. In Ghana the congregations have been asked to carry these.
+And the tools. A machine fails. Batteries and test strips run out. A tablet breaks. Someone must be named, with a budget, or the readings stop.
+Some programs have found other carriers. In Montero, in Bolivia, the program came to be paid for by the town government, the Ministry of Health and its own local income. In Kisii, in Kenya, the Ministry provides about a third of the project's support.
+Be honest about what will stop. Monthly visits to every person in care may be more than anyone can take on. A lighter schedule that a clinician has agreed, with more contact for people newly found or not yet controlled, is better than a full one that ends.
+
+== teach | Will the volunteers go on?
+V: steps | The work is light: a few hours a week ; They were told at the start that the project would end ; They are known, thanked and shown their results ; They stay linked to the clinic and its nurses ; Any support is at a level someone can keep giving
+* In Mozambique, most unpaid volunteers were still visiting years later
+* That evidence is from programs for mothers and children
+* For this work, the project must find out
+N: Will volunteers go on when the project has gone? There is evidence that they can.
+Tom Davis describes two studies in Mozambique. One group went back about two and a half years, and again about four and a half years, after a project had ended. Ninety-three of every hundred volunteers were still visiting mothers at least once a month. A second study, in another province, found much the same.
+What made it last? He names several things. The work was light. The volunteers were told from the start: we will train you to do this, and then we will leave. They were valued. And they stayed linked to the health service.
+Now the limits of that evidence for this work. Those volunteers were never paid, so nothing was taken away when the project left. They taught with pictures and needed no equipment. And mothers left the groups as their children grew, so the work renewed itself.
+Here, three things differ. Leader Neighbors in Ghana receive a stipend that ends with the grant. They need a machine that works. And nobody in care graduates: a person with high blood pressure needs support for life, and the number in care grows.
+This course found no study of what remains after a project of this kind. So a project like Ghana's must find out for itself, and plan as if the answer matters. Tell the Leader Neighbors the truth about the end date from the first day. Ask them, well before it, what they would go on doing and what they would need. Ask the congregations and the health service what they can carry. Then go back after the end and count.
+Module 15 looks more closely at what keeps Care Groups going.
+
+== teach | What a district can take over
+V: steps | Does it fit the duties of staff the district already has? ; Can it be done with the people, transport and supplies the district has? ; Has someone in the district been doing it already, alongside the project?
+* In Bolivia, the Ministry admired the model and could not copy it
+* Supporting volunteers needs someone's time
+* A lighter version that lasts is better than a full one that stops
+N: What can a district health office really take over? The sources give two warnings.
+The first is from Bolivia. The 2004 trainers guide reports that the Ministry of Health found the model's quality very high, and found it extremely difficult to copy without outside funds. In the area it describes, one doctor and one nurse served thirty-two thousand people. The Ministry trained its staff in the method in several districts, and did not put it in place, for lack of people and resources.
+The second is from Dr. Perry. Care Groups need a person whose job it is to support them. A Ministry would have to create a new post, or give part of a health worker's time. Governments have found that hard.
+So this course suggests three tests for each part you hope to hand over.
+Does it fit the duties of staff the district already has? A new task for an existing nurse is possible. A new kind of worker is a matter for national policy.
+Can it be done with the people, transport and supplies the district has?
+Has someone in the district been doing it already, alongside the project? What has been done together goes on. What is handed over on the last day does not.
+Apply the tests to Ghana's design. The Promoters pass the third test from the first day: they are the district's own nurses. The question is the first test. Will meeting the Trainers each month and testing blood sugar at group meetings stay in their duties when the project's field support ends? That is for the health service to decide, and the project should ask early.
+Where a part fails these tests, do not give up. Make it lighter. The trainers guide suggests testing a streamlined version with the Ministry. It also advises going to scale gradually, with close watching, so that problems are found and put right.
+
+== teach | A handover plan
+V: steps | 1. What will continue, and what will stop ; 2. Who carries each part, and has agreed ; 3. What each needs: training, tools, supplies, supervision ; 4. The timetable, in phases ; 5. What is handed over: maps, records, machines, materials ; 6. How we will know it is working after we leave
+| Phase | Who leads | The project's part |
+| Together | The project, with health service staff beside it | Does the work and shows how |
+| The health service leads | Its staff, with the project beside them | Coaches, and fills gaps |
+| The health service alone | Its staff | Visits now and then, and keeps in touch |
+N: A handover plan puts all this on paper. This course suggests six parts.
+One. What will continue, and what will stop. Say both plainly.
+Two. Who carries each part. Each name is of a person or an office that has agreed.
+Three. What each of them needs: training, tools, supplies, supervision.
+Four. The timetable. Handover works best in phases. In the first, the project leads and health service staff work beside it. In the second, they lead and the project stands beside them. In the third, they work alone, and the project visits from time to time. In a short project the phases are short, and the first begins at once.
+Five. What is handed over. Maps, teaching materials, machines, tablets. Records of households and of people's health are handed over only as the people agreed, and only to those who treat them. The next lesson returns to that.
+Six. How we will know. Choose two or three indicators to follow for a year after the handover, and agree who will look at them. For this work, good choices are people in care who came for review, people taking medicine every day, and reports of medicine out of stock.
+Sign it. The 2005 manual made the first agreement a public event. Do the same for this one, with the communities present. They are being told who to turn to from now on.
+Then tell every Leader Neighbor and every person in care what will change, and what will not. A person on medicine must hear one thing above all: your treatment at the clinic continues.
+
+== practice | Practice: who can carry it?
+V: icon | question
+N: Match each part of the program to the one most able to carry it after the project.
+MATCH[19.1]: Match each part to who can carry it.
+Medicine, review and supply => The clinic and the health service
+Companions to the clinic, and support groups => Congregations and community groups
+Finger-prick blood sugar tests => Nurses of the health service
+Replacing a failed blood pressure machine => A named person, with a budget
+! Each part needs someone who has agreed to carry it. Treatment was the health service's from the start. Tools need a name and a budget.
+MCQ[19.1]: Which part matters most to protect when a project of this kind ends?
++ Treatment at the clinic for the people already found
+- A new census of every household each year
+- The project's own office and vehicle
+- The printed reports of the project
+! If medicine, review and supply hold, most of what the project found is protected.
+MCQ[19.1]: The studies in Mozambique found most volunteers still at work years later. Why can a project like Ghana's not simply expect the same?
++ Those volunteers were unpaid, needed no equipment, and served mothers who moved on
+- Those volunteers were nurses of the health service
+- Those studies found that volunteers always stop
+- Mozambique has no high blood pressure
+! Here a stipend ends, machines must keep working, and nobody in care graduates. The project must find out, and plan.
+
+== practice | Practice: what can the district take over?
+V: scene | meeting
+N: You coordinate a project in the invented district of Kalemba. One year remains. You meet the district health officer. Choose what you do.
+SCEN[19.3]: One year to go
+# start: The district has six nurses at three clinics. Two of them have supervised the project's Trainers from the start. It has no budget line for volunteers' stipends or for blood pressure machines. :: District health officer :: "Your work is excellent. When you leave, give us everything, and we will continue it all."
+> "Thank you. Let us go through it part by part, and see which parts fit the staff and budget you have. Some may need to be lighter." -> parts
+> "Wonderful. We will hand it all over in the final month." -> all
+# all (bad): Little continues :: In the final month the district receives the tablets and a list of volunteers. No one has agreed to replace a machine, the nurses' monthly meetings with the Trainers were never written into their duties, and the stipend ends. Within a year, visits have stopped in most Neighbor Groups, and some people have stopped their medicine.
+# parts: You go through the list. Treatment and review continue at the clinics. The two nurses could go on meeting the Trainers each month and testing at group meetings, if that is written into their duties. Monthly home visits to everyone in care are more than unpaid volunteers may keep up. :: District health officer :: "A lighter schedule is less than you do now. Should we not wait until we have funds to do all of it?"
+> "A lighter program that the district runs is worth more than a full one that stops. Let us begin now: your clinician agrees who needs monthly contact, and your nurses lead the Trainers' meetings from next quarter." -> phased
+> "You are right. Let us wait until the last months, in case funds arrive." -> wait
+# wait (bad): The funds do not arrive :: Most of the year is lost. In the final months there is time for one meeting and no time to work side by side. What was never practised together does not last.
+# phased (good): The handover begins a year early :: A clinician agrees which people in care need a monthly contact and which can be seen less often. The nurses lead the Trainers' meetings from next quarter, with you beside them. The congregations agree to host support groups and to help with insurance cards. One officer is named to hold spare machines and batteries. The agreement is signed in front of the communities, and three indicators will be looked at each quarter for a year after you leave.
+
+== practice | Your own handover plan
+V: icon | clipboard
+N: Now draft a handover plan for a case. Use your own project. If you do not yet have one, use Kalemba: six nurses at three clinics, seven Trainers, forty-eight Leader Neighbors, about four hundred people in care, and one year remaining.
+On paper, write the six parts. Then write a short summary in the box, compare it with the model answer, and tick the points you covered. Your summary stays on this device.
+ASSIGN[19.2]: Summarize your handover plan.
+min: 70
+= A good plan says what will continue and what will stop. For example: treatment, review and the supply of medicine continue at the clinics; home visits continue in a lighter form that a clinician has agreed, with monthly contact for people newly found or not yet controlled; group lessons continue; a yearly census stops. It names who carries each part, and each has agreed: the clinics, two named nurses for the Trainers' meetings and the blood sugar testing, the congregations for support groups and help with insurance, one named officer for machines, batteries and strips. It lists what each needs. Its timetable has phases, beginning now, with the health service leading before the project leaves. It says what is handed over, and that health records go only to those who treat the person, as people agreed. It names two or three indicators to follow for a year, and who will look at them. And it says how Leader Neighbors and people in care will be told.
+- I said what will continue and what will stop
+- I named who carries each part, and that each has agreed
+- I listed what each of them needs
+- My timetable has phases, and begins well before the last months
+- I said what is handed over, and how health records are treated
+- I named indicators to follow after the handover, and who will look at them
+- I included telling the communities, the Leader Neighbors and the people in care
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if the district officer who supported the project is transferred? || This happens often. Keep the agreement in writing, with the office and not the person. Brief the new officer in the first week, and take her to see the work.
+W: What if the health service will take over only if the project pays its staff a top-up? || Be careful. Payments that end with the project end the work with them. Look for what the health service can do within its own means, even if it is less.
+W: What if Leader Neighbors ask what they will receive when the project ends? || Tell them the truth, as you did at the start. Say what ends, and when. Say what has been agreed with the congregations and the health service, and what has not. Their knowledge stays, and the clinic knows them. Mark the handover with a ceremony and a certificate.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+BLANK[19.1]: When should planning for handover begin?
+? In the first ___, in the first agreement with the health service. = months | month
+! Handover is built throughout the project. What is done together goes on.
+
+MCQ[19.1]: What did the studies in Mozambique find, years after projects had ended?
++ Most volunteers were still visiting mothers at least once a month
+- All the volunteers had stopped within the first year
+- Most volunteers were being paid by the government
+- The projects had restarted with new outside funds
+! Tom Davis reports 93 percent still visiting. Those volunteers had never been paid.
+
+MCQ[19.1]: Which of these helps volunteer work to last?
++ Light work, of a few hours a week, and a link to the clinic
+- More households for each volunteer every year
+- A promise of payment that nobody has agreed to keep
+- Independence from the health service and its staff
+! Do not overwork volunteers. Keep them known, thanked and linked to the health service.
+
+BLANK[19.1]: What should volunteers be told from the first day?
+? That the project will train them and will then ___. = leave | go | end
+! Honesty at the start prevents disappointment at the end.
+
+MCQ[19.1]: Why is the question of what continues harder for high blood pressure than for a program for mothers?
++ Nobody in care graduates, and the work needs machines and medicine
+- High blood pressure is rare, so few people need care
+- Mothers never stop needing monthly visits
+- Volunteers cannot learn to measure blood pressure
+! A person in care needs support for life, and the number in care grows.
+
+MCQ[19.1]: In the Ghana design, which part is already carried by the health service?
++ The nurses who supervise the Trainers and test blood sugar
+- The Leader Neighbors' stipend
+- The census enumerators
+- The project's tablets
+! The Promoters are the health service's own nurses. Whether these duties stay with them afterward is for the service to decide.
+
+MCQ[19.1]: Be honest about what will stop. Which is most likely to be more than anyone can take on?
++ A full census every year by hired teams
+- A monthly support group at a congregation
+- Review visits at the clinic
+- Agreed monthly totals sent to the district
+! Hand over a smaller program that will live.
+
+MCQ[19.3]: What happened when the Ministry in Bolivia tried to copy the model?
++ It trained staff and could not put the method in place, for lack of resources
+- It trained staff, and put the method in place everywhere within a year
+- It studied the model, and rejected it as poor in quality
+- It took over the project's area, and asked the project to leave
+! Quality was admired. The conditions made copying it very hard. A lighter version was discussed.
+
+MCQ[19.3]: According to Dr. Perry, what does a Ministry need in order to support Care Groups?
++ A person with time given to it: a new post, or part of a health worker's time
+- A new hospital in each district that has Care Groups
+- A motorbike for each volunteer
+- Nothing more. Care Groups run by themselves once trained
+! Governments have found it hard to give that time.
+
+MCQ[19.3]: Which part can a district most easily take over?
++ A task that fits its staff's duties, and that they already do with the project
+- A task that needs a new kind of worker, recruited and paid
+- A task that needs transport the district does not have
+- A task no one there has seen done, handed over with a guide
+! Fit with existing duties, means to do it, and practice alongside the project.
+
+MCQ[19.3]: A part of the program fails the tests. What does the course advise?
++ Make it lighter, and test the lighter version with the health service
+- Hand it over as it is, and let the health service adapt it
+- Leave it out of the plan that the health service is shown
+- End the whole program, since one part cannot last
+! A streamlined version that lasts is better than a full one that stops.
+
+MCQ[19.2]: Which is a part of a handover plan?
++ How we will know it is working after we leave
+- The holiday list of the project's staff
+- The price paid for each tablet
+- The readings of every person in care
+! What continues, who carries it, what they need, the timetable, what is handed over, and how we will know.
+
+ORDER[19.2]: Put the three phases of a handover in order.
+The project leads, with health service staff beside it
+Health service staff lead, with the project beside them
+Health service staff work alone, and the project visits now and then
+! Each phase gives the health service more of the lead while help is still at hand.
+
+MCQ[19.2]: What must every person on medicine hear when the project ends?
++ Your treatment at the clinic continues
+- Your treatment ends with the project
+- You no longer need the medicine
+- Your records have been given to the community's leaders
+! Say what will change and what will not. Records go only to those who treat the person.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 19 has the list of what can continue and who can carry it, the three tests, and the six parts of a handover plan.
+In the next lesson you will look at how household data are protected, and at the final evaluation.

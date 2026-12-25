@@ -1300,7 +1300,11 @@
 "M"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1844,
+"audio": [],
+"bankModule": 19
 },
 {
 "id": "m19-l2",
@@ -2472,5 +2476,5 @@
 ]
 }
 },
-"version": "23e06ef27d"
+"version": "2d47fa82f9"
 }

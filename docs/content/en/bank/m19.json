@@ -1,0 +1,393 @@
+[
+{
+"type": "blank",
+"comp": [
+"19.1"
+],
+"q": "When should planning for handover begin?",
+"why": "Handover is built throughout the project. What is done together goes on.",
+"fields": [
+{
+"pre": "In the first",
+"post": ", in the first agreement with the health service.",
+"ans": [
+"months | month"
+],
+"why": ""
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "What did the studies in Mozambique find, years after projects had ended?",
+"why": "Tom Davis reports 93 percent still visiting. Those volunteers had never been paid.",
+"opts": [
+{
+"t": "Most volunteers were still visiting mothers at least once a month",
+"ok": true
+},
+{
+"t": "All the volunteers had stopped within the first year",
+"ok": false
+},
+{
+"t": "Most volunteers were being paid by the government",
+"ok": false
+},
+{
+"t": "The projects had restarted with new outside funds",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Which of these helps volunteer work to last?",
+"why": "Do not overwork volunteers. Keep them known, thanked and linked to the health service.",
+"opts": [
+{
+"t": "Light work, of a few hours a week, and a link to the clinic",
+"ok": true
+},
+{
+"t": "More households for each volunteer every year",
+"ok": false
+},
+{
+"t": "A promise of payment that nobody has agreed to keep",
+"ok": false
+},
+{
+"t": "Independence from the health service and its staff",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"19.1"
+],
+"q": "What should volunteers be told from the first day?",
+"why": "Honesty at the start prevents disappointment at the end.",
+"fields": [
+{
+"pre": "That the project will train them and will then",
+"post": ".",
+"ans": [
+"leave | go | end"
+],
+"why": ""
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Why is the question of what continues harder for high blood pressure than for a program for mothers?",
+"why": "A person in care needs support for life, and the number in care grows.",
+"opts": [
+{
+"t": "Nobody in care graduates, and the work needs machines and medicine",
+"ok": true
+},
+{
+"t": "High blood pressure is rare, so few people need care",
+"ok": false
+},
+{
+"t": "Mothers never stop needing monthly visits",
+"ok": false
+},
+{
+"t": "Volunteers cannot learn to measure blood pressure",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "In the Ghana design, which part is already carried by the health service?",
+"why": "The Promoters are the health service's own nurses. Whether these duties stay with them afterward is for the service to decide.",
+"opts": [
+{
+"t": "The nurses who supervise the Trainers and test blood sugar",
+"ok": true
+},
+{
+"t": "The Leader Neighbors' stipend",
+"ok": false
+},
+{
+"t": "The census enumerators",
+"ok": false
+},
+{
+"t": "The project's tablets",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Be honest about what will stop. Which is most likely to be more than anyone can take on?",
+"why": "Hand over a smaller program that will live.",
+"opts": [
+{
+"t": "A full census every year by hired teams",
+"ok": true
+},
+{
+"t": "A monthly support group at a congregation",
+"ok": false
+},
+{
+"t": "Review visits at the clinic",
+"ok": false
+},
+{
+"t": "Agreed monthly totals sent to the district",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "What happened when the Ministry in Bolivia tried to copy the model?",
+"why": "Quality was admired. The conditions made copying it very hard. A lighter version was discussed.",
+"opts": [
+{
+"t": "It trained staff and could not put the method in place, for lack of resources",
+"ok": true
+},
+{
+"t": "It trained staff, and put the method in place everywhere within a year",
+"ok": false
+},
+{
+"t": "It studied the model, and rejected it as poor in quality",
+"ok": false
+},
+{
+"t": "It took over the project's area, and asked the project to leave",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "According to Dr. Perry, what does a Ministry need in order to support Care Groups?",
+"why": "Governments have found it hard to give that time.",
+"opts": [
+{
+"t": "A person with time given to it: a new post, or part of a health worker's time",
+"ok": true
+},
+{
+"t": "A new hospital in each district that has Care Groups",
+"ok": false
+},
+{
+"t": "A motorbike for each volunteer",
+"ok": false
+},
+{
+"t": "Nothing more. Care Groups run by themselves once trained",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "Which part can a district most easily take over?",
+"why": "Fit with existing duties, means to do it, and practice alongside the project.",
+"opts": [
+{
+"t": "A task that fits its staff's duties, and that they already do with the project",
+"ok": true
+},
+{
+"t": "A task that needs a new kind of worker, recruited and paid",
+"ok": false
+},
+{
+"t": "A task that needs transport the district does not have",
+"ok": false
+},
+{
+"t": "A task no one there has seen done, handed over with a guide",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "A part of the program fails the tests. What does the course advise?",
+"why": "A streamlined version that lasts is better than a full one that stops.",
+"opts": [
+{
+"t": "Make it lighter, and test the lighter version with the health service",
+"ok": true
+},
+{
+"t": "Hand it over as it is, and let the health service adapt it",
+"ok": false
+},
+{
+"t": "Leave it out of the plan that the health service is shown",
+"ok": false
+},
+{
+"t": "End the whole program, since one part cannot last",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.2"
+],
+"q": "Which is a part of a handover plan?",
+"why": "What continues, who carries it, what they need, the timetable, what is handed over, and how we will know.",
+"opts": [
+{
+"t": "How we will know it is working after we leave",
+"ok": true
+},
+{
+"t": "The holiday list of the project's staff",
+"ok": false
+},
+{
+"t": "The price paid for each tablet",
+"ok": false
+},
+{
+"t": "The readings of every person in care",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "order",
+"comp": [
+"19.2"
+],
+"q": "Put the three phases of a handover in order.",
+"why": "Each phase gives the health service more of the lead while help is still at hand.",
+"steps": [
+"The project leads, with health service staff beside it",
+"Health service staff lead, with the project beside them",
+"Health service staff work alone, and the project visits now and then"
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.2"
+],
+"q": "What must every person on medicine hear when the project ends?",
+"why": "Say what will change and what will not. Records go only to those who treat the person.",
+"opts": [
+{
+"t": "Your treatment at the clinic continues",
+"ok": true
+},
+{
+"t": "Your treatment ends with the project",
+"ok": false
+},
+{
+"t": "You no longer need the medicine",
+"ok": false
+},
+{
+"t": "Your records have been given to the community's leaders",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+}
+]

@@ -206,7 +206,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m19-l1 | Sustainability and handover | M | not started | none |
+| m19-l1 | Sustainability and handover | M | checked | none |
 | m19-l2 | Data protection and the final evaluation | M | not started | none |
 
 ### Module 20: Final assessment (Level 2)
