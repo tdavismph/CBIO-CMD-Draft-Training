@@ -1,0 +1,267 @@
+comps: 15.8
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 9 with Handouts 1 and 3 (the aims of a home visit; who is visited and when; the steps of a visit; negotiating a behavior) and Lesson 8 (how a home visit differs from a group meeting; programs that use meetings, visits or both). Lesson 3 (contact at least monthly, better twice).
+source: CBIO CMD flipcharts, Lesson B, "How to use the lessons and help people change", draft of November 2026 (tdavismph/cbio-cmd-flipcharts): the same six actions in a group lesson and a home visit (ask, show, probe, inform, request, examine); ask, tap the answer, and share the page that opens; what helps people change.
+source: CMD Register, build 0.64: the visit form and its counselling pages; the Today list.
+source: Ghana work plan of 14 December 2026 and project narrative, version 8: monthly visits to households with a person in care or at risk; screening visits about three times a year; the monthly Neighbor Group lesson; a person who misses the lesson moves up the visit list; the Trainer goes with two to four Leader Neighbors between meetings; six hours a week or less.
+source: Lessons m14-l1 and m14-l2 of this course (the steps of a visit, who comes first, referrals) and m15-l4 (the group lesson).
+unverified: The manual was read through a reading tool, in parts and in paraphrase.
+unverified: The comparison of a program with two kinds of home visitor and the Ghana design with one was written for this lesson. The CBIO+ course for mothers and children describes a paid worker's scheduled visits and a volunteer's monthly visits. In the Ghana design the Leader Neighbor makes both kinds of contact in one visit.
+unverified: The table of a Leader Neighbor's month (hours for meetings, lesson and visits) is this course's own estimate, built on the estimate in lesson m14-l1. The Ghana documents give only the limit of six hours a week.
+unverified: The cases in the practice and the knowledge check, and the example of the evening walk, are invented.
+
+== intro | Welcome back
+V: icon | guide
+* Why a meeting is not enough
+* One visitor, two tasks
+* How the visit follows up the lesson
+* Finding what stands in the way, at home
+N: Welcome back. In the last lesson the Leader Neighbor (Care Group Volunteer) taught her neighbors in a group. In this lesson she goes to their homes.
+The Care Groups manual says plainly that group meetings alone are unlikely to bring many families to adopt a new practice. The home visit is where a general lesson meets one family's kitchen, one husband, one daughter who cooks.
+You studied the visit itself in Module 14: its five steps, who is seen first, and what follows each reading. This lesson does not repeat that. It looks at the visit as part of the Care Group approach: how it fits with the month's lesson, how a Leader Neighbor plans her month, and how she and a family find a way around what stands in the way.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A woman in care came to the group lesson on salt. In front of the group she said, "I will leave the seasoning cube out of the morning porridge." Two weeks later the Leader Neighbor visits her at home. What should she do about the lesson?
+MCQ[15.8]: A woman made a commitment at the group lesson on salt. What does the Leader Neighbor do about it at the home visit two weeks later?
++ Asks how the commitment went, and what made it hard
+- Teaches the whole lesson on salt again, from the first picture
+- Says nothing about it, since she came to the lesson
+- Moves on to next month's lesson, to save time later
+! A commitment that someone asks about is more often kept. The visit is where she asks.
+
+== teach | Why visit homes
+V: steps | Get to know the person and the family ; Bring in the people who decide ; Show that the person matters ; See how the home really is ; See whether the behavior is being done ; Agree on a way to try it
+* The person who cooks may not have been at the lesson
+* At home you see, not only hear
+* A private word can be said that a group cannot hear
+N: Why should a Leader Neighbor go to each home, when she has already taught the lesson in a group?
+The manual gives six aims.
+To get to know the person and the family.
+To bring in the people who decide. The person who buys and cooks the food, and the person who holds the money for the journey to the clinic, may not have been at the lesson. They are at home.
+To show the person that he or she matters, and is not only one of a group.
+To see how the home really is. Where is the medicine kept? Is the salt on the table?
+To see whether the behavior is being done.
+And to agree on a way to try it that fits this house.
+There is a seventh reason. Some things are not said in a group. A man who has stopped his tablets because of what they do to him, or a woman who cannot pay for the journey to the clinic, may say so only at home.
+In work on high blood pressure and diabetes there is an eighth. The reading itself is taken at home. The blood pressure, the question about warning signs and the question about medicine cannot be done in a group of twenty.
+Programs arrange meetings and visits in different ways. Some hold group meetings and also visit every home. Some rely on home visits alone. Some visit only those who missed the meeting. The Care Group criteria ask that each household is contacted at least once a month.
+
+== teach | One visitor, two tasks
+V: compare | A program with two visitors: A paid worker comes at set times, She examines, checks danger signs and records, A volunteer comes every month, She follows up the lesson || The Ghana design, one visitor: The Leader Neighbor comes every month, She asks about warning signs and measures, She follows up the lesson, The Promoter comes when a reading needs a nurse
+* Both tasks, in one visit
+* The check comes first
+* The role still has limits
+N: Many CBIO plus programs for mothers and children have two kinds of home visit. A paid, trained worker comes at set times in pregnancy and early childhood. She examines, checks for danger signs, and records. A volunteer comes every month, for a short visit that follows up the latest lesson.
+The Ghana design has one visitor. The Leader Neighbor does both tasks in the same visit. Steps one to three are the check: warning signs, blood pressure, medicine. Steps four and five are the follow-up: listening, sharing what fits, and agreeing on one or two small actions.
+This has two results that a coordinator should keep in mind.
+The first is order. The check comes before the talking. A Leader Neighbor who is eager to follow up the lesson on salt must still begin with the warning signs. If one is present, the lesson waits.
+The second is weight. One visit that does both tasks is longer than a volunteer's visit in other Care Group programs, and it asks more skill. That is part of the reason for the stipend, for the limit of fifteen monthly households, and for the tablet that guides each step.
+The limits of the role do not change. She does not diagnose, test blood or advise on medicine. The Promoter (nurse supervisor) comes when a reading needs a nurse.
+Another program may divide the work differently. Where community health workers already visit homes and measure blood pressure, volunteers might do only the follow-up. What matters is that both tasks are done, and that everyone knows who does which.
+
+== teach | The lesson and the visit
+V: steps | Ask: what the person does now ; Show: a picture ; Probe: what makes it hard ; Inform: the message that fits ; Request: one small commitment ; Examine: ask about it next time
+| Action | In the group lesson | In the home visit |
+| Ask | The story and the questions about what people do now | The questions about health, diagnosis and medicine |
+| Show | The pictures and the activity | The picture on the page that opens |
+| Probe | Discussing barriers | "What would make this hard for you?" |
+| Inform | Finding solutions together | The message that fits the person's reason |
+| Request | Commitments said aloud | One or two small actions |
+| Examine | Troubleshooting at the next meeting | The question about the last commitment, at the next visit |
+* The same six actions in both
+* Share only the page that opens
+N: The group lesson and the home visit are two halves of one method. The flipcharts teach Leader Neighbors six actions that run through both.
+Ask. In the group, it is the story and the questions about what people do now. At home, it is the questions on the tablet.
+Show. In the group, the pictures and the activity. At home, the one picture on the page that opens.
+Probe. What would make this hard for you?
+Inform. Give the message that fits this person's reason, and no more.
+Request. One small commitment, chosen by the person and said aloud.
+Examine. Ask about it next time: at the next meeting, and at the next visit.
+At home, the tablet helps. The Leader Neighbor reads the question as it is written. She taps the answer the person gives, which is not always the answer she hopes for. The Register then opens the page that fits that answer. Two people who answer differently hear different messages.
+This is why a home visit is not a second full lesson. In the group, everyone hears the same pictures. At home, a man who forgets his tablets hears about remembering them, and a woman who takes them every day does not.
+The visit also carries the month's lesson to people who were not there. A person in care who missed the lesson hears its main messages at home. Family members who did not come hear them as well.
+
+== teach | Planning the month
+V: steps | First Care Group meeting: the Trainer teaches the lesson ; The Leader Neighbor teaches her Neighbor Group ; Priority households first ; Then those who missed the lesson ; Then the other monthly visits, and the screening visits that are due ; Second Care Group meeting: referrals and problems
+| A Leader Neighbor's month (an estimate) | |
+| Two Care Group meetings | 3 to 4 hours |
+| The Neighbor Group lesson, with preparation | About 2 hours |
+| About 15 home visits, with the walk | About 11 hours |
+| Second readings and referrals to follow | 2 to 3 hours |
+| In all | About 18 to 20 hours, or 4 to 5 a week |
+* The Today list sets the order
+* The limit in Ghana is six hours a week
+I: Where these hours come from || The Ghana plan sets a limit of six hours a week for a Leader Neighbor. It does not divide the hours. This table is the course's own estimate: 11 monthly households and 15 screening households seen about three times a year give about 15 home visits a month, at about 45 minutes each with the walk. A project should replace it with what its own Leader Neighbors report after the first two months.
+N: How does a Leader Neighbor fit her month into six hours a week?
+The month begins with the Care Group meeting, where the Leader Neighbor Trainer (Care Group Promoter) teaches the lesson. Within the first half of the month the Leader Neighbor teaches it to her own Neighbor Group.
+Then come the visits. Her Today list sets the order, as you saw in Module 14. Priority households come first: a referral to follow, a person who is not taking medicine, a reading that was high last time. In the Ghana design, a person in care who missed the group lesson also moves up. Then the other monthly visits, and then the screening visits that have come due.
+Each kind of household gets something different. The monthly households had the lesson, so their visit follows it up. The screening households are not invited to the monthly lesson. Their visit is a check, about three times a year, with the counselling page that fits what is found. If a reading is raised, the household moves to the monthly list.
+The table gives an estimate of the hours. It comes to about eighteen to twenty a month, which is four to five a week. That leaves little room. A Leader Neighbor with nineteen monthly households, or one who is asked to do extra tasks, will go over the limit.
+The time of day matters as much as the total. A visit is made when the person is at home, and when the family member who needs to hear is there too.
+The Trainer helps her Leader Neighbors plan. At the first meeting of the month she can ask each one: who is at the top of your list, and who missed the last lesson? At the second she asks: whom have you not yet reached?
+
+== teach | Finding a way around the obstacle
+V: compare | Telling: "You must walk for thirty minutes every day.", He nods, Nothing changes || Working it out together: "What makes it hard here?", "Could you get down one stop early, or walk with your wife after the evening meal?", "Which will you try until I come again?"
+* One step, chosen by the person
+* Small enough to begin this week
+* Come back and ask
+N: The manual calls the center of the visit negotiating a behavior. The Leader Neighbor does not hand down a rule. She and the family work out what is possible in this house.
+Module 14 showed this with salt. Here is another case, after the lesson on moving more.
+A man of 61 has high blood pressure. He drives a taxi and sits for twelve hours a day. At the lesson he said nothing. At home he says: I have no time to walk, and at night the road is not safe.
+A Leader Neighbor who tells will say: you must walk for thirty minutes every day. He nods. Nothing changes, because the twelve hours and the unsafe road are still there.
+A Leader Neighbor who works it out with him asks what makes it hard, and listens. Then she offers two or three ways, not ten. Could you leave the car at the far end of the station and walk across it? Could you walk with your wife inside the compound after the evening meal? Could you walk to church on Sunday in place of driving? He picks one. His wife says she will walk with him. He says it aloud.
+Three things make the step work.
+It is one step, not five.
+He chose it. People keep the commitments they make themselves.
+It is small enough to begin this week.
+Then the Leader Neighbor comes back and asks. If it worked, she praises, and they choose the next step. If it did not, they ask why, without blame, and choose another way.
+Some obstacles are not the family's to remove. If the medicine costs too much, or the clinic had none, that is not a matter for a commitment. The Leader Neighbor records it and tells her Trainer. Module 16 takes up what the program does then.
+The Trainer goes with each Leader Neighbor on a home visit from time to time, watches with a checklist, and coaches her afterward. The next lesson covers how.
+
+== practice | Practice: plan the week
+V: icon | calendar
+N: A Leader Neighbor taught the lesson on medicine this week. Eight of her eleven people in care came. Sort each household: visit this week, or later in the month?
+SORT[15.8]: Sort each household: visit this week, or later in the month?
+@ Visit this week | Visit later in the month
+A: A man referred nine days ago, whose referral is still open
+A: A woman who said at the last visit that she has stopped her tablets
+A: A man in care who missed the lesson
+A: A man never diagnosed whose first reading, four days ago, was 164 over 102
+B: A woman in care who came to the lesson, with normal readings for three months
+B: A screening household that falls due in two weeks
+B: A man in care who came to the lesson and kept his last commitment
+! Priority households first, then those who missed the lesson. Every monthly household is still seen within the month.
+MCQ[15.8]: The lesson on salt needs the agreement of the daughter who cooks, and she sells at the market until evening. When should the Leader Neighbor visit?
++ In the evening, when the daughter is at home
+- In the morning, when the person in care is alone
+- Never. The daughter does not have the condition
+- During the Care Group meeting
+! The person who decides needs to hear. Visit when she is there.
+MCQ[15.8]: At step one of a visit meant to follow up the lesson on salt, the man says that since yesterday his speech has been slurred. What does the Leader Neighbor do?
++ Stops the visit: he goes to the health facility today, and she calls the Promoter
+- Finishes the follow-up on salt first, and then advises him to see the nurse
+- Measures his blood pressure, and refers him only if the reading is raised
+- Notes it, and raises it at the next Care Group meeting
+! The check comes before the talking. A warning sign makes the visit an emergency, whatever the reading.
+
+== practice | Practice: a home visit
+V: scene | visit
+N: You are a Leader Neighbor visiting a woman of 55 who has diabetes. The last lesson was "Less sugar, more water". You have checked her blood pressure and asked about her medicine. Choose what you say.
+SCEN[15.8]: The sweet drink
+# start: At the lesson she committed to drink water with her midday meal. On the table you see two empty bottles of a sweet malt drink. :: The woman :: "I tried for three days. But my son brings these home from the shop where he works, and it is hard to refuse what a child gives."
+> "Thank you for telling me. Three days is a start. Is your son at home? I would like him to hear what we talked about at the lesson." -> ask
+> "You must stop these drinks at once. I taught you this." -> scold
+# scold (bad): She stops telling you :: She agrees quickly and looks away. The drinks continue, and at your next visit the bottles are out of sight. You have lost the chance to speak with the person who brings them.
+# ask: Her son joins you. He says the drinks are a gift, that they cost him nothing, and that he thought malt was good for strength. :: The son :: "It is food, not sugar. And she likes it."
+> "You look after your mother well. May I show you one picture from the lesson? What do you see? A sweet drink holds a great deal of sugar, even when it is sold as food. For someone with diabetes it raises the blood sugar quickly. What could you bring her that she would enjoy as much?" -> good
+> "The clinic forbids sweet drinks for people with diabetes. Those are the rules." -> rules
+# rules (bad): A rule from outside :: The son says nothing more. He goes on bringing the drinks, because nothing was offered in their place and nobody asked what he thought.
+# good (good): One step, chosen in the home :: The son says he can bring groundnuts or fruit from the stall beside the shop. His mother says she will drink water at midday. Each says it aloud. You record it, and you will ask about it at the next visit.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a person in care is never at home? || Ask when a visit would suit, and go then, even if it is early or late. If the person works away all week, visit at the weekend and speak also with the family. Tell the Trainer if you cannot reach the person for two months. The Register's list of people not seen will show it as well.
+W: What if the family says it has no time for visits? || Keep it short. Do the check, which takes a few minutes, and ask one question about the last commitment. Come back at a better time. Respect a clear refusal, record it, and tell the Trainer.
+W: What if the person asks something the Leader Neighbor does not know? || She says so, and promises to ask. Questions about medicine or about a diagnosis go to the Promoter or the clinic. She brings the question to the next Care Group meeting. A Leader Neighbor who admits what she does not know is trusted more.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+BLANK[15.8]: How often does the Care Group approach ask that each household is contacted?
+? At least once a ___. = month
+! In Ghana the households with a person in care or at risk are visited monthly, and the others about three times a year.
+
+MCQ[15.8]: Why does the manual say that group meetings alone are not enough?
++ Few families take up a new practice without follow-up in their own home
+- Meetings cost a program more than visits to each home do
+- Volunteers dislike leading meetings and prefer to visit homes
+- Most neighbors refuse to attend any meeting
+! At home the lesson meets the family's real conditions and the people who decide.
+
+MCQ[15.8]: In the Ghana design, who makes the monthly check and who follows up the group lesson at home?
++ The Leader Neighbor does both, in the same visit
+- A nurse makes the check, and the Leader Neighbor follows up the lesson
+- The Trainer makes the check, and the Leader Neighbor follows up the lesson
+- The Leader Neighbor makes the check, and nobody follows up the lesson
+! One visitor, two tasks. Other programs may divide the work between two workers.
+
+MCQ[15.8]: In a visit that does both tasks, which comes first?
++ The check: warning signs, blood pressure and medicine
+- The follow-up of the lesson
+- Whichever the family prefers
+- The commitment for next month
+! If a warning sign is present, the lesson waits.
+
+MCQ[15.8]: In the Ghana design, which person moves up the Leader Neighbor's list of visits after the group lesson?
++ A person in care who missed the lesson
+- A person who spoke most at the lesson
+- A person who lives nearest to her
+- A person who kept every commitment
+! Someone who came to neither the lesson nor a visit has had no contact that month.
+
+MCQ[15.8]: What should a Leader Neighbor share at a home visit?
++ The messages on the page that opens for this person's answer
+- All twelve lessons, so that any question can be answered
+- The whole of the month's lesson, picture by picture
+- Nothing. The visit is for the reading only
+! A visit is not a second full lesson. Two people with different answers hear different messages.
+
+BLANK[15.8]: A Leader Neighbor finds the obstacle with the family, offers a few ways around it, and lets the person choose one to try. What does the manual call this?
+? ___ a behavior. = negotiating | negotiate | negotiation
+! The person chooses, says it aloud, and the Leader Neighbor comes back to ask how it went.
+
+MCQ[15.8]: Which commitment is most likely to be kept?
++ "I will walk with my wife inside the compound after the evening meal."
+- "I will live a healthier life from now on."
+- "I will follow all the lessons that you have taught us this year."
+- "I will try to do better before I next see you."
+! One step, chosen by the person, small enough to begin this week.
+
+MCQ[15.8]: A person has not kept the last commitment. What does the Leader Neighbor do first?
++ Asks what stood in the way, and listens
+- Scolds the person
+- Reports the person to the leaders
+- Repeats the whole lesson more slowly
+! Find the obstacle before offering a way around it.
+
+MCQ[15.8]: Why visit when the family member who cooks or who holds the money is at home?
++ That person often decides, and the obstacle may be his or hers to remove
+- So that more people are counted as reached by the visit
+- Because a person in care may not speak with a visitor alone
+- It is not useful. The lesson is meant for the person in care only
+! Drawing in the people who decide is one of the aims of the visit.
+
+MCQ[15.8]: When the tablet shows a question, how should the Leader Neighbor record the answer?
++ She taps the answer the person gives
+- She taps the answer she hopes for
+- She taps the answer most people give
+- She leaves it empty if the answer is not the right one
+! The page that opens depends on the answer. A wrong tap gives the person the wrong messages.
+
+MCQ[15.8]: A person says the medicine was not taken because the clinic had none. What does the Leader Neighbor do?
++ Records it and tells her Trainer. It is not a matter for a commitment
+- Asks the person to commit to trying harder
+- Advises the person to take half a tablet each day until more arrives
+- Refers the person to the same clinic again that day
+! Some obstacles are the program's to remove. She never advises on medicine.
+
+MCQ[15.8]: Which households are invited to the monthly group lesson in the Ghana design, and which are not?
++ Households with a person in care are invited. Screening households receive visits only
+- Every household is invited, and none receives a visit
+- Screening households are invited. Households with a person in care receive visits only
+- No household is invited. The lesson is for Leader Neighbors
+! A screening household that has a raised reading moves to the monthly list.
+
+MCQ[15.8]: How does the Trainer help her Leader Neighbors with their visits?
++ She helps each plan whom to visit first, and goes with them from time to time to watch and coach
+- She makes the hardest visits for them, and tells each one afterward what was agreed
+- She tells them to hold meetings only, and to leave home visits to the nurses
+- She asks each one for a written report of every conversation
+! Planning at the meeting, and coaching in the field.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the six actions that run through a lesson and a visit, and the order of a Leader Neighbor's month.
+In the next lesson you will see how Care Groups are supervised, and you will score a checklist.

@@ -1491,5 +1491,423 @@
 "M",
 "N"
 ]
+},
+{
+"type": "blank",
+"comp": [
+"15.8"
+],
+"q": "How often does the Care Group approach ask that each household is contacted?",
+"why": "In Ghana the households with a person in care or at risk are visited monthly, and the others about three times a year.",
+"fields": [
+{
+"pre": "At least once a",
+"post": ".",
+"ans": [
+"month"
+],
+"why": ""
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Why does the manual say that group meetings alone are not enough?",
+"why": "At home the lesson meets the family's real conditions and the people who decide.",
+"opts": [
+{
+"t": "Few families take up a new practice without follow-up in their own home",
+"ok": true
+},
+{
+"t": "Meetings cost a program more than visits to each home do",
+"ok": false
+},
+{
+"t": "Volunteers dislike leading meetings and prefer to visit homes",
+"ok": false
+},
+{
+"t": "Most neighbors refuse to attend any meeting",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "In the Ghana design, who makes the monthly check and who follows up the group lesson at home?",
+"why": "One visitor, two tasks. Other programs may divide the work between two workers.",
+"opts": [
+{
+"t": "The Leader Neighbor does both, in the same visit",
+"ok": true
+},
+{
+"t": "A nurse makes the check, and the Leader Neighbor follows up the lesson",
+"ok": false
+},
+{
+"t": "The Trainer makes the check, and the Leader Neighbor follows up the lesson",
+"ok": false
+},
+{
+"t": "The Leader Neighbor makes the check, and nobody follows up the lesson",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "In a visit that does both tasks, which comes first?",
+"why": "If a warning sign is present, the lesson waits.",
+"opts": [
+{
+"t": "The check: warning signs, blood pressure and medicine",
+"ok": true
+},
+{
+"t": "The follow-up of the lesson",
+"ok": false
+},
+{
+"t": "Whichever the family prefers",
+"ok": false
+},
+{
+"t": "The commitment for next month",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "In the Ghana design, which person moves up the Leader Neighbor's list of visits after the group lesson?",
+"why": "Someone who came to neither the lesson nor a visit has had no contact that month.",
+"opts": [
+{
+"t": "A person in care who missed the lesson",
+"ok": true
+},
+{
+"t": "A person who spoke most at the lesson",
+"ok": false
+},
+{
+"t": "A person who lives nearest to her",
+"ok": false
+},
+{
+"t": "A person who kept every commitment",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "What should a Leader Neighbor share at a home visit?",
+"why": "A visit is not a second full lesson. Two people with different answers hear different messages.",
+"opts": [
+{
+"t": "The messages on the page that opens for this person's answer",
+"ok": true
+},
+{
+"t": "All twelve lessons, so that any question can be answered",
+"ok": false
+},
+{
+"t": "The whole of the month's lesson, picture by picture",
+"ok": false
+},
+{
+"t": "Nothing. The visit is for the reading only",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.8"
+],
+"q": "A Leader Neighbor finds the obstacle with the family, offers a few ways around it, and lets the person choose one to try. What does the manual call this?",
+"why": "The person chooses, says it aloud, and the Leader Neighbor comes back to ask how it went.",
+"fields": [
+{
+"pre": "",
+"post": "a behavior.",
+"ans": [
+"negotiating | negotiate | negotiation"
+],
+"why": ""
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Which commitment is most likely to be kept?",
+"why": "One step, chosen by the person, small enough to begin this week.",
+"opts": [
+{
+"t": "\"I will walk with my wife inside the compound after the evening meal.\"",
+"ok": true
+},
+{
+"t": "\"I will live a healthier life from now on.\"",
+"ok": false
+},
+{
+"t": "\"I will follow all the lessons that you have taught us this year.\"",
+"ok": false
+},
+{
+"t": "\"I will try to do better before I next see you.\"",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A person has not kept the last commitment. What does the Leader Neighbor do first?",
+"why": "Find the obstacle before offering a way around it.",
+"opts": [
+{
+"t": "Asks what stood in the way, and listens",
+"ok": true
+},
+{
+"t": "Scolds the person",
+"ok": false
+},
+{
+"t": "Reports the person to the leaders",
+"ok": false
+},
+{
+"t": "Repeats the whole lesson more slowly",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Why visit when the family member who cooks or who holds the money is at home?",
+"why": "Drawing in the people who decide is one of the aims of the visit.",
+"opts": [
+{
+"t": "That person often decides, and the obstacle may be his or hers to remove",
+"ok": true
+},
+{
+"t": "So that more people are counted as reached by the visit",
+"ok": false
+},
+{
+"t": "Because a person in care may not speak with a visitor alone",
+"ok": false
+},
+{
+"t": "It is not useful. The lesson is meant for the person in care only",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "When the tablet shows a question, how should the Leader Neighbor record the answer?",
+"why": "The page that opens depends on the answer. A wrong tap gives the person the wrong messages.",
+"opts": [
+{
+"t": "She taps the answer the person gives",
+"ok": true
+},
+{
+"t": "She taps the answer she hopes for",
+"ok": false
+},
+{
+"t": "She taps the answer most people give",
+"ok": false
+},
+{
+"t": "She leaves it empty if the answer is not the right one",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A person says the medicine was not taken because the clinic had none. What does the Leader Neighbor do?",
+"why": "Some obstacles are the program's to remove. She never advises on medicine.",
+"opts": [
+{
+"t": "Records it and tells her Trainer. It is not a matter for a commitment",
+"ok": true
+},
+{
+"t": "Asks the person to commit to trying harder",
+"ok": false
+},
+{
+"t": "Advises the person to take half a tablet each day until more arrives",
+"ok": false
+},
+{
+"t": "Refers the person to the same clinic again that day",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Which households are invited to the monthly group lesson in the Ghana design, and which are not?",
+"why": "A screening household that has a raised reading moves to the monthly list.",
+"opts": [
+{
+"t": "Households with a person in care are invited. Screening households receive visits only",
+"ok": true
+},
+{
+"t": "Every household is invited, and none receives a visit",
+"ok": false
+},
+{
+"t": "Screening households are invited. Households with a person in care receive visits only",
+"ok": false
+},
+{
+"t": "No household is invited. The lesson is for Leader Neighbors",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "How does the Trainer help her Leader Neighbors with their visits?",
+"why": "Planning at the meeting, and coaching in the field.",
+"opts": [
+{
+"t": "She helps each plan whom to visit first, and goes with them from time to time to watch and coach",
+"ok": true
+},
+{
+"t": "She makes the hardest visits for them, and tells each one afterward what was agreed",
+"ok": false
+},
+{
+"t": "She tells them to hold meetings only, and to leave home visits to the nurses",
+"ok": false
+},
+{
+"t": "She asks each one for a written report of every conversation",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
 }
 ]
