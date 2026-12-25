@@ -404,7 +404,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1987,
+"audio": [],
+"bankModule": 7
 },
 {
 "id": "m07-l2",
@@ -414,7 +418,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1932,
+"audio": [],
+"bankModule": 7
 },
 {
 "id": "m07-l3",
@@ -2276,5 +2284,5 @@
 ]
 }
 },
-"version": "94f55df7ca"
+"version": "c9deaf49e9"
 }

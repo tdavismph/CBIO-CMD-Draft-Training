@@ -1,0 +1,611 @@
+[
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Which is one of the jobs of the map?",
+"why": "The map fixes the boundary, shows every house, lets the work be divided, gives each house a place for its number, and later shows each volunteer's households and how often each is visited.",
+"opts": [
+{
+"t": "It fixes the boundary of the area the program is responsible for",
+"ok": true
+},
+{
+"t": "It records the income of each family in the program area",
+"ok": false
+},
+{
+"t": "It replaces the census of households in the program area",
+"ok": false
+},
+{
+"t": "It shows which families in the program area have someone ill",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Why are empty houses and buildings that are not homes drawn on the map?",
+"why": "If only homes are drawn, a missing building cannot be told apart from a building left off on purpose.",
+"opts": [
+{
+"t": "So that nobody later wonders whether a building was missed",
+"ok": true
+},
+{
+"t": "Because they will be numbered and visited every month",
+"ok": false
+},
+{
+"t": "To make the map look full",
+"ok": false
+},
+{
+"t": "They should not be drawn",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Who should draw the map?",
+"why": "The Kenya team advises mapping locally, because there are many corners in a community that outsiders do not know.",
+"opts": [
+{
+"t": "The team, together with leaders and community members who act as guides",
+"ok": true
+},
+{
+"t": "The manager, working alone from satellite pictures and old maps",
+"ok": false
+},
+{
+"t": "A map company in the capital, under a contract with the project",
+"ok": false
+},
+{
+"t": "The district office, from the maps that it already holds",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What are the three things a draft sketch is based on?",
+"why": "The manual says to base the sketch on observation, community knowledge and existing maps.",
+"opts": [
+{
+"t": "What can be seen, what the community knows, and maps that already exist",
+"ok": true
+},
+{
+"t": "What the team remembers, what it guesses, and what it hopes",
+"ok": false
+},
+{
+"t": "The project's budget, its timeline and its list of staff",
+"ok": false
+},
+{
+"t": "Satellite pictures, printed at three different scales",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"7.1"
+],
+"q": "How many supervisors does the manual advise for mapping teams?",
+"why": "One supervisor for every two teams lets each team's work be checked as it is done.",
+"fields": [
+{
+"pre": "One for every",
+"post": "teams.",
+"ans": [
+"2"
+],
+"why": ""
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "A house is missing from the map. What follows?",
+"why": "The map is the list of houses that everything else is built on. The families most likely to be missed are those at the edge and those who are new.",
+"opts": [
+{
+"t": "It is likely to be missing from the census, the visit lists and every result the project reports",
+"ok": true
+},
+{
+"t": "Nothing follows. The census teams will find it when they reach that part",
+"ok": false
+},
+{
+"t": "It is likely to be counted twice, once by each of two census teams",
+"ok": false
+},
+{
+"t": "The family must come to the office to be added to the list",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "How should a doubtful house at the edge of the area be settled?",
+"why": "One written rule, agreed with the leaders, keeps the boundary clear for every team and for later years.",
+"opts": [
+{
+"t": "With the leaders, by one rule that is written down and applied everywhere",
+"ok": true
+},
+{
+"t": "By whichever census team reaches the house first, on the day",
+"ok": false
+},
+{
+"t": "By asking each family at the edge which side it would prefer",
+"ok": false
+},
+{
+"t": "By leaving it off the map, since doubtful houses cause errors",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "In the CMD Register, what does the tablet do when a house is recorded outside the boundary?",
+"why": "The Register warns the team, and the supervisor decides. The house can still be recorded.",
+"opts": [
+{
+"t": "It tells the census team to check with the supervisor",
+"ok": true
+},
+{
+"t": "It deletes the record of the house from the tablet",
+"ok": false
+},
+{
+"t": "It moves the boundary outward to take the house in",
+"ok": false
+},
+{
+"t": "It saves the record, and gives no sign of any kind",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What is done with the map after the census?",
+"why": "The census tests the map. Every building should be a recorded household or have a reason why not.",
+"opts": [
+{
+"t": "It is checked against the census records, corrected, and a dated final copy is made",
+"ok": true
+},
+{
+"t": "It is thrown away, since the census records now hold every house",
+"ok": false
+},
+{
+"t": "It is locked in the office as it stands, as a record of the first sketch",
+"ok": false
+},
+{
+"t": "It is sent to the funder with the report, and no copy is kept",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"7.1"
+],
+"q": "On a Leader Neighbor's map in the CMD Register, what does an orange square mean?",
+"why": "Orange is a monthly household and green a screening household. The map shows how often a household is visited, and never who has a condition.",
+"fields": [
+{
+"pre": "A household that she visits every",
+"post": ".",
+"ans": [
+"month"
+],
+"why": ""
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"7.2"
+],
+"q": "What does the manual call the number given to a house?",
+"why": "Where houses have no usable address, the program creates one.",
+"fields": [
+{
+"pre": "A",
+"post": ", which means a standard address.",
+"ans": [
+"locator"
+],
+"why": ""
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Which is NOT one of the jobs of the number?",
+"why": "A number means only that a household has been listed. It never shows anything about health.",
+"opts": [
+{
+"t": "To show the neighbors which households have a person with a condition",
+"ok": true
+},
+{
+"t": "To let a worker find the household again",
+"ok": false
+},
+{
+"t": "To make sure no door is missed and none is counted twice",
+"ok": false
+},
+{
+"t": "To link the map, the census record and the visit list",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"7.2"
+],
+"q": "What is the manual's test of a household?",
+"why": "Ask who cooks and eats together. Do not decide from the building.",
+"fields": [
+{
+"pre": "The people who share food from the same",
+"post": ".",
+"ans": [
+"pot"
+],
+"why": ""
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Three households live in building 14. How are they numbered, by the manual's rule?",
+"why": "The households carry the same house number with a letter, and each has its own record.",
+"opts": [
+{
+"t": "14 A, 14 B and 14 C, each with its own record",
+"ok": true
+},
+{
+"t": "14, 15 and 16",
+"ok": false
+},
+{
+"t": "All three share one record under 14",
+"ok": false
+},
+{
+"t": "Only the owner's household is numbered",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Why does it matter in this project that two households are not recorded as one?",
+"why": "A wrong household gives the Leader Neighbor a wrong list from the first day.",
+"opts": [
+{
+"t": "The household is the unit of the work: the monthly list and the counselling about food are organized by household",
+"ok": true
+},
+{
+"t": "Two households cost twice as much to visit",
+"ok": false
+},
+{
+"t": "The tablet cannot hold more than six people in a household",
+"ok": false
+},
+{
+"t": "The clinic charges by the household",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "A room in a compound is locked. A neighbor says a man lives there and comes home at night. How is it recorded?",
+"why": "If someone lives there, it is a call-back, not an empty building.",
+"opts": [
+{
+"t": "As nobody home, with the best time to come back",
+"ok": true
+},
+{
+"t": "As vacant",
+"ok": false
+},
+{
+"t": "As a refusal",
+"ok": false
+},
+{
+"t": "It is not recorded",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "In the CMD Register, in which three ways can a worker find a household?",
+"why": "The household's page also shows the description of the place and a small map.",
+"opts": [
+{
+"t": "By the name of its head, by its house number, or by its square on the map",
+"ok": true
+},
+{
+"t": "By the color of its door, its rent or its landlord",
+"ok": false
+},
+{
+"t": "Only by walking to it",
+"ok": false
+},
+{
+"t": "Only by asking the Administrator",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "A household has a house number and belongs to a Neighbor Group. Which of the two can change when the groups are redrawn?",
+"why": "The house number says where the household is. The Neighbor Group says who visits it, and that can change.",
+"opts": [
+{
+"t": "The Neighbor Group",
+"ok": true
+},
+{
+"t": "The house number",
+"ok": false
+},
+{
+"t": "Both",
+"ok": false
+},
+{
+"t": "Neither",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "What must be done before a number is painted on a house?",
+"why": "The manual says always to seek informed consent to number a house.",
+"opts": [
+{
+"t": "Ask the family's permission, after explaining what the number is for",
+"ok": true
+},
+{
+"t": "Ask the neighbors' permission",
+"ok": false
+},
+{
+"t": "Measure the family's blood pressure",
+"ok": false
+},
+{
+"t": "Nothing. The leaders have already agreed",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Why should every pair walk its streets and compounds in one fixed order?",
+"why": "A known order makes gaps and repeats easy to see.",
+"opts": [
+{
+"t": "A pair that follows a fixed order is far less likely to skip a door or record one twice",
+"ok": true
+},
+{
+"t": "The tablet refuses records entered out of order",
+"ok": false
+},
+{
+"t": "The order decides which households are visited monthly",
+"ok": false
+},
+{
+"t": "Leaders require houses to be visited from south to north",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"7.2"
+],
+"q": "A compound has 9 doors. Two are stores where nobody sleeps. Behind the other doors, two pairs of rooms are each used by one household that shares a pot, and the rest are one household to a door. How many households?",
+"why": "9 doors less 2 stores leaves 7 doors. Two households use two doors each, which is 4 doors. The other 3 doors hold one household each. 2 + 3 = 5 households.",
+"fields": [
+{
+"label": "Households",
+"ans": 5.0,
+"tol": 0.5,
+"unit": "households"
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]
