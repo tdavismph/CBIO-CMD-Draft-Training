@@ -135,6 +135,15 @@
   "date": "2026-12-25"
  },
  {
+  "id": "m06-c1",
+  "ok": true,
+  "slides": 14,
+  "activities": 13,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
   "id": "m06-l1",
   "ok": true,
   "slides": 14,
@@ -148,6 +157,24 @@
   "ok": true,
   "slides": 13,
   "activities": 14,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "m06-l3",
+  "ok": true,
+  "slides": 14,
+  "activities": 16,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "m06-l4",
+  "ok": true,
+  "slides": 15,
+  "activities": 18,
   "best": 100,
   "note": "",
   "date": "2026-12-25"

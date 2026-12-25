@@ -4,6 +4,246 @@
 "comp": [
 "6.1"
 ],
+"q": "Why does trust come first?",
+"why": "Without trust, people say no or give answers that are not true.",
+"opts": [
+{
+"t": "People say yes and tell the truth only to someone they trust",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Because the tablet needs it",
+"ok": false,
+"icon": "phone"
+},
+{
+"t": "It does not come first",
+"ok": false,
+"icon": "person"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Which one builds trust?",
+"why": "Keep your word. Keep secrets. Do not promise what you cannot give.",
+"opts": [
+{
+"t": "Keeping your word",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Telling neighbors what a family said",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Promising free medicine",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "You do not know the answer to a question. What do you say?",
+"why": "Tell the truth. Find the answer and bring it on your next visit.",
+"opts": [
+{
+"t": "I do not know. I will ask and tell you next time",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Any answer that sounds good",
+"ok": false,
+"icon": "listen"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "What do you say about yourself at the door?",
+"why": "Say what you are. People must not think you can give or change medicine.",
+"opts": [
+{
+"t": "I am not a nurse. I check, I share lessons and I refer",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "I am a nurse",
+"ok": false,
+"icon": "nurse"
+},
+{
+"t": "I sell medicine",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "Before you check a person's blood pressure, you must always do one thing. What is it?",
+"why": "Always ask the person, and wait for the answer.",
+"opts": [
+{
+"t": "Ask the person if you may",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Write the date",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Call your Trainer",
+"ok": false,
+"icon": "phone"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "A family says no to your visit. Who do you tell?",
+"why": "Record it and tell your Trainer. Together you decide what to do next.",
+"opts": [
+{
+"t": "Your Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "All the neighbors",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A man does not take his tablets every day. What do you do?",
+"why": "Do not blame. Ask what made it hard. Then you can help.",
+"opts": [
+{
+"t": "Ask what makes it hard, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Scold him",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Tell his neighbors",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A man's face drops on one side and he cannot speak well. What do you do?",
+"why": "Stop your other work and help him reach care. Then tell your Trainer.",
+"opts": [
+{
+"t": "Help the family get him to the clinic or hospital at once",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Come back next month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Only record it on the tablet",
+"ok": false,
+"icon": "phone"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
 "q": "Why does trust come before the census?",
 "why": "Questions about a household, and measurements of the body, are agreed to only for people a family trusts.",
 "opts": [
@@ -682,6 +922,661 @@
 }
 ],
 "lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.4"
+],
+"q": "When should the health service first be involved?",
+"why": "The Kenya team's advice: involve the government at every step, from the first day.",
+"fields": [
+{
+"pre": "From the",
+"post": "day.",
+"ans": [
+"first"
+],
+"why": ""
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which is a reason to involve the health service from the start?",
+"why": "The health service receives referrals, sets the rules, can use the data, and is the most likely long-term home for the work.",
+"opts": [
+{
+"t": "It receives the people you refer, sets the rules for each worker, and is the most likely long-term home for the work",
+"ok": true
+},
+{
+"t": "It will then pay every cost of the project",
+"ok": false
+},
+{
+"t": "It will carry out the census for the project",
+"ok": false
+},
+{
+"t": "It is the only body allowed to visit households",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which point belongs in the first agreement with the health service?",
+"why": "Referral must be agreed before the first reading is taken, or the first person found has nowhere to go.",
+"opts": [
+{
+"t": "Where people with raised readings are referred, and how many new patients a week the clinic can take",
+"ok": true
+},
+{
+"t": "The menu for the training lunch",
+"ok": false
+},
+{
+"t": "The brand of tablet the project will buy",
+"ok": false
+},
+{
+"t": "The names of the funder's staff",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "The Register holds the readings at which a person is referred. Who should check these rules before they are used?",
+"why": "In Ghana the rules are marked as drafts until clinical staff have reviewed them against national guidelines.",
+"opts": [
+{
+"t": "Staff with clinical authority, such as the clinic's own clinicians",
+"ok": true
+},
+{
+"t": "The enumerators",
+"ok": false
+},
+{
+"t": "The Leader Neighbors",
+"ok": false
+},
+{
+"t": "Nobody. The app's rules need no review",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which data does the Ghana project plan to give the district health information system?",
+"why": "Individual records are never passed on in this way. The agreement also covers how personal data are protected.",
+"opts": [
+{
+"t": "Monthly totals only, such as adults measured, raised readings, and referrals made and completed",
+"ok": true
+},
+{
+"t": "The name and reading of every person",
+"ok": false
+},
+{
+"t": "Nothing at all",
+"ok": false
+},
+{
+"t": "Photographs of each household",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "In Kenya, how did the project answer the health service's doubt about its figures?",
+"why": "Figures that a partner has helped to collect are figures the partner believes.",
+"opts": [
+{
+"t": "It took health service staff from door to door, so that they saw how the figures were collected",
+"ok": true
+},
+{
+"t": "It stopped counting until the health service agreed",
+"ok": false
+},
+{
+"t": "It published the figures without the health service",
+"ok": false
+},
+{
+"t": "It lowered its figures to match the clinic records",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.5"
+],
+"q": "In the Ghana plan, who pays for medicines for people who are enrolled?",
+"paths": [
+"M",
+"N"
+],
+"why": "This is why the project's own budget is small, and why people who are not enrolled need help to enroll.",
+"fields": [
+{
+"pre": "The national health",
+"post": ".",
+"ans": [
+"insurance"
+],
+"why": ""
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "An arrangement saves the project money by charging each referred patient a fee at the clinic. What should the coordinator do?",
+"paths": [
+"M",
+"N"
+],
+"why": "A contribution must never become a barrier between a person and care.",
+"opts": [
+{
+"t": "Refuse it, because it keeps the poorest people away, and look for another way to meet the clinic's need",
+"ok": true
+},
+{
+"t": "Accept it, because the fee is small",
+"ok": false
+},
+{
+"t": "Accept it, but charge only people from other areas",
+"ok": false
+},
+{
+"t": "Accept it for the first year",
+"ok": false
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "Which contribution is \"written down and specific\"?",
+"paths": [
+"M",
+"N"
+],
+"why": "A commitment says who gives what, how much and how often.",
+"opts": [
+{
+"t": "\"The district will release two nurses for four days a month each\"",
+"ok": true
+},
+{
+"t": "\"The district will support the project\"",
+"ok": false
+},
+{
+"t": "\"The district is happy about the project\"",
+"ok": false
+},
+{
+"t": "\"The district may help if it can\"",
+"ok": false
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "Why should costs that come every year move, over time, to a body with a yearly budget?",
+"paths": [
+"M",
+"N"
+],
+"why": "A grant ends. A body with a yearly budget, such as the health service or local government, can carry a cost for as long as it chooses to.",
+"opts": [
+{
+"t": "So that the work can continue when the grant ends",
+"ok": true
+},
+{
+"t": "So that the project can spend its grant on vehicles",
+"ok": false
+},
+{
+"t": "Because funders forbid yearly costs",
+"ok": false
+},
+{
+"t": "Because yearly budgets are always larger",
+"ok": false
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "In the Ghana plan, at what point is the arrangement most fragile?",
+"paths": [
+"M",
+"N"
+],
+"why": "A person who is not enrolled may be diagnosed and still go without medicine. Find out early how many people this is.",
+"opts": [
+{
+"t": "Treatment depends on each patient being enrolled in the health insurance",
+"ok": true
+},
+{
+"t": "The halls may be too large",
+"ok": false
+},
+{
+"t": "The volunteers may measure too many people",
+"ok": false
+},
+{
+"t": "The census may finish early",
+"ok": false
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "How does the stage of community entry end?",
+"why": "The manual describes the formal signing of a time-limited, renewable agreement with the communities, and a separate one with the health service.",
+"opts": [
+{
+"t": "With a written agreement, for a set time and able to be renewed, signed by both sides",
+"ok": true
+},
+{
+"t": "With the first home visit by a trained health worker in each community",
+"ok": false
+},
+{
+"t": "With a celebration for the whole community, paid for by the program",
+"ok": false
+},
+{
+"t": "With the arrival of the tablets and registers for the census teams",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Whom does a written agreement protect?",
+"why": "An organization from outside has more power than a community. A signed agreement in the leaders' hands evens this a little.",
+"opts": [
+{
+"t": "Both sides, and above all the community, which can hold the program to its word",
+"ok": true
+},
+{
+"t": "Only the program, which can show it to the funder",
+"ok": false
+},
+{
+"t": "Only the funder, which requires one for every project",
+"ok": false
+},
+{
+"t": "Nobody. It is a formality that custom asks for",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Which of these is a part of the agreement?",
+"why": "In the Bolivian model, either side may ask in writing for a meeting to look at the problem.",
+"opts": [
+{
+"t": "What happens if one side does not do its part",
+"ok": true
+},
+{
+"t": "The results of the census in each community",
+"ok": false
+},
+{
+"t": "The names of the people who have high blood pressure",
+"ok": false
+},
+{
+"t": "The project's budget, line by line, in full",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.6"
+],
+"q": "How long should an agreement last?",
+"why": "A renewal date gives both sides a reason to sit down and review how the work is going.",
+"fields": [
+{
+"pre": "A set time, with the possibility of",
+"post": ".",
+"ans": [
+"renewal",
+"renew",
+"renewing",
+"renewed"
+],
+"why": ""
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.6"
+],
+"q": "In the Bolivian model, what does the health center commit to report to the community, besides health results?",
+"why": "The health center commits to present information on its programs and on the management of its funds. Openness runs in both directions.",
+"fields": [
+{
+"pre": "How its own",
+"post": "are used.",
+"ans": [
+"funds",
+"money",
+"fund"
+],
+"why": ""
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Why draft the agreement within a short, set time?",
+"why": "The manual says the drafting itself should be time-limited, to build on the enthusiasm of the meetings.",
+"opts": [
+{
+"t": "To build on the goodwill from the meetings while it is fresh",
+"ok": true
+},
+{
+"t": "Because agreements expire if they are not signed in a week",
+"ok": false
+},
+{
+"t": "To prevent the community from reading it",
+"ok": false
+},
+{
+"t": "To save paper",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Who chooses the members of a community health committee?",
+"why": "The committee is made up of community members selected by the community.",
+"opts": [
+{
+"t": "The community",
+"ok": true
+},
+{
+"t": "The project manager",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The district health officer alone",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "The committee is called the \"guarantor\" of the community's access to services. What does that mean?",
+"why": "The committee represents the community to the health service and the program.",
+"opts": [
+{
+"t": "It speaks up when services fail",
+"ok": true
+},
+{
+"t": "It pays for the services",
+"ok": false
+},
+{
+"t": "It delivers the services itself",
+"ok": false
+},
+{
+"t": "It decides who may be treated",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Which of these is a task of the committee?",
+"why": "The committee follows the work, supports the workers, shares results, speaks to officials and takes part in the yearly review and plan.",
+"opts": [
+{
+"t": "Sharing results with the community and making sure current figures are posted",
+"ok": true
+},
+{
+"t": "Measuring blood pressure and advising on medicine at a member's house",
+"ok": false
+},
+{
+"t": "Paying the Trainers and volunteers from funds the committee holds",
+"ok": false
+},
+{
+"t": "Entering the census forms in the register after each day's work",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "A community already has a health committee set up by the government. What should the project do?",
+"why": "Where a committee exists, work with it. Two committees divide the community's attention.",
+"opts": [
+{
+"t": "Work with the existing committee",
+"ok": true
+},
+{
+"t": "Form a second committee for the project",
+"ok": false
+},
+{
+"t": "Ignore committees",
+"ok": false
+},
+{
+"t": "Ask the committee to disband",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Who selects the health volunteers?",
+"why": "Volunteers selected by their own community have its backing.",
+"opts": [
+{
+"t": "Community members, with support from program staff",
+"ok": true
+},
+{
+"t": "The Promoter, from her own knowledge",
+"ok": false
+},
+{
+"t": "The first people who offer themselves",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+}
+],
+"lesson": "m06-l4",
 "paths": [
 "M",
 "N"

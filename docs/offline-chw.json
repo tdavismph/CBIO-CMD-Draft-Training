@@ -1,5 +1,5 @@
 {
-"version": "22574a91ca",
+"version": "94f55df7ca",
 "files": [
 "./",
 "index.html",
@@ -13,6 +13,7 @@
 "content/en/course.json",
 "content/en/glossary.json",
 "content/en/lessons/m01-c1.json",
-"content/en/lessons/m04-c1.json"
+"content/en/lessons/m04-c1.json",
+"content/en/lessons/m06-c1.json"
 ]
 }

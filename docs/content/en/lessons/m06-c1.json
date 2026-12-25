@@ -1,0 +1,577 @@
+{
+"id": "m06-c1",
+"comps": [
+"6.1",
+"6.8"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 10 (the Kenya team: ask permission before every activity; do not promise what you cannot give). Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4 (introducing the program; guarding against false hopes).",
+"CBIO CMD flipcharts, Lesson A, \"Your Work as a Leader Neighbor\" (draft of November 2026): the first visit (greet and ask whether it is a good time; say who she is and that she is not a nurse; ask who may stay; ask permission before checking blood pressure; keep what she hears private).",
+"Ghana work plan of 14 December 2026 (permission asked at the census and again at the first home visit). CBIO+ CMD Register Training, lesson 2.4c \"Asking permission, and when a person wants visits to stop\" (title)."
+],
+"unverified": [
+"The six steps at the door were put together for this lesson from the flipchart lesson and the manual. The Register has its own wording for asking permission, which this lesson does not copy.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Entering a home with respect.",
+"nar": "Hello again. I am your guide.\nLast time, you learned about your team.\nToday is about trust. A family lets you in because they trust you. A person lets you check blood pressure because they trust you. They tell you the truth about their medicine because they trust you.\nYou will learn what builds trust. You will learn what breaks it. And you will learn what to say when you come to a door.\nThis lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters). A Trainer goes to homes too, with her Leader Neighbors.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "You come to a home for the first time. What do you do first?",
+"why": "First greet them and say who you are. Then ask if you may visit. The machine comes out only after they say yes.",
+"opts": [
+{
+"t": "Greet them, say who you are, and ask if you may visit",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Take out the blood pressure machine",
+"ok": false,
+"icon": "heart"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A new home. What first?",
+"nar": "First, try a question. It is fine to get it wrong.\nYou come to a home for the first time. A man and his wife are sitting outside.\nWhat do you do first? Tap one answer.\nThe first answer is: take out the blood pressure machine. The second answer is: greet them, say who you are, and ask if you may visit."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why trust comes first",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; family"
+]
+},
+"cap": "No trust, no true answers.",
+"nar": "In this work we ask about private things. Has a health worker told you that you have high blood pressure? Do you take your medicine every day? May I measure your waist?\nA person will say yes, and will tell the truth, only to someone they trust.\nYou are a neighbor. That helps, because they know you. It can also make people careful. They may think: will she tell the others what she learns in my house?\nIf they do not trust you, they may say no. Or they may give an answer that is not true. A man may say he takes his tablets when he stopped months ago. Then we cannot help him.\nSo trust comes before everything else. It comes before the checks. It comes before the lessons.\nThe leaders of your community have already said yes to this work. That helps you. But each family must also come to trust you."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What builds trust",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; check"
+]
+},
+"cap": "Ask. Keep your word. Keep secrets. Tell the truth.",
+"nar": "Four things build trust.\nOne. Ask before you act. Ask if you may come in. Ask if this is a good time. Ask before you check blood pressure. Ask who may stay in the room when you talk about readings and medicine.\nTwo. Keep your word. If you say you will come back on Tuesday, come back on Tuesday.\nThree. Keep what you hear to yourself. A person's readings and medicines are not for the neighbors. You share them only with your Trainer and the Promoter (nurse supervisor), for the work. What is said in the group lesson stays in the group.\nFour. Tell the truth. If you do not know an answer, say: I do not know. I will ask and tell you next time. And say what you are: I am not a nurse. I check, I share lessons and I refer."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What breaks trust",
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Do not promise what you cannot give.",
+"nar": "Some things break trust very fast.\nA promise you cannot keep. Never say that free medicine is coming unless you know it is true. People remember a broken promise for a long time.\nTalking about one family to another family. This is the fastest way to lose your neighbors. If one person hears you speak of another person's blood pressure, nobody will tell you anything again.\nBlaming. Do not scold a person for missing medicine, for their weight or for their numbers. Ask what made it hard, and listen.\nComing into a home without asking.\nPushing a person who has said no.\nIf you break trust in one home, other homes will hear about it."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A man asks if you will bring tablets. You have none. What do you say?",
+"why": "Tell the truth. Do not promise what you cannot give. Help him plan how to get to the clinic.",
+"opts": [
+{
+"t": "I do not give medicine, but I can help you plan your visit to the clinic",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Yes, I will bring them",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Say nothing and leave",
+"ok": false,
+"icon": "person"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "He asks for medicine.",
+"nar": "Here is a question.\nA man asks: will you bring me blood pressure tablets next week? You have no medicine to give. What do you say? Tap one answer.\nThe first answer is: yes, I will bring them. The second answer is: I do not give medicine, but I can help you plan your visit to the clinic. The third answer is: say nothing and leave."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "At the door: six steps",
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"cap": "Greet. Name. Not a nurse. Why. How long. May I?",
+"nar": "Here is what to do at the door. There are six steps.\nOne. Greet the family in the way that is right in your community.\nTwo. Say your name. Say that you are the Leader Neighbor for these homes. Say that the leaders have agreed to this work.\nThree. Say: I am not a nurse. I check, I share lessons and I refer.\nFour. Say why you have come. For example: I am visiting to check blood pressure and to talk about staying well.\nFive. Say how long it will take.\nSix. Ask. May I come in? Is this a good time?\nThen wait for the answer.\nWhen you are inside, ask two more things before you start. Who would you like to stay while we talk? And: may I check your blood pressure?\nIn Ghana the tablet shows the words for asking permission at the first visit. Read them as they are written."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "You want to check a woman's blood pressure. What do you do first?",
+"why": "Always ask the person herself. Then wait for the answer.",
+"opts": [
+{
+"t": "Ask her if you may check it",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Put the cuff on her arm",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "Ask her husband to hold her arm",
+"ok": false,
+"icon": "person"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Before you check, what do you do?",
+"nar": "Here is a question.\nYou are inside the home. You want to check the woman's blood pressure. What do you do first? Tap one answer.\nThe first answer is: ask her if you may check it. The second answer is: put the cuff on her arm. The third answer is: ask her husband to hold her arm."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "If the answer is no",
+"visual": {
+"type": "icon",
+"args": [
+"house ; calendar"
+]
+},
+"cap": "Say thank you. Come back another day.",
+"nar": "Sometimes a family says no. Or they say: not today. Or a person says: you may visit, but do not check my blood pressure.\nThat is their right. Do not argue. Do not push.\nSay thank you. Ask if there is a better day. Then leave with a kind word.\nRecord it on the tablet as it happened. Tell your Trainer. Together you can decide what to do. A leader the family trusts may speak with them.\nA person may also say later: I want the visits to stop. That is their right too. Tell your Trainer, and record it.\nMany people who say no the first time say yes later. They hear from their neighbors that your visits are good."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "When someone is very sick",
+"visual": {
+"type": "icon",
+"args": [
+"road ; clinic"
+]
+},
+"cap": "Help them reach care.",
+"nar": "One day you will come to a home where someone is very sick. A man's face has dropped on one side. A woman has strong pain in her chest. Someone cannot breathe well.\nStop your other work. Help the family get to the clinic or the hospital at once. Tell your Trainer as soon as you can.\nThe family will remember that you helped them on their worst day. The whole community will hear of it.\nHelping in an emergency builds more trust than many visits. A later lesson teaches the warning signs one by one."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "A family says they do not want a visit today. What do you do?",
+"why": "It is their right to say no. Thank them and ask about another day. Tell your Trainer.",
+"opts": [
+{
+"t": "Say thank you, and ask if you may come another day",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Tell them they must let you in",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Wait at the door until they agree",
+"ok": false,
+"icon": "house"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A neighbor asks you about another neighbor's blood pressure. What do you say?",
+"why": "Keep what you learn to yourself. Share it only with your Trainer and the Promoter, for the work.",
+"opts": [
+{
+"t": "I do not talk about anyone's health",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Yes, it is very high",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Ask her yourself, it is 170",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Two more questions.",
+"nar": "Here are two more questions.\nA family says: we do not want a visit today. What do you do? Tap one answer.\nThe first answer is: tell them they must let you in. The second answer is: wait at the door until they agree. The third answer is: say thank you, and ask if you may come another day.\nSecond question. You know that your neighbor's blood pressure is high. Another neighbor asks you about it. What do you say? Tap one answer.\nThe first answer is: I do not talk about anyone's health. The second answer is: yes, it is very high. The third answer is: ask her yourself, it is 170."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a husband says his wife may not talk to you?",
+"a": "Greet him with respect. Explain why you visit homes. Ask if he would like to sit with you both, and offer to check his blood pressure too. Do not go around him. Tell your Trainer."
+},
+{
+"q": "What if a family asks what they will get from the project?",
+"a": "Tell the truth. Say what you do: you check blood pressure, you share lessons, and you help people reach the clinic. Do not promise gifts or medicine."
+},
+{
+"q": "What if you made a promise and cannot keep it?",
+"a": "Go back and say so. Say you are sorry. It is better to hear it from you than to wait for you in vain."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Why does trust come first?",
+"why": "Without trust, people say no or give answers that are not true.",
+"opts": [
+{
+"t": "People say yes and tell the truth only to someone they trust",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Because the tablet needs it",
+"ok": false,
+"icon": "phone"
+},
+{
+"t": "It does not come first",
+"ok": false,
+"icon": "person"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Which one builds trust?",
+"why": "Keep your word. Keep secrets. Do not promise what you cannot give.",
+"opts": [
+{
+"t": "Keeping your word",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Telling neighbors what a family said",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Promising free medicine",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "You do not know the answer to a question. What do you say?",
+"why": "Tell the truth. Find the answer and bring it on your next visit.",
+"opts": [
+{
+"t": "I do not know. I will ask and tell you next time",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Any answer that sounds good",
+"ok": false,
+"icon": "listen"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "What do you say about yourself at the door?",
+"why": "Say what you are. People must not think you can give or change medicine.",
+"opts": [
+{
+"t": "I am not a nurse. I check, I share lessons and I refer",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "I am a nurse",
+"ok": false,
+"icon": "nurse"
+},
+{
+"t": "I sell medicine",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "Before you check a person's blood pressure, you must always do one thing. What is it?",
+"why": "Always ask the person, and wait for the answer.",
+"opts": [
+{
+"t": "Ask the person if you may",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Write the date",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Call your Trainer",
+"ok": false,
+"icon": "phone"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "A family says no to your visit. Who do you tell?",
+"why": "Record it and tell your Trainer. Together you decide what to do next.",
+"opts": [
+{
+"t": "Your Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "All the neighbors",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A man does not take his tablets every day. What do you do?",
+"why": "Do not blame. Ask what made it hard. Then you can help.",
+"opts": [
+{
+"t": "Ask what makes it hard, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Scold him",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Tell his neighbors",
+"ok": false,
+"icon": "talk"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A man's face drops on one side and he cannot speak well. What do you do?",
+"why": "Stop your other work and help him reach care. Then tell your Trainer.",
+"opts": [
+{
+"t": "Help the family get him to the clinic or hospital at once",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Come back next month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Only record it on the tablet",
+"ok": false,
+"icon": "phone"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember the six steps at the door. Greet. Say your name. Say you are not a nurse. Say why you came. Say how long. Ask: may I come in?\nAnd remember: keep your word, keep secrets, do not blame, and never promise what you cannot give.\nYour Trainer or your Promoter has a page for this module. Ask to see it. Your Care Group can also practise a first visit together."
+}
+],
+"module": 6,
+"title": "Entering a community with respect",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1311
+}

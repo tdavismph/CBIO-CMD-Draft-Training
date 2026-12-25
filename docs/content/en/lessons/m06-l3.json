@@ -1,0 +1,777 @@
+{
+"id": "m06-l3",
+"comps": [
+"6.4",
+"6.5"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4 (relationship with the Ministry of Health and the community; a separate agreement with the Ministry; what local people and bodies have contributed in past projects).",
+"CBIO Lecture Transcripts, Lecture 10 (the Kenya team: involve the government at every step from the first day; \"we might not be there for ever\"; Ministry staff taken from door to door when they doubted the project's figures) and Ira Stollak's account of the mosquito nets in Liberia, as used in the MCH course lesson m06-l3.",
+"Perry H and co-authors. Paper 6. Working paper, November 2024 (Montero funded by the town government and the Ministry of Health; about a third of the Kenya project's support from the Ministry of Health).",
+"Ghana project narrative, version 8, sections 4.1, 4.3, 4.6, 4.7 and 6 (who gives what: nurses' salaries, clinical care, medicines through health insurance, confirmatory tests paid by the project, corps halls, the Register app; the value-based care pilot of the health insurance authority and the Christian Health Association). IGHA handover deck, December 2026, slides 14 and 15 and their notes (district agreement; monthly totals for the health information system, never individual records; rules of the nursing council, the facilities regulator and the health service; Data Protection Act, 2012).",
+"Ghana work plan of 14 December 2026 (agree referral pathway and clinic slots; clinical review of thresholds and counselling pages by clinic staff)."
+],
+"unverified": [
+"The seven points to agree with the health service are adapted from the MCH course's list, which was drawn from the 2005 manual. The points on scope of practice for volunteers, on clinical review of referral rules, and on the number of new patients a week were added from the Ghana documents.",
+"The six tests of a fair arrangement for sharing costs were written for the MCH course and are kept. No source gives them.",
+"The Kenya example concerns newborn deaths in a maternal and child health project. It is kept because it shows how doubt about a project's figures was answered. No example from a cardiometabolic disease project exists yet.",
+"The scenario about a clinic that proposes a fee for referred patients was written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Last lesson: the first meetings with the community",
+"This lesson: the health service and other partners",
+"What to agree at the start",
+"How to judge an offer to share costs"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "In the last lesson you prepared and led the first meetings with a community, answered its concerns honestly, and learned how to introduce yourself at a door.\nThe community is one partner. This lesson is about the others. The most important is the health service: the government body that runs health care in the district, and the clinics that will receive the people you refer. In many countries this is the Ministry of Health. In Ghana it is the Ghana Health Service at district level, and for this project the clinics belong to the Salvation Army.\nYou will learn what to agree with the health service at the start and what each side brings. You will look at other partners, such as local government, congregations and other organizations. And you will learn how to judge an offer to share costs, so that the arrangement is fair and can last.\nGhana is the example. The bodies and the rules will have other names where you work. The questions to settle are the same."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "The district health officer does not believe the project's figures on raised blood pressure. What should the coordinator do?",
+"why": "Something like this happened in Kenya, with deaths of newborn babies. The project took health service staff with it from house to house, and they saw for themselves. Figures that a partner has helped to collect are figures the partner believes. Clinic records show only the people who come, so a gap is to be expected.",
+"opts": [
+{
+"t": "Invite district staff to come with the project on visits, to see how readings are taken and recorded, and offer to compare the figures together",
+"ok": true
+},
+{
+"t": "Stop reporting the figures, to avoid a conflict with the district that could end the project",
+"ok": false
+},
+{
+"t": "Send the figures to a newspaper, so that the district is forced to accept them",
+"ok": false
+},
+{
+"t": "Lower the figures until they match the clinics' records",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA project finishes its census. It finds that 37 adults in every 100 aged 35 or older have raised blood pressure, and that most of them have never been told. The coordinator takes the figures to the district health officer. The officer does not believe them. The clinics' records show far fewer patients. What should the coordinator do?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why the health service comes first",
+"points": [
+"Involve the health service at every step from the first day",
+"The project will not be there for ever",
+"A partner, not a visitor to be informed at the end"
+],
+"visual": {
+"type": "steps",
+"args": [
+"It receives the people you refer ; It sets the rules for what each worker may do ; It is the most likely long-term home for the work ; It can use your data, and correct you"
+]
+},
+"nar": "Module 3 gave three reasons for involving the health service from the start. Here they are again, with a fourth.\nOne. The health service receives the people you refer. A person with two raised readings goes to a clinic. If the clinic was not part of the planning, the referral fails.\nTwo. The health service and its regulators set the rules. They decide what a volunteer may do, what only a nurse may do, and what belongs to a clinic. In Ghana, for example, a volunteer may measure blood pressure, and only a nurse may take blood. The Ghana handover notes name three bodies whose rules the project must respect: the council that regulates nurses, the agency that regulates health facilities, and the Ghana Health Service.\nThree. The health service is the most likely long-term home for the work. The Kenya team puts it this way. We might not be there for ever, and they need to continue. In Montero, Bolivia, the program came to be paid for by the town government, the Ministry of Health and local income. In Kisii County, Kenya, the Ministry provides about a third of the project's support.\nFour. The health service can use your data, and it can correct you. District staff who understand the census can plan with it. They also know things about the area that a project does not.\nThe Kenya team's advice is short. Involve the government at every step, from the first day."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What to bring to the district office",
+"points": [
+"The health situation, in simple figures and pictures",
+"A map of clinics and what each can treat",
+"What you propose, step by step",
+"What you ask of the health service, and what you offer it"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; clinic"
+]
+},
+"nar": "The first meeting with the district health office is different from the meeting with a community. The manual describes what to prepare.\nBring the health situation. Show the main figures for the area. For this kind of project they are: how common high blood pressure and diabetes are among adults, how many people with these conditions know it, and how many have them under control. If figures for the area do not exist, use those for the region or the country, and say so. The manual advises showing them as simple pictures and percentages.\nBring a picture of the services. Which clinics do people in the area use? Which of them can confirm and treat these conditions? Is medicine in stock? What does health insurance pay for?\nBring your proposal. Explain the cycle of CBIO plus. Explain the census and the measurements. Explain the Care Groups, the home visits, and why visits are aimed first at households at highest risk. Explain the part the community plays.\nThen say what you ask of the health service, and what you offer in return. In Ghana the project asks for the time of two nurses, for the clinics to receive referrals, and for clinical staff to review the referral rules. It offers a list of every household, a blood pressure reading for every adult who agrees, patients who arrive earlier and are supported at home to stay on treatment, and monthly figures the district can use.\nBe ready for the question every clinic manager will ask. How many new patients will you send us, and how fast?"
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What to agree at the start",
+"points": [
+"Agree these points before field work begins",
+"Write them down",
+"The last lesson of this module covers the written agreement"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Permission, and the area to be served ; How referrals will work, and how many a week ; What health service staff will do ; What volunteers may do ; Who reviews the clinical rules ; How data will be shared and protected ; When you will review progress together"
+]
+},
+"nar": "What should be agreed with the health service before field work begins? The manual says a separate agreement with the Ministry is usual. Here are seven points to settle.\nOne. Permission, and the area. Which area will the project serve? Does it match the area a clinic serves?\nTwo. Referrals. To which clinic is a person sent? What is the difference between an emergency, a prompt referral and a routine one? How does the clinic report back? And how many new patients can the clinic take each week? In Ghana this last point is agreed before the first home visits, so that referrals can be paced.\nThree. The part of health service staff. In Ghana two nurses serve as Promoters (nurse supervisors). How many days a month will they give? Who agrees to it in writing?\nFour. What volunteers may do. Which measurements? Which words may they use to explain a reading? What must they never do?\nFive. Clinical review. The Register holds rules, such as the readings at which a person is referred. Somebody with clinical authority must check them before they are used. In Ghana this review is planned with the clinic's own staff, and the rules are marked as drafts until it is done.\nSix. Data. Which figures does the district want, and how often? The Ghana plan is to give monthly totals only, such as adults measured, raised readings, and referrals made and completed. Records of individual people are never passed on in this way. The agreement also states how personal data are protected under the country's law.\nSeven. Review. When will the two sides look at progress together?"
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Share the work, and the data",
+"points": [
+"Take health service staff into the field with you",
+"Give them data they can use at once",
+"Shared figures are believed"
+],
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; register"
+]
+},
+"nar": "An agreement on paper is the start. Partnership is built in the field.\nThe Kenya project met doubt at the beginning. The district's own records showed few deaths of newborn babies. The project's house-to-house count showed about three times as many. The health officials could not believe it. So the project invited Ministry staff to walk from door to door with its workers. They saw the families and heard the accounts. After that the figures were accepted, and the Ministry began to use them.\nExpect the same doubt about high blood pressure. A clinic sees the people who come. A census measures everyone. The census figure will be far higher, and a clinic manager may take it as a criticism. Explain that it is not. Invite a nurse to come on visits and watch how readings are taken.\nIra Stollak tells of a day in Liberia. A project team had just finished a practice census of one village. By chance, a Ministry of Health team arrived to give out mosquito nets. Their plan was one net for each household, and there were not enough. The project's census had recorded the sleeping places in each house and whether each had a net. With the Ministry team's consent, the nets went first to the households that most needed them. The Ministry's program later adopted the method.\nThe lesson for you: look for a way in which your list of households helps the health service do its own work better, early in the project.\nIn Ghana the sharing goes one step further. Clinic staff sign in to the same Register as the volunteers, so both see the same record of each referred patient."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Other partners",
+"visual": {
+"type": "icon",
+"args": [
+"group ; handshake"
+]
+},
+"table": [
+[
+"Partner",
+"What it may bring"
+],
+[
+"Local government and elected representatives",
+"Support in public, a hall, help with local rules"
+],
+[
+"Congregations of every faith, schools, local groups",
+"Trust, volunteers, meeting places, companions for referred people"
+],
+[
+"Other health programs in the area",
+"Materials, experience, a shared way of working"
+],
+[
+"An experienced CBIO+ organization",
+"Training, mentoring, advice at a distance"
+]
+],
+"nar": "Other partners matter too. Go back to the list of people and groups you made in the first lesson of this module.\nLocal government and elected representatives can support the project in public and help with local rules.\nCongregations, schools and local groups are trusted. They can help you find volunteers and reach households. In the Ghana plan, the local congregations of the Salvation Army give halls for meetings, training and screening. Their members go with referred people to the clinic. They host support groups, cooking demonstrations and walking groups that are open to everyone.\nOther health programs may already be working on the same conditions. The Ghana narrative describes a pilot run by the national health insurance authority with a group of mission hospitals. It uses counselling, patient groups and tracking of patients, which is close to what this project does. The project plans to ask about sharing counselling materials and pictures, so that people hear the same messages at home and at the clinic. Look for the equivalent where you work. Two programs that give different advice about salt in the same street help nobody.\nAn experienced organization can be a mentor. The Ghana team has one in Kenya, which has run CBIO plus since 2018. It hosts a study visit and gives advice afterwards.\nWith every partner, the same rules apply as with the community. Listen first. Promise only what you can give. Write down what is agreed."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Sharing costs: who can give what",
+"visual": {
+"type": "icon",
+"args": [
+"scale ; handshake"
+]
+},
+"table": [
+[
+"Who",
+"What it may give"
+],
+[
+"The health service",
+"Salaries of nurses, supervision, review of clinical rules"
+],
+[
+"The clinic",
+"Care for every referred person, records, a number of places each week"
+],
+[
+"Health insurance",
+"Medicines and visits for people who are enrolled"
+],
+[
+"The community and its congregations",
+"Volunteers, meeting places, companions, recognition"
+],
+[
+"The project and its funders",
+"Equipment, training, stipends, the census and surveys, tests that insurance does not cover"
+]
+],
+"nar": "A CBIO plus project is rarely paid for by one body. The costs are shared.\nSharing is good for the project. A partner that gives something has a stake in the result. And costs that rest with a body that has a yearly budget can continue when a grant ends.\nLook at who gives what in the Ghana plan.\nThe health service gives the salaries of the two nurses who serve as Promoters.\nThe clinics give the care of every referred person.\nThe national health insurance pays for medicines for people who are enrolled. An adult in informal work pays a small yearly premium, and older people are exempt. A premium is the regular payment a person makes to belong to an insurance scheme.\nThe community and its congregations give volunteers, halls and companions.\nThe project and its funders pay for what is missing: equipment, training, stipends, the census and the surveys. They also pay for the laboratory test that confirms diabetes, because insurance does not cover it at that level of clinic.\nThis is why the project's own budget is small. It adds case-finding and support at home to services that already exist.\nIt is also why the arrangement is fragile at one point. Treatment depends on each patient being enrolled in the insurance. A person who is not enrolled, or whose premium has lapsed, may be diagnosed and still go without medicine. Find out early how many people this is, and plan how to help them enroll."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Six tests of a fair arrangement",
+"points": [
+"Fair: each gives what it is able to give",
+"Lasting: yearly costs rest with a body that has a yearly budget",
+"Never a barrier between the poorest people and care"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Is each contribution within that partner's means? ; Does it keep anyone from care? ; Is it written down and specific? ; Will it last beyond the grant? ; Is every contribution recognized? ; What happens if one partner stops?"
+]
+},
+"nar": "How do you judge an offer to share costs? Here are six tests. They were written for this course, and your own judgment should add to them.\nOne. Is each contribution within that partner's means? A congregation can lend a hall. It cannot pay stipends for fifty volunteers every month for five years.\nTwo. Does the arrangement keep anyone from care? Module 1 told how fees at the clinic door kept the poorest families away. A charge on a person at the moment of referral will stop the poorest from going. So will a test that only some can pay for.\nThree. Is it written down and specific? \"The district will support the project\" is a wish. \"The district will release two nurses for four days a month each\" is a commitment.\nFour. Will it last beyond the grant? Costs that come every year should move, over time, to a body with a yearly budget. The Ghana plan tests this in a small way. In the last three months the stipend steps down to a level that local sources could keep paying.\nFive. Is every contribution recognized? Thank each partner in public, and show its part in the budget as support in kind.\nSix. What happens if one partner stops? If the nurses are moved, who tests blood sugar? If the clinic runs out of medicine, what do volunteers tell people? An arrangement that fails completely when one partner steps back is not yet sound."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: what goes into the first agreement?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"6.4"
+],
+"q": "Agree it with the health service before field work starts, or later?",
+"why": "Area, referral, the scope of volunteers' work, clinical review, data and review dates decide how the two sides work together. They are agreed first.",
+"cats": [
+"Before field work starts",
+"Can wait"
+],
+"items": [
+[
+"Where people with raised readings are referred, and how many a week",
+0
+],
+[
+"What volunteers are allowed to do",
+0
+],
+[
+"Who reviews the referral rules in the Register",
+0
+],
+[
+"Which monthly totals the district will receive",
+0
+],
+[
+"The design of the certificate for volunteers",
+1
+],
+[
+"The color of the volunteers' T-shirts",
+1
+],
+[
+"The date of the end-of-project celebration",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "What does it mean to \"involve\" the health service?",
+"why": "Involvement means planning together and sharing information throughout.",
+"opts": [
+{
+"t": "To plan together before work begins, agree what each side will do, share data regularly and review progress together",
+"ok": true
+},
+{
+"t": "To send it a copy of the final report",
+"ok": false
+},
+{
+"t": "To ask it for vehicles and nothing else",
+"ok": false
+},
+{
+"t": "To inform it once the census is finished",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"6.5"
+],
+"q": "Match each partner to what it gives in the Ghana plan.",
+"why": "Each partner gives what it is able to give. The project pays for what is missing.",
+"pairs": [
+[
+"The health service",
+"The salaries of the nurses who serve as Promoters"
+],
+[
+"The clinics",
+"Care for every referred person"
+],
+[
+"Health insurance",
+"Medicines for people who are enrolled"
+],
+[
+"Local congregations",
+"Halls, volunteers and companions for referred people"
+],
+[
+"The project and its funders",
+"Equipment, training, stipends and the tests that insurance does not cover"
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each item. Is it something to agree with the health service before field work starts, or something that can wait? Then answer two questions."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: judge an offer",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"6.5"
+],
+"q": "The clinic's offer",
+"paths": [
+"M"
+],
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "Your project will refer several hundred new patients to a small clinic over the first months. The clinic manager wants to help and makes an offer.",
+"who": "Clinic manager",
+"say": "\"We will need an extra clerk on your referral days. We have no money for one. But we can ask each referred patient to pay a small fee for a record card. That will cover the clerk.\"",
+"ch": [
+[
+"Accept. The fee is small, and the clinic needs the clerk",
+"fee"
+],
+[
+"Thank her, explain that a fee at the door keeps the poorest people away, and ask what else could cover the clerk: the project's budget for a set time, a volunteer from the congregation, or the health service",
+"ask"
+],
+[
+"Refuse, and tell her that the clinic must manage without a clerk",
+"refuse"
+]
+]
+},
+"fee": {
+"id": "fee",
+"end": "bad",
+"title": "The poorest people stay at home",
+"text": "Within weeks the Trainers report that many referred people are not going. The fee is small. For a household with nothing, it is enough to decide the matter. The arrangement fails the second test."
+},
+"refuse": {
+"id": "refuse",
+"end": "bad",
+"title": "The clinic is left with a real problem",
+"text": "Her need is real. If referral days overwhelm her staff, the clinic will start to turn people away. You have protected the patients from a fee and done nothing about the cause."
+},
+"ask": {
+"id": "ask",
+"ctx": "She thinks.",
+"who": "Clinic manager",
+"say": "\"A volunteer could help with the cards. But I cannot promise that the health service will pay for a clerk next year.\"",
+"ch": [
+[
+"Agree that a trained volunteer helps on referral days now, that the project writes to the district about the clerk with the clinic's figures on new patients, and that you both review it in six months. Put it in writing",
+"staged"
+],
+[
+"Agree by word of mouth and move on",
+"verbal"
+]
+]
+},
+"verbal": {
+"id": "verbal",
+"end": "bad",
+"title": "Nothing is written",
+"text": "In three months the volunteer has moved away and nobody remembers what was agreed. The third test asks for an arrangement that is written down and specific."
+},
+"staged": {
+"id": "staged",
+"end": "good",
+"title": "Fair, written, and moving toward lasting",
+"text": "Each side gives what it can give now, in writing. No patient pays at the door. The yearly cost is put before a body with a yearly budget, with figures, and you have a date to follow it up."
+}
+}
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"scale"
+]
+},
+"nar": "This practice is for coordinators and managers. Read the case and choose."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the district health officer is replaced?",
+"a": "Visit the new officer in the first weeks. Bring the written agreement, the latest figures and an invitation to visit the field. An agreement signed by the office, not only by a person, survives a change of officer."
+},
+{
+"q": "What if the clinic runs out of blood pressure medicine?",
+"a": "Tell the district at once, with the number of patients affected. In the Ghana Register, a person who is off medicine only because the clinic has none is a task for the Promoter to follow, not a new referral. Volunteers tell people honestly what has happened and encourage them to keep their next visit."
+},
+{
+"q": "What if a partner wants its name on the project in return for very little?",
+"a": "Recognize real contributions generously, and describe each one accurately. Do not let a name on a banner stand in for a commitment in writing."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations that arise with partners."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "blank",
+"comp": [
+"6.4"
+],
+"q": "When should the health service first be involved?",
+"why": "The Kenya team's advice: involve the government at every step, from the first day.",
+"fields": [
+{
+"pre": "From the",
+"post": "day.",
+"ans": [
+"first"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which is a reason to involve the health service from the start?",
+"why": "The health service receives referrals, sets the rules, can use the data, and is the most likely long-term home for the work.",
+"opts": [
+{
+"t": "It receives the people you refer, sets the rules for each worker, and is the most likely long-term home for the work",
+"ok": true
+},
+{
+"t": "It will then pay every cost of the project",
+"ok": false
+},
+{
+"t": "It will carry out the census for the project",
+"ok": false
+},
+{
+"t": "It is the only body allowed to visit households",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which point belongs in the first agreement with the health service?",
+"why": "Referral must be agreed before the first reading is taken, or the first person found has nowhere to go.",
+"opts": [
+{
+"t": "Where people with raised readings are referred, and how many new patients a week the clinic can take",
+"ok": true
+},
+{
+"t": "The menu for the training lunch",
+"ok": false
+},
+{
+"t": "The brand of tablet the project will buy",
+"ok": false
+},
+{
+"t": "The names of the funder's staff",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "The Register holds the readings at which a person is referred. Who should check these rules before they are used?",
+"why": "In Ghana the rules are marked as drafts until clinical staff have reviewed them against national guidelines.",
+"opts": [
+{
+"t": "Staff with clinical authority, such as the clinic's own clinicians",
+"ok": true
+},
+{
+"t": "The enumerators",
+"ok": false
+},
+{
+"t": "The Leader Neighbors",
+"ok": false
+},
+{
+"t": "Nobody. The app's rules need no review",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which data does the Ghana project plan to give the district health information system?",
+"why": "Individual records are never passed on in this way. The agreement also covers how personal data are protected.",
+"opts": [
+{
+"t": "Monthly totals only, such as adults measured, raised readings, and referrals made and completed",
+"ok": true
+},
+{
+"t": "The name and reading of every person",
+"ok": false
+},
+{
+"t": "Nothing at all",
+"ok": false
+},
+{
+"t": "Photographs of each household",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "In Kenya, how did the project answer the health service's doubt about its figures?",
+"why": "Figures that a partner has helped to collect are figures the partner believes.",
+"opts": [
+{
+"t": "It took health service staff from door to door, so that they saw how the figures were collected",
+"ok": true
+},
+{
+"t": "It stopped counting until the health service agreed",
+"ok": false
+},
+{
+"t": "It published the figures without the health service",
+"ok": false
+},
+{
+"t": "It lowered its figures to match the clinic records",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.5"
+],
+"q": "In the Ghana plan, who pays for medicines for people who are enrolled?",
+"paths": [
+"M"
+],
+"why": "This is why the project's own budget is small, and why people who are not enrolled need help to enroll.",
+"fields": [
+{
+"pre": "The national health",
+"post": ".",
+"ans": [
+"insurance"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "An arrangement saves the project money by charging each referred patient a fee at the clinic. What should the coordinator do?",
+"paths": [
+"M"
+],
+"why": "A contribution must never become a barrier between a person and care.",
+"opts": [
+{
+"t": "Refuse it, because it keeps the poorest people away, and look for another way to meet the clinic's need",
+"ok": true
+},
+{
+"t": "Accept it, because the fee is small",
+"ok": false
+},
+{
+"t": "Accept it, but charge only people from other areas",
+"ok": false
+},
+{
+"t": "Accept it for the first year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "Which contribution is \"written down and specific\"?",
+"paths": [
+"M"
+],
+"why": "A commitment says who gives what, how much and how often.",
+"opts": [
+{
+"t": "\"The district will release two nurses for four days a month each\"",
+"ok": true
+},
+{
+"t": "\"The district will support the project\"",
+"ok": false
+},
+{
+"t": "\"The district is happy about the project\"",
+"ok": false
+},
+{
+"t": "\"The district may help if it can\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "Why should costs that come every year move, over time, to a body with a yearly budget?",
+"paths": [
+"M"
+],
+"why": "A grant ends. A body with a yearly budget, such as the health service or local government, can carry a cost for as long as it chooses to.",
+"opts": [
+{
+"t": "So that the work can continue when the grant ends",
+"ok": true
+},
+{
+"t": "So that the project can spend its grant on vehicles",
+"ok": false
+},
+{
+"t": "Because funders forbid yearly costs",
+"ok": false
+},
+{
+"t": "Because yearly budgets are always larger",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "In the Ghana plan, at what point is the arrangement most fragile?",
+"paths": [
+"M"
+],
+"why": "A person who is not enrolled may be diagnosed and still go without medicine. Find out early how many people this is.",
+"opts": [
+{
+"t": "Treatment depends on each patient being enrolled in the health insurance",
+"ok": true
+},
+{
+"t": "The halls may be too large",
+"ok": false
+},
+{
+"t": "The volunteers may measure too many people",
+"ok": false
+},
+{
+"t": "The census may finish early",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 6 has the seven points to agree with the health service and the six tests of a fair arrangement for sharing costs.\nIn the next lesson you will put what has been agreed into writing, and you will look at community health committees."
+}
+],
+"module": 6,
+"title": "Working with the health service, partnerships and cost-sharing",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2140
+}

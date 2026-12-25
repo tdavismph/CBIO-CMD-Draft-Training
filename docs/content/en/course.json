@@ -346,7 +346,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 2140,
+"audio": [],
+"bankModule": 6
 },
 {
 "id": "m06-l4",
@@ -356,7 +360,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 15,
+"words": 2277,
+"audio": [],
+"bankModule": 6
 },
 {
 "id": "m06-c1",
@@ -366,7 +374,11 @@
 "L"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1311,
+"audio": [],
+"bankModule": 6
 }
 ]
 },
@@ -2264,5 +2276,5 @@
 ]
 }
 },
-"version": "22574a91ca"
+"version": "94f55df7ca"
 }
