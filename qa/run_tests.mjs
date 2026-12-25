@@ -1,4 +1,4 @@
-// Takes unit tests (and the final assessment with the argument "final") in headless Chrome, as a manager and as a nurse.
+// Takes unit tests (and the final assessment with the argument "final") in headless Chrome, as a coordinator and as a Promoter (the final also as a Trainer and as a Leader Neighbor).
 // Usage (from the repository root, with docs/ served on port 8765):
 //   node qa/run_tests.mjs ut1 ut2        take the named unit tests, answering every case correctly
 //   node qa/run_tests.mjs --wrong ut1    answer every multiple-choice case wrongly, to confirm a fail is recorded and one try is allowed
@@ -41,7 +41,7 @@ async function answer(page, box, a, bad) {
   else if (t === 'blank') { const inputs = await box.$$('.blanks input'); for (let i = 0; i < inputs.length; i++) await inputs[i].fill(String(a.fields[i].ans[a.fields[i].ans.length - 1])); await (await box.$('.chk')).click(); }
   else if (t === 'budget') { for (const [k, v] of Object.entries(a.model)) await box.$eval(`input[data-k="${k}"]`, (e, v) => { if (e.type === 'checkbox') e.checked = !!v; else e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }, v); await (await box.$('.chk')).click(); }
 }
-for (const id of ids) for (const role of (id === 'final' ? ['M', 'N', 'C'] : ['M', 'N'])) {
+for (const id of ids) for (const role of (id === 'final' ? ['M', 'N', 'T', 'L'] : ['M', 'N'])) {
   let bank = [];
   for (const f of fs.readdirSync('docs/content/en/tests')) bank = bank.concat(JSON.parse(fs.readFileSync('docs/content/en/tests/' + f, 'utf8')).items);
   for (const f of fs.readdirSync('docs/content/en/bank')) if (f.endsWith('.json') && f !== 'index.json') { const b = JSON.parse(fs.readFileSync('docs/content/en/bank/' + f, 'utf8')); if (Array.isArray(b)) bank = bank.concat(b); }
