@@ -1,0 +1,383 @@
+[
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "How does the Care Groups manual define supportive supervision?",
+"why": "It is continuous and planned, and its purpose is to mentor and coach. The worker gains independence, confidence and skill.",
+"opts": [
+{
+"t": "An ongoing process of mentoring and coaching, through which a worker gains skill",
+"ok": true
+},
+{
+"t": "A yearly inspection of each worker's records, with a written score for the manager",
+"ok": false
+},
+{
+"t": "A way of finding the weakest workers so that they can be warned and replaced",
+"ok": false
+},
+{
+"t": "A meeting held whenever a family or a leader makes a complaint about a worker",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Which is a result of good supportive supervision?",
+"why": "The aim is independence, confidence and skill.",
+"opts": [
+{
+"t": "The worker needs the supervisor less over time",
+"ok": true
+},
+{
+"t": "The worker depends on the supervisor more each month",
+"ok": false
+},
+{
+"t": "The worker stops recording her visits",
+"ok": false
+},
+{
+"t": "The supervisor makes the worker's visits for her",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "What are the two questions of supervision in the 2005 manual?",
+"why": "The first is about the plan. The second is about quality.",
+"opts": [
+{
+"t": "Are we doing the right things, and are we doing them right?",
+"ok": true
+},
+{
+"t": "Who is to blame for it, and what is the penalty?",
+"ok": false
+},
+{
+"t": "How much has been spent, and who has spent it?",
+"ok": false
+},
+{
+"t": "Who came late, and who was absent this month?",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"17.1"
+],
+"q": "What does the Care Groups manual say about surprise visits?",
+"why": "Workers are told at the start that both kinds of visit are part of the plan.",
+"fields": [
+{
+"pre": "They are",
+"post": ", and not a sign of distrust.",
+"ans": [
+"routine | normal"
+],
+"why": ""
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Besides the records, what should a supervisor always try to see?",
+"why": "Watching the work itself is the heart of supervision.",
+"opts": [
+{
+"t": "The worker at work, at a home visit or a group lesson",
+"ok": true
+},
+{
+"t": "The worker's own home and family",
+"ok": false
+},
+{
+"t": "The market, where families meet",
+"ok": false
+},
+{
+"t": "The district office's figures",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Does supportive supervision mean that records are no longer checked?",
+"why": "Standards stay. The manner and the purpose change.",
+"opts": [
+{
+"t": "No. They are still checked, to help the worker reach the standard",
+"ok": true
+},
+{
+"t": "Yes. Checking a worker's records shows she is not trusted",
+"ok": false
+},
+{
+"t": "Yes. Only praise is given, and errors are left for training",
+"ok": false
+},
+{
+"t": "They are checked once only, at the end of the project",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "In the Ghana design, who is the first supervisor of a Leader Neighbor?",
+"why": "The Trainer leads her Care Group, meets it twice a month, and goes with Leader Neighbors on home visits.",
+"opts": [
+{
+"t": "Her Leader Neighbor Trainer",
+"ok": true
+},
+{
+"t": "The field coordinator",
+"ok": false
+},
+{
+"t": "The clinic's in-charge",
+"ok": false
+},
+{
+"t": "The district director",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"17.2"
+],
+"q": "Match each worker to how often she is observed with a scored checklist in the Ghana design.",
+"why": "These are the Ghana design's figures. A program elsewhere sets its own, and writes them down.",
+"pairs": [
+[
+"Each Leader Neighbor",
+"At least every six months"
+],
+[
+"Each Trainer",
+"At least every three months"
+],
+[
+"Anyone below target",
+"Again after four weeks"
+]
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "A Leader Neighbor's tablet last connected nineteen days ago. What does the supervisor's page show, and what should follow?",
+"why": "Her visits and referrals since then are not yet in anyone's figures. It may be the tablet, or something in her life.",
+"opts": [
+{
+"t": "The date in amber. Her Trainer calls her",
+"ok": true
+},
+{
+"t": "Nothing unusual. Tablets connect once a quarter",
+"ok": false
+},
+{
+"t": "A failing score. She is replaced",
+"ok": false
+},
+{
+"t": "Her visits, which arrive without a connection",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Why does the supervisor watch how a blood pressure is taken, even with a Leader Neighbor who scores well?",
+"why": "The reading is the base of the visit. Strong workers can drift too.",
+"opts": [
+{
+"t": "A small drift in technique changes many readings, and each referral rests on one",
+"ok": true
+},
+{
+"t": "Leader Neighbors are not to be trusted with machines",
+"ok": false
+},
+{
+"t": "The clinic takes every reading again in any case",
+"ok": false
+},
+{
+"t": "It fills the time when no checklist is due",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.2"
+],
+"q": "A Trainer accompanies six Leader Neighbors once and one twice, at 1.5 hours each. Her two meetings take 3 hours each. How many hours does the month need?",
+"why": "6 + 2 = 8 visits. 8 x 1.5 = 12. 12 + 6 = 18 hours.",
+"fields": [
+{
+"label": "Hours needed",
+"ans": 18.0,
+"tol": 0.1,
+"unit": "hours"
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "A Trainer's plan needs 30 hours in a month in which she gives 20. What does this show?",
+"why": "A plan that cannot be kept will not be kept. Say so before the month begins.",
+"opts": [
+{
+"t": "The plan asks too much of her, and her Promoter must act",
+"ok": true
+},
+{
+"t": "She should work evenings and every weekend",
+"ok": false
+},
+{
+"t": "She should shorten each accompanied visit to ten minutes",
+"ok": false
+},
+{
+"t": "Plans never fit, so it does not matter",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "Why place the hardest visits in the plan first?",
+"why": "Distance must not decide who is supervised.",
+"opts": [
+{
+"t": "They take the most time and are the first to be dropped",
+"ok": true
+},
+{
+"t": "They matter least, and can be done quickly",
+"ok": false
+},
+{
+"t": "The far workers are the best, and set the standard",
+"ok": false
+},
+{
+"t": "So that the month's walking is over in its first week",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+}
+]

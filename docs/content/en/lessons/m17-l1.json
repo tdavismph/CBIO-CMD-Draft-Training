@@ -1,0 +1,779 @@
+{
+"id": "m17-l1",
+"comps": [
+"17.1",
+"17.2"
+],
+"sources": [
+"Food Security and Nutrition Network Social and Behavioral Change Task Force (2014). Care Groups: A Training Manual for Program Design and Implementation. The TOPS Program. https://coregroup.org/wp-content/uploads/media-backup/documents/Resources/Tools/tops_care_group_training_manual_2014.pdf . Lesson 11, \"Supportive Supervision\": the definition and its four points; supervision as the usual weak link; scheduled and surprise visits; the supervision checklists and their headings; the table of who supervises whom and how often; the activities to plan for.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9: a supervisor for eight to ten community health workers; skill checklists during frequent field visits; more visits to weaker workers and pairing them with stronger ones; spot checks of data; the two questions of supervision.",
+"Ghana work plan of 14 December 2026 and skills by cadre: two Promoters (nurses) train and supervise seven Trainers and meet them monthly; each Trainer leads one Care Group of about seven Leader Neighbors, meets them twice a month, and in the weeks between goes with two to four of them on home visits; in the first month she goes with every Leader Neighbor on her first visits; a Trainer gives about twenty hours a month; she checks blood pressure technique and handles equipment faults.",
+"CMD Register, build 0.64, and the CMD Register Training, lessons 2.4d, 3.1, 3.3 and 4.3: the tablet notes where a visit form was saved, and a household may be called on to check; the Promoter's Quality page (priority supervision visits, three shown each week; the Trainers' and Leader Neighbors' tables; meetings recorded; \"Tablet last connected\", shown in amber after 16 days); targets of 70 and 80 percent and a repeat observation after four weeks."
+],
+"unverified": [
+"The Care Groups manual was read through a web reading tool, in paraphrase. Page numbers and figures should be checked against the PDF.",
+"The manual speaks of Promoters, Supervisors and Coordinators. This lesson sets its frequencies beside the Ghana roles (the manual's Promoter is the Leader Neighbor Trainer here; its Supervisor is nearest to the Promoter, a nurse). That mapping was made for this lesson. What the lesson says about how the field coordinator and the health service each support the Promoters is the course's reading and is for the project lead to confirm.",
+"The table contrasting supportive supervision with inspection was written for this lesson. The manual asks trainees to draw the contrast themselves.",
+"The six things a supervisor looks at regroup the manual's headings for this work (the blood pressure machine and the technique of the reading were added). The steps for planning a month and all worked figures in the practice and the check (hours for each accompanied visit, hours for meetings) are invented for practice. Only \"about twenty hours a month\" for a Trainer comes from the Ghana plan."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"The visits are running",
+"Who looks after the visitors?",
+"This lesson: what supportive supervision is, and how to plan it",
+"Next: the checklist, the score and the feedback"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 17.\nYour Leader Neighbors (Care Group Volunteers) are visiting homes. Every week, alone, each of them makes judgments that matter. Is this a warning sign? Was that reading taken properly? Did this man understand why the clinic should see him?\nWho looks after them? Who notices when a good volunteer is tiring, or when a new one has learned a step wrongly?\nThat is the work of supervision. The Care Groups training manual calls it the weak link of most programs. This module is about making it a strong one.\nThere are two lessons, for coordinators, managers and Promoters (nurse supervisors). This one explains what supportive supervision is, who gives it in a Care Group program, and how to plan a month of it. The next teaches the checklist used to observe a worker, how to score it by hand, and how to give feedback.\nLeader Neighbor Trainers (Care Group Promoters) do most of the supervising in this design. They learn their part in the CMD Register Training and from their Promoter. What you learn here is what you will teach them."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "A Trainer saw a blood pressure taken with the man's legs crossed while he talked. What does she do first, after the visit?",
+"why": "The purpose of supervision is to help the worker do the work well. First find the cause. It may be a step she was never shown properly. The reading itself should be taken again.",
+"opts": [
+{
+"t": "Asks her to show how she takes a reading, and finds out what she was taught",
+"ok": true
+},
+{
+"t": "Tells her that the Promoter will hear of this mistake",
+"ok": false
+},
+{
+"t": "Corrects the reading on the tablet and says nothing",
+"ok": false
+},
+{
+"t": "Marks the step \"no\" on her checklist and goes home",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA Trainer goes with a Leader Neighbor on a home visit. She sees her take a blood pressure while the man sits with his legs crossed and goes on talking. The reading is high. What should the Trainer do first, once they have left the house?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What supportive supervision is",
+"points": [
+"Observation and feedback, at every level",
+"Two questions: are we doing the right things? Are we doing them right?"
+],
+"visual": {
+"type": "steps",
+"args": [
+"It is continuous, not a single event ; It is planned ; Its purpose is to mentor and coach ; The worker gains independence, confidence and skill"
+]
+},
+"nar": "The Care Groups manual defines supportive supervision as an ongoing process, meant to mentor and coach a worker so that she gains independence, self-confidence and skills.\nIt asks trainers to stress four points.\nIt is continuous. It is not a visit made once, or only when something has gone wrong.\nIt is planned. Each supervisor knows whom she will see this month, and when.\nIts purpose is to mentor and to coach. To mentor is to guide someone with less experience. To coach is to help someone practise a skill until she does it well.\nAnd its result is a worker who needs the supervisor less. She gains independence, confidence and skill.\nThe same manual describes supervision as a process of observation and feedback at each level of the program, which builds respectful working relationships.\nThe 2005 CBIO manual puts the task in two questions. Are we doing the right things? And are we doing these things right? The first is about the plan. The second is about quality. A supervisor carries both into the field."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Supervision and inspection",
+"points": [
+"A worker who fears her supervisor hides her mistakes",
+"Hidden mistakes cannot be corrected",
+"Records still get checked. The manner differs"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Inspection: Looks for faults; The worker hides problems; Ends with a mark; The worker learns to fear the visit",
+"",
+"Supportive supervision: Looks for what is done well, and what can improve; The worker brings her problems; Ends with an agreed next step; The worker learns from the visit"
+]
+},
+"nar": "Many health workers have known only one kind of supervision. An official arrives, looks through the books, finds what is wrong, and leaves. Call this inspection.\nSupportive supervision is different in purpose, and so in manner.\nAn inspector looks for faults. A supportive supervisor looks first for what the worker does well, and then for what can improve.\nUnder inspection, a worker hides her problems. Under supportive supervision, she brings them. This is the difference that matters most. A Leader Neighbor who is afraid will not say that she is unsure where the cuff should sit, or that one family refuses her. Hidden problems cannot be solved.\nIn this work there is a particular danger. A volunteer who fears a low mark may be tempted to enter a reading she did not take, or to record a visit she did not make. Fear produces tidy records and poor care.\nAn inspection ends with a mark. A supportive visit ends with a next step that both have agreed.\nNone of this means that standards are relaxed. The supervisor still checks records. She still watches the work with a checklist and gives it a score. The 2005 manual expects spot checks of data. What changes is the purpose. The check is made to help the worker reach the standard.\nThis comparison was written for the course. The Care Groups manual asks its trainees to draw the contrast themselves, and your team may wish to do the same."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Who supervises whom, and how often",
+"points": [
+"Supervision runs through every level",
+"Each person supervises, and each is supervised",
+"Fewer workers for each supervisor means more time with each"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Coordinator ; Promoter, a nurse ; Leader Neighbor Trainer ; Leader Neighbor"
+]
+},
+"table": [
+[
+"Who",
+"Supports",
+"In the Ghana design"
+],
+[
+"Field coordinator",
+"2 Promoters",
+"Works with them on the Register's reports. They also answer to the health service"
+],
+[
+"Promoter",
+"3 or 4 Trainers each",
+"Meets them every month. Observes each one leading a Care Group meeting at least every three months"
+],
+[
+"Trainer",
+"About 7 Leader Neighbors",
+"Meets them twice a month. Goes with two to four of them on home visits in the weeks between"
+],
+[
+"",
+"Each Leader Neighbor",
+"Observed with a scored checklist at least every six months"
+]
+],
+"info": [
+{
+"t": "What the Care Groups manual says",
+"a": "In the manual, a manager sees each coordinator twice every three months. A coordinator sees each of three to six supervisors every month. A supervisor sees each of four to six paid field workers twice a month. A paid field worker observes one volunteer from each of her Care Groups every two weeks, so that each volunteer is observed at least once every six months. The manual calls the paid field worker a Promoter. In the Ghana design that place is taken by the Leader Neighbor Trainer, who leads one Care Group. The 2005 CBIO manual allows eight to ten community health workers for one supervisor."
+}
+],
+"nar": "Supervision runs through every level of a program. Each person supervises, and each is supervised.\nThe table shows the Ghana design, which you met in Module 4.\nThe Trainer is the first supervisor. She leads one Care Group of about seven Leader Neighbors and meets them twice a month. In the weeks between meetings she goes out with two to four of them on their home visits, to watch and to coach. In the first month of visits she goes with every one of them on her first visits. At least once in six months she observes each one with a scored checklist.\nThe Promoter is a nurse of the health service. The two Promoters share seven Trainers. Each meets her Trainers every month, and observes each Trainer leading a Care Group meeting at least every three months. She can also observe a Leader Neighbor.\nThe field coordinator works with the Promoters, mostly through the Register's reports. Since the Promoters are staff of the health service, their own superiors there supervise them too. A project should agree with the health service who does what.\nHow many workers can one supervisor support? The Care Groups manual says four to six paid workers. The older CBIO manual says eight to ten. Ghana's figures sit at the lower end: three or four Trainers for each Promoter, and seven Leader Neighbors for each Trainer. That is a choice, made because the Promoters also test blood sugar and the Trainers give about twenty hours a month.\nYour own numbers will depend on distances and on what your workers do. Whatever you choose, write it down, so that it can be checked."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "What a supervisor looks at",
+"points": [
+"Watch the work itself, not only the records",
+"Visit some families without the worker",
+"Announced visits and surprise visits both have a place"
+],
+"visual": {
+"type": "steps",
+"args": [
+"The worker at work: a home visit, a group lesson ; The technique of the blood pressure reading, and the machine ; Her records in the Register ; Her tablet and supplies ; Some of the families, without her ; Her links with leaders and with the clinic"
+]
+},
+"nar": "What does a supervisor look at? The Care Groups manual gives a checklist for each level of worker. This course groups its headings into six for this work.\nThe worker at work. Watch a home visit or a group lesson from beginning to end. This is the heart of supervision, and the next lesson covers it.\nThe reading. Everything that follows a visit depends on one number. Watch how the blood pressure is taken: the rest, the seat, the arm, the cuff, the silence. Check the machine and its cuffs. Compare a reading of your own with hers.\nHer records. In this project the records are in the Register. The Trainer's page shows each Leader Neighbor's visits done, due and overdue. It also shows when her tablet last connected. What she records reaches the supervisor only when her tablet connects, usually at a Care Group meeting. A tablet that has not connected for more than sixteen days is shown in amber, and that Leader Neighbor needs a call.\nHer tablet and supplies. Is the tablet charged and working? Does she have referral slips? Does the flipchart open?\nSome of the families. Call on a few households without her. Ask how the visits are going. The Register helps here. The tablet notes where it is when a visit is saved, so the supervisor can see how many visits were saved at the home and how many somewhere else. A Leader Neighbor is told this from her first day. It is not a trap. Most visits saved elsewhere have a plain reason, such as a person met at the market.\nHer links. How are her relations with the leaders of her area, and with the clinic's staff?\nSome visits are announced, and some are a surprise. The manual is plain that surprise visits are routine. They are not a sign of distrust, and workers should be told so at the start."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "More support where it is needed",
+"points": [
+"New workers and weaker workers are seen more often",
+"Pair a weaker worker with a stronger one",
+"A good score earns fewer visits, not none"
+],
+"visual": {
+"type": "icon",
+"args": [
+"volunteer ; handshake"
+]
+},
+"nar": "Supervision is not shared out equally. Like home visits, it goes first where the need is greatest.\nThe 2005 manual tells supervisors to visit weaker workers more often, and to pair a weaker worker with a stronger one, so that she can watch and learn. A Care Group makes this easy. Two Leader Neighbors of the same group live a short walk apart.\nThe Care Groups manual gives a rule based on the checklist score, which you will meet in the next lesson. A worker who scores under eighty percent is observed every month until she has reached it twice in a row. The Register's rule is close to this: anyone below target is observed again after four weeks, and the Register lists her as a priority supervision visit.\nFour groups need the most support. New Leader Neighbors. Those whose scores are low. Those far from the Trainer's home. And those whose tablets have not connected or whose visits are falling behind. The last is often the first sign that something in a volunteer's life has changed.\nSo a supervisor's plan begins from need, and then fits the walking around it.\nA strong worker still needs visits. She needs to hear that her work is seen. She may be ready to help others. And strong workers, too, can drift from the standard when no one is watching. With blood pressure, a small drift in technique changes many readings."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Planning a month of supervision",
+"visual": {
+"type": "steps",
+"args": [
+"List every worker, and how often each must be seen ; Mark those who need more: new, low scores, far away, falling behind ; Count the visits and the hours ; Add the meetings and their preparation ; Place the hardest visits first ; Leave room for the unplanned"
+]
+},
+"table": [
+[
+"A Trainer with seven Leader Neighbors",
+"Hours in a month"
+],
+[
+"Two Care Group meetings, with preparation",
+"About 6"
+],
+[
+"Eight accompanied home visits",
+"About 12"
+],
+[
+"Left for extra visits, phone calls and problems",
+"The rest of about 20"
+]
+],
+"nar": "A plan for the month turns these principles into hours. Here is a way to make one. A Trainer's month is the example, since she gives about twenty hours and they are soon used.\nList every Leader Neighbor, and beside each name write how often she should be accompanied.\nMark those who need more: the new, those with low scores, those far away, and those falling behind.\nCount the visits and the hours. Suppose an accompanied visit, with the walk and the talk afterward, takes about an hour and a half. Eight of them take twelve hours.\nAdd the meetings. Two Care Group meetings a month, with their preparation, may take six hours.\nPlace the hardest visits first: the far ones, and those where the Leader Neighbor works at an awkward hour.\nLeave room. A Leader Neighbor falls ill. A tablet fails. A referral goes wrong.\nThen check the sum. If the visits and the meetings need thirty hours and the Trainer gives twenty, the plan cannot be kept. Either she has too much to do, or the plan asks for more accompaniment than the design allows. She should say so to her Promoter before the month begins.\nThe Promoter plans in the same way, in days. Her Trainers' monthly meeting. One Care Group meeting to observe for each Trainer every three months. Her blood sugar sessions, which take most of the time she gives the project. Her hour with the clinic.\nThe figures in this section are examples for practice, apart from the twenty hours. Time your own first month, and plan the second from what you find."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: supervision or inspection?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"17.1"
+],
+"q": "Supportive supervision, or inspection?",
+"why": "Supportive supervision is planned, continuous, and aimed at helping the worker improve. It still checks the records.",
+"cats": [
+"Supportive supervision",
+"Inspection"
+],
+"items": [
+[
+"Begins by naming what the worker did well",
+0
+],
+[
+"Asks the worker what she finds difficult",
+0
+],
+[
+"Watches a whole home visit before saying anything",
+0
+],
+[
+"Ends with one agreed next step",
+0
+],
+[
+"Looks only at the figures on the tablet",
+1
+],
+[
+"Lists the faults and leaves",
+1
+],
+[
+"Comes only when something has gone wrong",
+1
+],
+[
+"Speaks of the worker's mistakes in front of the family",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "A Leader Neighbor is afraid of her Trainer. What is the most likely result?",
+"why": "Fear closes the conversation that supervision depends on. It can also tempt a volunteer to record what was not done.",
+"opts": [
+{
+"t": "She hides her problems, and they go unsolved",
+"ok": true
+},
+{
+"t": "She works harder and better than before",
+"ok": false
+},
+{
+"t": "She reports each mistake that she makes",
+"ok": false
+},
+{
+"t": "Her readings become more accurate",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each action. Does it belong to supportive supervision, or to inspection?"
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: plan the month",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"17.2"
+],
+"q": "Seven Leader Neighbors: five accompanied once and two accompanied twice, at 1.5 hours each. Two meetings of 3 hours each. Twenty hours in the month.",
+"why": "Visits: 5 + 2 x 2 = 9. Hours: 9 x 1.5 = 13.5, plus 6 for meetings = 19.5. Left: 20 - 19.5 = 0.5.",
+"fields": [
+{
+"label": "Accompanied visits",
+"ans": 9.0,
+"tol": 0.0,
+"unit": "visits"
+},
+{
+"label": "Hours needed in all",
+"ans": 19.5,
+"tol": 0.1,
+"unit": "hours"
+},
+{
+"label": "Hours left for the unplanned",
+"ans": 0.5,
+"tol": 0.1,
+"unit": "hours"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "The next month, four of her seven Leader Neighbors are below target, and two new ones replace two who moved away. What should the Trainer tell her Promoter?",
+"why": "Six workers needing extra support cannot fit into the hours left. An honest plan shows this before the month begins. The Promoter can accompany some herself, or pair each weaker one with a stronger neighbor.",
+"opts": [
+{
+"t": "That the plan no longer fits her hours, and that she needs help with some visits",
+"ok": true
+},
+{
+"t": "Nothing. She will accompany those who live near her, when time allows",
+"ok": false
+},
+{
+"t": "That the new Leader Neighbors can wait until next quarter",
+"ok": false
+},
+{
+"t": "That she will skip one Care Group meeting to free the hours",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "Which Leader Neighbors should be seen most often?",
+"why": "Supervision goes first where the need is greatest.",
+"opts": [
+{
+"t": "New ones, those with low scores, those far away, and those falling behind",
+"ok": true
+},
+{
+"t": "The nearest ones, the oldest, and the friendliest",
+"ok": false
+},
+{
+"t": "Those who ask, those who complain, and the leaders",
+"ok": false
+},
+{
+"t": "Those with the best scores, as a reward",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"calendar"
+]
+},
+"nar": "Plan a month by hand.\nA Trainer has seven Leader Neighbors. Five are doing well and are accompanied once this month. Two scored below target and are accompanied twice. Each accompanied visit takes an hour and a half. Her two Care Group meetings take three hours each with preparation. She gives twenty hours a month."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a Leader Neighbor takes a surprise visit, or a call on one of her households, as an insult?",
+"a": "Explain again that both are routine for everyone, at every level, and were announced at the start. Then begin with what you found that is good."
+},
+{
+"q": "What if a Trainer cannot make her accompanied visits this month?",
+"a": "She says so to her Promoter at once. Meanwhile she uses what she has: the Care Group meeting, where each Leader Neighbor can show a reading on a colleague, and phone calls to those whose tablets have not connected. Visits that were not made are not reported as made."
+},
+{
+"q": "What if many visits by one Leader Neighbor were saved far from the homes?",
+"a": "Ask her first, in private, and without accusing. There may be a plain reason: a tablet that finds its place badly, or people she can only meet at their stalls. Then call on two or three of those households. If visits were recorded and not made, the Promoter and the coordinator decide together what follows."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "How does the Care Groups manual define supportive supervision?",
+"why": "It is continuous and planned, and its purpose is to mentor and coach. The worker gains independence, confidence and skill.",
+"opts": [
+{
+"t": "An ongoing process of mentoring and coaching, through which a worker gains skill",
+"ok": true
+},
+{
+"t": "A yearly inspection of each worker's records, with a written score for the manager",
+"ok": false
+},
+{
+"t": "A way of finding the weakest workers so that they can be warned and replaced",
+"ok": false
+},
+{
+"t": "A meeting held whenever a family or a leader makes a complaint about a worker",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Which is a result of good supportive supervision?",
+"why": "The aim is independence, confidence and skill.",
+"opts": [
+{
+"t": "The worker needs the supervisor less over time",
+"ok": true
+},
+{
+"t": "The worker depends on the supervisor more each month",
+"ok": false
+},
+{
+"t": "The worker stops recording her visits",
+"ok": false
+},
+{
+"t": "The supervisor makes the worker's visits for her",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "What are the two questions of supervision in the 2005 manual?",
+"why": "The first is about the plan. The second is about quality.",
+"opts": [
+{
+"t": "Are we doing the right things, and are we doing them right?",
+"ok": true
+},
+{
+"t": "Who is to blame for it, and what is the penalty?",
+"ok": false
+},
+{
+"t": "How much has been spent, and who has spent it?",
+"ok": false
+},
+{
+"t": "Who came late, and who was absent this month?",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"17.1"
+],
+"q": "What does the Care Groups manual say about surprise visits?",
+"why": "Workers are told at the start that both kinds of visit are part of the plan.",
+"fields": [
+{
+"pre": "They are",
+"post": ", and not a sign of distrust.",
+"ans": [
+"routine | normal"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Besides the records, what should a supervisor always try to see?",
+"why": "Watching the work itself is the heart of supervision.",
+"opts": [
+{
+"t": "The worker at work, at a home visit or a group lesson",
+"ok": true
+},
+{
+"t": "The worker's own home and family",
+"ok": false
+},
+{
+"t": "The market, where families meet",
+"ok": false
+},
+{
+"t": "The district office's figures",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Does supportive supervision mean that records are no longer checked?",
+"why": "Standards stay. The manner and the purpose change.",
+"opts": [
+{
+"t": "No. They are still checked, to help the worker reach the standard",
+"ok": true
+},
+{
+"t": "Yes. Checking a worker's records shows she is not trusted",
+"ok": false
+},
+{
+"t": "Yes. Only praise is given, and errors are left for training",
+"ok": false
+},
+{
+"t": "They are checked once only, at the end of the project",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "In the Ghana design, who is the first supervisor of a Leader Neighbor?",
+"why": "The Trainer leads her Care Group, meets it twice a month, and goes with Leader Neighbors on home visits.",
+"opts": [
+{
+"t": "Her Leader Neighbor Trainer",
+"ok": true
+},
+{
+"t": "The field coordinator",
+"ok": false
+},
+{
+"t": "The clinic's in-charge",
+"ok": false
+},
+{
+"t": "The district director",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"17.2"
+],
+"q": "Match each worker to how often she is observed with a scored checklist in the Ghana design.",
+"why": "These are the Ghana design's figures. A program elsewhere sets its own, and writes them down.",
+"pairs": [
+[
+"Each Leader Neighbor",
+"At least every six months"
+],
+[
+"Each Trainer",
+"At least every three months"
+],
+[
+"Anyone below target",
+"Again after four weeks"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "A Leader Neighbor's tablet last connected nineteen days ago. What does the supervisor's page show, and what should follow?",
+"why": "Her visits and referrals since then are not yet in anyone's figures. It may be the tablet, or something in her life.",
+"opts": [
+{
+"t": "The date in amber. Her Trainer calls her",
+"ok": true
+},
+{
+"t": "Nothing unusual. Tablets connect once a quarter",
+"ok": false
+},
+{
+"t": "A failing score. She is replaced",
+"ok": false
+},
+{
+"t": "Her visits, which arrive without a connection",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Why does the supervisor watch how a blood pressure is taken, even with a Leader Neighbor who scores well?",
+"why": "The reading is the base of the visit. Strong workers can drift too.",
+"opts": [
+{
+"t": "A small drift in technique changes many readings, and each referral rests on one",
+"ok": true
+},
+{
+"t": "Leader Neighbors are not to be trusted with machines",
+"ok": false
+},
+{
+"t": "The clinic takes every reading again in any case",
+"ok": false
+},
+{
+"t": "It fills the time when no checklist is due",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.2"
+],
+"q": "A Trainer accompanies six Leader Neighbors once and one twice, at 1.5 hours each. Her two meetings take 3 hours each. How many hours does the month need?",
+"why": "6 + 2 = 8 visits. 8 x 1.5 = 12. 12 + 6 = 18 hours.",
+"fields": [
+{
+"label": "Hours needed",
+"ans": 18.0,
+"tol": 0.1,
+"unit": "hours"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "A Trainer's plan needs 30 hours in a month in which she gives 20. What does this show?",
+"why": "A plan that cannot be kept will not be kept. Say so before the month begins.",
+"opts": [
+{
+"t": "The plan asks too much of her, and her Promoter must act",
+"ok": true
+},
+{
+"t": "She should work evenings and every weekend",
+"ok": false
+},
+{
+"t": "She should shorten each accompanied visit to ten minutes",
+"ok": false
+},
+{
+"t": "Plans never fit, so it does not matter",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "Why place the hardest visits in the plan first?",
+"why": "Distance must not decide who is supervised.",
+"opts": [
+{
+"t": "They take the most time and are the first to be dropped",
+"ok": true
+},
+{
+"t": "They matter least, and can be done quickly",
+"ok": false
+},
+{
+"t": "The far workers are the best, and set the standard",
+"ok": false
+},
+{
+"t": "So that the month's walking is over in its first week",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 17 has the four points of supportive supervision, the table of who supervises whom, the six things a supervisor looks at, and the steps for planning a month.\nIn the next lesson you will observe a worker with a checklist, work out her score, and give feedback."
+}
+],
+"module": 17,
+"title": "Supportive supervision",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1889
+}
