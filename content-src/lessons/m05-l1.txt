@@ -1,10 +1,10 @@
 comps: 5.1, 5.2, 5.5
-source: CBIO+ Project Budget Calculator (tdavismph/CBIOtools, version of 14 December 2026), the tab "Cardiometabolic (Hypertension)": input panels, formulas, cost categories, and the results it shows for its default settings (run on 25 December 2026: 3,400 people, 16 months).
+source: CBIO+ Project Budget Calculator (cbio-igh/CBIOtools, version of 25 December 2026), the tab "Cardiometabolic (Hypertension)": input panels, formulas, cost categories, and the results it shows for its default settings (run on 25 December 2026: 3,400 people, 16 months).
 source: Ira Stollak's comments on the outline (20 November 2026): comment 2 (staff is always the dominant cost category and the main limiting factor; separate staff paid by the implementer from in-kind staff); comment 6 (budget for the baseline and for continuing formative research; KPC surveys are costly); comment 13 (a budget for each task, such as the census: enumerators, transport and training).
 source: Tom Davis's notes of the meeting of 20 November 2026, in the outline document: after download, add what is missing, for example per diems, other materials and a line for exchange-rate losses.
 source: Ghana project narrative, version 8, sections 4.1, 4.3 and 6 (what the project pays for and what is given in kind; equipment; confirmatory tests paid by the project; an 8 percent reserve for exchange-rate changes). Answers to Barbara's questions (equipment for each worker; census enumerators).
 source: Module 4 of this course: planning ratios and the six steps.
-unverified: The shares of the budget by category are the calculator's results for its default cardiometabolic settings on 14 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.
+unverified: The shares of the budget by category are the calculator's results for its default cardiometabolic settings on 25 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.
 unverified: The calculator's cardiometabolic tab reflects an earlier design of the Ghana project: 15 households for each Leader Neighbor, no stipend for Leader Neighbors, one blood pressure machine for every four volunteers, and blood sugar testing switched off. The current plan differs on each point. The lesson tells the learner to change the inputs and to add lines after download. The calculator itself should be updated; this is flagged for the project lead.
 unverified: The list of items that first budgets leave out combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes, the calculator's own lines and the Ghana budget history described in the answers to Barbara's questions.
 unverified: The lesson gives no amounts of money, following the rule for this course. Learners see amounts inside the calculator itself. The MCH course's budget slider exercise is left out.
@@ -34,12 +34,12 @@ MCQ[5.1]: In a short project where nurses and clinical care are paid by others, 
 ! In the calculator's example for a cardiometabolic disease project, about six tenths of the cash budget is spent once. A short project with unpaid or low-paid volunteers and borrowed nurses is heavy at the start.
 
 == teach | What the budget is made of
-V: bars | Stipends and staff = 28 ; Equipment = 25 ; Community activities = 14 ; Study visit for staff = 13 ; Training and census = 9 ; Volunteer kits = 8 ; Surveys = 3 | percent of the cash budget, calculator defaults
+V: bars | Stipends and staff = 26 ; Equipment = 24 ; Training and census = 14 ; Community activities = 14 ; Study visit for staff = 12 ; Volunteer kits = 7 ; Surveys = 3 | percent of the cash budget, calculator defaults
 * Stipends and staff are the largest group, and equipment is close behind
 * Nurses, clinical care and medicines are outside the cash budget
 * The picture changes with the length of the project
 N: Ira Stollak has prepared budgets for many CBIO plus projects. He says two things about staff. Staff is always the largest category in the budget. And staff is the hardest limit on what a project can do.
-The chart shows the calculator's result for its example cardiometabolic disease project: 3,400 people over 16 months. Stipends and staff are the largest group, at about 28 percent. Equipment is close behind at 25 percent. Community activities take 14 percent, a study visit for staff 13 percent, training and the census 9 percent, kits for volunteers 8 percent, and surveys 3 percent.
+The chart shows the calculator's result for its example cardiometabolic disease project: 3,400 people over 16 months. Stipends and staff are the largest group, at about 26 percent. Equipment is close behind at 24 percent. Training and the census take 14 percent, community activities 14 percent, a study visit for staff 12 percent, kits for volunteers 7 percent, and surveys 3 percent.
 Why is staff not further ahead? Three reasons.
 First, the costliest people are not in the cash budget at all. The nurses are paid by the health service. The clinic staff are paid by the clinic.
 Second, the project is short. Stipends are paid for about a year. Equipment is bought once, whatever the length.

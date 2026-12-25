@@ -1,5 +1,5 @@
 comps: 5.5, 5.6
-source: CBIO+ Project Budget Calculator (version of 14 December 2026): the "Download Excel budget" and "Save this page" buttons, and the README of the CBIOtools repository, which describes the workbook.
+source: CBIO+ Project Budget Calculator (version of 25 December 2026): the "Download Excel budget" and "Save this page" buttons, and the README of the CBIOtools repository, which describes the workbook.
 source: The sample workbook for 2,400 households published with the calculator: the layout of the Budget sheet (drivers, line items, subtotals, reserve, total, total in local currency, in-kind note) and of the Settings sheet.
 source: Tom Davis's notes of the meeting of 20 November 2026, in the outline document: download the spreadsheet and change what needs to change, for example add per diems, add other materials and add a line for exchange-rate losses.
 source: Ira Stollak's comments on the outline: comment 4 (a staff skill inventory shows which tasks need outside help); comment 6 (budget for the baseline and continuing formative research); comment 13 (a budget for each task, such as the census, linked to the overall budget).

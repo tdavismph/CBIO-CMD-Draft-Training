@@ -6,14 +6,14 @@
 "5.5"
 ],
 "sources": [
-"CBIO+ Project Budget Calculator (tdavismph/CBIOtools, version of 14 December 2026), the tab \"Cardiometabolic (Hypertension)\": input panels, formulas, cost categories, and the results it shows for its default settings (run on 25 December 2026: 3,400 people, 16 months).",
+"CBIO+ Project Budget Calculator (cbio-igh/CBIOtools, version of 25 December 2026), the tab \"Cardiometabolic (Hypertension)\": input panels, formulas, cost categories, and the results it shows for its default settings (run on 25 December 2026: 3,400 people, 16 months).",
 "Ira Stollak's comments on the outline (20 November 2026): comment 2 (staff is always the dominant cost category and the main limiting factor; separate staff paid by the implementer from in-kind staff); comment 6 (budget for the baseline and for continuing formative research; KPC surveys are costly); comment 13 (a budget for each task, such as the census: enumerators, transport and training).",
 "Tom Davis's notes of the meeting of 20 November 2026, in the outline document: after download, add what is missing, for example per diems, other materials and a line for exchange-rate losses.",
 "Ghana project narrative, version 8, sections 4.1, 4.3 and 6 (what the project pays for and what is given in kind; equipment; confirmatory tests paid by the project; an 8 percent reserve for exchange-rate changes). Answers to Barbara's questions (equipment for each worker; census enumerators).",
 "Module 4 of this course: planning ratios and the six steps."
 ],
 "unverified": [
-"The shares of the budget by category are the calculator's results for its default cardiometabolic settings on 14 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.",
+"The shares of the budget by category are the calculator's results for its default cardiometabolic settings on 25 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.",
 "The calculator's cardiometabolic tab reflects an earlier design of the Ghana project: 15 households for each Leader Neighbor, no stipend for Leader Neighbors, one blood pressure machine for every four volunteers, and blood sugar testing switched off. The current plan differs on each point. The lesson tells the learner to change the inputs and to add lines after download. The calculator itself should be updated; this is flagged for the project lead.",
 "The list of items that first budgets leave out combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes, the calculator's own lines and the Ghana budget history described in the answers to Barbara's questions.",
 "The lesson gives no amounts of money, following the rule for this course. Learners see amounts inside the calculator itself. The MCH course's budget slider exercise is left out."
@@ -89,11 +89,11 @@
 "visual": {
 "type": "bars",
 "args": [
-"Stipends and staff = 28 ; Equipment = 25 ; Community activities = 14 ; Study visit for staff = 13 ; Training and census = 9 ; Volunteer kits = 8 ; Surveys = 3",
+"Stipends and staff = 26 ; Equipment = 24 ; Training and census = 14 ; Community activities = 14 ; Study visit for staff = 12 ; Volunteer kits = 7 ; Surveys = 3",
 "percent of the cash budget, calculator defaults"
 ]
 },
-"nar": "Ira Stollak has prepared budgets for many CBIO plus projects. He says two things about staff. Staff is always the largest category in the budget. And staff is the hardest limit on what a project can do.\nThe chart shows the calculator's result for its example cardiometabolic disease project: 3,400 people over 16 months. Stipends and staff are the largest group, at about 28 percent. Equipment is close behind at 25 percent. Community activities take 14 percent, a study visit for staff 13 percent, training and the census 9 percent, kits for volunteers 8 percent, and surveys 3 percent.\nWhy is staff not further ahead? Three reasons.\nFirst, the costliest people are not in the cash budget at all. The nurses are paid by the health service. The clinic staff are paid by the clinic.\nSecond, the project is short. Stipends are paid for about a year. Equipment is bought once, whatever the length.\nThird, in the calculator's example the Leader Neighbors receive a kit and recognition but no stipend. The Ghana project later decided to pay them a modest stipend. That raises the share for staff.\nSo Ira's rule still holds once you count everyone. If you added the value of the nurses' time and the clinic's work, people would be far the largest part. Keep this in mind when a partner says the project is cheap. It is cheap for the project because others carry most of the cost."
+"nar": "Ira Stollak has prepared budgets for many CBIO plus projects. He says two things about staff. Staff is always the largest category in the budget. And staff is the hardest limit on what a project can do.\nThe chart shows the calculator's result for its example cardiometabolic disease project: 3,400 people over 16 months. Stipends and staff are the largest group, at about 26 percent. Equipment is close behind at 24 percent. Training and the census take 14 percent, community activities 14 percent, a study visit for staff 12 percent, kits for volunteers 7 percent, and surveys 3 percent.\nWhy is staff not further ahead? Three reasons.\nFirst, the costliest people are not in the cash budget at all. The nurses are paid by the health service. The clinic staff are paid by the clinic.\nSecond, the project is short. Stipends are paid for about a year. Equipment is bought once, whatever the length.\nThird, in the calculator's example the Leader Neighbors receive a kit and recognition but no stipend. The Ghana project later decided to pay them a modest stipend. That raises the share for staff.\nSo Ira's rule still holds once you count everyone. If you added the value of the nurses' time and the clinic's work, people would be far the largest part. Keep this in mind when a partner says the project is cheap. It is cheap for the project because others carry most of the cost."
 },
 {
 "id": "s04",

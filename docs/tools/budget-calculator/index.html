@@ -146,7 +146,7 @@
     <h1>CBIO+ Project Budget Calculator</h1>
     <p class="lede">Set the assumptions for a service area and see what a CBIO+ project costs, how the cost splits across funders, and what it works out to per person reached. Choose the project type first, then set only that type's parameters. Every figure is editable &mdash; the defaults are planning-level estimates drawn from IGHA partner budgets, not quotes. When the figures are set, use &ldquo;Download Excel budget&rdquo; for a workbook with the main parameters at the top and the budget by cost category below, or save a re-openable copy of this page.</p>
 
-    <p class="updated">Calculator last updated: 14 December 2026.</p>
+    <p class="updated">Calculator last updated: 25 December 2026.</p>
 
     <div class="identity" id="identity">
       <div class="idfield"><label for="id_org">Organization name</label><input type="text" id="id_org" placeholder="your organization" maxlength="80"></div>
@@ -458,7 +458,8 @@ const CMD_FIELDS = [
     {id:"c_lmMaterials", label:"Leader Neighbor in-village training materials, per Leader Neighbor", type:"money", val:8, min:0, max:80, step:1},
     {id:"c_trainSupplies", label:"Training supplies (lump sum)", type:"money", val:200, min:0, max:3000, step:50},
     {id:"c_refresherC", label:"Refresher trainings (lump sum)", type:"money", val:250, min:0, max:4000, step:50},
-    {id:"c_dayLaborC", label:"Census enumeration, per person-day (10 HH/day)", type:"money", val:10, min:0, max:60, step:1},
+    {id:"c_dayLaborC", label:"Census enumeration, per enumerator-day", type:"money", val:10, min:0, max:60, step:1,
+      help:"Enumerators work in pairs. A census that also measures blood pressure, height and waist is planned at 8 households a day for each pair, plus one day in five for call-backs."},
     {id:"c_entryC", label:"Community entry & sensitization (lump sum)", type:"money", val:700, min:0, max:6000, step:50},
     {id:"c_refreshC", label:"Community meeting refreshments (lump sum)", type:"money", val:500, min:0, max:6000, step:50, dep:"c_norms"},
     {id:"c_durbar", label:"Community durbar / recognition event (lump sum)", type:"money", val:300, min:0, max:4000, step:50, dep:"c_norms"},
@@ -789,7 +790,7 @@ function modelCMD(){
   push("Training & census","Leader Neighbor in-village training materials","LN",V.c_lmMaterials,LMs,true,"org","{LN}");
   push("Training & census","Training supplies","lump",V.c_trainSupplies,1,true,"org");
   push("Training & census","Refresher trainings","lump",V.c_refresherC,1,false,"org");
-  push("Training & census","Census enumeration (10 HH/day)","person-day",V.c_dayLaborC,ceil(HH/10),true,"org",CE("{HH}/10"));
+  push("Training & census","Census enumeration (pairs; 8 HH per pair a day, plus 1 day in 5 for call-backs)","person-day",V.c_dayLaborC,ceil(HH/8*1.2)*2,true,"org",CE("{HH}/8*1.2")+"*2");
   push("Training & census","Printing & forms","lump",V.c_printing,1,true,"org");
 
   // Community (one-time + recurring)
