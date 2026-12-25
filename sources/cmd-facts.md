@@ -83,7 +83,7 @@ Salvation Army corps (congregations) are asked to carry volunteer recognition an
 
 ## Added from four Ghana documents supplied on 25 December 2026
 
-Sources: **NAR** Project narrative, version 8 (tracked changes accepted). **HD** IGHA internal handover deck, December 2026. **SK** Skills to Be Learned by Each Cadre, draft of 23 November 2026. **QA** Responses to Barbara's questions (from narrative version 8 and the budget workbook of 24 November 2026). Amounts of money and names of people in these documents are not used in the course.
+Sources: **NAR** Project narrative, version 8 (tracked changes accepted). **HD** IGHA internal handover deck, December 2026. **SK** Skills to Be Learned by Each Cadre, draft of 23 November 2026. **QA** Responses to a reviewer's questions (from narrative version 8 and the budget workbook of 24 November 2026). Amounts of money and names of people in these documents are not used in the course.
 
 ### Goal and setting (NAR, HD)
 - First application of CBIO+ to cardiometabolic disease. The goal: test whether CBIO+ can find undiagnosed high blood pressure and diabetes, link people to treatment at Salvation Army facilities, improve control of blood pressure and blood sugar, and change household diet and activity, at a cost low enough to scale. High blood pressure and diabetes are co-equal targets, handled in the same visits.
