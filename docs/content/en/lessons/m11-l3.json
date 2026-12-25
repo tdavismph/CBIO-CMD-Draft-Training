@@ -1,0 +1,793 @@
+{
+"id": "m11-l3",
+"comps": [
+"11.4"
+],
+"sources": [
+"Kittle BL. A Practical Guide to Conducting a Barrier Analysis, second edition. Helen Keller International, 2017. Lessons 5, 10, 11 and 12: the sample and where it is drawn; the number of interviewers and supervisors; rules for interviewers and common errors; probing; coding answers into categories; counting each person once for a code; the totals of Doers and Non-Doers as the base for percentages."
+],
+"unverified": [
+"The Kittle guide was read through a reading tool, in four parts and in paraphrase. The figures (5 Doers and 5 Non-Doers from each of 9 communities as an example; one supervisor for four to five interviewers; codes built from answers found on two or more questionnaires; interviews of 15 to 20 minutes) should be checked against the guide. The guide's full list of dos and don'ts for interviewers and its list of probes were not visible to the reading tool.",
+"The answers to be coded in the teaching, the practice and the knowledge check are invented, on the guide's pattern of a coding exercise. They are about taking medicine for high blood pressure, which is not one of the guide's examples.",
+"The advice to code as a group on the same day as the interviews summarizes the guide's method as a classroom activity. The guide's finger-count method of tallying is described in simplified form.",
+"The suggestion to draw Doers and Non-Doers from each Care Group area, and the caution about a medicine that has been out of stock, were written for this course."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Who is interviewed, and where",
+"How to ask, and how to probe",
+"Turning many answers into a few codes",
+"Counting each group"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. You have a behavior statement and a tested questionnaire. Now the team goes to the field.\nThis lesson covers two skills.\nThe first is the interview. A Barrier Analysis depends on open questions, and open questions depend on the interviewer. You will see how to ask, how to probe, and what to avoid.\nThe second is coding. Ninety people will give several hundred answers in their own words. Coding turns them into a short list that can be counted.\nThe example is the same as before: adults prescribed medicine for high blood pressure take it every day."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "The man is silent after an open question. What should the interviewer do?",
+"why": "Suggesting an answer puts the interviewer's idea on the form. Silence usually means he is thinking.",
+"opts": [
+{
+"t": "Wait, and give him time to think",
+"ok": true
+},
+{
+"t": "Suggest an answer, such as \"Is it the cost?\"",
+"ok": false
+},
+{
+"t": "Move to the next question",
+"ok": false
+},
+{
+"t": "Repeat the question more loudly",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nAn interviewer asks, \"What makes it difficult for you to take your medicine every day?\" The man is silent for a moment. What should the interviewer do?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Who is interviewed, and where",
+"points": [
+"Not a random sample",
+"A mix of places: near and far from the clinic",
+"One person, one behavior"
+],
+"visual": {
+"type": "steps",
+"args": [
+"About 45 Doers and 45 Non-Doers ; From several places, not one ; For example, 5 and 5 from each of 9 communities ; Each interviewer talks with both Doers and Non-Doers ; One supervisor for every four or five interviewers"
+]
+},
+"nar": "A Barrier Analysis is not a survey of coverage. It does not need a random sample. It needs enough Doers and enough Non-Doers from the Priority Group, found in a sensible mix of places.\nThe guide recommends about 45 of each. Small differences do not matter: 42 and 47 will do.\nDraw them from several places, not one. The guide's example is five Doers and five Non-Doers from each of nine communities. In a project like Ghana's, with seven Care Group areas, that might be six or seven of each from every area. Include places near the clinic and far from it, and the main groups of people who live in the project area.\nEach interviewer should talk with both Doers and Non-Doers. If one interviewer met only Doers, her way of asking could look like a difference between the groups.\nPlan one supervisor for every four or five interviewers. The supervisor checks each form before the team leaves the neighborhood.\nAsk one person about one behavior only. If the project is studying two behaviors, use different people for each.\nOne caution from the guide. A team once could not find any Non-Doers for birth at a health facility. A local leader was fining families for home births, so no one would admit to one. Ask what is going on locally before you choose where and when to go. For medicine, ask about supply. In a month when the dispensary has had no tablets, nearly everyone is a Non-Doer, and the study would only measure the empty shelf."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The interview",
+"points": [
+"About 15 to 20 minutes",
+"Classify first, then ask Section B"
+],
+"visual": {
+"type": "icon",
+"args": [
+"talk ; listen"
+]
+},
+"table": [
+[
+"Do",
+"Do not"
+],
+[
+"Interview one person, alone if possible",
+"Interview a group together"
+],
+[
+"Read the introduction and each question as written",
+"Explain or reword the question"
+],
+[
+"Wait. Then ask \"What else?\"",
+"Suggest answers or give examples"
+],
+[
+"Write what the person says, in the person's words",
+"React to answers, or give advice"
+],
+[
+"Ask for an unclear answer to be explained",
+"Write the person's name"
+]
+],
+"nar": "Interviews are held one person at a time. The guide prefers this to a group discussion, because in a group people follow the first speaker. For a private matter such as medicine, it also lets people speak freely.\nBegin with the introduction, read as written. Ask the screening questions. Classify the person as Doer, Non-Doer or not to be interviewed, and tick the box. Then ask the research questions for that group.\nRead each question as it is written. Do not explain it in other words, and do not give examples. An example becomes the answer.\nAfter an open question, wait. Give the person time to think. After the answer, ask, \"What else?\" Ask again until there is nothing to add. This is called probing. Most of what the study learns comes from the second and third answers.\nIf an answer is unclear, ask the person to say more. \"It is hard\" tells you nothing. \"It is hard because I leave for the market at four, before I have eaten, and the nurse said to take it with food\" tells you what to change.\nIf an answer does not fit the question, do not write it there. Ask the question again.\nWrite what is said, in the person's words, quickly and so that others can read it.\nDo not react. Do not praise an answer or look surprised. And do not teach during the interview. Advice can wait until the end. There is one exception, as always in this work: a warning sign is acted on at once.\nThe guide trains interviewers by practice in threes: one asks, one answers, and one observes with a checklist. You know that method from Module 17."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What coding is",
+"points": [
+"A code is a short label for answers with the same meaning",
+"Be specific",
+"The same code only when you are sure the meaning is the same"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Read all the answers to one question ; Put answers with the same meaning together ; Give each group a short label, in the people's own words ; Count how many Doers and how many Non-Doers gave it"
+]
+},
+"table": [
+[
+"What three people said",
+"Code"
+],
+[
+"\"My daughter asks me every morning if I have taken it.\"",
+"Someone at home reminds"
+],
+[
+"\"My wife puts the tablet beside my tea.\"",
+"Someone at home reminds"
+],
+[
+"\"The tablets are finished a week before I am due at the clinic.\"",
+"Tablets run out before the review"
+]
+],
+"nar": "After the interviews, the team has ninety forms. Under each open question there are a hundred or more answers, each in different words. To compare Doers with Non-Doers, you must be able to count. Coding makes that possible.\nTo code is to put answers with the same meaning together, and to give each group a short label. The label is the code.\nOne woman says, \"My daughter asks me every morning if I have taken it.\" A man says, \"My wife puts the tablet beside my tea.\" They mean the same thing. The code might be: someone at home reminds.\nA third says, \"The tablets are finished a week before I am due at the clinic.\" That is a different meaning, and a different code.\nThe guide gives rules.\nUse the people's own words for the label where you can.\nBe specific. \"Access\" is too vague to act on. \"Tablets run out before the review\" tells you what to do.\nGive two answers the same code only when you are reasonably sure they mean the same thing. If in doubt, keep them apart. You can join codes later. You cannot split them without reading every form again.\nMake a code for an answer that appears on two or more forms. An answer given by one person alone is not counted."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Counting the codes",
+"points": [
+"Code as a team, the same day",
+"Each interviewer reads her own forms"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Count the Doer forms and the Non-Doer forms: these are the totals ; Take one question at a time ; Code the Doers' answers first ; Then the Non-Doers', with the same codes, adding new ones as needed ; A person counts once for a code"
+]
+},
+"table": [
+[
+"\"What makes it easier?\"",
+"Doers (of 45)",
+"Non-Doers (of 45)"
+],
+[
+"Someone at home reminds",
+"27",
+"9"
+],
+[
+"Tablets kept where I see them each morning",
+"20",
+"8"
+],
+[
+"The insurance card is active",
+"30",
+"28"
+]
+],
+"nar": "The guide codes as a team, on the day of the interviews or the day after, while the interviewers still remember what people meant.\nFirst, count the forms. How many Doers were interviewed, and how many Non-Doers? Write the two totals down. Every percentage will be worked out from them.\nThen take one question at a time. Begin with the Doers. Each interviewer reads out the answers on her own forms, since she can read her own writing. The group agrees on a code for each kind of answer and writes the list where all can see.\nThen count. For each code, how many Doers gave an answer of that kind?\nNext, do the same for the Non-Doers, using the same list of codes. Add a new code when Non-Doers say something the Doers did not.\nOne rule prevents a common mistake. A person counts once for a code. If one man says, \"My wife reminds me, and my son asks too\", that is one person giving the code \"someone at home reminds\". It is not two.\nOne person can still count under several different codes for the same question, after giving several different answers.\nThe result is a table like the one shown: each code, with the number of Doers and the number of Non-Doers who gave it. In the next lesson you turn those numbers into findings."
+},
+{
+"id": "s07",
+"sec": "practice",
+"title": "Practice: code the answers",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"11.4"
+],
+"q": "Sort each answer under its code.",
+"why": "Answers with the same meaning share a code, whatever the words. Each code is specific enough to act on.",
+"cats": [
+"Tablets run out before the review",
+"Forgets",
+"Feels well, so sees no need"
+],
+"items": [
+[
+"\"They give me four weeks, and my next date is in six.\"",
+0
+],
+[
+"\"By the time I can go back to the clinic, I have had none for days.\"",
+0
+],
+[
+"\"The packet finishes before the month does.\"",
+0
+],
+[
+"\"I leave for work before dawn and it does not come to mind.\"",
+1
+],
+[
+"\"I only think of it when I am already on the road.\"",
+1
+],
+[
+"\"When my head does not ache, I leave it.\"",
+2
+],
+[
+"\"I feel strong, so why take a tablet?\"",
+2
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "A woman says, \"It is hard.\" What should the interviewer have done?",
+"why": "An answer that cannot be coded is lost. Ask for it to be explained, in the interview.",
+"opts": [
+{
+"t": "Asked her to say more about what makes it hard",
+"ok": true
+},
+{
+"t": "Written \"It is hard\" and gone on to the next question",
+"ok": false
+},
+{
+"t": "Written down the reason that seemed most likely",
+"ok": false
+},
+{
+"t": "Left the question blank, and asked it again later",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "One man says, \"My pastor says prayer is enough, and the elders at church say the same.\" How is he counted?",
+"why": "A person counts once for a code, however many ways it is said.",
+"opts": [
+{
+"t": "Once, under \"leaders at the place of prayer disapprove\"",
+"ok": true
+},
+{
+"t": "Twice, under \"leaders at the place of prayer disapprove\"",
+"ok": false
+},
+{
+"t": "Not at all",
+"ok": false
+},
+{
+"t": "Once for each person he names",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"11.4"
+],
+"q": "Match each rule for the interviewer to the error it replaces.",
+"why": "Each rule protects the person's own answer from the interviewer's ideas.",
+"pairs": [
+[
+"Interview one person, alone if possible",
+"Interviewing a group together"
+],
+[
+"Read each question as written",
+"Explaining or rewording the question"
+],
+[
+"Wait, then ask \"What else?\"",
+"Suggesting answers or giving examples"
+],
+[
+"Write what the person says, in the person's words",
+"Reacting to answers, or giving advice"
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "People were asked, \"What makes it difficult for you to take your medicine every day?\" Sort each answer under its code."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: a day of interviews",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"11.4"
+],
+"q": "Checking the forms",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "At midday you look through the forms. One interviewer has six forms, all Doers. Under most open questions she has one short answer, such as \"money\" or \"time\".",
+"who": "The interviewer",
+"say": "\"People do not say much. Shall I go on?\"",
+"ch": [
+[
+"\"Let us look at one form together. After each answer, did you ask 'What else?' And what did he mean by 'time'?\"",
+"coach"
+],
+[
+"\"Yes, go on. We need the numbers.\"",
+"goon"
+]
+]
+},
+"goon": {
+"id": "goon",
+"end": "bad",
+"title": "Forms that cannot be coded",
+"text": "By evening she has fifteen forms with one-word answers. At coding, no one can say what \"time\" or \"money\" meant. A sixth of the study is lost."
+},
+"coach": {
+"id": "coach",
+"ctx": "She says she did not probe, because she did not want to tire people. You practise two questions with her.",
+"who": "The interviewer",
+"say": "\"And should I keep to the Doers? They are easier to find near the clinic.\"",
+"ch": [
+[
+"\"No. Each of us interviews both groups. This afternoon, look for Non-Doers, and I will come with you for the first two.\"",
+"good"
+],
+[
+"\"Yes, you take the Doers and the others take the Non-Doers.\"",
+"split"
+]
+]
+},
+"split": {
+"id": "split",
+"end": "bad",
+"title": "A difference made by the interviewer",
+"text": "Her Doers give short answers and the others' Non-Doers give long ones. At counting, Non-Doers seem to name many more barriers. No one can tell whether the difference is real."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "Forms the team can use",
+"text": "Her afternoon forms have three or four clear answers to each open question, from Doers and Non-Doers. You check every form before the team leaves, and send one interviewer back to ask a man what he meant."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"census"
+]
+},
+"nar": "You supervise four interviewers on the day of the study. Choose what you do."
+},
+{
+"id": "s09",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if other family members gather during the interview?",
+"a": "Ask politely to speak with the person alone, and explain that the questions are short. A condition is private, so this matters more here than in most studies. If it is not possible, come back another time."
+},
+{
+"q": "What if the person asks the interviewer what the right answer is?",
+"a": "Say that there is no right answer and that you want to know what the person thinks. Questions about health can be answered at the end, or passed to the nurse."
+},
+{
+"q": "What if two coders disagree about whether two answers mean the same?",
+"a": "Keep them as two codes for now. The interviewer who heard the answer says what the person meant. Codes can be joined later if the counts show the same pattern."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s10",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "blank",
+"comp": [
+"11.4"
+],
+"q": "What is a code?",
+"why": "Coding turns many answers in different words into a short list that can be counted.",
+"fields": [
+{
+"pre": "A short",
+"post": "for answers that have the same meaning.",
+"ans": [
+"label | name | tag"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Two answers: \"My husband says the tablets are a waste of money\" and \"The man of the house does not like me buying them.\" How should they be coded?",
+"why": "The same meaning takes the same code.",
+"opts": [
+{
+"t": "Together, as \"husband disapproves\"",
+"ok": true
+},
+{
+"t": "Separately, since the words differ",
+"ok": false
+},
+{
+"t": "Under \"tablets run out before the review\"",
+"ok": false
+},
+{
+"t": "They should not be coded",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Which code is specific enough to act on?",
+"why": "A vague code does not tell the team what to change.",
+"opts": [
+{
+"t": "\"Tablets run out before the review\"",
+"ok": true
+},
+{
+"t": "\"Problems of access\"",
+"ok": false
+},
+{
+"t": "\"Many problems at home\"",
+"ok": false
+},
+{
+"t": "\"Lack of resources\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "A woman gives three different answers to one question. How is she counted?",
+"why": "One person can count under several codes, and once only for each.",
+"opts": [
+{
+"t": "Once under each of the three codes",
+"ok": true
+},
+{
+"t": "Once only, under her first answer",
+"ok": false
+},
+{
+"t": "Three times under one code",
+"ok": false
+},
+{
+"t": "Not at all",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "What is counted before any coding begins?",
+"why": "These totals are the base for every percentage.",
+"opts": [
+{
+"t": "The number of Doer forms and of Non-Doer forms",
+"ok": true
+},
+{
+"t": "The number of answers on each form",
+"ok": false
+},
+{
+"t": "The number of households in each area",
+"ok": false
+},
+{
+"t": "The number of interviewers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Why should each interviewer talk with both Doers and Non-Doers?",
+"why": "Mix the groups among the interviewers.",
+"opts": [
+{
+"t": "So that one person's way of asking does not look like a difference between the groups",
+"ok": true
+},
+{
+"t": "So that each interviewer walks less far",
+"ok": false
+},
+{
+"t": "So that the forms are easier to sort afterward",
+"ok": false
+},
+{
+"t": "Because Doers are shy with strangers",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.4"
+],
+"q": "An interviewer asks \"What else?\" until the person has nothing to add. What is this called?",
+"why": "Most of what the study learns comes from the second and third answers.",
+"fields": [
+{
+"pre": "",
+"post": ".",
+"ans": [
+"probing | probe"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Which of these is an interviewer's error?",
+"why": "An example becomes the answer.",
+"opts": [
+{
+"t": "Giving an example of an answer",
+"ok": true
+},
+{
+"t": "Waiting in silence",
+"ok": false
+},
+{
+"t": "Reading the question as written",
+"ok": false
+},
+{
+"t": "Asking the person to explain",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Why does the guide prefer interviews with one person at a time to a group discussion?",
+"why": "Each person's own reasons are what the study needs.",
+"opts": [
+{
+"t": "In a group, people tend to follow the first speaker",
+"ok": true
+},
+{
+"t": "A group takes less time than interviews",
+"ok": false
+},
+{
+"t": "A group needs a room and a leader",
+"ok": false
+},
+{
+"t": "One person alone gives shorter answers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "From where should the 45 Doers and 45 Non-Doers be drawn?",
+"why": "A mix of places gives a fuller picture of the Priority Group. People in a clinic's waiting room are mostly people who come.",
+"opts": [
+{
+"t": "From several places, near and far from the clinic",
+"ok": true
+},
+{
+"t": "From one neighborhood, so that all answers can be compared",
+"ok": false
+},
+{
+"t": "From the families of the project's staff",
+"ok": false
+},
+{
+"t": "From the clinic's waiting room only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Only one person out of ninety mentions a certain reason. What does the guide do with it?",
+"why": "Codes are made from answers found on two or more forms.",
+"opts": [
+{
+"t": "It is not made into a code",
+"ok": true
+},
+{
+"t": "It becomes the main finding",
+"ok": false
+},
+{
+"t": "It is counted as ten",
+"ok": false
+},
+{
+"t": "The study is repeated",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "When should the team code the answers?",
+"why": "The interviewer who heard the answer can say what was meant.",
+"opts": [
+{
+"t": "Together, on the day of the interviews or soon after",
+"ok": true
+},
+{
+"t": "A month later, by one person working alone",
+"ok": false
+},
+{
+"t": "Never. A spreadsheet finds the groups by itself",
+"ok": false
+},
+{
+"t": "Before the interviews, so that interviewers only tick a code",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "The dispensary has had none of the main medicine for six weeks. Is this a good time for a study on taking it every day?",
+"why": "Ask what is going on locally before choosing when and where to go.",
+"opts": [
+{
+"t": "No. Nearly everyone would be a Non-Doer, for a reason already known",
+"ok": true
+},
+{
+"t": "Yes. The shortage will make the answers clearer",
+"ok": false
+},
+{
+"t": "Yes, if only Doers are interviewed",
+"ok": false
+},
+{
+"t": "Yes, if the interviews are held at the dispensary",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s11",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 11 has the rules for interviewers and the steps of coding.\nIn the next lesson you will compare Doers with Non-Doers, find the answers that matter, and turn them into activities."
+}
+],
+"module": 11,
+"title": "Interviewing and coding responses",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1203
+}

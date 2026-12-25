@@ -1,0 +1,264 @@
+comps: 11.5, 11.6
+source: Kittle BL. A Practical Guide to Conducting a Barrier Analysis, second edition. Helen Keller International, 2017. Lessons 12 and 13 and Annexes 12 to 14: working out percentages for each group; the difference of 15 percentage points; the Barrier Analysis Tabulation Sheet, its p-value below 0.05 and its Estimated Relative Risk; what to do when one group has no answers of a kind; reading results; writing Bridges to Activities; choosing activities after the bridges; examples of bridges.
+source: Lessons m10-l4 (ranges and chance) and m11-l1 to m11-l3 of this course.
+unverified: The Kittle guide was read through a reading tool, in four parts and in paraphrase. The rules of the Tabulation Sheet (a p-value below 0.05 shown in blue; an Estimated Relative Risk above 1 read as "Doers are that many times more likely"; below 1 read by dividing 1 by the figure; a default of 10 percent for how common the behavior is) should be checked against Annex 13 of the guide and against the current version of the sheet.
+unverified: The table of results on taking medicine every day and every figure in the practice and the knowledge check are invented. The bridges and the activities suggested for each were written for this course and are examples only. None has been tried.
+unverified: The rule that a finding about the effects of a medicine leads to an activity that sends the person to the clinician, and never to advice from a Leader Neighbor, is the course's own application of the limits of the Leader Neighbor's role.
+unverified: The guide's notes on reading results are summarized briefly. A reviewer who knows the method should check the summary.
+
+== intro | Welcome back
+V: icon | guide
+* Turn counts into percentages
+* Find the answers that differ
+* Write a bridge for each
+* Choose activities
+N: Welcome back. The interviews are done and the answers are coded. For each code you have two numbers: how many Doers gave it, and how many Non-Doers.
+In this last lesson of the module you find which answers matter, and you turn them into activities.
+There are three steps. Work out percentages. Find the differences that are large enough to trust. Then, for each one, write a short statement called a bridge, which says what must change. The activity comes last.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+In a study of taking medicine every day, 36 of 45 Doers say that the medicine prevents a stroke. So do 34 of 45 Non-Doers. Should the project put more effort into teaching that the medicine prevents a stroke?
+MCQ[11.5]: 36 of 45 Doers and 34 of 45 Non-Doers say the medicine prevents a stroke. Should the project teach this more?
++ No. Both groups already say it, so it does not explain who takes the medicine
+- Yes. It is the answer most often given, so it matters most
+- Yes. Non-Doers gave it a little less often, which shows a gap
+- No. It shows that the medicine does not prevent strokes
+! An answer that is common in both groups is not a finding. Look for the answers that differ.
+
+== teach | From counts to percentages
+V: formula | People in the group who gave the answer, divided by all the people interviewed in that group, times 100
+| "What makes it easier?" | Doers, of 45 | Non-Doers, of 45 | Difference |
+| Someone at home reminds | 27, or 60 percent | 9, or 20 percent | 40 points |
+| Tablets kept where I see them | 20, or 44 percent | 8, or 18 percent | 26 points |
+| The insurance card is active | 30, or 67 percent | 28, or 62 percent | 5 points |
+* Work out each group on its own total
+* Then subtract
+* The difference is in percentage points
+N: Start with one code. Twenty-seven of the 45 Doers said that someone at home reminds them. Twenty-seven divided by 45, times 100, is 60 percent.
+Nine of the 45 Non-Doers said so. Nine divided by 45, times 100, is 20 percent.
+Now subtract. Sixty minus 20 is 40. The difference is 40 percentage points.
+Each group is worked out on its own total. If you interviewed 42 Doers and 47 Non-Doers, divide the Doers' count by 42 and the Non-Doers' count by 47.
+Do this for every code under every question.
+A word of caution about what the percentages mean. They do not describe the community. Sixty percent of the Doers in your study is not sixty percent of people on medicine. The people were not chosen at random, and half of them were chosen because they are Doers. The percentages have one use: to compare the two groups.
+
+== teach | Which differences matter
+V: bars | Someone reminds, Doers = 60 ; Someone reminds, Non-Doers = 20 ; Card is active, Doers = 67 ; Card is active, Non-Doers = 62 ; Forgets, Doers = 11 ; Forgets, Non-Doers = 44 | percent of each group giving the answer
+* By hand: a difference of 15 percentage points or more
+* Only the gap matters, not how common the answer is
+* The spreadsheet is the better test
+N: Which differences are large enough to act on?
+When working by hand, the guide gives a simple rule. A difference of 15 percentage points or more between Doers and Non-Doers is treated as important.
+Someone at home reminds: 60 against 20, a difference of 40. Important.
+The insurance card is active: 67 against 62, a difference of 5. Not important. Most people in both groups have an active card, so the card does not explain who takes the medicine.
+Notice what the rule ignores. It does not ask how common an answer is. An answer given by nearly everyone in both groups is not a finding. An answer given by few people can be one, if the two groups differ enough.
+The guide is honest about the rule. With 45 people in each group, some differences of 15 points are due to chance, and some smaller ones are real. You met this in Module 10, with the range around a survey result.
+So the guide offers a better test: a spreadsheet called the Barrier Analysis Tabulation Sheet. You enter the two totals, each code, and the two counts. You also enter roughly how common the behavior is in the area, from your survey. The sheet does the rest.
+Where the hand rule and the sheet disagree, the guide says to trust the sheet.
+
+== teach | Reading the spreadsheet
+V: steps | Look at the p-value first ; Below 0.05: the difference is unlikely to be chance ; 0.05 or above: ignore the answer ; Then read how many times more likely
+| What the sheet shows | How to say it |
+| p-value below 0.05, Estimated Relative Risk 5.0 | Doers are 5 times more likely to give this answer |
+| p-value below 0.05, Estimated Relative Risk 0.33 | Non-Doers are 3 times more likely to give this answer (1 divided by 0.33) |
+| p-value 0.05 or above | Not a finding, whatever the other figure says |
+N: The sheet gives two figures for each code.
+The first is the p-value. It is the chance of seeing a difference this large if Doers and Non-Doers were really alike. A p-value below 0.05 means less than five chances in a hundred. The sheet shows these in blue. Treat them as findings. Where the p-value is 0.05 or more, ignore the answer, whatever else the sheet shows.
+The second is called the Estimated Relative Risk. Read it as "how many times more likely".
+If the figure is above 1, Doers are more likely to give the answer. A figure of 5 means: Doers are five times more likely to say this than Non-Doers.
+If the figure is below 1, Non-Doers are more likely to give it. Divide 1 by the figure. For 0.33, 1 divided by 0.33 is 3. Non-Doers are three times more likely to say this.
+The further the figure is from 1, in either direction, the more the answer matters.
+One special case. If no one at all in one group gave an answer, the sheet cannot work out this figure. Use the difference in percentage points instead.
+In both methods the sentence you want is the same: Doers are much more likely to say this, or Non-Doers are much more likely to say this.
+
+== teach | From a finding to a bridge
+V: formula | Increase, decrease, improve or reinforce, plus "the perception that", "the ability to" or "the availability of", plus what the finding says
+| Finding | Determinant | Bridge to Activities |
+| Doers far more often say someone at home reminds them | Cues for action | Increase the ability of people on medicine to remember it each day |
+| Non-Doers far more often say the tablets run out before the review | Access | Increase the availability of enough tablets to last until the next review |
+| Non-Doers far more often say "I feel well, so I do not need it" | Susceptibility | Increase the perception that high blood pressure can harm a person who feels well |
+| Non-Doers far more often say their pastor disapproves | Social norms | Increase the perception that faith leaders approve of taking the medicine every day |
+* A bridge says what must change, not how
+* About the Priority Group
+* No percentages, and no activity hidden in it
+N: A finding is not yet a plan. Between the finding and the activity, the guide places one more step: the Bridge to Activities.
+A bridge is a short statement of what must change for the Priority Group. It does not yet say how.
+The guide gives a pattern. Begin with a word of direction: increase, decrease, improve or reinforce. Follow it with "the perception that", "the ability to", or "the availability of". Then say what the finding was about.
+Doers far more often say someone at home reminds them. The bridge: increase the ability of people on medicine to remember it each day.
+Non-Doers far more often say that they feel well and so do not need it. The bridge: increase the perception that high blood pressure can harm a person who feels well.
+Non-Doers far more often say their pastor disapproves. The bridge: increase the perception that faith leaders approve of taking the medicine every day.
+Why not go straight to the activity? Because teams fall back on the activity they know best, which is a talk about benefits. The bridge keeps the team's eye on what must change. Many different activities could then serve it.
+Three rules. A bridge is about the Priority Group. It holds no percentages. And it is written before anyone has an activity in mind. Write at least one bridge for each determinant with an important finding. If two questions gave the same finding, one bridge is enough.
+
+== teach | From a bridge to an activity
+V: steps | Read the bridge ; Ask: what would bring this change about, here? ; Choose an activity that fits the determinant ; Add it to lessons, home visits or work with the clinic ; Check later whether the behavior rose
+| Bridge | An activity that fits |
+| Increase the ability to remember | At a home visit, the person picks a fixed moment and place, and names someone at home to ask each day |
+| Increase the availability of enough tablets | The clinic gives enough to last until the review date |
+| Increase the perception that it can harm a person who feels well | A neighbor who had a stroke while feeling well tells the story at the group lesson |
+| Increase the perception that faith leaders approve | Leaders who take their own medicine say so to their congregations |
+N: Now choose activities. For each bridge, ask what would bring that change about in this place.
+The activity must fit the determinant. If the barrier is that people forget, another talk on strokes will not help. A fixed moment and place for the tablet, and someone at home who asks each day, might.
+If the approval of a faith leader matters, the activity is with faith leaders. The guide gives an example of the same kind: where husbands who encourage a practice stand out among Doers, work with the husbands.
+If people stop because they feel well, the activity must make the danger real for someone who feels well. A neighbor's own story does this better than a figure.
+Some findings are not about the person's beliefs at all. If the tablets truly run out before the review, the bridge is "increase the availability of", and the activity lies with the clinic and its supply.
+One kind of finding needs care in this work. Suppose Non-Doers far more often say that the medicine makes them pass urine often at work, or makes them dizzy. A Leader Neighbor (Care Group Volunteer) never advises on medicine. The activity that fits is to help the person tell the clinician, who can decide what to change.
+Most activities fit into what you already do: a group lesson, a home visit, the monthly hour with the clinic. Change the content of those. You rarely need a new program.
+Then close the loop, as this approach always does. Watch the indicator for that behavior in the Register and in your next survey. If it rises, the bridges were sound. If it does not, look again.
+
+== practice | Practice: find the differences
+V: icon | chart
+| "What makes it difficult?" | Doers (of 45) | Non-Doers (of 45) |
+| Forgets | 5 | 20 |
+| No money for the journey to the clinic | 14 | 16 |
+| Feels well, so sees no need | 6 | 18 |
+N: Here are counts from the same study, for the question "What makes it difficult?" Work out the figures. Round to the nearest whole number.
+CALC[11.5]: Work out the percentages for "Forgets": 5 of 45 Doers, and 20 of 45 Non-Doers.
+? Doers = 11 ~ 0.6 | percent
+? Non-Doers = 44 ~ 0.6 | percent
+? Difference = 33 ~ 1.1 | points
+! 5 / 45 = 11 percent. 20 / 45 = 44 percent. 44 - 11 = 33 points. Far above 15, so this is a finding.
+MCQ[11.5]: "No money for the journey": 14 of 45 Doers (31 percent) and 16 of 45 Non-Doers (36 percent). What does this show?
++ A difference of 5 points. Both groups say it about equally, so it does not explain who takes the medicine
+- Money is the main barrier, since about a third of each group says so
+- Doers are a little richer, which explains why they take it
+- The study has failed, since a real barrier must show a difference
+! Many Doers lack money too, and take their medicine anyway. Paying fares would not address what separates the groups.
+MCQ[11.5]: "Feels well, so sees no need": 6 of 45 Doers (13 percent) and 18 of 45 Non-Doers (40 percent). Is this a finding by the hand rule?
++ Yes. The difference is 27 points, and Non-Doers say it more
+- No. Fewer than half of either group said it
+- No. The difference must be at least 50 points
+- Yes. The difference is 27 points, and Doers say it more
+! Only the gap matters. 40 - 13 = 27 points.
+MCQ[11.5]: The spreadsheet shows, for "pastor disapproves", a p-value of 0.01 and an Estimated Relative Risk of 0.25. How do you say this?
++ Non-Doers are 4 times more likely than Doers to say their pastor disapproves
+- Doers are 4 times more likely than Non-Doers to say so
+- Doers are 25 percent more likely than Non-Doers to say so
+- It is not a finding
+! Below 1, divide 1 by the figure: 1 / 0.25 = 4. Non-Doers are more likely to give the answer.
+
+== practice | Practice: bridges and activities
+V: scene | meeting
+N: Your team has three findings on taking medicine every day. Non-Doers far more often forget. Non-Doers far more often say they feel well and see no need. Non-Doers far more often say their pastor disapproves. The team meets to plan, and a Promoter (nurse supervisor) speaks first. Choose what you do.
+SCEN[11.6]: What will change?
+# start: The team meets to plan. A Promoter speaks first. :: A Promoter :: "It is clear. We need a strong new lesson on how high blood pressure causes strokes, with pictures."
+> "Both groups already told us the medicine prevents a stroke. Let us write a bridge for each of the three findings first, and then choose activities." -> bridges
+> "Agreed. Let us write the lesson on strokes." -> strokes
+# strokes (bad): The lesson everyone already knows :: Leader Neighbors teach about strokes for three months. People nod. They knew this. Daily medicine-taking does not rise, and the study's findings stay in a drawer.
+# bridges: The team writes: increase the ability to remember; increase the perception that high blood pressure can harm a person who feels well; increase the perception that faith leaders approve. :: The Promoter :: "For the pastors, shall we tell people at their group lesson that pastors approve?"
+> "The bridge is about what faith leaders think and say. Let us work with them: meet the leaders, and ask a few who take their own medicine to say so to their congregations." -> good
+> "Yes. A message to the people in care is the simplest." -> people
+# people (bad): The wrong audience :: People hear from a Leader Neighbor that pastors approve. On Sunday, their own pastor still says that prayer is enough. The activity did not reach the people whose approval matters.
+# good (good): Activities that fit each bridge :: At home visits, each person chooses a fixed moment and place for the tablet and names someone at home to ask each day. A neighbor who had a stroke while feeling well tells her story at group lessons. The team meets the faith leaders of the area, and several speak of their own treatment. The team watches daily medicine-taking in the Register each quarter.
+FLIP[11.1]: Recall Module 11. Say each answer aloud before you turn the card.
+What is Barrier Analysis for? => Finding what stops people from doing a behavior, and what helps them => It compares people who do the behavior with people who do not.
+Which four determinants are studied every time? => Self-efficacy, social norms, positive consequences and negative consequences => Lack of knowledge is usually not the biggest barrier.
+By the hand rule, which difference between the two groups counts as a finding? => 15 percentage points or more => On the spreadsheet, a p-value below 0.05 marks a finding.
+What is a Bridge to Activities? => A short statement of what must change for the Priority Group => It is written before the activity is chosen.
+POLL: How ready are you to lead a Barrier Analysis?
+- Not yet => Read lesson 1 again: what the method is for, and when not to use it.
+- I could write the behavior statement => Write one statement with its three parts. Ask a colleague to check it.
+- I could run the interviews and the coding => Practise the interview in pairs, with the list of what to do and what not to do from lesson 3.
+- I could find the findings and write bridges => Take the practice table of lesson 4 and write one bridge for each finding.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if nothing reaches 15 points? || Check the coding. Codes that are too broad hide differences. Check that Doers and Non-Doers were sorted correctly. If the work is sound, the barriers may lie in a determinant you did not ask about.
+W: What if there are twelve findings? || Begin with the largest differences and with those you can act on. You do not need an activity for every one in the first year.
+W: What if a finding points outside the project, such as tablets that run out before the review date? || Write the bridge all the same: increase the availability of enough tablets. Then look for who can act: the clinic, the district, the insurance scheme. Some activities are another body's to carry out. Bring the finding to them with its figures.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+CALC[11.5]: 18 of 45 Doers and 9 of 45 Non-Doers give an answer. What is the difference in percentage points?
+? Difference = 20 ~ 0.6 | points
+! 18 / 45 = 40 percent. 9 / 45 = 20 percent. 40 - 20 = 20 points.
+
+CALC[11.5]: 21 of 42 Doers give an answer. What percent is that?
+? Doers = 50 ~ 0.5 | percent
+! Each group is worked out on its own total: 21 / 42 = 50 percent.
+
+BLANK[11.5]: By the hand rule, which difference between Doers and Non-Doers is treated as important?
+? ___ percentage points or more. = 15
+! The spreadsheet gives a better test where it is available.
+
+MCQ[11.5]: Which result is a finding by the hand rule?
++ Doers 56 percent, Non-Doers 24 percent
+- Doers 80 percent, Non-Doers 76 percent
+- Doers 31 percent, Non-Doers 36 percent
+- Doers 9 percent, Non-Doers 11 percent
+! 56 - 24 = 32 points. The others differ by 5 points or fewer.
+
+BLANK[11.5]: On the spreadsheet, which p-value marks a finding?
+? Below ___. = 0.05 | .05 | 0,05
+! Below 0.05 means the difference is unlikely to be due to chance.
+
+MCQ[11.5]: The spreadsheet shows a p-value of 0.02 and an Estimated Relative Risk of 4.0 for "someone at home reminds". How do you say this?
++ Doers are 4 times more likely than Non-Doers to give this answer
+- Non-Doers are 4 times more likely than Doers to give it
+- Four percent of Doers, and two percent of Non-Doers, gave it
+- It is not a finding
+! Above 1, Doers are more likely, by that many times.
+
+MCQ[11.5]: 60 percent of the Doers in a study say someone at home reminds them. Can the team report that 60 percent of people on medicine in the area are reminded at home?
++ No. The people were not chosen at random. The percentages only compare the two groups
+- Yes. Sixty percent of the Doers stands for sixty percent of everyone
+- Yes, as long as the study had the full 90 people
+- Yes, if the report says the figure applies to Doers
+! How common something is comes from the survey or the Register.
+
+MCQ[11.6]: What is a Bridge to Activities?
++ A short statement of what must change for the Priority Group, written before the activity is chosen
+- A list of the activities that the project will carry out
+- A line in the budget for the activities that follow
+- The percentage of Non-Doers who gave an answer
+! It says what must change, not how.
+
+MCQ[11.6]: Which is a well-written bridge?
++ Increase the perception that the person who cooks can make tasty food without seasoning cubes
+- Hold three cooking demonstrations without seasoning cubes
+- Forty percent of Non-Doers said that food without cubes has no taste
+- Teach everyone the harm that salt does
+! A word of direction, then "the perception that", with no activity and no percentage.
+
+MCQ[11.6]: Non-Doers far more often say they cannot remember which tablet to take at which time. Which bridge fits?
++ Increase the ability of people on several medicines to know which to take, and when
+- Decrease the perception that a stroke is serious
+- Increase the perception that faith leaders approve of medicine
+- Increase the availability of blood pressure machines
+! The finding is about being able to do it. The activity might be a simple chart agreed with the clinic.
+
+MATCH[11.6]: Match each bridge to an activity that fits it.
+Increase the ability to remember => A fixed moment and place for the tablet, and someone at home who asks each day
+Increase the availability of enough tablets => The clinic gives enough to last until the review date
+Increase the perception that it can harm a person who feels well => A neighbor who had a stroke while feeling well tells the story
+Increase the perception that faith leaders approve => Leaders who take their own medicine say so to their congregations
+! Each activity answers what must change. An activity that does not fit a bridge is the activity the team knows best, and it may change nothing.
+
+MCQ[11.6]: Non-Doers far more often say the medicine makes them dizzy. Which activity fits this project's rules?
++ The Leader Neighbor helps the person tell the clinician, who decides what to change
+- The Leader Neighbor advises taking half a tablet
+- The Leader Neighbor advises stopping for a week
+- The lesson tells people that dizziness is not real
+! A Leader Neighbor never advises on a medicine or a dose.
+
+MCQ[11.6]: Why write the bridge before choosing the activity?
++ So that the team looks at what must change, and does not fall back on the activity it knows best
+- To make the report of the study longer
+- Because funders will not pay for an activity without one
+- To give the team more time before it must begin
+! Many different activities could serve one bridge.
+
+MCQ[11.6]: After the new activities have run for a time, how does the team know whether the bridges were sound?
++ It watches whether the behavior rises, in the Register and its next survey
+- It repeats the same lessons, and counts who attends
+- It asks the Trainers whether the activities went well
+- It cannot know without a second Barrier Analysis
+! Measure, act, and measure again.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 11 has the steps from counts to findings, the pattern for a bridge and examples of activities that fit each kind of finding.
+This is the end of Module 11. The team study guide helps you choose your first behavior and plan the study.

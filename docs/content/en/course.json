@@ -715,7 +715,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 11,
+"words": 1203,
+"audio": [],
+"bankModule": 11
 },
 {
 "id": "m11-l4",
@@ -725,7 +729,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1373,
+"audio": [],
+"bankModule": 11
 }
 ]
 },
@@ -2496,5 +2504,5 @@
 ]
 }
 },
-"version": "abbe99b750"
+"version": "1f9f7f1d0b"
 }

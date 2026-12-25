@@ -789,5 +789,790 @@
 "M",
 "N"
 ]
+},
+{
+"type": "blank",
+"comp": [
+"11.4"
+],
+"q": "What is a code?",
+"why": "Coding turns many answers in different words into a short list that can be counted.",
+"fields": [
+{
+"pre": "A short",
+"post": "for answers that have the same meaning.",
+"ans": [
+"label | name | tag"
+],
+"why": ""
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Two answers: \"My husband says the tablets are a waste of money\" and \"The man of the house does not like me buying them.\" How should they be coded?",
+"why": "The same meaning takes the same code.",
+"opts": [
+{
+"t": "Together, as \"husband disapproves\"",
+"ok": true
+},
+{
+"t": "Separately, since the words differ",
+"ok": false
+},
+{
+"t": "Under \"tablets run out before the review\"",
+"ok": false
+},
+{
+"t": "They should not be coded",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Which code is specific enough to act on?",
+"why": "A vague code does not tell the team what to change.",
+"opts": [
+{
+"t": "\"Tablets run out before the review\"",
+"ok": true
+},
+{
+"t": "\"Problems of access\"",
+"ok": false
+},
+{
+"t": "\"Many problems at home\"",
+"ok": false
+},
+{
+"t": "\"Lack of resources\"",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "A woman gives three different answers to one question. How is she counted?",
+"why": "One person can count under several codes, and once only for each.",
+"opts": [
+{
+"t": "Once under each of the three codes",
+"ok": true
+},
+{
+"t": "Once only, under her first answer",
+"ok": false
+},
+{
+"t": "Three times under one code",
+"ok": false
+},
+{
+"t": "Not at all",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "What is counted before any coding begins?",
+"why": "These totals are the base for every percentage.",
+"opts": [
+{
+"t": "The number of Doer forms and of Non-Doer forms",
+"ok": true
+},
+{
+"t": "The number of answers on each form",
+"ok": false
+},
+{
+"t": "The number of households in each area",
+"ok": false
+},
+{
+"t": "The number of interviewers",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Why should each interviewer talk with both Doers and Non-Doers?",
+"why": "Mix the groups among the interviewers.",
+"opts": [
+{
+"t": "So that one person's way of asking does not look like a difference between the groups",
+"ok": true
+},
+{
+"t": "So that each interviewer walks less far",
+"ok": false
+},
+{
+"t": "So that the forms are easier to sort afterward",
+"ok": false
+},
+{
+"t": "Because Doers are shy with strangers",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.4"
+],
+"q": "An interviewer asks \"What else?\" until the person has nothing to add. What is this called?",
+"why": "Most of what the study learns comes from the second and third answers.",
+"fields": [
+{
+"pre": "",
+"post": ".",
+"ans": [
+"probing | probe"
+],
+"why": ""
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Which of these is an interviewer's error?",
+"why": "An example becomes the answer.",
+"opts": [
+{
+"t": "Giving an example of an answer",
+"ok": true
+},
+{
+"t": "Waiting in silence",
+"ok": false
+},
+{
+"t": "Reading the question as written",
+"ok": false
+},
+{
+"t": "Asking the person to explain",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Why does the guide prefer interviews with one person at a time to a group discussion?",
+"why": "Each person's own reasons are what the study needs.",
+"opts": [
+{
+"t": "In a group, people tend to follow the first speaker",
+"ok": true
+},
+{
+"t": "A group takes less time than interviews",
+"ok": false
+},
+{
+"t": "A group needs a room and a leader",
+"ok": false
+},
+{
+"t": "One person alone gives shorter answers",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "From where should the 45 Doers and 45 Non-Doers be drawn?",
+"why": "A mix of places gives a fuller picture of the Priority Group. People in a clinic's waiting room are mostly people who come.",
+"opts": [
+{
+"t": "From several places, near and far from the clinic",
+"ok": true
+},
+{
+"t": "From one neighborhood, so that all answers can be compared",
+"ok": false
+},
+{
+"t": "From the families of the project's staff",
+"ok": false
+},
+{
+"t": "From the clinic's waiting room only",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Only one person out of ninety mentions a certain reason. What does the guide do with it?",
+"why": "Codes are made from answers found on two or more forms.",
+"opts": [
+{
+"t": "It is not made into a code",
+"ok": true
+},
+{
+"t": "It becomes the main finding",
+"ok": false
+},
+{
+"t": "It is counted as ten",
+"ok": false
+},
+{
+"t": "The study is repeated",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "When should the team code the answers?",
+"why": "The interviewer who heard the answer can say what was meant.",
+"opts": [
+{
+"t": "Together, on the day of the interviews or soon after",
+"ok": true
+},
+{
+"t": "A month later, by one person working alone",
+"ok": false
+},
+{
+"t": "Never. A spreadsheet finds the groups by itself",
+"ok": false
+},
+{
+"t": "Before the interviews, so that interviewers only tick a code",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "The dispensary has had none of the main medicine for six weeks. Is this a good time for a study on taking it every day?",
+"why": "Ask what is going on locally before choosing when and where to go.",
+"opts": [
+{
+"t": "No. Nearly everyone would be a Non-Doer, for a reason already known",
+"ok": true
+},
+{
+"t": "Yes. The shortage will make the answers clearer",
+"ok": false
+},
+{
+"t": "Yes, if only Doers are interviewed",
+"ok": false
+},
+{
+"t": "Yes, if the interviews are held at the dispensary",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"11.5"
+],
+"q": "18 of 45 Doers and 9 of 45 Non-Doers give an answer. What is the difference in percentage points?",
+"why": "18 / 45 = 40 percent. 9 / 45 = 20 percent. 40 - 20 = 20 points.",
+"fields": [
+{
+"label": "Difference",
+"ans": 20.0,
+"tol": 0.6,
+"unit": "points"
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"11.5"
+],
+"q": "21 of 42 Doers give an answer. What percent is that?",
+"why": "Each group is worked out on its own total: 21 / 42 = 50 percent.",
+"fields": [
+{
+"label": "Doers",
+"ans": 50.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.5"
+],
+"q": "By the hand rule, which difference between Doers and Non-Doers is treated as important?",
+"why": "The spreadsheet gives a better test where it is available.",
+"fields": [
+{
+"pre": "",
+"post": "percentage points or more.",
+"ans": [
+"15"
+],
+"why": ""
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.5"
+],
+"q": "Which result is a finding by the hand rule?",
+"why": "56 - 24 = 32 points. The others differ by 5 points or fewer.",
+"opts": [
+{
+"t": "Doers 56 percent, Non-Doers 24 percent",
+"ok": true
+},
+{
+"t": "Doers 80 percent, Non-Doers 76 percent",
+"ok": false
+},
+{
+"t": "Doers 31 percent, Non-Doers 36 percent",
+"ok": false
+},
+{
+"t": "Doers 9 percent, Non-Doers 11 percent",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.5"
+],
+"q": "On the spreadsheet, which p-value marks a finding?",
+"why": "Below 0.05 means the difference is unlikely to be due to chance.",
+"fields": [
+{
+"pre": "Below",
+"post": ".",
+"ans": [
+"0.05 | .05 | 0,05"
+],
+"why": ""
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.5"
+],
+"q": "The spreadsheet shows a p-value of 0.02 and an Estimated Relative Risk of 4.0 for \"someone at home reminds\". How do you say this?",
+"why": "Above 1, Doers are more likely, by that many times.",
+"opts": [
+{
+"t": "Doers are 4 times more likely than Non-Doers to give this answer",
+"ok": true
+},
+{
+"t": "Non-Doers are 4 times more likely than Doers to give it",
+"ok": false
+},
+{
+"t": "Four percent of Doers, and two percent of Non-Doers, gave it",
+"ok": false
+},
+{
+"t": "It is not a finding",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.5"
+],
+"q": "60 percent of the Doers in a study say someone at home reminds them. Can the team report that 60 percent of people on medicine in the area are reminded at home?",
+"why": "How common something is comes from the survey or the Register.",
+"opts": [
+{
+"t": "No. The people were not chosen at random. The percentages only compare the two groups",
+"ok": true
+},
+{
+"t": "Yes. Sixty percent of the Doers stands for sixty percent of everyone",
+"ok": false
+},
+{
+"t": "Yes, as long as the study had the full 90 people",
+"ok": false
+},
+{
+"t": "Yes, if the report says the figure applies to Doers",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "What is a Bridge to Activities?",
+"why": "It says what must change, not how.",
+"opts": [
+{
+"t": "A short statement of what must change for the Priority Group, written before the activity is chosen",
+"ok": true
+},
+{
+"t": "A list of the activities that the project will carry out",
+"ok": false
+},
+{
+"t": "A line in the budget for the activities that follow",
+"ok": false
+},
+{
+"t": "The percentage of Non-Doers who gave an answer",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "Which is a well-written bridge?",
+"why": "A word of direction, then \"the perception that\", with no activity and no percentage.",
+"opts": [
+{
+"t": "Increase the perception that the person who cooks can make tasty food without seasoning cubes",
+"ok": true
+},
+{
+"t": "Hold three cooking demonstrations without seasoning cubes",
+"ok": false
+},
+{
+"t": "Forty percent of Non-Doers said that food without cubes has no taste",
+"ok": false
+},
+{
+"t": "Teach everyone the harm that salt does",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "Non-Doers far more often say they cannot remember which tablet to take at which time. Which bridge fits?",
+"why": "The finding is about being able to do it. The activity might be a simple chart agreed with the clinic.",
+"opts": [
+{
+"t": "Increase the ability of people on several medicines to know which to take, and when",
+"ok": true
+},
+{
+"t": "Decrease the perception that a stroke is serious",
+"ok": false
+},
+{
+"t": "Increase the perception that faith leaders approve of medicine",
+"ok": false
+},
+{
+"t": "Increase the availability of blood pressure machines",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"11.6"
+],
+"q": "Match each bridge to an activity that fits it.",
+"why": "Each activity answers what must change. An activity that does not fit a bridge is the activity the team knows best, and it may change nothing.",
+"pairs": [
+[
+"Increase the ability to remember",
+"A fixed moment and place for the tablet, and someone at home who asks each day"
+],
+[
+"Increase the availability of enough tablets",
+"The clinic gives enough to last until the review date"
+],
+[
+"Increase the perception that it can harm a person who feels well",
+"A neighbor who had a stroke while feeling well tells the story"
+],
+[
+"Increase the perception that faith leaders approve",
+"Leaders who take their own medicine say so to their congregations"
+]
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "Non-Doers far more often say the medicine makes them dizzy. Which activity fits this project's rules?",
+"why": "A Leader Neighbor never advises on a medicine or a dose.",
+"opts": [
+{
+"t": "The Leader Neighbor helps the person tell the clinician, who decides what to change",
+"ok": true
+},
+{
+"t": "The Leader Neighbor advises taking half a tablet",
+"ok": false
+},
+{
+"t": "The Leader Neighbor advises stopping for a week",
+"ok": false
+},
+{
+"t": "The lesson tells people that dizziness is not real",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "Why write the bridge before choosing the activity?",
+"why": "Many different activities could serve one bridge.",
+"opts": [
+{
+"t": "So that the team looks at what must change, and does not fall back on the activity it knows best",
+"ok": true
+},
+{
+"t": "To make the report of the study longer",
+"ok": false
+},
+{
+"t": "Because funders will not pay for an activity without one",
+"ok": false
+},
+{
+"t": "To give the team more time before it must begin",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "After the new activities have run for a time, how does the team know whether the bridges were sound?",
+"why": "Measure, act, and measure again.",
+"opts": [
+{
+"t": "It watches whether the behavior rises, in the Register and its next survey",
+"ok": true
+},
+{
+"t": "It repeats the same lessons, and counts who attends",
+"ok": false
+},
+{
+"t": "It asks the Trainers whether the activities went well",
+"ok": false
+},
+{
+"t": "It cannot know without a second Barrier Analysis",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
 }
 ]
