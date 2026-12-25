@@ -1,0 +1,189 @@
+comps: 15.1, 15.13
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lessons 2, 3 and 6: what a Care Group is; a small number of households for each volunteer; volunteers chosen by their neighbors; short, regular meetings; the duties of the worker who leads a Care Group.
+source: Ghana work plan of 14 December 2026 and project narrative, version 8: a Neighbor Group of about 26 households, of which 15 at most are visited every month; a Care Group of about seven Leader Neighbors and their Trainer; two Care Group meetings a month of 90 to 120 minutes; the monthly lesson for people in care and their families; six hours a week or less; a modest stipend; the Trainer goes with Leader Neighbors on visits and brings the connection for the tablets.
+source: CBIO CMD flipcharts, Lesson A, "Your Work as a Leader Neighbor" (draft of November 2026): learn, then share.
+source: Lessons m04-c1, m15-l1 and m15-l3 of this course.
+unverified: The four tasks given to a Leader Neighbor (come, teach, visit, record) and to a Trainer (teach, listen, go with them, record) were worded for this lesson.
+unverified: What this lesson says about the stipend (that it is thanks for time given and has an end date that the Trainer or Promoter will explain) is the course's own wording. No amount is given. For review by the project lead.
+unverified: The answer on a Leader Neighbor who stops (her tablet and blood pressure machine pass to the person chosen in her place) is the course's own.
+unverified: The four words "small, near, often, short" were chosen for listening and are not from the manual.
+
+== intro | Welcome
+V: icon | guide
+C: Care Groups, and your part.
+N: Hello again. I am your guide.
+A nurse cannot visit every home every month. No one person can. But every home can still be visited, and every person in care can still hear a health lesson each month. A Care Group makes this possible.
+This lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).
+You will learn what a Care Group is, how one lesson reaches every home, and what your part is.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Who teaches the families?
+N: First, try a question. It is fine to get it wrong.
+In a Care Group program, who teaches the lesson to each family? Tap one answer.
+The first answer is: a neighbor who lives close to the family. The second answer is: the doctor at the hospital.
+MCQ[15.1]: In a Care Group program, who teaches the lesson to each family?
++ {volunteer} A neighbor who lives close to the family
+- {clinic} The doctor at the hospital
+! A neighbor who lives close by. She is known, and she comes often.
+
+== teach | Two groups
+V: icon | houses ; group
+C: A Neighbor Group. A Care Group.
+N: There are two kinds of group. Learn both names.
+A Neighbor Group is a group of homes that are close together. About twenty-six homes. The adults of those homes chose one of themselves to be their Leader Neighbor.
+A Care Group is a group of Leader Neighbors. About seven of them. They meet with their Trainer two times every month.
+So a Leader Neighbor belongs to both. She lives in her Neighbor Group and serves it. And she sits in a Care Group with other Leader Neighbors, to learn and to share.
+
+== teach | The Leader Neighbor and her homes
+V: icon | volunteer ; houses
+C: Chosen by her neighbors. Close to every home.
+N: A Leader Neighbor has her own homes. They are the homes nearest to her. She can walk to each one.
+Her neighbors chose her. This is important. People listen to someone they chose.
+She does not visit every home in the same way. Homes where a person has high blood pressure or diabetes, or may have it, she visits every month. Never more than fifteen such homes. The other homes she visits about three times a year.
+Her work is six hours a week or less. If it takes more, something is wrong, and she tells her Trainer.
+She is not a nurse. She checks, she teaches, she encourages, and she refers.
+
+== teach | How one lesson reaches every home
+V: cascade | The nurse teaches the Trainers ; Each Trainer teaches her Care Group ; Each Leader Neighbor teaches her Neighbor Group ; Home visits follow up the lesson
+C: Nurse, Trainer, Leader Neighbor, every home.
+N: See how one lesson travels.
+First, the nurse teaches the lesson to the Trainers. In the Register she is called the Promoter (nurse supervisor).
+Then each Trainer teaches it to her Care Group.
+Then each Leader Neighbor teaches it to the people in care in her Neighbor Group, and to their families.
+Then, at the home visits of that month, the Leader Neighbor asks each person how it is going.
+Think of seven Leader Neighbors. Each teaches about twelve people and their families. The Trainer taught seven people, and more than eighty families heard the lesson.
+One month later, it happens again with a new lesson. There are twelve lessons, one for each month.
+
+== practice | Check what you heard
+V: icon | question
+C: How many monthly homes?
+N: Here is a question.
+What is the most homes one Leader Neighbor should visit every month? Tap one answer.
+The first answer is: fifty homes. The second answer is: fifteen homes. The third answer is: one hundred homes.
+MCQ[15.1]: What is the most homes one Leader Neighbor should visit every month?
++ {houses} Fifteen homes
+- {talk} Fifty homes
+- {warning} One hundred homes
+! Fifteen is the most. With more, she cannot visit them all well, and the work becomes too much.
+
+== teach | If you are a Leader Neighbor: four tasks
+V: steps | Come to both Care Group meetings ; Teach the month's lesson to your Neighbor Group ; Visit your homes ; Record on the tablet
+C: Come. Teach. Visit. Record.
+N: If you are a Leader Neighbor, you have four tasks each month.
+One. Come. Come to both meetings of your Care Group. At the first you learn the new lesson. At the second you go through your referrals and your problems with your Trainer.
+Two. Teach. Teach the month's lesson to the people in care in your Neighbor Group, and their families.
+Three. Visit. Make your home visits. The tablet shows you who is due.
+Four. Record. Record each visit and each lesson on your tablet. At the Care Group meeting your tablet connects, and your records are sent.
+If something is urgent, do not wait for the meeting. Phone your Trainer.
+
+== teach | If you are a Trainer: four tasks
+V: steps | Teach the lesson at the first meeting ; Listen: referrals and problems at the second ; Go with your Leader Neighbors ; Record each meeting
+C: Teach. Listen. Go with them. Record.
+N: If you are a Trainer, you have four tasks with your Care Group.
+One. Teach. At the first meeting of the month, you lead the new lesson. Every Leader Neighbor practises teaching it before she leaves.
+Two. Listen. At the second meeting, you go through every open referral together. You ask each Leader Neighbor what has been hard.
+Three. Go with them. Between meetings, you go with two to four Leader Neighbors on their home visits. You watch, and afterward you help each one do it better.
+Four. Record. After each meeting you record who came. You bring the connection, so that every tablet sends its records.
+And you tell the nurse the same day about anything urgent that a Leader Neighbor phones to you.
+
+== teach | The time you give
+V: icon | handshake ; heart
+C: A few hours, given to your neighbors.
+N: This work is a few hours each week, given to the families near you.
+The project gives Leader Neighbors and Trainers a small stipend. It is thanks for your time. It is not a wage. The project has an end date, and the stipend will change before that date. Your Trainer or the nurse will tell you plainly when and how. Ask if you are not sure.
+You gain other things, and these can last. You learn new skills. You see neighbors get well and stay well. And people come to respect you.
+One rule protects you. If the work grows beyond what was agreed, say so. The project should make the work smaller again. It should not ask you for more and more.
+
+== teach | What makes a good Care Group
+V: icon | check ; group
+C: Small, near, often, short.
+N: Four words help you remember what makes a good Care Group.
+Small. About seven Leader Neighbors in a Care Group. No more than fifteen monthly homes for each.
+Near. Each Leader Neighbor lives among her homes.
+Often. The Care Group meets two times a month. Each person in care is visited every month.
+Short. A meeting is two hours or less.
+If a Leader Neighbor has too many monthly homes, she tells her Trainer. The nurse and the coordinator will find a way to share them.
+
+== practice | Check what you heard
+V: icon | question
+C: Something urgent.
+N: Here are two questions.
+A Leader Neighbor sends a man to the health facility for a warning sign. The next Care Group meeting is in one week. When does she tell her Trainer? Tap one answer.
+The first answer is: at the meeting next week. The second answer is: today, by phone. The third answer is: she does not tell her.
+MCQ[15.13]: A Leader Neighbor sends a man to the health facility for a warning sign. When does she tell her Trainer?
++ {phone} Today, by phone
+- {calendar} At the meeting next week
+- {cross} She does not tell her
+! Today. Urgent news does not wait for the meeting or for the tablet to connect.
+MCQ[15.1]: How often does a Care Group meet?
++ {calendar} Two times a month
+- {book} Once a year
+! Two times a month. The first meeting is for the new lesson. The second is for referrals and problems.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a Leader Neighbor has twenty monthly homes? || That is too many. She tells her Trainer. The Trainer tells the nurse. Some homes can go to a neighboring Leader Neighbor, or the Neighbor Group can be divided.
+W: What if a Leader Neighbor wants to stop? || Her Trainer thanks her and asks kindly why. If she still wishes to stop, her Neighbor Group chooses another person. Her tablet and her blood pressure machine go to the new Leader Neighbor.
+W: What if someone asks you for more than was agreed? || Listen, and count the hours the work takes now. If it has grown too big, tell your Trainer or the nurse. Do not agree to more on your own.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[15.1]: What is a Care Group?
++ {group} A group of Leader Neighbors who meet with their Trainer
+- {clinic} A room in the health facility
+! About seven Leader Neighbors. They learn the lesson together, and each one teaches her own neighbors.
+
+MCQ[15.1]: What is a Neighbor Group?
++ {houses} A group of homes close together, served by one Leader Neighbor
+- {group} All the nurses of the clinic
+! About twenty-six homes. The adults chose their Leader Neighbor.
+
+MCQ[15.1]: Who chooses the Leader Neighbor?
++ {family} Her neighbors
+- {money} The person who pays most
+! Her neighbors choose her. People listen to someone they chose.
+
+MCQ[15.1]: How long is a Care Group meeting?
++ {sun} Two hours or less
+- {warning} All day
+! Two hours or less. Short meetings respect everyone's time.
+
+MCQ[15.1]: How does one lesson reach every home?
++ {volunteer} The Trainer teaches the Leader Neighbors, and each one teaches her neighbors
+- {road} The nurse walks to every home herself
+! A few people are taught. They teach many.
+
+MCQ[15.1]: How many hours a week should a Leader Neighbor's work take?
++ {check} Six hours or less
+- {warning} Thirty hours
+! Six hours a week or less. If it takes more, she tells her Trainer.
+
+MCQ[15.13]: What happens at the second Care Group meeting of the month?
++ {listen} The group goes through every open referral and the problems of the month
+- {sun} Nothing. It is a rest day
+! Every referral is followed until the person has been seen.
+
+MCQ[15.13]: What does a Trainer do between meetings?
++ {houses} She goes with two to four Leader Neighbors on their home visits
+- {cross} She waits for the next meeting
+! She watches, and afterward she helps each one do it better.
+
+MCQ[15.13]: When do a Leader Neighbor's records reach her Trainer?
++ {phone} When her tablet connects, usually at the Care Group meeting
+- {road} Never
+! This is one reason to come to every meeting. Urgent news goes by phone.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember four words: small, near, often, short.
+If you are a Leader Neighbor, your next lesson shows you how to lead the lesson for your Neighbor Group, step by step.
+If you are a Trainer, your next lesson is about leading the Care Group meeting and helping your Leader Neighbors.

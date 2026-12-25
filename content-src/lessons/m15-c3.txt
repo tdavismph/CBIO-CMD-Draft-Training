@@ -1,0 +1,216 @@
+comps: 15.12, 15.13
+source: CMD Register, build 0.64, and the CMD Register Training, lessons 3.1 "My Care Group page", 3.3 "Observing a home visit (QIVC)", 3.4 "Observing a group lesson (QIVC)" and 3.5 "Referrals": recording a Care Group meeting (the date, who came, whether open referrals were gone through); the table of Leader Neighbors; tablet last connected; the two checklists, answered Yes, No or Not applicable; feedback that starts with praise; the list of open referrals.
+source: Ghana work plan of 14 December 2026: two Care Group meetings a month of 90 to 120 minutes, the first for the month's lesson and the second for open referrals and problems; the Trainer goes with every Leader Neighbor on her first visits and then with two to four between meetings; the Trainer carries the router so that tablets connect; the Trainer reports to the Promoter each month.
+source: CBIO CMD flipcharts, Lesson B (draft of November 2026): practice and coaching in pairs at the Care Group meeting.
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 7 (what keeps volunteers at work), Lesson 11 (observing volunteers) and Lesson 12 (feedback that begins with what went well).
+source: Lessons m15-l3, m15-l4, m15-l6, m15-l7 and m15-c1 of this course.
+unverified: The rule "missed one meeting: phone and teach her the lesson; missed two: visit her at home" was written for this course. The manual says only that low attendance is a sign of a problem.
+unverified: The rule that a Trainer steps in during an observed visit when a warning sign is about to be missed, or harmful advice given, is the course's own. For review by the project lead and a clinician.
+unverified: Competency 15.12 is a field skill, shown when a Promoter watches a real meeting with the checklist. The questions tagged 15.12 here test knowledge only.
+
+== intro | Welcome
+V: icon | guide
+C: Lead your Care Group. Help your Leader Neighbors.
+N: Hello again. I am your guide.
+This lesson is for Leader Neighbor Trainers (Care Group Promoters).
+You lead one Care Group. Your Leader Neighbors (Care Group Volunteers) do the visiting and the teaching. They do it well when someone teaches them, listens to them, and helps them. That someone is you.
+In this lesson you will learn how to lead the two meetings of each month, what to do when a Leader Neighbor is absent, and how to go with your Leader Neighbors and help them do better.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: She missed two meetings.
+N: First, try a question. It is fine to get it wrong.
+One of your Leader Neighbors has missed two meetings. What do you do? Tap one answer.
+The first answer is: visit her at home and ask how she is. The second answer is: take her name off the list.
+MCQ[15.13]: One of your Leader Neighbors has missed two meetings. What do you do?
++ {houses} Visit her at home and ask how she is
+- {cross} Take her name off the list
+! Visit her. She may be sick, or her tablet may have failed. And her neighbors may have had no visits and no lesson.
+
+== teach | The first meeting: the lesson
+V: steps | The same eight steps ; Leader Neighbors do the activity themselves ; Each one practises teaching ; Each one says what she will do
+C: Teach it the way they will teach it.
+N: You meet your Care Group two times each month. The first meeting is for the new lesson.
+The nurse taught you this lesson. In the Register she is called the Promoter (nurse supervisor). Now you teach it to your Leader Neighbors, with the same eight steps they will use: the game, who is here, the story, the pictures, the activity, what is hard, practice, and commitments.
+Teach it the way you want them to teach it. If you give a long talk, they will give a long talk.
+One step is different. At practice, put them in pairs. One plays the Leader Neighbor and one plays a neighbor. She teaches with the flipchart on her tablet. Then they change places. Walk around, watch and help.
+Every Leader Neighbor must teach the lesson once before she leaves. Within two weeks she will teach it alone.
+At the end, each one says what she will do: one thing in her own home, and the day she will teach her group.
+
+== teach | The second meeting: referrals and problems
+V: icon | clinic ; listen
+C: Every open referral. Every problem.
+N: The second meeting of the month is for referrals and problems.
+Open the list of referrals on your tablet. Go through every one that is still open. For each, ask the Leader Neighbor: has the person gone to the clinic? If not, what is stopping them? What can we try?
+A referral stays open until the clinic records the visit. Do not let one be forgotten.
+Then ask each Leader Neighbor about her month. Which homes could you not reach? Who has stopped taking medicine? Is your tablet working? Is your blood pressure machine working?
+Listen. Let the group help. Often another Leader Neighbor has met the same problem and found a way.
+Anything urgent, or anything about a medicine that is out of stock, you tell the nurse the same day.
+
+== teach | Record the meeting
+V: icon | register ; phone
+C: Who came? Then let every tablet connect.
+N: After each meeting, do two things.
+Record it. On your tablet, on the page My Care Group, touch Record a Care Group meeting. Touch the name of each Leader Neighbor who came. Answer the question about referrals. Then save.
+Connect. You carry the connection. At the meeting, every tablet connects and sends its records. Before people leave, check that each tablet has connected.
+A tablet that has not connected for more than sixteen days shows in amber on your page. That Leader Neighbor's visits have not reached you. Her figures will look low even if she has worked hard.
+
+== practice | Check what you heard
+V: icon | question
+C: A low number.
+N: Here is a question.
+Your page shows that one Leader Neighbor has done only two visits this month. Her tablet last connected thirty days ago. What do you do first? Tap one answer.
+The first answer is: tell the nurse that she is not working. The second answer is: phone her or go to see her. The third answer is: nothing.
+MCQ[15.13]: A Leader Neighbor shows two visits this month, and her tablet last connected thirty days ago. What do you do first?
++ {phone} Phone her or go to see her
+- {nurse} Tell the nurse that she is not working
+- {cross} Nothing
+! Find out first. She may have made her visits, and her tablet has not sent them. Or something may be wrong.
+
+== teach | When a Leader Neighbor is absent
+V: icon | houses ; listen
+C: Missed one: phone. Missed two: visit.
+N: When a Leader Neighbor misses one meeting, phone her the same day. Ask if she is well. See her soon and teach her the lesson, so that her group does not miss it.
+When she misses two meetings, go to her home.
+Do not go to scold. Go to ask. How are you? What is making it hard to come?
+She may be sick. She may have found other work. The meeting day may be bad for her. Her tablet may be broken. Or she may want to stop, and not know how to tell you.
+Listen first. Then look for a way together. Tell the nurse what you learn.
+While she is away, the people in care in her group still need their visits. Ask the nurse how to cover the most important ones.
+
+== teach | Go with your Leader Neighbors
+V: icon | houses ; volunteer
+C: Go with two to four, between meetings.
+N: Between meetings, go with your Leader Neighbors to see their work.
+In the first month, go with every one of them on her first visits. After that, go with two to four of them in each week between meetings.
+Tell her before. Say: I am coming to help you, not to test you.
+Sit to one side. Let her lead. Do not take over, and do not correct her in front of the family.
+There is one time when you do speak. If she is about to miss a warning sign, or to give advice about medicine, step in quietly and at once. A person's safety comes first.
+Some visits you score with the checklist on your tablet. On My Care Group, find her row and touch Home visit, or Group lesson. Answer each step as you watch: Yes, No, or Not applicable. The tablet works out the score.
+
+== teach | Praise first
+V: icon | handshake ; heart
+C: What went well. Then one thing to practise.
+N: After you have watched, talk with her alone. On the path home is a good place.
+First, say what went well. Say real things. You waited the full five minutes before the reading. You asked his daughter to sit with you.
+Then ask her: how did it feel to you? She will often name the weak point herself.
+Then choose one thing to practise. Only one. Start with what matters most for safety: asking about every warning sign, taking the blood pressure properly, and staying within her role. Show her how. Practise it together, on your own arm if it is the reading.
+End with thanks.
+A Leader Neighbor who feels small will not work better. One who knows what she does well, and one thing to practise, will.
+
+== practice | Check what you heard
+V: icon | question
+C: After you watch a visit.
+N: Here is a question.
+You watched a home visit. The Leader Neighbor took the blood pressure while the man was talking. When do you tell her? Tap one answer.
+The first answer is: at once, in front of the family. The second answer is: afterward, alone, after you say what went well. The third answer is: never.
+MCQ[15.13]: A Leader Neighbor took the blood pressure while the man was talking. When do you tell her?
++ {handshake} Afterward, alone, after you say what went well
+- {warning} At once, in front of the family
+- {cross} Never
+! Afterward and alone, after praise. Then practise it together. The family must keep its respect for her.
+
+== teach | An honest report
+V: icon | check ; heart
+C: A true low number is better than a false high one.
+N: Your page shows each Leader Neighbor's work: her visits, her group lesson, her referrals.
+These numbers help only if they are true.
+So make it easy for a Leader Neighbor to tell you the truth. If she says, I did not reach three homes, do not scold her. Thank her for telling you. Then ask which three, and why.
+Maybe one family has moved away. Maybe one man is never at home. Maybe one does not open the door.
+Now you know who is being missed. You can go with her to that home.
+If you are angry at bad news, your Leader Neighbors will bring you only good news. Then nobody will know which people are left without care.
+
+== teach | Thank your Leader Neighbors
+V: icon | heart ; group
+C: Know each one. Thank each one.
+N: People stay in this work when three things are true.
+They feel part of a group. So make your meetings friendly. Give them time to talk with each other.
+They feel valued. So know each one well. Ask after her family. Thank her for a real thing she did.
+They can see that their work helps. So tell them good news. Show them the group's results on your tablet. Tell the story of the woman whose warning sign was found in time.
+Each month you report to the nurse. Tell her what is going well, and tell her what your Leader Neighbors need.
+
+== practice | Check what you heard
+V: icon | question
+C: Three homes not reached.
+N: Here are two questions.
+A Leader Neighbor tells you she did not reach three of her homes this month. What do you say? Tap one answer.
+The first answer is: you have failed. The second answer is: record that you reached them all. The third answer is: thank you for telling me. Which three, and why?
+MCQ[15.13]: A Leader Neighbor tells you she did not reach three of her homes. What do you say?
++ {listen} Thank you for telling me. Which three, and why?
+- {warning} You have failed
+- {register} Record that you reached them all
+! Thank her, and ask which and why. Now you can help her reach them.
+MCQ[15.12]: At the first meeting of the month, what must every Leader Neighbor do before she leaves?
++ {group} Practise teaching the lesson once
+- {sun} Sign a paper
+! Within two weeks she will teach it alone.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a Leader Neighbor's own blood pressure is raised? || Treat her as you would any neighbor. She follows what the tablet shows, and goes to the clinic if it says so. Tell the nurse. She can go on with her work unless the clinic says otherwise.
+W: What if a Leader Neighbor always shows every visit done, on the same day? || Go with her on her visits. Ask two or three families, kindly, when they last saw her. If something is wrong, talk with her alone, and tell the nurse.
+W: What if you have no time to go with your Leader Neighbors? || Tell the nurse. Going with them is part of your work. She will help you plan your weeks.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[15.12]: What is the first meeting of the month for?
++ {flipchart} Teaching the new lesson
+- {money} Counting money
+! You teach it with the same eight steps, and every Leader Neighbor practises teaching it.
+
+MCQ[15.12]: What is the second meeting of the month for?
++ {clinic} Going through every open referral, and the problems of the month
+- {sun} Resting
+! No referral should be forgotten.
+
+MCQ[15.12]: What do you do on your tablet after each meeting?
++ {register} Record who came, and check that every tablet has connected
+- {cross} Nothing
+! The records reach you and the nurse only when the tablets connect.
+
+MCQ[15.13]: A Leader Neighbor misses one meeting. What do you do?
++ {phone} Phone her, and teach her the lesson soon
+- {cross} Nothing
+! Her group should not miss the lesson.
+
+MCQ[15.13]: Why do you visit a Leader Neighbor who has missed two meetings?
++ {listen} To ask how she is and what is making it hard
+- {warning} To scold her
+! Go to ask, not to scold. Then look for a way together.
+
+MCQ[15.13]: How many Leader Neighbors do you go with between meetings?
++ {houses} Two to four
+- {cross} None
+! Two to four each time. In the first month, every one of them on her first visits.
+
+MCQ[15.13]: What do you say first after you watch a Leader Neighbor?
++ {heart} What went well
+- {talk} What went wrong
+! Praise first, with real things. Then one thing to practise.
+
+MCQ[15.13]: How many things do you ask her to practise?
++ {check} One
+- {group} Ten
+! One thing. Start with what matters most for safety.
+
+MCQ[15.13]: While you watch a visit, the Leader Neighbor is about to tell a man to stop his tablets. What do you do?
++ {warning} Step in quietly, at once
+- {listen} Wait, and tell her next month
+! Safety comes first. Afterward, talk with her alone.
+
+MCQ[15.13]: What helps Leader Neighbors stay in the work?
++ {heart} They feel part of a group, valued, and see that their work helps
+- {warning} They are afraid of you
+! Friendly meetings, real thanks, and good news about their work.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished the lessons on Care Groups.
+Remember four things. Lead two meetings each month: the lesson, then referrals and problems. When a Leader Neighbor is absent, phone, and then visit. Go with your Leader Neighbors. And praise first, then one thing to practise.
+The nurse will watch you lead a Care Group meeting, and will help you in the same way.

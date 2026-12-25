@@ -5,6 +5,711 @@
 "15.1"
 ],
 "q": "What is a Care Group?",
+"why": "About seven Leader Neighbors. They learn the lesson together, and each one teaches her own neighbors.",
+"opts": [
+{
+"t": "A group of Leader Neighbors who meet with their Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "A room in the health facility",
+"ok": false,
+"icon": "clinic"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is a Neighbor Group?",
+"why": "About twenty-six homes. The adults chose their Leader Neighbor.",
+"opts": [
+{
+"t": "A group of homes close together, served by one Leader Neighbor",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "All the nurses of the clinic",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "Who chooses the Leader Neighbor?",
+"why": "Her neighbors choose her. People listen to someone they chose.",
+"opts": [
+{
+"t": "Her neighbors",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "The person who pays most",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How long is a Care Group meeting?",
+"why": "Two hours or less. Short meetings respect everyone's time.",
+"opts": [
+{
+"t": "Two hours or less",
+"ok": true,
+"icon": "sun"
+},
+{
+"t": "All day",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How does one lesson reach every home?",
+"why": "A few people are taught. They teach many.",
+"opts": [
+{
+"t": "The Trainer teaches the Leader Neighbors, and each one teaches her neighbors",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The nurse walks to every home herself",
+"ok": false,
+"icon": "road"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How many hours a week should a Leader Neighbor's work take?",
+"why": "Six hours a week or less. If it takes more, she tells her Trainer.",
+"opts": [
+{
+"t": "Six hours or less",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Thirty hours",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What happens at the second Care Group meeting of the month?",
+"why": "Every referral is followed until the person has been seen.",
+"opts": [
+{
+"t": "The group goes through every open referral and the problems of the month",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Nothing. It is a rest day",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What does a Trainer do between meetings?",
+"why": "She watches, and afterward she helps each one do it better.",
+"opts": [
+{
+"t": "She goes with two to four Leader Neighbors on their home visits",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "She waits for the next meeting",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "When do a Leader Neighbor's records reach her Trainer?",
+"why": "This is one reason to come to every meeting. Urgent news goes by phone.",
+"opts": [
+{
+"t": "When her tablet connects, usually at the Care Group meeting",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "road"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is step one of a group lesson?",
+"why": "Begin with the game. People who have laughed together speak more freely.",
+"opts": [
+{
+"t": "The game",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Writing a report",
+"ok": false,
+"icon": "register"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "After you read the story, what do you do?",
+"why": "Listen first. Do not correct yet. The pictures come next.",
+"opts": [
+{
+"t": "Ask what people here do now, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Tell them what they do wrong",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "How do you use each picture?",
+"why": "Ask first. Then read the messages in bold.",
+"opts": [
+{
+"t": "Show it and ask what people think it means",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "Keep the tablet in your bag",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In the activity, who does the new thing with her hands?",
+"why": "Your neighbors. Watching is not doing.",
+"opts": [
+{
+"t": "Your neighbors",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Only you, while they watch",
+"ok": false,
+"icon": "guide"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What do you ask in step six?",
+"why": "Ask what is hard, and let the group find ways.",
+"opts": [
+{
+"t": "What might stop your household from doing this?",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "How much does the project pay?",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is the last step?",
+"why": "One small thing, chosen by the person, said out loud. Do not force anyone.",
+"opts": [
+{
+"t": "Each person says what she will do",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Everyone goes home early",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "About how long is the whole lesson?",
+"why": "About ninety minutes. Ask, and read the bold messages, so that there is time to do and to commit.",
+"opts": [
+{
+"t": "About ninety minutes",
+"ok": true,
+"icon": "sun"
+},
+{
+"t": "Five hours",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "After the lesson, what do you do on the tablet?",
+"why": "Your Trainer and the nurse see how many came. A person who missed the lesson moves up your visit list.",
+"opts": [
+{
+"t": "Touch the name of each person who came, and save the meeting",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "Whom do you invite to your monthly lesson?",
+"why": "Invite each person yourself, at home, before the day.",
+"opts": [
+{
+"t": "The people in care in your Neighbor Group, each with someone from home",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "Nobody. People come if they hear of it",
+"ok": false,
+"icon": "houses"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "A neighbor asks at the lesson whether she should stop one of her tablets. What do you say?",
+"why": "You never advise on medicine. Help her to ask the nurse or the clinic.",
+"opts": [
+{
+"t": "That is a question for the clinic. I will help you to ask it",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Yes, stop it",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "What is the first meeting of the month for?",
+"why": "You teach it with the same eight steps, and every Leader Neighbor practises teaching it.",
+"opts": [
+{
+"t": "Teaching the new lesson",
+"ok": true,
+"icon": "flipchart"
+},
+{
+"t": "Counting money",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "What is the second meeting of the month for?",
+"why": "No referral should be forgotten.",
+"opts": [
+{
+"t": "Going through every open referral, and the problems of the month",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Resting",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "What do you do on your tablet after each meeting?",
+"why": "The records reach you and the nurse only when the tablets connect.",
+"opts": [
+{
+"t": "Record who came, and check that every tablet has connected",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "A Leader Neighbor misses one meeting. What do you do?",
+"why": "Her group should not miss the lesson.",
+"opts": [
+{
+"t": "Phone her, and teach her the lesson soon",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "Why do you visit a Leader Neighbor who has missed two meetings?",
+"why": "Go to ask, not to scold. Then look for a way together.",
+"opts": [
+{
+"t": "To ask how she is and what is making it hard",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "To scold her",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "How many Leader Neighbors do you go with between meetings?",
+"why": "Two to four each time. In the first month, every one of them on her first visits.",
+"opts": [
+{
+"t": "Two to four",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "None",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What do you say first after you watch a Leader Neighbor?",
+"why": "Praise first, with real things. Then one thing to practise.",
+"opts": [
+{
+"t": "What went well",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "What went wrong",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "How many things do you ask her to practise?",
+"why": "One thing. Start with what matters most for safety.",
+"opts": [
+{
+"t": "One",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Ten",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "While you watch a visit, the Leader Neighbor is about to tell a man to stop his tablets. What do you do?",
+"why": "Safety comes first. Afterward, talk with her alone.",
+"opts": [
+{
+"t": "Step in quietly, at once",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Wait, and tell her next month",
+"ok": false,
+"icon": "listen"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What helps Leader Neighbors stay in the work?",
+"why": "Friendly meetings, real thanks, and good news about their work.",
+"opts": [
+{
+"t": "They feel part of a group, valued, and see that their work helps",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "They are afraid of you",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is a Care Group?",
 "why": "The volunteers are the Care Group. Their neighbors are the households they serve.",
 "opts": [
 {

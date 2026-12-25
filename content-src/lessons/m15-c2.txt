@@ -1,0 +1,197 @@
+comps: 15.7, 15.12
+source: CBIO CMD flipcharts, drafts of November 2026 (tdavismph/cbio-cmd-flipcharts): Lesson B, "How to use the lessons and help people change" (the eight steps of a group lesson and their cue pictures; listen and do not correct during the story questions; the Activity Leader; commitments said aloud and not forced) and Lesson 5, "Less salt, and hidden salt" (the activity of measuring a household's salt for one day).
+source: CMD Register, build 0.64, and the CMD Register Training, lesson 2.8 "The group lesson": the Group lesson page (this month's lesson, Open this month's flipchart, Who attended?, Save the meeting; where and when the group meets); the nurse comes to the group meeting to test blood sugar, one person at a time during the lesson; the Leader Neighbor invites people at their homes.
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 8 with Handout 2 (the parts of a lesson).
+source: Lessons m15-l4 and m15-c1 of this course. Course assessment plan, checklist F (leading a group lesson).
+unverified: The flipcharts are drafts. Their pictures have not been pre-tested and their content has not had clinical review.
+unverified: The advice on how to hold the tablet, how to ask questions and what to do when a person gives a wrong answer was worded for this lesson. It follows Lesson B and the Register's checklist for a group session in general terms.
+unverified: Competency 15.12 is a field skill, shown when a Trainer watches a real lesson with the checklist. The questions tagged 15.12 here test knowledge of the steps only.
+
+== intro | Welcome
+V: icon | guide
+C: How to lead your group lesson.
+N: Hello again. I am your guide.
+This lesson is for Leader Neighbors (Care Group Volunteers).
+Once a month you teach a lesson to the people in care in your Neighbor Group, and to their families. It is not a talk. In a good lesson, your neighbors speak more than you do. They play, they tell, they try the new thing with their hands, and each one says what she will do.
+The lesson has eight steps. Your tablet shows a small picture for each step, so you always know where you are.
+Your Leader Neighbor Trainer (Care Group Promoter) will watch you lead a lesson one day, with a list of steps. So learn them well.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Who should speak most?
+N: First, try a question. It is fine to get it wrong.
+In a good group lesson, who speaks most? Tap one answer.
+The first answer is: you, the whole time. The second answer is: your neighbors.
+MCQ[15.7]: In a good group lesson, who speaks most?
++ {group} Your neighbors
+- {talk} You, the whole time
+! Your neighbors. They learn by telling, doing and saying what they will try.
+
+== teach | Before the lesson
+V: icon | calendar ; flipchart
+C: Invite. Prepare. Open the flipchart.
+N: Get ready before the day.
+Invite each person yourself, at home. Say the day, the time and the place. Ask each one to bring someone from the household. Each lesson says who most needs to hear it. For the lesson on salt, it is the person who cooks.
+Keep the place and the date of your meeting correct on your tablet. On some days the nurse comes to your meeting to test blood sugar. In the Register she is called the Promoter (nurse supervisor). She finds your group from what your tablet shows.
+Ask your Activity Leader to gather the things for the activity. She is one of your group who helps you each month.
+On your tablet, touch Group lesson. Read the lesson. Then touch Open this month's flipchart, and look at every picture.
+You learned this lesson at your Care Group meeting, and you practised it there. Now you teach it.
+
+== teach | Steps one and two
+V: steps | 1. Game ; 2. Who is here, and how did it go?
+C: A game. Then: who is here, and how did it go?
+N: Step one. The game.
+Welcome each person by name. Then play the game your Trainer taught you. When people have laughed together, they speak more freely. Anyone who cannot move quickly can play sitting down.
+Step two. Who is here, and how did it go?
+Note who came, and who came with them.
+Then ask about last month. What did you say you would do? Were you able to do it? What made it hard?
+Do not hurry this step. It shows your neighbors that last month's lesson still matters.
+If anyone is very sick, help that person to go to the health facility. That comes before the lesson.
+
+== teach | Steps three and four
+V: icon | flipchart ; listen
+C: Read the story. Ask. Then the pictures.
+N: Step three. The story and the questions.
+Read the story from the flipchart. It is about a family like the families in your group.
+Then ask the questions. What do people here do? How do you cook? Listen to the answers. Do not correct anyone yet. In this step you are learning what your neighbors do now.
+Step four. The pictures.
+Hold the tablet so that everyone can see. For each picture ask: what do you think this picture means? Say what is right in the answers. Then read the messages in bold, and explain them simply.
+If an answer is wrong, do not say "no". Say: thank you. What do the others think? Then read the message clearly, so that no one is left unsure.
+Read only what is in the flipchart. Do not add advice about medicine. That is for the clinic.
+
+== practice | Check what you heard
+V: icon | question
+C: A wrong answer.
+N: Here is a question.
+You ask what a picture means. One neighbor gives a wrong answer. What do you do? Tap one answer.
+The first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong. The third answer is: laugh.
+MCQ[15.12]: A neighbor gives a wrong answer about a picture. What do you do?
++ {handshake} Thank her, and ask what the others think
+- {cross} Tell her she is wrong
+- {warning} Laugh
+! Thank her and ask the others. Then read the message clearly. No one should feel shame for speaking.
+
+== teach | Step five: do it together
+V: icon | scale ; check
+C: People do it with their own hands.
+N: Step five. The activity.
+People learn by doing. So in this step, your neighbors do the new thing with their own hands.
+In the lesson on salt, one person puts a level teaspoon of salt in a bowl for each person who eats from her pot. Then she takes some out for each seasoning cube that went into yesterday's food. Everyone sees how little is left.
+Do not do it alone while they watch. Watching is not doing.
+Use real things from your neighbors' homes: the salt, the cubes, the spoon.
+
+== teach | Step six: what is hard?
+V: icon | question ; talk
+C: What would make this hard at home?
+N: Step six. What is hard?
+Ask your neighbors: what might stop your household from doing this?
+Let them talk in pairs for a few minutes. Then ask them to share.
+They may say: the food has no taste without the cube. My husband adds salt at the table. The children will not eat it.
+Do not answer for them. Ask: has anyone found a way? Often one person has already solved it. Let her tell the others.
+This step is easy to skip when time is short. Do not skip it. A person who knows what to do, but cannot do it at home, has not been helped.
+
+== teach | Steps seven and eight
+V: icon | group ; handshake
+C: Tell a neighbor. Then each one says what she will do.
+N: Step seven. Practice.
+Ask each person to turn to a neighbor and tell her the main messages of today. Walk around. Listen and help.
+Step eight. Commitments.
+Ask each person: what will you do before we meet again? She says it out loud. I will leave the cube out of the morning porridge. I will keep the salt off the table.
+One small thing is enough. Let each person choose her own. Do not force anyone. If someone is not ready, thank her, and ask again at your next visit.
+Last, say the day of the next lesson. Thank everyone.
+
+== teach | The nurse, the time, and the tablet
+V: icon | nurse ; calendar
+C: About ninety minutes. Then record who came.
+N: Three more things.
+The nurse. On the day the nurse comes, she tests blood sugar with a small prick of the finger. She tests the people of your group one at a time, during your lesson. Keep teaching. Other neighbors you invited come for the last half hour.
+The time. The whole lesson is about ninety minutes. If you talk for a long time at the pictures, there is no time left for the activity, for what is hard, and for the commitments. Those are the steps where people change. So ask, and read the bold messages. Do not give a long talk.
+The tablet. After the lesson, touch Group lesson. Under Who attended, touch the name of each person who came. Then touch Save the meeting.
+A person who did not come will be near the top of your home visit list. At that visit, share the main messages.
+
+== practice | Check what you heard
+V: icon | question
+C: Time is short.
+N: Here are two questions.
+Your lesson is running late. Which step must you still do before people go home? Tap one answer.
+The first answer is: a second game. The second answer is: a long talk from you. The third answer is: each person says what she will do.
+MCQ[15.12]: Your lesson is running late. Which step must you still do before people go home?
++ {handshake} Each person says what she will do
+- {talk} A long talk from you
+- {sun} A second game
+! The commitment. Something said out loud, and asked about next time, is more often done.
+MCQ[15.7]: What do you do in step two?
++ {register} Note who is here, and ask how last month's commitments went
+- {flipchart} Read the story
+! Who is here, and how did it go? Then the story.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if only a few people come? || Hold the lesson for those who came. Then find out why the others did not come. Was it the day, the hour or the place? Visit them soon, and tell your Trainer.
+W: What if one person talks all the time? || Thank her. Then say: let us hear from someone who has not spoken yet. Ask a quiet person by name, kindly.
+W: What if the tablet will not open the flipchart? || Tell the story in your own words and use real things. Do not cancel the lesson. Tell your Trainer the same day.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[15.7]: What is step one of a group lesson?
++ {group} The game
+- {register} Writing a report
+! Begin with the game. People who have laughed together speak more freely.
+
+MCQ[15.7]: After you read the story, what do you do?
++ {listen} Ask what people here do now, and listen
+- {talk} Tell them what they do wrong
+! Listen first. Do not correct yet. The pictures come next.
+
+MCQ[15.7]: How do you use each picture?
++ {question} Show it and ask what people think it means
+- {book} Keep the tablet in your bag
+! Ask first. Then read the messages in bold.
+
+MCQ[15.7]: In the activity, who does the new thing with her hands?
++ {group} Your neighbors
+- {guide} Only you, while they watch
+! Your neighbors. Watching is not doing.
+
+MCQ[15.7]: What do you ask in step six?
++ {question} What might stop your household from doing this?
+- {money} How much does the project pay?
+! Ask what is hard, and let the group find ways.
+
+MCQ[15.7]: What is the last step?
++ {handshake} Each person says what she will do
+- {sun} Everyone goes home early
+! One small thing, chosen by the person, said out loud. Do not force anyone.
+
+MCQ[15.12]: About how long is the whole lesson?
++ {sun} About ninety minutes
+- {warning} Five hours
+! About ninety minutes. Ask, and read the bold messages, so that there is time to do and to commit.
+
+MCQ[15.12]: After the lesson, what do you do on the tablet?
++ {register} Touch the name of each person who came, and save the meeting
+- {cross} Nothing
+! Your Trainer and the nurse see how many came. A person who missed the lesson moves up your visit list.
+
+MCQ[15.12]: Whom do you invite to your monthly lesson?
++ {family} The people in care in your Neighbor Group, each with someone from home
+- {houses} Nobody. People come if they hear of it
+! Invite each person yourself, at home, before the day.
+
+MCQ[15.12]: A neighbor asks at the lesson whether she should stop one of her tablets. What do you say?
++ {clinic} That is a question for the clinic. I will help you to ask it
+- {talk} Yes, stop it
+! You never advise on medicine. Help her to ask the nurse or the clinic.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember the eight steps. The game. Who is here, and how did it go? The story. The pictures. The activity. What is hard? Tell a neighbor. And each one says what she will do.
+Your Trainer will watch you lead a lesson, and will help you afterward.

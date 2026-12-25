@@ -1,0 +1,536 @@
+{
+"id": "m15-c2",
+"comps": [
+"15.7",
+"15.12"
+],
+"sources": [
+"CBIO CMD flipcharts, drafts of November 2026 (tdavismph/cbio-cmd-flipcharts): Lesson B, \"How to use the lessons and help people change\" (the eight steps of a group lesson and their cue pictures; listen and do not correct during the story questions; the Activity Leader; commitments said aloud and not forced) and Lesson 5, \"Less salt, and hidden salt\" (the activity of measuring a household's salt for one day).",
+"CMD Register, build 0.64, and the CMD Register Training, lesson 2.8 \"The group lesson\": the Group lesson page (this month's lesson, Open this month's flipchart, Who attended?, Save the meeting; where and when the group meets); the nurse comes to the group meeting to test blood sugar, one person at a time during the lesson; the Leader Neighbor invites people at their homes.",
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 8 with Handout 2 (the parts of a lesson).",
+"Lessons m15-l4 and m15-c1 of this course. Course assessment plan, checklist F (leading a group lesson)."
+],
+"unverified": [
+"The flipcharts are drafts. Their pictures have not been pre-tested and their content has not had clinical review.",
+"The advice on how to hold the tablet, how to ask questions and what to do when a person gives a wrong answer was worded for this lesson. It follows Lesson B and the Register's checklist for a group session in general terms.",
+"Competency 15.12 is a field skill, shown when a Trainer watches a real lesson with the checklist. The questions tagged 15.12 here test knowledge of the steps only."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "How to lead your group lesson.",
+"nar": "Hello again. I am your guide.\nThis lesson is for Leader Neighbors (Care Group Volunteers).\nOnce a month you teach a lesson to the people in care in your Neighbor Group, and to their families. It is not a talk. In a good lesson, your neighbors speak more than you do. They play, they tell, they try the new thing with their hands, and each one says what she will do.\nThe lesson has eight steps. Your tablet shows a small picture for each step, so you always know where you are.\nYour Leader Neighbor Trainer (Care Group Promoter) will watch you lead a lesson one day, with a list of steps. So learn them well.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In a good group lesson, who speaks most?",
+"why": "Your neighbors. They learn by telling, doing and saying what they will try.",
+"opts": [
+{
+"t": "Your neighbors",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "You, the whole time",
+"ok": false,
+"icon": "talk"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who should speak most?",
+"nar": "First, try a question. It is fine to get it wrong.\nIn a good group lesson, who speaks most? Tap one answer.\nThe first answer is: you, the whole time. The second answer is: your neighbors."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Before the lesson",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; flipchart"
+]
+},
+"cap": "Invite. Prepare. Open the flipchart.",
+"nar": "Get ready before the day.\nInvite each person yourself, at home. Say the day, the time and the place. Ask each one to bring someone from the household. Each lesson says who most needs to hear it. For the lesson on salt, it is the person who cooks.\nKeep the place and the date of your meeting correct on your tablet. On some days the nurse comes to your meeting to test blood sugar. In the Register she is called the Promoter (nurse supervisor). She finds your group from what your tablet shows.\nAsk your Activity Leader to gather the things for the activity. She is one of your group who helps you each month.\nOn your tablet, touch Group lesson. Read the lesson. Then touch Open this month's flipchart, and look at every picture.\nYou learned this lesson at your Care Group meeting, and you practised it there. Now you teach it."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Steps one and two",
+"visual": {
+"type": "steps",
+"args": [
+"1. Game ; 2. Who is here, and how did it go?"
+]
+},
+"cap": "A game. Then: who is here, and how did it go?",
+"nar": "Step one. The game.\nWelcome each person by name. Then play the game your Trainer taught you. When people have laughed together, they speak more freely. Anyone who cannot move quickly can play sitting down.\nStep two. Who is here, and how did it go?\nNote who came, and who came with them.\nThen ask about last month. What did you say you would do? Were you able to do it? What made it hard?\nDo not hurry this step. It shows your neighbors that last month's lesson still matters.\nIf anyone is very sick, help that person to go to the health facility. That comes before the lesson."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Steps three and four",
+"visual": {
+"type": "icon",
+"args": [
+"flipchart ; listen"
+]
+},
+"cap": "Read the story. Ask. Then the pictures.",
+"nar": "Step three. The story and the questions.\nRead the story from the flipchart. It is about a family like the families in your group.\nThen ask the questions. What do people here do? How do you cook? Listen to the answers. Do not correct anyone yet. In this step you are learning what your neighbors do now.\nStep four. The pictures.\nHold the tablet so that everyone can see. For each picture ask: what do you think this picture means? Say what is right in the answers. Then read the messages in bold, and explain them simply.\nIf an answer is wrong, do not say \"no\". Say: thank you. What do the others think? Then read the message clearly, so that no one is left unsure.\nRead only what is in the flipchart. Do not add advice about medicine. That is for the clinic."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "A neighbor gives a wrong answer about a picture. What do you do?",
+"why": "Thank her and ask the others. Then read the message clearly. No one should feel shame for speaking.",
+"opts": [
+{
+"t": "Thank her, and ask what the others think",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell her she is wrong",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Laugh",
+"ok": false,
+"icon": "warning"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A wrong answer.",
+"nar": "Here is a question.\nYou ask what a picture means. One neighbor gives a wrong answer. What do you do? Tap one answer.\nThe first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong. The third answer is: laugh."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Step five: do it together",
+"visual": {
+"type": "icon",
+"args": [
+"scale ; check"
+]
+},
+"cap": "People do it with their own hands.",
+"nar": "Step five. The activity.\nPeople learn by doing. So in this step, your neighbors do the new thing with their own hands.\nIn the lesson on salt, one person puts a level teaspoon of salt in a bowl for each person who eats from her pot. Then she takes some out for each seasoning cube that went into yesterday's food. Everyone sees how little is left.\nDo not do it alone while they watch. Watching is not doing.\nUse real things from your neighbors' homes: the salt, the cubes, the spoon."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Step six: what is hard?",
+"visual": {
+"type": "icon",
+"args": [
+"question ; talk"
+]
+},
+"cap": "What would make this hard at home?",
+"nar": "Step six. What is hard?\nAsk your neighbors: what might stop your household from doing this?\nLet them talk in pairs for a few minutes. Then ask them to share.\nThey may say: the food has no taste without the cube. My husband adds salt at the table. The children will not eat it.\nDo not answer for them. Ask: has anyone found a way? Often one person has already solved it. Let her tell the others.\nThis step is easy to skip when time is short. Do not skip it. A person who knows what to do, but cannot do it at home, has not been helped."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Steps seven and eight",
+"visual": {
+"type": "icon",
+"args": [
+"group ; handshake"
+]
+},
+"cap": "Tell a neighbor. Then each one says what she will do.",
+"nar": "Step seven. Practice.\nAsk each person to turn to a neighbor and tell her the main messages of today. Walk around. Listen and help.\nStep eight. Commitments.\nAsk each person: what will you do before we meet again? She says it out loud. I will leave the cube out of the morning porridge. I will keep the salt off the table.\nOne small thing is enough. Let each person choose her own. Do not force anyone. If someone is not ready, thank her, and ask again at your next visit.\nLast, say the day of the next lesson. Thank everyone."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "The nurse, the time, and the tablet",
+"visual": {
+"type": "icon",
+"args": [
+"nurse ; calendar"
+]
+},
+"cap": "About ninety minutes. Then record who came.",
+"nar": "Three more things.\nThe nurse. On the day the nurse comes, she tests blood sugar with a small prick of the finger. She tests the people of your group one at a time, during your lesson. Keep teaching. Other neighbors you invited come for the last half hour.\nThe time. The whole lesson is about ninety minutes. If you talk for a long time at the pictures, there is no time left for the activity, for what is hard, and for the commitments. Those are the steps where people change. So ask, and read the bold messages. Do not give a long talk.\nThe tablet. After the lesson, touch Group lesson. Under Who attended, touch the name of each person who came. Then touch Save the meeting.\nA person who did not come will be near the top of your home visit list. At that visit, share the main messages."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "Your lesson is running late. Which step must you still do before people go home?",
+"why": "The commitment. Something said out loud, and asked about next time, is more often done.",
+"opts": [
+{
+"t": "Each person says what she will do",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "A long talk from you",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "A second game",
+"ok": false,
+"icon": "sun"
+}
+],
+"fixed": [
+2,
+1,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What do you do in step two?",
+"why": "Who is here, and how did it go? Then the story.",
+"opts": [
+{
+"t": "Note who is here, and ask how last month's commitments went",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Read the story",
+"ok": false,
+"icon": "flipchart"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Time is short.",
+"nar": "Here are two questions.\nYour lesson is running late. Which step must you still do before people go home? Tap one answer.\nThe first answer is: a second game. The second answer is: a long talk from you. The third answer is: each person says what she will do."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if only a few people come?",
+"a": "Hold the lesson for those who came. Then find out why the others did not come. Was it the day, the hour or the place? Visit them soon, and tell your Trainer."
+},
+{
+"q": "What if one person talks all the time?",
+"a": "Thank her. Then say: let us hear from someone who has not spoken yet. Ask a quiet person by name, kindly."
+},
+{
+"q": "What if the tablet will not open the flipchart?",
+"a": "Tell the story in your own words and use real things. Do not cancel the lesson. Tell your Trainer the same day."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is step one of a group lesson?",
+"why": "Begin with the game. People who have laughed together speak more freely.",
+"opts": [
+{
+"t": "The game",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Writing a report",
+"ok": false,
+"icon": "register"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "After you read the story, what do you do?",
+"why": "Listen first. Do not correct yet. The pictures come next.",
+"opts": [
+{
+"t": "Ask what people here do now, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Tell them what they do wrong",
+"ok": false,
+"icon": "talk"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "How do you use each picture?",
+"why": "Ask first. Then read the messages in bold.",
+"opts": [
+{
+"t": "Show it and ask what people think it means",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "Keep the tablet in your bag",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In the activity, who does the new thing with her hands?",
+"why": "Your neighbors. Watching is not doing.",
+"opts": [
+{
+"t": "Your neighbors",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Only you, while they watch",
+"ok": false,
+"icon": "guide"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What do you ask in step six?",
+"why": "Ask what is hard, and let the group find ways.",
+"opts": [
+{
+"t": "What might stop your household from doing this?",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "How much does the project pay?",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is the last step?",
+"why": "One small thing, chosen by the person, said out loud. Do not force anyone.",
+"opts": [
+{
+"t": "Each person says what she will do",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Everyone goes home early",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "About how long is the whole lesson?",
+"why": "About ninety minutes. Ask, and read the bold messages, so that there is time to do and to commit.",
+"opts": [
+{
+"t": "About ninety minutes",
+"ok": true,
+"icon": "sun"
+},
+{
+"t": "Five hours",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "After the lesson, what do you do on the tablet?",
+"why": "Your Trainer and the nurse see how many came. A person who missed the lesson moves up your visit list.",
+"opts": [
+{
+"t": "Touch the name of each person who came, and save the meeting",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "Whom do you invite to your monthly lesson?",
+"why": "Invite each person yourself, at home, before the day.",
+"opts": [
+{
+"t": "The people in care in your Neighbor Group, each with someone from home",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "Nobody. People come if they hear of it",
+"ok": false,
+"icon": "houses"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "A neighbor asks at the lesson whether she should stop one of her tablets. What do you say?",
+"why": "You never advise on medicine. Help her to ask the nurse or the clinic.",
+"opts": [
+{
+"t": "That is a question for the clinic. I will help you to ask it",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Yes, stop it",
+"ok": false,
+"icon": "talk"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember the eight steps. The game. Who is here, and how did it go? The story. The pictures. The activity. What is hard? Tell a neighbor. And each one says what she will do.\nYour Trainer will watch you lead a lesson, and will help you afterward."
+}
+],
+"module": 15,
+"title": "Leading the Neighbor Group lesson",
+"paths": [
+"L"
+],
+"kind": "chw",
+"words": 1208
+}

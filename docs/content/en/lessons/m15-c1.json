@@ -1,0 +1,518 @@
+{
+"id": "m15-c1",
+"comps": [
+"15.1",
+"15.13"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lessons 2, 3 and 6: what a Care Group is; a small number of households for each volunteer; volunteers chosen by their neighbors; short, regular meetings; the duties of the worker who leads a Care Group.",
+"Ghana work plan of 14 December 2026 and project narrative, version 8: a Neighbor Group of about 26 households, of which 15 at most are visited every month; a Care Group of about seven Leader Neighbors and their Trainer; two Care Group meetings a month of 90 to 120 minutes; the monthly lesson for people in care and their families; six hours a week or less; a modest stipend; the Trainer goes with Leader Neighbors on visits and brings the connection for the tablets.",
+"CBIO CMD flipcharts, Lesson A, \"Your Work as a Leader Neighbor\" (draft of November 2026): learn, then share.",
+"Lessons m04-c1, m15-l1 and m15-l3 of this course."
+],
+"unverified": [
+"The four tasks given to a Leader Neighbor (come, teach, visit, record) and to a Trainer (teach, listen, go with them, record) were worded for this lesson.",
+"What this lesson says about the stipend (that it is thanks for time given and has an end date that the Trainer or Promoter will explain) is the course's own wording. No amount is given. For review by the project lead.",
+"The answer on a Leader Neighbor who stops (her tablet and blood pressure machine pass to the person chosen in her place) is the course's own.",
+"The four words \"small, near, often, short\" were chosen for listening and are not from the manual."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Care Groups, and your part.",
+"nar": "Hello again. I am your guide.\nA nurse cannot visit every home every month. No one person can. But every home can still be visited, and every person in care can still hear a health lesson each month. A Care Group makes this possible.\nThis lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).\nYou will learn what a Care Group is, how one lesson reaches every home, and what your part is.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "In a Care Group program, who teaches the lesson to each family?",
+"why": "A neighbor who lives close by. She is known, and she comes often.",
+"opts": [
+{
+"t": "A neighbor who lives close to the family",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The doctor at the hospital",
+"ok": false,
+"icon": "clinic"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who teaches the families?",
+"nar": "First, try a question. It is fine to get it wrong.\nIn a Care Group program, who teaches the lesson to each family? Tap one answer.\nThe first answer is: a neighbor who lives close to the family. The second answer is: the doctor at the hospital."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Two groups",
+"visual": {
+"type": "icon",
+"args": [
+"houses ; group"
+]
+},
+"cap": "A Neighbor Group. A Care Group.",
+"nar": "There are two kinds of group. Learn both names.\nA Neighbor Group is a group of homes that are close together. About twenty-six homes. The adults of those homes chose one of themselves to be their Leader Neighbor.\nA Care Group is a group of Leader Neighbors. About seven of them. They meet with their Trainer two times every month.\nSo a Leader Neighbor belongs to both. She lives in her Neighbor Group and serves it. And she sits in a Care Group with other Leader Neighbors, to learn and to share."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The Leader Neighbor and her homes",
+"visual": {
+"type": "icon",
+"args": [
+"volunteer ; houses"
+]
+},
+"cap": "Chosen by her neighbors. Close to every home.",
+"nar": "A Leader Neighbor has her own homes. They are the homes nearest to her. She can walk to each one.\nHer neighbors chose her. This is important. People listen to someone they chose.\nShe does not visit every home in the same way. Homes where a person has high blood pressure or diabetes, or may have it, she visits every month. Never more than fifteen such homes. The other homes she visits about three times a year.\nHer work is six hours a week or less. If it takes more, something is wrong, and she tells her Trainer.\nShe is not a nurse. She checks, she teaches, she encourages, and she refers."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "How one lesson reaches every home",
+"visual": {
+"type": "cascade",
+"args": [
+"The nurse teaches the Trainers ; Each Trainer teaches her Care Group ; Each Leader Neighbor teaches her Neighbor Group ; Home visits follow up the lesson"
+]
+},
+"cap": "Nurse, Trainer, Leader Neighbor, every home.",
+"nar": "See how one lesson travels.\nFirst, the nurse teaches the lesson to the Trainers. In the Register she is called the Promoter (nurse supervisor).\nThen each Trainer teaches it to her Care Group.\nThen each Leader Neighbor teaches it to the people in care in her Neighbor Group, and to their families.\nThen, at the home visits of that month, the Leader Neighbor asks each person how it is going.\nThink of seven Leader Neighbors. Each teaches about twelve people and their families. The Trainer taught seven people, and more than eighty families heard the lesson.\nOne month later, it happens again with a new lesson. There are twelve lessons, one for each month."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is the most homes one Leader Neighbor should visit every month?",
+"why": "Fifteen is the most. With more, she cannot visit them all well, and the work becomes too much.",
+"opts": [
+{
+"t": "Fifteen homes",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Fifty homes",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "One hundred homes",
+"ok": false,
+"icon": "warning"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "How many monthly homes?",
+"nar": "Here is a question.\nWhat is the most homes one Leader Neighbor should visit every month? Tap one answer.\nThe first answer is: fifty homes. The second answer is: fifteen homes. The third answer is: one hundred homes."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "If you are a Leader Neighbor: four tasks",
+"visual": {
+"type": "steps",
+"args": [
+"Come to both Care Group meetings ; Teach the month's lesson to your Neighbor Group ; Visit your homes ; Record on the tablet"
+]
+},
+"cap": "Come. Teach. Visit. Record.",
+"nar": "If you are a Leader Neighbor, you have four tasks each month.\nOne. Come. Come to both meetings of your Care Group. At the first you learn the new lesson. At the second you go through your referrals and your problems with your Trainer.\nTwo. Teach. Teach the month's lesson to the people in care in your Neighbor Group, and their families.\nThree. Visit. Make your home visits. The tablet shows you who is due.\nFour. Record. Record each visit and each lesson on your tablet. At the Care Group meeting your tablet connects, and your records are sent.\nIf something is urgent, do not wait for the meeting. Phone your Trainer."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "If you are a Trainer: four tasks",
+"visual": {
+"type": "steps",
+"args": [
+"Teach the lesson at the first meeting ; Listen: referrals and problems at the second ; Go with your Leader Neighbors ; Record each meeting"
+]
+},
+"cap": "Teach. Listen. Go with them. Record.",
+"nar": "If you are a Trainer, you have four tasks with your Care Group.\nOne. Teach. At the first meeting of the month, you lead the new lesson. Every Leader Neighbor practises teaching it before she leaves.\nTwo. Listen. At the second meeting, you go through every open referral together. You ask each Leader Neighbor what has been hard.\nThree. Go with them. Between meetings, you go with two to four Leader Neighbors on their home visits. You watch, and afterward you help each one do it better.\nFour. Record. After each meeting you record who came. You bring the connection, so that every tablet sends its records.\nAnd you tell the nurse the same day about anything urgent that a Leader Neighbor phones to you."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "The time you give",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; heart"
+]
+},
+"cap": "A few hours, given to your neighbors.",
+"nar": "This work is a few hours each week, given to the families near you.\nThe project gives Leader Neighbors and Trainers a small stipend. It is thanks for your time. It is not a wage. The project has an end date, and the stipend will change before that date. Your Trainer or the nurse will tell you plainly when and how. Ask if you are not sure.\nYou gain other things, and these can last. You learn new skills. You see neighbors get well and stay well. And people come to respect you.\nOne rule protects you. If the work grows beyond what was agreed, say so. The project should make the work smaller again. It should not ask you for more and more."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "What makes a good Care Group",
+"visual": {
+"type": "icon",
+"args": [
+"check ; group"
+]
+},
+"cap": "Small, near, often, short.",
+"nar": "Four words help you remember what makes a good Care Group.\nSmall. About seven Leader Neighbors in a Care Group. No more than fifteen monthly homes for each.\nNear. Each Leader Neighbor lives among her homes.\nOften. The Care Group meets two times a month. Each person in care is visited every month.\nShort. A meeting is two hours or less.\nIf a Leader Neighbor has too many monthly homes, she tells her Trainer. The nurse and the coordinator will find a way to share them."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "A Leader Neighbor sends a man to the health facility for a warning sign. When does she tell her Trainer?",
+"why": "Today. Urgent news does not wait for the meeting or for the tablet to connect.",
+"opts": [
+{
+"t": "Today, by phone",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "At the meeting next week",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "She does not tell her",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How often does a Care Group meet?",
+"why": "Two times a month. The first meeting is for the new lesson. The second is for referrals and problems.",
+"opts": [
+{
+"t": "Two times a month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Once a year",
+"ok": false,
+"icon": "book"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Something urgent.",
+"nar": "Here are two questions.\nA Leader Neighbor sends a man to the health facility for a warning sign. The next Care Group meeting is in one week. When does she tell her Trainer? Tap one answer.\nThe first answer is: at the meeting next week. The second answer is: today, by phone. The third answer is: she does not tell her."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a Leader Neighbor has twenty monthly homes?",
+"a": "That is too many. She tells her Trainer. The Trainer tells the nurse. Some homes can go to a neighboring Leader Neighbor, or the Neighbor Group can be divided."
+},
+{
+"q": "What if a Leader Neighbor wants to stop?",
+"a": "Her Trainer thanks her and asks kindly why. If she still wishes to stop, her Neighbor Group chooses another person. Her tablet and her blood pressure machine go to the new Leader Neighbor."
+},
+{
+"q": "What if someone asks you for more than was agreed?",
+"a": "Listen, and count the hours the work takes now. If it has grown too big, tell your Trainer or the nurse. Do not agree to more on your own."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is a Care Group?",
+"why": "About seven Leader Neighbors. They learn the lesson together, and each one teaches her own neighbors.",
+"opts": [
+{
+"t": "A group of Leader Neighbors who meet with their Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "A room in the health facility",
+"ok": false,
+"icon": "clinic"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is a Neighbor Group?",
+"why": "About twenty-six homes. The adults chose their Leader Neighbor.",
+"opts": [
+{
+"t": "A group of homes close together, served by one Leader Neighbor",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "All the nurses of the clinic",
+"ok": false,
+"icon": "group"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "Who chooses the Leader Neighbor?",
+"why": "Her neighbors choose her. People listen to someone they chose.",
+"opts": [
+{
+"t": "Her neighbors",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "The person who pays most",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How long is a Care Group meeting?",
+"why": "Two hours or less. Short meetings respect everyone's time.",
+"opts": [
+{
+"t": "Two hours or less",
+"ok": true,
+"icon": "sun"
+},
+{
+"t": "All day",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How does one lesson reach every home?",
+"why": "A few people are taught. They teach many.",
+"opts": [
+{
+"t": "The Trainer teaches the Leader Neighbors, and each one teaches her neighbors",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The nurse walks to every home herself",
+"ok": false,
+"icon": "road"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How many hours a week should a Leader Neighbor's work take?",
+"why": "Six hours a week or less. If it takes more, she tells her Trainer.",
+"opts": [
+{
+"t": "Six hours or less",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Thirty hours",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What happens at the second Care Group meeting of the month?",
+"why": "Every referral is followed until the person has been seen.",
+"opts": [
+{
+"t": "The group goes through every open referral and the problems of the month",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Nothing. It is a rest day",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What does a Trainer do between meetings?",
+"why": "She watches, and afterward she helps each one do it better.",
+"opts": [
+{
+"t": "She goes with two to four Leader Neighbors on their home visits",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "She waits for the next meeting",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "When do a Leader Neighbor's records reach her Trainer?",
+"why": "This is one reason to come to every meeting. Urgent news goes by phone.",
+"opts": [
+{
+"t": "When her tablet connects, usually at the Care Group meeting",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "road"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember four words: small, near, often, short.\nIf you are a Leader Neighbor, your next lesson shows you how to lead the lesson for your Neighbor Group, step by step.\nIf you are a Trainer, your next lesson is about leading the Care Group meeting and helping your Leader Neighbors."
+}
+],
+"module": 15,
+"title": "What a Care Group is and your part in it",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1097
+}
