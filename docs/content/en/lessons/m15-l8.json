@@ -1,0 +1,799 @@
+{
+"id": "m15-l8",
+"comps": [
+"15.11"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 16 with its handout (what sustainability means; three kinds of thing that can last; the parts of Care Groups that might continue; examples from Burundi, Rwanda and Mozambique; savings groups; preparing communities for the end of a project).",
+"CBIO Lecture Transcripts, Lecture 10, 29:45 to 45:12 (Tom Davis, Henry Perry and colleagues): two follow-up studies in Mozambique; not overworking volunteers; why volunteers are not paid; telling volunteers from the start that the project will leave; a Ministry needs someone with time to support Care Groups.",
+"Ghana work plan of 14 December 2026 and project narrative, version 8: twelve months of field work in a project of eighteen; Promoters who are nurses of the health service; clinic staff who record in the same Register; the stipend lowered in the last three months and continued for a short time afterward to test whether the work goes on; congregations asked to carry recognition and support for health insurance premiums, and to host support groups, cooking demonstrations and walking groups; monthly totals for the district's health information system; medicines covered by the national health insurance.",
+"Lessons m15-l3 and m19-l1 of this course."
+],
+"unverified": [
+"The manual was read through a reading tool, in parts and in paraphrase. To check: in Burundi, Ministry of Health staff and community health workers led Care Groups in place of project staff with similar results; in Rwanda, Care Groups became 202 associations of which 23 (11 percent) were active six years after the project.",
+"The Mozambique follow-up findings (93 percent of volunteers still visiting after about two and a half and four and a half years) are as told in Lecture 10. The published studies were not read.",
+"All of this evidence is from Care Group programs for mothers and young children. No follow-up of Care Groups for high blood pressure or diabetes was found. The section on how long-term conditions differ (people stay in care for life; equipment, supplies and the Register must keep working) is the course's own reasoning. For review by the project lead.",
+"The advice to decide which contacts must not stop (that a person who is controlled and takes medicine daily may need less than a monthly visit, on a schedule a clinician has agreed) is the course's own and is not in the Ghana plan. For review by the project lead and a clinician.",
+"The list of seven conditions that help was assembled for this course from the manual's Lesson 16, Lecture 10 and the Ghana plan. No source gives such a list.",
+"The cases in the practice and the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"What can last: practices, people, activities",
+"Why long-term conditions make the question harder",
+"What the evidence shows, and what it does not",
+"Seven conditions that help"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. This is the last lesson of the Care Groups module.\nA project lasts a few years. High blood pressure and diabetes last for life. So the question is fair: when the project has gone, what remains?\nModule 19 looks at handover for a whole program. This lesson asks the question for Care Groups: for the Leader Neighbors (Care Group Volunteers), the Leader Neighbor Trainers (Care Group Promoters) who lead them, and the Promoters (nurse supervisors). You will see what can last, why long-term conditions make the question harder, what the evidence shows, the conditions that help, and how to prepare for the end from the first day.\nThe Ghana project is a demonstration of eighteen months, with twelve months of field work. It has built a test of this question into its own plan, and you will see how."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "A project will close in a year. Which step is most likely to help its Care Groups continue?",
+"why": "What the health service already does during the project, it can go on doing. A bonus ends with the project.",
+"opts": [
+{
+"t": "Having nurses of the health service supervise the Trainers now, as part of their own work",
+"ok": true
+},
+{
+"t": "Paying each Leader Neighbor a bonus in the final month, to thank her and keep her at work",
+"ok": false
+},
+{
+"t": "Telling the Leader Neighbors on the last day, so that they do not lose heart before the end",
+"ok": false
+},
+{
+"t": "Doubling the number of lessons in the final year, so that everything has been taught",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA project with Care Groups will close in one year. Which step is most likely to help the groups continue?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What can last",
+"visual": {
+"type": "steps",
+"args": [
+"Practices: less salt, medicine every day, going to the clinic ; Changes in the community: what is normal, who is respected, who helps whom ; Activities: visits, readings, lessons, referrals, reports"
+]
+},
+"table": [
+[
+"What might continue",
+"Depends mainly on"
+],
+[
+"People go on with the practices",
+"The people and their families"
+],
+[
+"Leader Neighbors go on visiting and measuring",
+"The Leader Neighbors, and a machine that works"
+],
+[
+"Care Groups go on meeting",
+"The Leader Neighbors, and someone to lead"
+],
+[
+"Referrals are received, and word comes back",
+"The clinic"
+],
+[
+"Medicines are in stock and can be paid for",
+"The health service and the insurance"
+],
+[
+"Workers are observed and supported",
+"The health service"
+],
+[
+"Records are kept and used",
+"Someone who keeps the tablets and the Register running"
+]
+],
+"nar": "The manual begins by asking what we mean. It names three kinds of thing that can last.\nThe first is practices. People who use less salt, take their medicine every day, and go to the clinic when it is time. If these continue, much of the purpose has been met, whatever happens to the groups.\nThe second is change in the community. What is thought normal: to know your numbers, to be checked, to speak of high blood pressure without shame. The standing of the people who served. The habit of neighbors helping one another.\nThe third is the activities themselves: visits, readings, lessons, referrals, supervision, reports.\nThe table lists what might continue and on whom each part mainly depends. Look down the right-hand side. Some parts depend only on families and Leader Neighbors. These are the most likely to last. Others need someone from outside the community: a person to lead meetings, a clinic to receive referrals, someone to replace a broken machine. These last only if someone takes them up.\nSo \"will Care Groups be sustained?\" is not one question. Ask it for each line."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Why long-term conditions make it harder",
+"points": [
+"Nobody graduates",
+"The work needs machines, batteries and medicine",
+"Stopping has a cost that can be counted"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Care Groups for mothers: A woman joins when she is pregnant, She leaves as her child grows, The group renews itself, Lessons can end and the practice remain",
+"",
+"Care Groups for long-term conditions: A person joins when the condition is found, The person stays in care for life, The number in care grows each year, Readings and medicine must go on"
+]
+},
+"nar": "Care Groups were first used for mothers and young children. There, one feature works in a program's favor. A woman joins when she becomes pregnant and leaves as her child grows. If the groups stop, the mothers who took part keep most of what they learned.\nWith high blood pressure and diabetes, three things are different.\nNobody graduates. A person found to have high blood pressure needs medicine and regular checks for life. The number of people in care grows as more are found. So the monthly work grows over time, and does not end.\nThe work needs things. A blood pressure machine with cuffs and batteries. A tablet. Test strips for the nurse. Medicine at the clinic, and an insurance card that is active. A volunteer with pictures can go on teaching for years. A Leader Neighbor with a broken machine cannot go on checking.\nAnd stopping has a cost. When visits stop, some people stop their medicine. Their blood pressure rises again, without any sign. Module 16 shows what that leads to.\nNone of this means that Care Groups for long-term conditions cannot last. It means that the question must be asked earlier and answered more exactly. Which contacts must go on every month, for whom, and who will see that they do?"
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What the evidence shows",
+"points": [
+"Mozambique: most volunteers still at work years later",
+"Burundi: Ministry staff led groups with similar results",
+"Rwanda: few groups survived a change of policy",
+"All three were programs for mothers and children"
+],
+"visual": {
+"type": "bars",
+"args": [
+"Mozambique: volunteers still visiting monthly, years later = 93 ; Rwanda: associations still active after six years = 11",
+"percent"
+]
+},
+"nar": "What has actually happened after projects ended? The sources give several cases, and they do not all point the same way.\nMozambique. Tom Davis describes two studies. One team went back about two and a half years, and again about four and a half years, after a project had closed. Ninety-three of every hundred volunteers were still visiting mothers at least once a month, and the practices were holding. A second study in another province found much the same. Those volunteers had never been paid.\nBurundi. In one project, staff of the Ministry of Health and its community health workers led the Care Groups in some areas, in place of project staff. The results were similar to those in areas led by the project.\nRwanda. A project turned its Care Groups into two hundred and two formal associations. After the project, a change in national policy made the volunteers' work harder. Six years later, twenty-three of the associations were still active: about one in nine.\nThe lesson of these cases is that volunteers will often go on, and that what surrounds them decides how long.\nNow the limit of this evidence. All three were programs for mothers and young children, with unpaid volunteers and no equipment. This course found no study of what remains after a Care Group project for high blood pressure or diabetes. The Ghana project is among the first to try the approach for these conditions.\nSo the project tests the question itself. In the last three months of field work it lowers the stipend to a level that local sources might keep paying. The stipend continues for a short time after the project ends. Then the project looks at whether visits, readings and meetings go on. Whatever it finds will be worth more than a prediction."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Seven conditions that help",
+"points": [
+"The first three are in the program's hands from the first day",
+"The last four need partners"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. The work stays light ; 2. Any pay is at a level someone can keep paying ; 3. People were told from the start that the project would end ; 4. Someone in the health service has time to support the groups ; 5. They stay linked to the clinic ; 6. The community values and recognizes them ; 7. The tools keep working"
+]
+},
+"nar": "From the manual, from the experience shared in the lectures and from the Ghana plan, this course draws seven conditions.\nOne. The work stays light. In Ghana the limit is six hours a week and fifteen monthly households. Tired volunteers stop.\nTwo. Any pay is at a level that someone can keep paying. The manual's rule is simpler: what was never paid can go on unpaid. A program that pays a stipend has taken on a harder task. It must find out, before it leaves, what level of support the community, the congregations or the health service can carry, and move to that level while it is still there to watch.\nThree. People were told the truth from the start. Tom Davis's words to volunteers: we will train you to do this, and then we will leave.\nFour. Someone in the health service has time to support the groups. Dr. Perry is clear that Care Groups need a person whose job this is. It is the condition most often missing. In Ghana the Promoters are nurses of the health service, and their time is the service's own contribution. That is a strength, if the service agrees that the work stays in their duties afterward.\nFive. They stay linked to the clinic. The clinic's staff know the Leader Neighbors. Referrals are received, and the result comes back. In Ghana the clinic records in the same Register.\nSix. The community values them. Leaders know who they are. In Ghana the congregations are asked to carry recognition afterward, and to host support groups, cooking demonstrations and walking groups.\nSeven. The tools keep working. Someone must replace a failed machine, buy batteries and test strips, and keep the tablets and the Register running. This condition has no parallel in a program that teaches with pictures alone. Name the person and the budget before the project ends.\nThe first three are in the program's hands from the first day. The last four need partners, and take time to build."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Other supports",
+"points": [
+"People in care can support one another",
+"Keep the health lesson and the savings separate"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Helps: Groups of people in care who meet to support one another, A savings group beside the Care Group, Help to keep the insurance card active, Leader Neighbors trained to train new ones",
+"",
+"Does not help: Turning the Care Group into a business, Tasks added until the work is a job, Records that no one will read"
+]
+},
+"nar": "The manual and the Ghana plan mention some further supports.\nGroups of people in care. People who live with the same condition can meet without a project: to walk together, to cook together, to remind one another about medicine and clinic days. In Ghana the congregations are asked to host such groups. A group like this needs very little from outside.\nSavings groups. In Burundi, well-established Care Groups invited their members to form savings groups, which met just before or after the Care Group meeting. People have a reason to keep meeting, and gain something for their households. The two are kept separate: the savings group has its own rules and its own time.\nHelp with insurance. Where medicine is covered by health insurance, an active card is what keeps a person on treatment. In Ghana the congregations are asked to help with premiums afterward. A savings group can serve the same purpose.\nLeader Neighbors who train Leader Neighbors. In the second half of a project, the manual suggests training experienced volunteers to prepare new ones. Then a group can replace a member without outside help.\nSome things do not help. Turning the Care Group itself into a business, so that the health lesson is crowded out. Adding tasks until the work is a job. Keeping records that no one will read after the project.\nThe Rwanda case is a reminder that a group can be well organized and still falter when the rules around it change. Keep the district health office close, so that changes of policy are known early."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Preparing from the first day",
+"points": [
+"The ending is planned, not discovered",
+"Decide which contacts must not stop"
+],
+"visual": {
+"type": "steps",
+"args": [
+"At the start: say when the project will end ; Throughout: work with the health service, not beside it ; From the middle: agree what the service and the community will carry ; Before the end: move to that level, and watch ; At the end: a public ceremony, and a clear word on who to turn to"
+]
+},
+"nar": "Put this in order of time.\nAt the start, say when the project will end. Say it to leaders, to the health office and to every Care Group. Repeat it often. In a project of eighteen months the end is never far away.\nThroughout, work with the health service. Use its nurses as supervisors where you can. Hold meetings at or near the clinic. Send the district the monthly totals it asks for, in its own format. Use the Ministry's own messages and materials where they exist.\nFrom the middle of the project, agree what the health service and the community will carry afterward. Be exact. Who will meet the Trainers, and how often? Who will replace a machine? Who will go on testing blood sugar, and where? A health service that can support one meeting a month may keep it up. One that is asked for more than it has time for will not.\nDecide, too, which contacts must not stop. A person whose blood pressure is controlled, and who takes medicine every day, may need less than a monthly visit. A person newly found, or not yet controlled, needs more. A lighter schedule that a clinician has agreed is better than a full one that ends.\nBefore the end, move to the level that can last, and watch what happens. This is what the lower stipend in Ghana's last three months is for.\nAt the end, hold a ceremony in each community. Give the certificates. Let people in care and leaders say in public what has changed. And tell everyone plainly whom the Leader Neighbors now turn to, and where a person in care goes for a check.\nTalk with your own staff as well. The manual notes that communities, and staff, feel uncertain as an end approaches. It is better spoken of than left unsaid.\nThen, if you can, go back after a year or two, and count."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: what depends on whom?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"15.11"
+],
+"q": "After the project: on whom does each part mainly depend?",
+"why": "Parts that depend only on families and Leader Neighbors are the most likely to last. The others last only if someone takes them up.",
+"cats": [
+"Families and Leader Neighbors",
+"Someone in the health service or a partner"
+],
+"items": [
+[
+"A family goes on cooking with less salt",
+0
+],
+[
+"A Leader Neighbor goes on visiting her neighbors in care",
+0
+],
+[
+"People in care walk together twice a week",
+0
+],
+[
+"A failed blood pressure machine is replaced",
+1
+],
+[
+"Referrals are received, and the result comes back",
+1
+],
+[
+"Trainers are observed and coached",
+1
+],
+[
+"Medicine is in stock at the clinic",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which condition is most often missing when Care Groups fade after a project?",
+"why": "Governments have found it hard to give a worker's time to this.",
+"opts": [
+{
+"t": "A person in the health service with time to support the groups",
+"ok": true
+},
+{
+"t": "Volunteers who are willing to go on with the visits",
+"ok": false
+},
+{
+"t": "Neighbors who are willing to go on attending the lessons",
+"ok": false
+},
+{
+"t": "Pictures for the remaining lessons",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "How do Care Groups for long-term conditions differ from Care Groups for mothers, when a project ends?",
+"why": "Nobody graduates, and the number in care grows.",
+"opts": [
+{
+"t": "People stay in care for life, so the readings, the medicine and the visits must go on",
+"ok": true
+},
+{
+"t": "Nothing differs. The same plan serves for both",
+"ok": false
+},
+{
+"t": "People with long-term conditions need no follow-up once they have been taught",
+"ok": false
+},
+{
+"t": "Volunteers for long-term conditions never stop",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "A project has ended. Sort each part of the work by whom it mainly depends on."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: the last six months",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"15.11"
+],
+"q": "Six months to go",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You meet the person in charge of the clinic and the district health officer.",
+"who": "District health officer",
+"say": "\"The Leader Neighbors are finding people we never saw. But my nurses have other duties. What do you propose?\"",
+"ch": [
+[
+"\"Let us write down each thing the nurses do for the project now, and agree which of them the service can keep. Could we try that level for the last three months, while we are still here to see what happens?\"",
+"trial"
+],
+[
+"\"At the end of the project we will hand everything to your two nurses.\"",
+"all"
+]
+]
+},
+"all": {
+"id": "all",
+"end": "bad",
+"title": "Too much, too late",
+"text": "On the last day the nurses are given seven Care Groups, the blood sugar testing and the Register, on top of their other duties, with no agreement on any of it. Within a few months the meetings have stopped."
+},
+"trial": {
+"id": "trial",
+"ctx": "You go through the list together. The nurses can meet the Trainers once a month and can check again the highest readings. They cannot come to every group lesson to test blood sugar.",
+"who": "Person in charge of the clinic",
+"say": "\"The testing could be done here, on one morning each week. But who replaces the machines when they fail, and who pays for the tablets?\"",
+"ch": [
+[
+"\"Those need a name and a budget line before we close. Let us put them to the district and to the congregations this month, and write down what each agrees to. And for the last three months the stipend goes to the level that can be kept.\"",
+"good"
+],
+[
+"\"We will leave all the tablets and machines behind, with the project's forms.\"",
+"forms"
+]
+]
+},
+"forms": {
+"id": "forms",
+"end": "bad",
+"title": "Equipment no one owns",
+"text": "Within a year a third of the machines have failed and no one has a budget to replace them. Leader Neighbors go on visiting, and cannot measure."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "A lighter program that the service and the community can carry",
+"text": "In the last three months the nurses meet the Trainers monthly, blood sugar is tested at the clinic on a set morning, and the congregations agree to recognize the Leader Neighbors each year. The district names an officer who holds spare machines. Each community holds a ceremony, and everyone knows whom to turn to."
+}
+}
+},
+{
+"type": "flip",
+"comp": [
+"15.1"
+],
+"q": "Recall Module 15. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What is a Care Group?",
+"A group of volunteers who meet regularly with a trained worker, each responsible for a small number of nearby households",
+"In Ghana, about seven Leader Neighbors meet their Trainer twice a month."
+],
+[
+"Which three feelings keep volunteers at work?",
+"Connected, valued and effective",
+"They hold whether or not there is a stipend."
+],
+[
+"Which step of a group lesson is most often skipped?",
+"The discussion of barriers and solutions",
+"It is what most separates a Care Group lesson from a health talk."
+],
+[
+"What score does the manual ask each worker to reach on the quality checklist?",
+"80 percent or more",
+"The Register sets 70 for Leader Neighbors and 80 for Trainers. One low score is one day."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to run Care Groups that meet the criteria?",
+"why": "",
+"levels": [
+"Not yet",
+"I could form the groups",
+"I could lead and observe meetings",
+"I could plan for the groups to last"
+],
+"tips": [
+"Start again with lesson 1 and the list of criteria in the job aid.",
+"Work out the Leader Neighbors and Care Groups for your own number of households, as in lesson 2.",
+"Observe one meeting with the checklist. Plan your feedback as in lesson 6.",
+"List what depends on the project today, and who could carry each thing later."
+]
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"meeting"
+]
+},
+"nar": "You coordinate a project with 7 Care Groups. Six months of field work remain. Two nurses of the health service are its Promoters. Choose what you do."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the health service has no nurse to spare?",
+"a": "Then agree the smallest link that can hold: for example, the Trainers meet a clinic nurse once a quarter, to go through open referrals and receive one message. Train strong Leader Neighbors to lead their own Care Groups. Be plain with everyone about what will not continue."
+},
+{
+"q": "What if Leader Neighbors ask who will pay the stipend after the project?",
+"a": "Be honest about what is known and what is not. Do not promise what you cannot keep. Remind them of what was said at the start. Work on the things that can last: recognition, the link with the clinic, and a savings group if they want one."
+},
+{
+"q": "What if another project arrives and wants to use the Leader Neighbors for a different purpose?",
+"a": "Welcome it if the work stays within their hours and they agree. Help the new project understand the limits: no more than fifteen monthly households, and no payment that will end without warning."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "blank",
+"comp": [
+"15.11"
+],
+"q": "Which three kinds of thing can last after a project, according to the manual?",
+"why": "If the practices continue, much of the purpose has been met.",
+"fields": [
+{
+"pre": "Practices, changes in the community, and",
+"post": ".",
+"ans": [
+"activities | activity"
+],
+"why": ""
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"15.11"
+],
+"q": "Match each country to what its experience showed.",
+"why": "Care Groups can last, and government workers can lead them. They also need a place in policy.",
+"pairs": [
+[
+"Mozambique",
+"Most volunteers were still visiting at least monthly, years after the projects ended"
+],
+[
+"Burundi",
+"Care Groups led by Ministry staff and community health workers gave results similar to those led by project staff"
+],
+[
+"Rwanda",
+"Well-organized groups can still fade when policy changes around them"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What is the limit of this evidence for a project on high blood pressure and diabetes?",
+"why": "No follow-up of Care Groups for long-term conditions was found. The Ghana project tests the question itself.",
+"opts": [
+{
+"t": "It all comes from programs for mothers and young children",
+"ok": true
+},
+{
+"t": "It all comes from one country",
+"ok": false
+},
+{
+"t": "It was collected by the projects' own volunteers",
+"ok": false
+},
+{
+"t": "There is no limit. It applies fully",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which of these helps Care Groups continue?",
+"why": "Tired volunteers stop.",
+"opts": [
+{
+"t": "Light work for volunteers",
+"ok": true
+},
+{
+"t": "Twenty-five monthly households for each volunteer",
+"ok": false
+},
+{
+"t": "A stipend that ends without warning",
+"ok": false
+},
+{
+"t": "No contact with the clinic",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What should Leader Neighbors be told at the start?",
+"why": "Honesty at the start prevents disappointment at the end.",
+"opts": [
+{
+"t": "That the project will train them and will then end",
+"ok": true
+},
+{
+"t": "That the project will stay as long as they work",
+"ok": false
+},
+{
+"t": "That the best of them will be hired later",
+"ok": false
+},
+{
+"t": "Nothing about what happens when it ends",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What does a health service need in order to support Care Groups?",
+"why": "This is the condition most often missing.",
+"opts": [
+{
+"t": "A person with time for it, as part of her duties",
+"ok": true
+},
+{
+"t": "A new hospital in each district",
+"ok": false
+},
+{
+"t": "A motorbike for each volunteer",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "How does the Ghana project test whether the work can last?",
+"why": "Move to the level that can last while you are still there to see.",
+"opts": [
+{
+"t": "It lowers the stipend in the last three months to a level that might be kept up, and watches what happens",
+"ok": true
+},
+{
+"t": "It stops all visits for three months",
+"ok": false
+},
+{
+"t": "It asks the households to pay for each visit",
+"ok": false
+},
+{
+"t": "It does not test this",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which condition applies to Care Groups for long-term conditions and has no parallel in a program that teaches with pictures alone?",
+"why": "Name the person and the budget before the project ends.",
+"opts": [
+{
+"t": "The tools keep working: machines, batteries, test strips, tablets and the Register",
+"ok": true
+},
+{
+"t": "The community values the volunteers",
+"ok": false
+},
+{
+"t": "The work stays light",
+"ok": false
+},
+{
+"t": "People were told the truth from the start",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Why is ending a program for long-term conditions harder than ending one for mothers and children?",
+"why": "Decide which contacts must not stop, and who will see that they go on.",
+"opts": [
+{
+"t": "People stay in care for life, and when visits stop some stop their medicine",
+"ok": true
+},
+{
+"t": "Long-term conditions are less serious",
+"ok": false
+},
+{
+"t": "Volunteers for long-term conditions are older",
+"ok": false
+},
+{
+"t": "It is not harder",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "How can a group of people in care help after a project?",
+"why": "In Ghana the congregations are asked to host such groups.",
+"opts": [
+{
+"t": "Its members walk, cook and remind one another about medicine, with very little help from outside",
+"ok": true
+},
+{
+"t": "It takes the place of the clinic",
+"ok": false
+},
+{
+"t": "It decides each member's medicine",
+"ok": false
+},
+{
+"t": "It cannot help. Only staff can support people in care",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What should happen in each community at the end of a project?",
+"why": "Celebrate what was achieved, and say what happens next.",
+"opts": [
+{
+"t": "A public ceremony, and a clear word on whom the Leader Neighbors and the people in care now turn to",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "The tablets are collected without a word",
+"ok": false
+},
+{
+"t": "The Leader Neighbors are thanked and told that their work has ended",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "The health service can support a meeting with the Trainers once a month, and no more. What should the project do?",
+"why": "Adjust the program to what the health service can carry.",
+"opts": [
+{
+"t": "Accept it, and plan around it. A lighter program that lasts is better than a full one that stops",
+"ok": true
+},
+{
+"t": "Insist on the full program. Nothing should be changed for a handover",
+"ok": false
+},
+{
+"t": "Give up on the handover",
+"ok": false
+},
+{
+"t": "Pay the nurses a top-up from the project's last funds",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 15 has the seven conditions and the steps for preparing the end of a project.\nThis is the end of Module 15 for coordinators, managers and Promoters. Unit test 6 follows. The team study guide helps you plan your own Care Groups."
+}
+],
+"module": 15,
+"title": "Sustaining Care Groups",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1885
+}

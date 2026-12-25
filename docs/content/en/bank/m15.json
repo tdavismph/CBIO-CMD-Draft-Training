@@ -2693,5 +2693,365 @@
 "M",
 "N"
 ]
+},
+{
+"type": "blank",
+"comp": [
+"15.11"
+],
+"q": "Which three kinds of thing can last after a project, according to the manual?",
+"why": "If the practices continue, much of the purpose has been met.",
+"fields": [
+{
+"pre": "Practices, changes in the community, and",
+"post": ".",
+"ans": [
+"activities | activity"
+],
+"why": ""
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"15.11"
+],
+"q": "Match each country to what its experience showed.",
+"why": "Care Groups can last, and government workers can lead them. They also need a place in policy.",
+"pairs": [
+[
+"Mozambique",
+"Most volunteers were still visiting at least monthly, years after the projects ended"
+],
+[
+"Burundi",
+"Care Groups led by Ministry staff and community health workers gave results similar to those led by project staff"
+],
+[
+"Rwanda",
+"Well-organized groups can still fade when policy changes around them"
+]
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What is the limit of this evidence for a project on high blood pressure and diabetes?",
+"why": "No follow-up of Care Groups for long-term conditions was found. The Ghana project tests the question itself.",
+"opts": [
+{
+"t": "It all comes from programs for mothers and young children",
+"ok": true
+},
+{
+"t": "It all comes from one country",
+"ok": false
+},
+{
+"t": "It was collected by the projects' own volunteers",
+"ok": false
+},
+{
+"t": "There is no limit. It applies fully",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which of these helps Care Groups continue?",
+"why": "Tired volunteers stop.",
+"opts": [
+{
+"t": "Light work for volunteers",
+"ok": true
+},
+{
+"t": "Twenty-five monthly households for each volunteer",
+"ok": false
+},
+{
+"t": "A stipend that ends without warning",
+"ok": false
+},
+{
+"t": "No contact with the clinic",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What should Leader Neighbors be told at the start?",
+"why": "Honesty at the start prevents disappointment at the end.",
+"opts": [
+{
+"t": "That the project will train them and will then end",
+"ok": true
+},
+{
+"t": "That the project will stay as long as they work",
+"ok": false
+},
+{
+"t": "That the best of them will be hired later",
+"ok": false
+},
+{
+"t": "Nothing about what happens when it ends",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What does a health service need in order to support Care Groups?",
+"why": "This is the condition most often missing.",
+"opts": [
+{
+"t": "A person with time for it, as part of her duties",
+"ok": true
+},
+{
+"t": "A new hospital in each district",
+"ok": false
+},
+{
+"t": "A motorbike for each volunteer",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "How does the Ghana project test whether the work can last?",
+"why": "Move to the level that can last while you are still there to see.",
+"opts": [
+{
+"t": "It lowers the stipend in the last three months to a level that might be kept up, and watches what happens",
+"ok": true
+},
+{
+"t": "It stops all visits for three months",
+"ok": false
+},
+{
+"t": "It asks the households to pay for each visit",
+"ok": false
+},
+{
+"t": "It does not test this",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which condition applies to Care Groups for long-term conditions and has no parallel in a program that teaches with pictures alone?",
+"why": "Name the person and the budget before the project ends.",
+"opts": [
+{
+"t": "The tools keep working: machines, batteries, test strips, tablets and the Register",
+"ok": true
+},
+{
+"t": "The community values the volunteers",
+"ok": false
+},
+{
+"t": "The work stays light",
+"ok": false
+},
+{
+"t": "People were told the truth from the start",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Why is ending a program for long-term conditions harder than ending one for mothers and children?",
+"why": "Decide which contacts must not stop, and who will see that they go on.",
+"opts": [
+{
+"t": "People stay in care for life, and when visits stop some stop their medicine",
+"ok": true
+},
+{
+"t": "Long-term conditions are less serious",
+"ok": false
+},
+{
+"t": "Volunteers for long-term conditions are older",
+"ok": false
+},
+{
+"t": "It is not harder",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "How can a group of people in care help after a project?",
+"why": "In Ghana the congregations are asked to host such groups.",
+"opts": [
+{
+"t": "Its members walk, cook and remind one another about medicine, with very little help from outside",
+"ok": true
+},
+{
+"t": "It takes the place of the clinic",
+"ok": false
+},
+{
+"t": "It decides each member's medicine",
+"ok": false
+},
+{
+"t": "It cannot help. Only staff can support people in care",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What should happen in each community at the end of a project?",
+"why": "Celebrate what was achieved, and say what happens next.",
+"opts": [
+{
+"t": "A public ceremony, and a clear word on whom the Leader Neighbors and the people in care now turn to",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "The tablets are collected without a word",
+"ok": false
+},
+{
+"t": "The Leader Neighbors are thanked and told that their work has ended",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "The health service can support a meeting with the Trainers once a month, and no more. What should the project do?",
+"why": "Adjust the program to what the health service can carry.",
+"opts": [
+{
+"t": "Accept it, and plan around it. A lighter program that lasts is better than a full one that stops",
+"ok": true
+},
+{
+"t": "Insist on the full program. Nothing should be changed for a handover",
+"ok": false
+},
+{
+"t": "Give up on the handover",
+"ok": false
+},
+{
+"t": "Pay the nurses a top-up from the project's last funds",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
 }
 ]
