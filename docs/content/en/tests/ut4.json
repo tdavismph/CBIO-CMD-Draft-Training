@@ -1,0 +1,566 @@
+{
+"id": "ut4",
+"title": "Unit test: events and home visits",
+"draw": 10,
+"items": [
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A widow on a Leader Neighbor's monthly list goes to live with her son in another region. The Leader Neighbor keeps recording \"nobody home\" each month. What is wrong?",
+"why": "Moves are vital events. Record a move as soon as it is known.",
+"opts": [
+{
+"t": "The move should be recorded: otherwise the list shows a visit that cannot be made, and the reports count her as not visited or lost from care",
+"ok": true
+},
+{
+"t": "Nothing. \"Nobody home\" is correct",
+"ok": false
+},
+{
+"t": "She should be recorded as having died",
+"ok": false
+},
+{
+"t": "The household should be given to another Leader Neighbor",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A family says of a man who died at home: \"He was weak for some days. We do not know what it was.\" What does the Leader Neighbor record as the cause?",
+"why": "The cause is recorded as the family reports it. The death is recorded whatever its cause.",
+"opts": [
+{
+"t": "Not known",
+"ok": true
+},
+{
+"t": "Stroke, since he had high blood pressure",
+"ok": false
+},
+{
+"t": "Heart attack, since it is common",
+"ok": false
+},
+{
+"t": "She leaves the death unrecorded until a cause is found",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "A Leader Neighbor hears on Monday that a man on her list had a stroke on Sunday and is in hospital. What should she do that day?",
+"why": "Record it close to the day, and tell the Trainer the same day. He will be followed as a survivor when he comes home.",
+"opts": [
+{
+"t": "Record the stroke on his page and tell her Trainer",
+"ok": true
+},
+{
+"t": "Wait for her next monthly visit to the household",
+"ok": false
+},
+{
+"t": "Wait for the Care Group meeting in ten days",
+"ok": false
+},
+{
+"t": "Nothing, since the hospital is treating him",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"13.4"
+],
+"q": "The district health office says that about 14 of every 1,000 adults aged 35 or older die each year. A project follows 1,500 such adults. About how many deaths should it expect in a year?",
+"why": "1,500 x 14 / 1,000 = 21. The rate here is invented. If a project recorded 5, deaths are being missed.",
+"fields": [
+{
+"label": "Deaths expected in a year",
+"ans": 21.0,
+"tol": 0.5,
+"unit": "deaths"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "Four Care Group areas of similar size record 4, 6, 5 and 0 deaths in a year. The area with none also has no hospital admissions on record. What should the Promoter conclude?",
+"why": "An area that reports nothing is far more often an area where nobody is asking.",
+"opts": [
+{
+"t": "Events are probably being missed there, and she should go and find out why",
+"ok": true
+},
+{
+"t": "That area has the best care",
+"ok": false
+},
+{
+"t": "The differences are chance, and nothing need be done",
+"ok": false
+},
+{
+"t": "The other three areas are over-reporting",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "A man aged 63 on the register has had no contact with the project for seven months. What is the supervisor's first step?",
+"why": "The list of people not seen finds moves and deaths that nobody recorded.",
+"opts": [
+{
+"t": "Ask his Leader Neighbor about him by name: has he refused, been missed, moved or died?",
+"ok": true
+},
+{
+"t": "Remove him from the register",
+"ok": false
+},
+{
+"t": "Assume he is well",
+"ok": false
+},
+{
+"t": "Wait for the survey at the end",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "A man who was in care has died. His prayers of remembrance end next week. His Leader Neighbor offers to ask the family \"what happened\" tomorrow, since she visits anyway. What should the Promoter decide?",
+"why": "Not in the first days of mourning. And the story nearly always touches the Leader Neighbor's own visits, so the family may hold back with her.",
+"opts": [
+{
+"t": "Wait until the family is ready, and go herself with the Trainer; the Leader Neighbor introduces them",
+"ok": true
+},
+{
+"t": "Let the Leader Neighbor ask tomorrow",
+"ok": false
+},
+{
+"t": "Skip the conversation, because the family is grieving",
+"ok": false
+},
+{
+"t": "Send a written form to the family",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "Before visiting the family, the nurse opens the man's record. Why?",
+"why": "A census-based project already knows much of the long road. She goes to the family to learn what the record cannot show.",
+"opts": [
+{
+"t": "To write down the dates of his readings, referrals, clinic visits and answers about medicine, which show where on the way to control he was lost",
+"ok": true
+},
+{
+"t": "To decide who was at fault",
+"ok": false
+},
+{
+"t": "To prepare a list of the family's mistakes",
+"ok": false
+},
+{
+"t": "There is no reason to",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "During the conversation the widow says: \"If I had taken him that night, would he be alive?\" What does the nurse say?",
+"why": "A review never assigns fault. It looks for what can be changed for the next family.",
+"opts": [
+{
+"t": "\"You did what anyone would have done with what you knew. We are asking so that other families will know the signs sooner.\"",
+"ok": true
+},
+{
+"t": "\"Yes. You waited too long.\"",
+"ok": false
+},
+{
+"t": "\"It was the clinic's fault.\"",
+"ok": false
+},
+{
+"t": "She says nothing and writes it down",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"13.7"
+],
+"q": "A woman's speech slurred at 9 in the evening. The family decided to go to hospital at 7 the next morning, reached it at 8, and she was treated at 11. Work out the delays in hours.",
+"why": "9 in the evening to 7 in the morning is 10 hours. 7 to 8 is 1 hour. 8 to 11 is 3 hours. Most of the time was lost at home, in the night.",
+"fields": [
+{
+"label": "From the first signs to the decision to go",
+"ans": 10.0,
+"tol": 0.5,
+"unit": "hours"
+},
+{
+"label": "From the decision to reaching the hospital",
+"ans": 1.0,
+"tol": 0.5,
+"unit": "hours"
+},
+{
+"label": "From reaching the hospital to treatment",
+"ans": 3.0,
+"tol": 0.5,
+"unit": "hours"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "In four of six reviews, the family waited many hours at home because they did not know the signs of a stroke. What should the review meeting agree?",
+"why": "Several stories with the same gap are a pattern, and a pattern calls for an action.",
+"opts": [
+{
+"t": "One or two actions, each with a person and a date: for example, every Leader Neighbor goes through the signs and the household emergency plan at her next visits",
+"ok": true
+},
+{
+"t": "That families are careless",
+"ok": false
+},
+{
+"t": "To hold more reviews before doing anything",
+"ok": false
+},
+{
+"t": "To stop reviewing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A man never diagnosed has a first reading of 172 over 106 at a screening visit. He feels well. What follows?",
+"why": "At 160 over 100 or more, the second reading is due within seven days. Raised again on another day leads to a referral.",
+"opts": [
+{
+"t": "A second reading within 7 days, by the Promoter or the Leader Neighbor",
+"ok": true
+},
+{
+"t": "A second reading in four months",
+"ok": false
+},
+{
+"t": "A routine referral today",
+"ok": false
+},
+{
+"t": "Nothing, since he feels well",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A woman on treatment was seen at the clinic two weeks ago, and her medicine was changed. Today her reading is 146 over 92, with no warning sign, and she takes her medicine every day. Does the Register make a new routine referral?",
+"why": "No new routine referral is made for a person seen at the facility in the last 30 days. A warning sign or a very high reading would still be acted on.",
+"opts": [
+{
+"t": "No. She was seen within the last 30 days",
+"ok": true
+},
+{
+"t": "Yes, at once",
+"ok": false
+},
+{
+"t": "Yes, as an emergency",
+"ok": false
+},
+{
+"t": "Only if she asks",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"14.4"
+],
+"q": "A Leader Neighbor has these four on her Today list. Put them in the order to see them.",
+"why": "Open urgent referrals first, then second readings due within seven days, then the other monthly visits, then screening visits.",
+"steps": [
+"A man referred five days ago at 186 over 112, who has not yet gone",
+"A woman never diagnosed whose first reading three days ago was 162 over 100",
+"A man in care with no problem recorded last month",
+"A household due a screening visit"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "A Leader Neighbor made 22 visits this month, all to screening households. Three Priority cards were not touched. What should her Trainer say?",
+"why": "Look at how the list is worked, and not only at how many visits were made.",
+"opts": [
+{
+"t": "The number of visits is good, and the order is wrong: Priority comes first, every time",
+"ok": true
+},
+{
+"t": "Well done. Twenty-two visits is more than planned",
+"ok": false
+},
+{
+"t": "She should make fewer visits",
+"ok": false
+},
+{
+"t": "Priority cards can wait until the screening visits are finished",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "At a monthly visit a man says: \"On Tuesday the left side of my face felt heavy and my words came out wrong. It passed in twenty minutes.\" Today is Friday. His reading is 138 over 86. What follows?",
+"why": "Signs of a stroke that passed within the last seven days are a warning. A full stroke often follows within days.",
+"opts": [
+{
+"t": "An emergency: he goes to the health facility today, and the Promoter is called",
+"ok": true
+},
+{
+"t": "Nothing, because it passed and the reading is normal",
+"ok": false
+},
+{
+"t": "A second reading next month",
+"ok": false
+},
+{
+"t": "A routine referral for some time this month",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A woman in care says she has taken no tablets for two weeks because the dispensary had none. What does the Register do?",
+"why": "An empty shelf is the system's problem. The Leader Neighbor carries the Promoter's answer back to her.",
+"opts": [
+{
+"t": "It makes no referral for the missed medicine and sends the report to the Promoter, who asks at the dispensary",
+"ok": true
+},
+{
+"t": "It refers her back to the clinic as not taking her medicine",
+"ok": false
+},
+{
+"t": "It removes her from the monthly list",
+"ok": false
+},
+{
+"t": "It tells her to borrow tablets",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A referral was made three weeks ago. The man says he went, and the clinic has no record of it. Can the Leader Neighbor close the referral?",
+"why": "A Leader Neighbor records follow-up. The Trainer asks the clinic to check its records.",
+"opts": [
+{
+"t": "No. She records what he says, and the referral stays open until the clinic records the visit or a Trainer or Promoter closes it",
+"ok": true
+},
+{
+"t": "Yes, since he says he went",
+"ok": false
+},
+{
+"t": "Yes, after one more week",
+"ok": false
+},
+{
+"t": "No, and she should make a second referral",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A man in care keeps eating very salty food. He says: \"My wife cooks. I eat what I am given.\" What should the Leader Neighbor do?",
+"why": "Bring in the person who decides. Then agree on one small action that she chooses.",
+"opts": [
+{
+"t": "Praise what he does well, and ask whether his wife can join the talk",
+"ok": true
+},
+{
+"t": "Explain again, more firmly, that salt is dangerous",
+"ok": false
+},
+{
+"t": "Tell him to cook for himself",
+"ok": false
+},
+{
+"t": "Stop raising the matter",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"14.8"
+],
+"q": "A Leader Neighbor has 14 households on monthly visits and 12 on screening visits, each about three times a year. About how many households does she visit in a month?",
+"why": "14 monthly households, plus 12 x 3 / 12 = 3 screening households. 14 + 3 = 17.",
+"fields": [
+{
+"label": "Households to visit in a month",
+"ans": 17.0,
+"tol": 0.5,
+"unit": "households"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "After the census, one Leader Neighbor has 21 households on her monthly list. The limit is 15. What should be done before visits begin?",
+"why": "Check each worker's load before the first visit. A list that cannot be finished ends with a volunteer who stops.",
+"opts": [
+{
+"t": "Reduce or support her load: the Administrator moves some households to a neighboring group, or her Trainer gives her extra help",
+"ok": true
+},
+{
+"t": "Nothing. She can try",
+"ok": false
+},
+{
+"t": "Tell her to visit only the first 15",
+"ok": false
+},
+{
+"t": "Tell her to make each visit shorter and skip the readings",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"14.9"
+],
+"q": "In one Care Group area, 54 of 72 households on monthly visits were visited in full this month. What is the coverage?",
+"why": "54 / 72 = 0.75, or 75 percent. Then ask for the names of the 18 that were not.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "A project reports 80 percent of monthly households visited in full. By area the figures are 92, 90 and 55 percent. What should the coordinator do?",
+"why": "A whole-project figure can hide a failing area. The same records give the names.",
+"opts": [
+{
+"t": "Go to the area at 55 percent, and find out which households were missed and whose lists they are on",
+"ok": true
+},
+{
+"t": "Report 80 percent and take no further step",
+"ok": false
+},
+{
+"t": "Ask every area to work harder",
+"ok": false
+},
+{
+"t": "Lower the target",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 13 and 14. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}

@@ -1,0 +1,161 @@
+title: Unit test 4: Modules 13 and 14
+draw: 10
+comps: 13.1, 13.3, 13.4, 13.6, 13.7, 14.3, 14.4, 14.5, 14.6, 14.8, 14.9
+source: The lessons of Modules 13 and 14 and the sources listed in them. Every case in this test was written for the course.
+unverified: The cases and their figures are invented. The keyed answers apply what the lessons teach. The clinical rules in the answers are the CMD Register's working rules of December 2026, which have not had clinical review. The answers on the review after a death or a stroke (13.6, 13.7) rest on a lesson that is the course's own proposal.
+
+== intro | Unit test 4
+N: This test covers Modules 13 and 14. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases.
+
+== check | Cases
+N: Read each case and choose the best answer.
+MCQ[13.1]: A widow on a Leader Neighbor's monthly list goes to live with her son in another region. The Leader Neighbor keeps recording "nobody home" each month. What is wrong?
++ The move should be recorded: otherwise the list shows a visit that cannot be made, and the reports count her as not visited or lost from care
+- Nothing. "Nobody home" is correct
+- She should be recorded as having died
+- The household should be given to another Leader Neighbor
+! Moves are vital events. Record a move as soon as it is known.
+
+MCQ[13.1]: A family says of a man who died at home: "He was weak for some days. We do not know what it was." What does the Leader Neighbor record as the cause?
++ Not known
+- Stroke, since he had high blood pressure
+- Heart attack, since it is common
+- She leaves the death unrecorded until a cause is found
+! The cause is recorded as the family reports it. The death is recorded whatever its cause.
+
+MCQ[13.3]: A Leader Neighbor hears on Monday that a man on her list had a stroke on Sunday and is in hospital. What should she do that day?
++ Record the stroke on his page and tell her Trainer
+- Wait for her next monthly visit to the household
+- Wait for the Care Group meeting in ten days
+- Nothing, since the hospital is treating him
+! Record it close to the day, and tell the Trainer the same day. He will be followed as a survivor when he comes home.
+
+CALC[13.4]: The district health office says that about 14 of every 1,000 adults aged 35 or older die each year. A project follows 1,500 such adults. About how many deaths should it expect in a year?
+? Deaths expected in a year = 21 ~ 0.5 | deaths
+! 1,500 x 14 / 1,000 = 21. The rate here is invented. If a project recorded 5, deaths are being missed.
+
+MCQ[13.4]: Four Care Group areas of similar size record 4, 6, 5 and 0 deaths in a year. The area with none also has no hospital admissions on record. What should the Promoter conclude?
++ Events are probably being missed there, and she should go and find out why
+- That area has the best care
+- The differences are chance, and nothing need be done
+- The other three areas are over-reporting
+! An area that reports nothing is far more often an area where nobody is asking.
+
+MCQ[13.4]: A man aged 63 on the register has had no contact with the project for seven months. What is the supervisor's first step?
++ Ask his Leader Neighbor about him by name: has he refused, been missed, moved or died?
+- Remove him from the register
+- Assume he is well
+- Wait for the survey at the end
+! The list of people not seen finds moves and deaths that nobody recorded.
+
+MCQ[13.6]: A man who was in care has died. His prayers of remembrance end next week. His Leader Neighbor offers to ask the family "what happened" tomorrow, since she visits anyway. What should the Promoter decide?
++ Wait until the family is ready, and go herself with the Trainer; the Leader Neighbor introduces them
+- Let the Leader Neighbor ask tomorrow
+- Skip the conversation, because the family is grieving
+- Send a written form to the family
+! Not in the first days of mourning. And the story nearly always touches the Leader Neighbor's own visits, so the family may hold back with her.
+
+MCQ[13.6]: Before visiting the family, the nurse opens the man's record. Why?
++ To write down the dates of his readings, referrals, clinic visits and answers about medicine, which show where on the way to control he was lost
+- To decide who was at fault
+- To prepare a list of the family's mistakes
+- There is no reason to
+! A census-based project already knows much of the long road. She goes to the family to learn what the record cannot show.
+
+MCQ[13.6]: During the conversation the widow says: "If I had taken him that night, would he be alive?" What does the nurse say?
++ "You did what anyone would have done with what you knew. We are asking so that other families will know the signs sooner."
+- "Yes. You waited too long."
+- "It was the clinic's fault."
+- She says nothing and writes it down
+! A review never assigns fault. It looks for what can be changed for the next family.
+
+CALC[13.7]: A woman's speech slurred at 9 in the evening. The family decided to go to hospital at 7 the next morning, reached it at 8, and she was treated at 11. Work out the delays in hours.
+? From the first signs to the decision to go = 10 ~ 0.5 | hours
+? From the decision to reaching the hospital = 1 ~ 0.5 | hours
+? From reaching the hospital to treatment = 3 ~ 0.5 | hours
+! 9 in the evening to 7 in the morning is 10 hours. 7 to 8 is 1 hour. 8 to 11 is 3 hours. Most of the time was lost at home, in the night.
+
+MCQ[13.7]: In four of six reviews, the family waited many hours at home because they did not know the signs of a stroke. What should the review meeting agree?
++ One or two actions, each with a person and a date: for example, every Leader Neighbor goes through the signs and the household emergency plan at her next visits
+- That families are careless
+- To hold more reviews before doing anything
+- To stop reviewing
+! Several stories with the same gap are a pattern, and a pattern calls for an action.
+
+MCQ[14.3]: A man never diagnosed has a first reading of 172 over 106 at a screening visit. He feels well. What follows?
++ A second reading within 7 days, by the Promoter or the Leader Neighbor
+- A second reading in four months
+- A routine referral today
+- Nothing, since he feels well
+! At 160 over 100 or more, the second reading is due within seven days. Raised again on another day leads to a referral.
+
+MCQ[14.3]: A woman on treatment was seen at the clinic two weeks ago, and her medicine was changed. Today her reading is 146 over 92, with no warning sign, and she takes her medicine every day. Does the Register make a new routine referral?
++ No. She was seen within the last 30 days
+- Yes, at once
+- Yes, as an emergency
+- Only if she asks
+! No new routine referral is made for a person seen at the facility in the last 30 days. A warning sign or a very high reading would still be acted on.
+
+ORDER[14.4]: A Leader Neighbor has these four on her Today list. Put them in the order to see them.
+1. A man referred five days ago at 186 over 112, who has not yet gone
+2. A woman never diagnosed whose first reading three days ago was 162 over 100
+3. A man in care with no problem recorded last month
+4. A household due a screening visit
+! Open urgent referrals first, then second readings due within seven days, then the other monthly visits, then screening visits.
+
+MCQ[14.4]: A Leader Neighbor made 22 visits this month, all to screening households. Three Priority cards were not touched. What should her Trainer say?
++ The number of visits is good, and the order is wrong: Priority comes first, every time
+- Well done. Twenty-two visits is more than planned
+- She should make fewer visits
+- Priority cards can wait until the screening visits are finished
+! Look at how the list is worked, and not only at how many visits were made.
+
+MCQ[14.5]: At a monthly visit a man says: "On Tuesday the left side of my face felt heavy and my words came out wrong. It passed in twenty minutes." Today is Friday. His reading is 138 over 86. What follows?
++ An emergency: he goes to the health facility today, and the Promoter is called
+- Nothing, because it passed and the reading is normal
+- A second reading next month
+- A routine referral for some time this month
+! Signs of a stroke that passed within the last seven days are a warning. A full stroke often follows within days.
+
+MCQ[14.5]: A woman in care says she has taken no tablets for two weeks because the dispensary had none. What does the Register do?
++ It makes no referral for the missed medicine and sends the report to the Promoter, who asks at the dispensary
+- It refers her back to the clinic as not taking her medicine
+- It removes her from the monthly list
+- It tells her to borrow tablets
+! An empty shelf is the system's problem. The Leader Neighbor carries the Promoter's answer back to her.
+
+MCQ[14.5]: A referral was made three weeks ago. The man says he went, and the clinic has no record of it. Can the Leader Neighbor close the referral?
++ No. She records what he says, and the referral stays open until the clinic records the visit or a Trainer or Promoter closes it
+- Yes, since he says he went
+- Yes, after one more week
+- No, and she should make a second referral
+! A Leader Neighbor records follow-up. The Trainer asks the clinic to check its records.
+
+MCQ[14.6]: A man in care keeps eating very salty food. He says: "My wife cooks. I eat what I am given." What should the Leader Neighbor do?
++ Praise what he does well, and ask whether his wife can join the talk
+- Explain again, more firmly, that salt is dangerous
+- Tell him to cook for himself
+- Stop raising the matter
+! Bring in the person who decides. Then agree on one small action that she chooses.
+
+CALC[14.8]: A Leader Neighbor has 14 households on monthly visits and 12 on screening visits, each about three times a year. About how many households does she visit in a month?
+? Households to visit in a month = 17 ~ 0.5 | households
+! 14 monthly households, plus 12 x 3 / 12 = 3 screening households. 14 + 3 = 17.
+
+MCQ[14.8]: After the census, one Leader Neighbor has 21 households on her monthly list. The limit is 15. What should be done before visits begin?
++ Reduce or support her load: the Administrator moves some households to a neighboring group, or her Trainer gives her extra help
+- Nothing. She can try
+- Tell her to visit only the first 15
+- Tell her to make each visit shorter and skip the readings
+! Check each worker's load before the first visit. A list that cannot be finished ends with a volunteer who stops.
+
+CALC[14.9]: In one Care Group area, 54 of 72 households on monthly visits were visited in full this month. What is the coverage?
+? Coverage = 75 ~ 0.5 | percent
+! 54 / 72 = 0.75, or 75 percent. Then ask for the names of the 18 that were not.
+
+MCQ[14.9]: A project reports 80 percent of monthly households visited in full. By area the figures are 92, 90 and 55 percent. What should the coordinator do?
++ Go to the area at 55 percent, and find out which households were missed and whose lists they are on
+- Report 80 percent and take no further step
+- Ask every area to work harder
+- Lower the target
+! A whole-project figure can hide a failing area. The same records give the names.
