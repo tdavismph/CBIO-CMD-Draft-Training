@@ -22,114 +22,114 @@ CALC[5.2|M]: A project has 42 Leader Neighbors, 6 Trainers and 2 Promoters. Each
 
 MCQ[5.3|M]: A coordinator runs the Budget Calculator for a project of 18 months. The panel by year shows that a little over eight tenths of the cash falls in year 1. She thinks the calculator is wrong. What is the explanation?
 + Costs that come once, such as equipment, the census and first training, are placed in year 1, and year 2 has only six months
-- The calculator cannot handle a project that is not a whole number of years
-- Stipends are paid only in the first year of a project
-- Prices are assumed to fall sharply in the second year
+- The calculator cannot handle a project that is not a whole number of years, so it places nearly all of the cash in year 1
+- Stipends for Leader Neighbors and Trainers are paid only in the first year, so year 2 has almost no running costs
+- Prices are assumed to fall sharply in the second year, so the same months of work need far less cash than in year 1
 ! In the example, a little over half of the cash is spent once, mostly at the start. A second year of six months adds little.
 
 MCQ[5.4|M]: A funder offers nine tenths of the budget. The coordinator must find one tenth. Which plan stays inside the quality limits?
 + Care Groups of 10 Leader Neighbors, with the Trainers' hours checked, and a somewhat smaller area
-- 40 households for each Leader Neighbor, so that fewer volunteers are needed
-- Four people sharing each blood pressure machine, and no survey at the end
-- A project of 12 months in place of 18, with the same targets
+- 40 households for each Leader Neighbor, so that fewer volunteers, tablets and machines are needed
+- Four people sharing each blood pressure machine, and no survey at the end of the project
+- A project of 12 months in place of 18, with the same area and the same targets for control
 ! A smaller area served well and ratios moved inside their limits are real savings. Monthly lists above 15, shared machines, no survey and too few months of treatment break the method or hide the result.
 
 MCQ[5.4|M]: A manager proposes to save money by removing the Trainers' transport and airtime. "They live nearby," he says. "They can manage." What is the best reply?
 + This is a false saving: a Trainer who cannot reach and coach every Leader Neighbor is a quality limit broken, and the readings and referrals will suffer
-- It is a real saving, because supervision does not affect the results
-- It is a real saving, provided the Leader Neighbors are told to work harder
-- It is acceptable if the Promoters stop their field work as well
+- This is a real saving: supervision does not change the results, and a Trainer who lives nearby can reach every one of her Leader Neighbors on foot at no cost
+- This is a real saving, on one condition: the Leader Neighbors are told to work harder, and to come to the Trainer when they need help
+- This is acceptable if it is fair to all: the Promoters stop their field work as well, so that no one role loses more than another
 ! Every Trainer must be able to coach every Leader Neighbor. Do not cut what keeps the work accurate.
 
 MCQ[6.3]: You have five minutes at a community assembly. You have explained who you are and what the project proposes. A man stands and asks: "Will you give us free medicine?" The project gives none. What do you say?
 + "No. We do not give medicine. We check blood pressure at home, we teach, and we help people reach the clinic, which has the medicine."
-- "Yes, medicine will come later," so that the meeting ends well
-- "That will be decided," and move to the next question
-- Nothing. Ask the leader to take another question
+- "Yes. Medicine will come later, when the project has grown. For now we check blood pressure at home, and we teach families."
+- "That will be decided later by the funder. I cannot say more about it today, so let us go on to the next question."
+- "I cannot answer that here. Let us ask the leader to take another question, and I will come back to medicine another day."
 ! Say what you can offer and what you cannot. A promise that cannot be kept costs the project its trust.
 
 MCQ[6.3]: A project wants to hold its first community meeting next week. The coordinator plans to book a hall, print invitations and invite the leaders as guests. What should change?
 + The leaders call the meeting and the project is their guest: visit them first, and agree the place, the date and who is invited
-- Nothing. The project should lead, since it has the funds
-- The leaders should be told after the meeting, so that they do not influence it
-- The meeting should be held at the clinic, without the leaders
+- Nothing. The project leads its own meeting, since it has the funds and the plan, and the leaders are honored there as its guests
+- The leaders are told after the meeting and not before: that way people speak freely, and no leader can influence the result
+- The meeting moves to the clinic and the nurses call it: health is their field, and the leaders need not be invited at all
 ! Prepare the meeting with the leaders. Use the community's own assembly where there is one.
 
 MCQ[6.3]: A Leader Neighbor comes to a household for the first time. She greets the family and gives her name. Which of these must she also do before she takes out the blood pressure machine?
 + Say who she works with and why she has come, and ask permission for the visit and again before measuring
-- Tell the family which of their neighbors have high blood pressure
-- Ask to see the family's rent receipt
-- Explain that the visit is required by the health service
+- Tell the family which of their neighbors have high blood pressure, so that they see why the visit matters
+- Ask who owns the house and what rent is paid, and record it, as proof that the family really lives there
+- Explain that the visit is required by the health service, so that the family knows it cannot be refused
 ! At the door: greet, say who you are and why you have come, and ask permission. Accept a no.
 
 MCQ[6.5|M]: A mosque committee offers to pay the Leader Neighbors' stipends for the whole area "for as long as the project lasts". The committee has no regular income and depends on gifts at festivals. Which test of a fair arrangement does this most clearly fail?
 + The contribution is not within the partner's means, so it is unlikely to last
-- It keeps people from care
-- It is not recognized
-- It fails no test. Any offer should be accepted
+- The contribution keeps the poorest people from care, as a fee at the door does
+- The contribution is not recognized, since nobody has thanked the committee in public
+- The offer fails no test: a partner that offers this much is always to be accepted
 ! A fair arrangement asks each partner for what it is able to give. A yearly cost should rest with a body that has a yearly budget. The committee could give something within its means, such as a meeting place or recognition for volunteers.
 
 MCQ[6.5|M]: The district offers to cover laboratory tests for people referred by the project, and asks that each referred person pay a registration fee at the clinic door. What is the main problem?
 + A fee at the door keeps the poorest people from care, which no cost-sharing arrangement may do
-- The district should not contribute at all
-- Laboratory tests are not needed
-- The fee is too low to matter
+- The district should not contribute at all, since the project is meant to pay for every cost itself
+- Laboratory tests are not needed for people whom a Leader Neighbor has already measured at home
+- The fee is too low to cover the cost of the tests, so the district will soon ask people for more
 ! Cost-sharing must never put a barrier between the poorest people and care. Thank the district for the tests, and look for another way to cover what the fee was meant to pay for.
 
 MCQ[7.2]: A census pair enters a compound with five doors. Behind two doors lives one family that cooks together. Behind two more doors live two tenants, each cooking for herself. The fifth is a store where nobody sleeps. How many households are recorded?
 + Three households, and the store is recorded as not a home
-- One household, because there is one gate
-- Five households, because there are five doors
-- Two households: the owner's family and "the tenants"
+- One household, because the compound has one gate and one owner
+- Five households, because each of the five doors is recorded
+- Two households: the family, and the two tenants counted together
 ! People who share food from the same pot are one household. The family is one, and each tenant is one. Every door is recorded, including the store.
 
 MCQ[7.2]: A project in another country paints a number beside each door. A family does not want one. "People will think we are sick," the father says. What does the team do?
 + Explain that every home gets a number and that it shows nothing about health; if he still says no, leave the wall unmarked and keep the number in the record
-- Paint it anyway, since the leaders agreed
-- Leave the household out of the census
-- Paint numbers only on the homes of people with high blood pressure, so that he can see the difference
+- Explain that the community's leaders agreed to a number for every home; then paint it anyway, since one family cannot hold back the work of the whole census
+- Respect his answer in full: leave the wall unmarked, take the household out of the census, and make no further visits there unless the family asks
+- Change the rule for the whole area: paint numbers only on the homes of people with high blood pressure, so that homes like his are left unmarked
 ! Permission is asked at every house. A number must never show who has a condition. Number every door, or none. The Ghana project marks no houses: a location and a description do the work.
 
 MCQ[7.2]: In a crowded compound, the tablet records one location for several households. What makes it possible to find the right door later?
 + The description of the place in words, such as "blue gate opposite the tailor, second door on the right"
-- The color of the square on the map
-- The age of the head of the household
-- Nothing. One location is enough
+- The color of the square on the map, which shows whether a household is on monthly or screening visits
+- The age and sex of the head of the household, such as "a man of about sixty", as listed at the census
+- Nothing more. One location is enough, since the tablet leads the worker to the exact spot where it was saved
 ! The location shows the compound. The words show which door.
 
 MCQ[7.3]: A small organization plans a project on high blood pressure. It has volunteers who are not yet trained to measure, and home visits will begin in two months. Which census is the sound choice?
 + List every household and adult now, and measure at the first round of home visits, after the volunteers have been trained and checked
-- Have the untrained volunteers measure at the census, to get figures sooner
-- Skip the census and invite people to be measured at the clinic
-- Visit only the households where someone is known to have high blood pressure
+- List every household and adult now, and have the volunteers measure at the same time as they learn, so that the baseline figures come two months sooner
+- Skip the census, and invite every adult to be measured at the clinic by its nurses, whose readings can be trusted from the first day
+- Visit only the households where someone is known to have high blood pressure, and add the others when the volunteers are ready
 ! Every project goes to every door. Whether it measures at the census depends on having people who are trained and checked. Readings taken without training cannot be trusted.
 
 MCQ[7.3]: A coordinator wants the census to test every adult's blood sugar with a finger-prick, "to have everything at once". In the Ghana design, what is done at the census and why?
 + Blood pressure, height and waist are measured, and questions show who is at higher risk of diabetes; blood tests are left to the nurses, who have the supplies and can dispose of sharps safely
-- Blood sugar is tested by the enumerators, since it takes one minute
-- Nothing is measured, because measuring takes too long
-- Only people who say they are ill are measured
+- Blood pressure and blood sugar are both measured by the enumerators, since a finger-prick takes one minute; anyone with a high result is then sent to the nurses to be tested again
+- Nothing is measured, because measuring takes too long; households and adults are listed, and the questions and all readings are left to the first round of home visits by the nurses
+- Blood pressure and blood sugar are measured only in adults who say they feel ill, so that supplies are not wasted; adults who feel well are listed and asked the questions
 ! Blood is handled by a clinical worker. The census asks the questions that show whom the nurses should test.
 
 MCQ[7.6]: A pair knocks at a door. A girl of about twelve opens it. Her parents are at the market. What does the pair do?
 + Ask her kindly when an adult will be home, record a call-back with that time, and leave without going inside
-- Ask her the census questions, since she knows the family
-- Go inside and wait for the parents
-- Record the house as vacant
+- Ask her the questions on who lives there, since she knows the family, and leave the health questions for a call-back
+- Go inside with her, sit down, and wait for the parents to return from the market, so that no call-back is needed
+- Record the house as vacant for now, since no adult is at home, and move on to the next door in the compound
 ! A child is never asked the questions. Only an adult who lives there can answer for the household.
 
 MCQ[7.6]: A woman agrees to the census and is measured. Her husband, aged 58, is at work until evening. What happens to the household?
 + It is saved for those at home, and the pair returns once, at a time when he is in, to measure him
-- It is left unfinished until he is home
-- His wife answers the health questions for him and her reading is used for both
-- He is removed from the list
+- It is left unfinished and nothing is saved, and the pair starts again on a day when both are at home
+- It is saved in full: his wife answers the health questions for him, and her reading is used for both
+- It is saved without him: he is removed from the list of adults, since he was away on the day of the census
 ! One call-back is made for each adult aged 35 or older who was away. Working adults are the people most often missed, so the time of the call-back matters.
 
 MCQ[7.6]: At the census, a man of 50 who feels well has an average reading of 164 over 102. He asks, "Do I have high blood pressure?" What does the enumerator do?
 + Reads the words the Register shows, which say that a nurse from the project will come to check it again, and adds no advice of her own
-- Tells him that he has high blood pressure and should start medicine
-- Tells him not to worry, because he feels well
-- Does not tell him the reading
+- Tells him that he has high blood pressure, that it is serious at his age, and that he should start medicine at the clinic this week
+- Tells him not to worry, because he feels well and one reading means little, and moves on to the next person in the household
+- Does not tell him the reading or anything else, since she is not a nurse, and goes on to the next question as if he had not asked
 ! One raised reading is not a diagnosis. At 160 over 100 or more, a Promoter checks it again. The enumerator reads the words as written.
 
 CALC[7.8|M]: A census will visit 1,440 households and will measure adults aged 35 or older. There are 6 pairs of enumerators, and a pair completes about 10 households in a 3-hour shift. Add one tenth more shifts for return visits, and round up.
@@ -139,14 +139,14 @@ CALC[7.8|M]: A census will visit 1,440 households and will measure adults aged 3
 
 MCQ[7.8|M]: Ten days into the census, the Register shows that 92 of every 100 households in the finished streets are complete, but only 58 of every 100 adults aged 35 or older listed have been measured. Most of those not measured are men recorded as "out". What should the coordinator change?
 + The hours: add evening and weekend shifts, and make the call-backs at the times recorded
-- Nothing. Fifty-eight in a hundred is a good share
-- The age: measure only adults aged 50 or older
-- The scope: stop listing adults who are out
+- Nothing: fifty-eight in a hundred is a good share, and ninety-two households in a hundred are complete
+- The age: measure only adults aged 50 or older, who are more often at home in the day
+- The scope: stop listing adults who are out, so that the share measured is a fair one
 ! A census that works only in the middle of the day measures the old and misses the working. Change the hours and make the call-backs.
 
 MCQ[7.8]: The Survey supervisor sees that one pair's readings end in 0 far more often than one time in ten. What does this suggest, and what is the first step?
 + Numbers are being rounded or written without reading the screen; go out with the pair and watch readings being taken
-- The pair's machine is more accurate; give it to the other pairs
-- The people in that area are healthier; no step is needed
-- The tablet is faulty; replace it
+- The pair's machine is more accurate than the others, since it gives round figures; give the same model to the other pairs
+- The people in that area are healthier, so their readings are more even; no step is needed beyond a note in the report
+- The pair's tablet is faulty and changes the last digit as it saves; replace the tablet, and keep the readings as they are
 ! A machine shows every last digit about equally often. Watch the pair the same week and correct the method.

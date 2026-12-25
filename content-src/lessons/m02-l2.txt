@@ -30,9 +30,9 @@ V: bars | Program area, start = 10 ; Program area, two years later = 40 ; Whole 
 N: Try this first. A program measured every adult at a census and again two years later. At the start, 10 percent of the adults with high blood pressure had it under control. Two years later the figure was 40 percent. Over the same years, national surveys showed control rising from 10 percent to 16 percent. The program's report says: "Our program raised blood pressure control by 30 percentage points." Is this a fair statement?
 MCQ[2.5]: Control rose from 10 to 40 percent in the program area and from 10 to 16 percent in the country. The report says, "Our program raised control by 30 percentage points." Is this fair?
 + Not as written. Control rose much faster than in the country, which fits the program having an effect, but part of the rise would probably have happened anyway.
-- Yes. Control rose by 30 points and every adult was measured, so the program raised it by 30 points.
-- No. Control rose in the whole country in the same years, which shows that the program had no effect.
-- It cannot be judged. Program data and national data are collected in different ways, so the two can never be set side by side.
+- Yes. Control rose by 30 points and every adult was measured at the start and again two years later, so the whole rise of 30 points can be credited to the program.
+- No. Control also rose in the whole country in the same years, which shows that the rise in the program area was part of a national change and the program had no effect.
+- It cannot be judged. Program data and national data are collected in different ways, so the two can never be set side by side, and no claim about the program can be made.
 ! The area rose by 30 points and the country by 6. Some of the area's rise is likely due to changes happening everywhere. A fair report says that control rose by 30 points, far faster than nationally, and describes the services and coverage that could explain the difference.
 
 == teach | Matlab: sixty years of visiting every home
@@ -141,15 +141,15 @@ N: Now practise. Read each claim and choose the best judgment.
 MCQ[2.5]: A program reports: "Among adults with high blood pressure in our area, control rose from 12 to 41 percent in a year. In a similar area nearby with no program, it rose from 11 to 15 percent." What makes this claim stronger than a report of the program area alone?
 + A similar comparison area shows how much control rose without the program
 - The program area's first figure was higher than the comparison area's
-- Both areas used different ways of measuring blood pressure
-- The comparison area proves the program caused the whole rise
+- The two areas used different ways of measuring blood pressure that year
+- The comparison area proves that the program caused the whole of the rise
 ! The comparison area rose by 4 points and the program area by 29. A similar area without the program is the first of the four ways to make a claim believable. It still is not proof, because the two areas may differ in other ways.
 
 MCQ[2.5]: A program reports: "The 200 people we referred for raised blood pressure had an average upper reading of 162. Three months later their average was 151, so our counselling lowered blood pressure by 11 points." What is the main weakness of this claim?
 + These people were chosen because their reading was high, so their average would fall on a second measurement even with no program
-- Three months is too long a time between two blood pressure readings
-- An average cannot be used with blood pressure readings
-- Two hundred people is too many to measure accurately
+- Three months is too long a time between two blood pressure readings, so the two averages cannot be set side by side
+- An average cannot be used with blood pressure readings, so each person's two readings have to be reported one by one
+- Two hundred people is too many to measure accurately, so a smaller group would have given a more reliable result
 ! This is regression to the mean. A group picked for high readings reads lower next time. A fair comparison follows all adults with high blood pressure, or uses a comparison group picked the same way.
 
 SORT[2.5]: A program wants to credit a rise in blood pressure control to its work. Does each fact make the claim stronger or weaker?
@@ -200,7 +200,7 @@ draw: 5
 N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
 MCQ[2.4|M]: What do Matlab, BRAC and Ethiopia's health extension program have in common with CBIO?
 + Health workers visit every home on a regular round
-- They rely only on hospitals
+- They rely on hospitals to find and treat people who are ill
 - They serve only people who register at a clinic
 - They measure results with one national survey every ten years
 ! Each applies the principle of reaching every household. Matlab and BRAC are in Bangladesh, and Ethiopia's program is run by its government.
@@ -208,29 +208,29 @@ MCQ[2.4|M]: What do Matlab, BRAC and Ethiopia's health extension program have in
 MCQ[2.4|M]: How does BRAC organize its community health workers?
 + Local women with short training visit homes, and salaried workers with more schooling support them
 - Doctors visit every home once a year, and nurses with long training work from the clinics
-- Volunteers with no training work alone in their villages, and report to nobody
-- Only men are employed, and they work from the clinics and do not visit homes
+- Volunteers with no training work alone in their villages, and report to nobody in the organization
+- Only salaried men are employed, and they work from the clinics and do not visit homes in the villages
 ! BRAC uses two kinds of worker, one supporting the other. The structure is close to Leader Neighbors supported by Trainers in the Ghana project.
 
 MCQ[2.4|M]: According to the working paper on CBIO, what has NOT yet been done at national scale?
 + Applying all the CBIO principles together, including the repeated community diagnosis
 - Visiting every home on a regular round, as health workers do in Bangladesh
 - Numbering every home and keeping a folder for each family, as in Ethiopia
-- Mapping and listing all the homes in poor city neighborhoods where BRAC works
+- Asking at each home about a cough of two weeks or more, as BRAC workers do in Bangladesh
 ! Parts of CBIO run at scale in several countries. The full method has never been used in a population larger than 140,000.
 
 MCQ[2.4]: In the trial in rural Bangladesh, Pakistan and Sri Lanka, what did home visits by community health workers, with trained doctors and coordinated care, achieve over two years?
 + The upper blood pressure number fell about 5 points more than in the comparison villages
-- Blood pressure did not change in either group
-- Blood pressure rose where the program ran
-- Every person with high blood pressure was cured
+- Blood pressure did not change in either group, so the visits were shown to add nothing
+- Blood pressure rose where the program ran, because more people with high readings were found
+- Every person with high blood pressure in the program villages was cured and stopped medicine
 ! The fall was 9.0 where the program ran and 3.9 in the comparison villages, a difference of 5.2 millimetres of mercury.
 
 MCQ[2.4]: Has CBIO+ itself been tested in a trial on high blood pressure?
 + No. Trials have tested home visits by community workers linked to clinics. The Ghana project is planned as the first test of CBIO+ on these conditions.
-- Yes. The trial in South Asia used the full CBIO+ method with a census and Care Groups.
-- Yes. The trial in Ghana tested Leader Neighbors and Care Groups.
-- No, and no community program on high blood pressure has ever been tested.
+- Yes. The trial in South Asia used the full CBIO+ method, with a census of every household and Care Groups. It found a larger fall in blood pressure where the program ran.
+- Yes. The trial in Ghana tested Leader Neighbors and Care Groups at community health centers. The Ghana project is planned to repeat that trial in a second area.
+- No, and no community program on high blood pressure has ever been tested in a trial. The Ghana project is planned as the first test of any such program.
 ! The evidence from trials supports the kind of work CBIO+ does. It does not test CBIO+ itself.
 
 BLANK[2.4]: Across many trials, what does a fall of 10 points in the upper blood pressure number do to major heart and blood vessel events?
@@ -239,9 +239,9 @@ BLANK[2.4]: Across many trials, what does a fall of 10 points in the upper blood
 
 MCQ[2.5]: Blood pressure fell in a program area. Why is that alone not proof that the program caused the fall?
 + Other things may have changed, the way of measuring may have changed, or the people followed were picked for high readings
-- Blood pressure can never be measured accurately enough to show a fall
-- Health programs do not affect blood pressure, which depends only on age
-- Only hospitals can lower blood pressure, so a fall must come from hospital care
+- Blood pressure can never be measured accurately enough to show a fall, whatever machine is used and however careful the visitor is
+- Health programs do not affect blood pressure, which depends only on a person's age and on the family the person was born into
+- Only hospitals can lower blood pressure, so a fall in the program area must come from hospital care and not from home visits
 ! Other changes, changes in measuring and regression to the mean are the three reasons for care that this lesson gives.
 
 BLANK[2.5]: A group of people is picked because one reading was high. Measured again, their average is lower, with no treatment. What is this called?
@@ -250,16 +250,16 @@ BLANK[2.5]: A group of people is picked because one reading was high. Measured a
 
 MCQ[2.5]: Which of these is one of the four ways to make a claim about blood pressure control more believable?
 + Showing the rise in treatment and the changes in habits that could explain it
-- Reporting only the month in which control was highest
-- Leaving out of the report the people who stopped coming
-- Using a different kind of machine at the end than at the start
+- Reporting only the month of the year in which control was at its highest
+- Leaving out of the report the people who stopped coming during the year
+- Using a newer and better kind of machine at the end than at the start of the work
 ! The four ways are: a similar comparison area, local and national trends, matching services and coverage, and your own cascade for the whole population over time.
 
 MCQ[2.5]: A report says "55 percent controlled". What must a careful reader ask first?
 + Out of whom: people on treatment, or all people with high blood pressure?
-- Whether 55 is an odd or an even number
-- Whether the report was printed in color
-- Whether the readings were taken in the morning
+- How exact: is the figure 55 percent, or was it rounded up from a lower number?
+- For which funder: was the report written for a donor, or for the health service?
+- At what time: were the readings taken in the morning, or later in the day?
 ! The share of all people with high blood pressure who are controlled is always lower than the share of those on treatment, and it tells you more.
 
 BLANK[2.5]: A claim about a program's effect is reasonable and fits the other evidence, but it is not proved. What is this quality called?
@@ -268,15 +268,15 @@ BLANK[2.5]: A claim about a program's effect is reasonable and fits the other ev
 
 MCQ[2.6|M]: The Register shows "strokes prevented: 6 (estimate)". What kind of result is this?
 + A model's estimate, worked out from the measured fall in blood pressure
-- A count of six people who were seen to avoid a stroke
-- A coverage figure for the stroke prevention service
-- A measured fall in the stroke rate of the project area
+- A count of six named people who were seen to avoid a stroke this year
+- A coverage figure for the stroke prevention service in the project area
+- A measured fall in the stroke rate of the project area since the baseline
 ! The figure comes from applying the trials' result to the fall in blood pressure. It is useful, and it must be labelled as an estimate.
 
 MCQ[2.6|M]: Which is an honest reason for caution about reporting a stroke rate from a small project area?
 + With a handful of events a year, the figure rises and falls by chance
-- Families never agree to report a stroke
-- Strokes are not related to blood pressure
+- Families never agree to report a stroke, so the count is always too low
+- Strokes are not related to blood pressure, so the rate says nothing about the work
 - Good screening figures make event data unnecessary in any project
 ! Small numbers give unsteady rates. This is a reason to report counts with care and to review each event, not a reason to stop recording them.
 

@@ -48,7 +48,7 @@
 "icon": "house"
 },
 {
-"t": "Confirm it at once, to save time",
+"t": "Confirm it at once. The Leader Neighbor knows her own group",
 "ok": false,
 "icon": "check"
 }
@@ -66,7 +66,7 @@
 ]
 },
 "cap": "A new household to confirm.",
-"nar": "First, try a question. It is fine to get it wrong.\nOne of your Leader Neighbors has added a new household. The tablet asks you to confirm it. You do not know this family. What do you do first? Tap one answer.\nThe first answer is: confirm it at once, to save time. The second answer is: check that it is a real household in the place shown."
+"nar": "First, try a question. It is fine to get it wrong.\nOne of your Leader Neighbors has added a new household. The tablet asks you to confirm it. You do not know this family. What do you do first? Tap one answer.\nThe first answer is: confirm it at once. The Leader Neighbor knows her own group. The second answer is: check that it is a real household in the place shown."
 },
 {
 "id": "s03",
@@ -113,7 +113,7 @@
 "icon": "volunteer"
 },
 {
-"t": "Ask her to lend you her tablet",
+"t": "Ask her to lend you her tablet for the day",
 "ok": false,
 "icon": "phone"
 }
@@ -131,7 +131,7 @@
 ]
 },
 "cap": "One Leader Neighbor's households.",
-"nar": "Here is a question.\nYou want to see only the households of one Leader Neighbor on your map. What do you do? Tap one answer.\nThe first answer is: choose her name from the list above the map. The second answer is: ask her to lend you her tablet."
+"nar": "Here is a question.\nYou want to see only the households of one Leader Neighbor on your map. What do you do? Tap one answer.\nThe first answer is: choose her name from the list above the map. The second answer is: ask her to lend you her tablet for the day."
 },
 {
 "id": "s06",
@@ -204,12 +204,12 @@
 "icon": "volunteer"
 },
 {
-"t": "Keep it with the one who added it",
+"t": "Confirm it and keep it with the Leader Neighbor who added it",
 "ok": false,
 "icon": "person"
 },
 {
-"t": "Remove it",
+"t": "Remove it, because it was added in the wrong group",
 "ok": false,
 "icon": "cross"
 }
@@ -234,12 +234,12 @@
 "icon": "cross"
 },
 {
-"t": "When a family says no to visits",
+"t": "When a family in that place says no to visits",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "When the home is in another group",
+"t": "When the home stands in another Leader Neighbor's group",
 "ok": false,
 "icon": "houses"
 }
@@ -253,7 +253,7 @@
 ]
 },
 "cap": "The home is in another group.",
-"nar": "Here are two questions.\nA Leader Neighbor has added a household. The map shows that it stands in the group of another of your Leader Neighbors. What do you do? Tap one answer.\nThe first answer is: confirm it and pass it to the Leader Neighbor of that group. The second answer is: keep it with the one who added it. The third answer is: remove it."
+"nar": "Here are two questions.\nA Leader Neighbor has added a household. The map shows that it stands in the group of another of your Leader Neighbors. What do you do? Tap one answer.\nThe first answer is: confirm it and pass it to the Leader Neighbor of that group. The second answer is: confirm it and keep it with the Leader Neighbor who added it. The third answer is: remove it, because it was added in the wrong group."
 },
 {
 "id": "s11",
@@ -314,12 +314,12 @@
 "icon": "houses"
 },
 {
-"t": "The clinic and its yard",
+"t": "The clinic, its yard and the homes that stand near it",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "Your own home",
+"t": "Your own home and the homes that stand closest to it",
 "ok": false,
 "icon": "house"
 }
@@ -339,12 +339,12 @@
 "icon": "houses"
 },
 {
-"t": "What each family earns",
+"t": "What each family in your area earns",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Who has high blood pressure",
+"t": "The homes of people with high blood pressure",
 "ok": false,
 "icon": "heart"
 }
@@ -364,12 +364,12 @@
 "icon": "group"
 },
 {
-"t": "At the clinic",
+"t": "At the clinic, on the paper list that your Promoter keeps for you",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "In a text message",
+"t": "In a text message that the Leader Neighbor sends to your phone",
 "ok": false,
 "icon": "phone"
 }
@@ -389,12 +389,12 @@
 "icon": "check"
 },
 {
-"t": "That the family can pay, and that it has a phone",
+"t": "That the family can pay, and that it has a phone you can call",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "That someone is sick, and that they take medicine",
+"t": "That someone in the home is sick, and that they take their medicine",
 "ok": false,
 "icon": "heart"
 }
@@ -419,7 +419,7 @@
 "icon": "talk"
 },
 {
-"t": "The family chooses",
+"t": "The family chooses the group it wants",
 "ok": false,
 "icon": "person"
 }
@@ -464,12 +464,12 @@
 "icon": "cross"
 },
 {
-"t": "Yes",
+"t": "Yes. They are not part of the project",
 "ok": false,
 "icon": "check"
 },
 {
-"t": "Yes, after one month",
+"t": "Yes, but wait one month first",
 "ok": false,
 "icon": "calendar"
 }
@@ -489,12 +489,12 @@
 "icon": "nurse"
 },
 {
-"t": "Remove some households from her list",
+"t": "Remove some households",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Nothing",
+"t": "Nothing for now",
 "ok": false,
 "icon": "sun"
 }
@@ -531,5 +531,5 @@
 "T"
 ],
 "kind": "chw",
-"words": 1101
+"words": 1120
 }

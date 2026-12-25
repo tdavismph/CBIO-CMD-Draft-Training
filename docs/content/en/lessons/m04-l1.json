@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "Volunteers will finish the work too quickly, and the nurses will have nothing to do",
+"t": "Volunteers will finish the work too quickly; the two nurses will then have too little to do and the health service may move them",
 "ok": false
 },
 {
-"t": "People prefer to pay a nurse, so the project will lose income",
+"t": "People prefer to pay a nurse for a blood test; the project will lose the income that it needs to pay for its equipment and stipends",
 "ok": false
 },
 {
-"t": "There is no problem, as long as the volunteers are supervised once a year",
+"t": "There is no problem with the plan itself; two days are enough if a supervisor watches each volunteer at work once a year",
 "ok": false
 }
 ]
@@ -437,15 +437,15 @@
 "ok": true
 },
 {
-"t": "The clinic manager",
+"t": "The manager of the clinic that will receive her or his referrals",
 "ok": false
 },
 {
-"t": "The donor",
+"t": "The coordinator and the Promoters, from the people who apply for the role",
 "ok": false
 },
 {
-"t": "The enumerators",
+"t": "The enumerators, when they register the households at the census",
 "ok": false
 }
 ]
@@ -548,15 +548,15 @@
 "ok": true
 },
 {
-"t": "Tests the blood sugar of each Leader Neighbor",
+"t": "Tests the blood sugar of each Leader Neighbor with a finger-prick, before the lesson",
 "ok": false
 },
 {
-"t": "Pays the clinic for the patients it has seen",
+"t": "Pays each Leader Neighbor for the home visits she has recorded",
 "ok": false
 },
 {
-"t": "Elects a new Leader Neighbor for each Neighbor Group",
+"t": "Elects a new Leader Neighbor for each Neighbor Group in her area",
 "ok": false
 }
 ]
@@ -574,15 +574,15 @@
 "ok": true
 },
 {
-"t": "Tell a person that he has diabetes",
+"t": "Tell a person that he has diabetes, and explain what that means",
 "ok": false
 },
 {
-"t": "Advise a person to take two tablets instead of one",
+"t": "Advise a person to take two tablets a day instead of one",
 "ok": false
 },
 {
-"t": "Prick a finger for a blood sugar test",
+"t": "Prick a finger for a blood sugar test at the group lesson",
 "ok": false
 }
 ]
@@ -620,15 +620,15 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor marks it closed when she has given the referral slip",
+"t": "The Leader Neighbor marks it closed on her tablet when she has given the person the referral slip and explained why it matters",
 "ok": false
 },
 {
-"t": "It closes by itself after 14 days",
+"t": "It closes by itself in the Register after 14 days, whether or not the person has been seen at the clinic",
 "ok": false
 },
 {
-"t": "The person phones the coordinator",
+"t": "The person phones the coordinator to say that he has been to the clinic, and the coordinator closes it",
 "ok": false
 }
 ]
@@ -646,15 +646,15 @@
 "ok": true
 },
 {
-"t": "The clinic's doctors, between patients",
+"t": "The clinic's doctors and nurses, in the hours between seeing their patients",
 "ok": false
 },
 {
-"t": "The Leader Neighbors, before they have been elected",
+"t": "The Leader Neighbors, working in pairs, with their Trainers to check their work",
 "ok": false
 },
 {
-"t": "Nobody: the clinic's patient list is used instead",
+"t": "Nobody: the clinic's list of patients is used in place of a visit to every household",
 "ok": false
 }
 ]
@@ -675,7 +675,7 @@
 "ok": true
 },
 {
-"t": "One hour",
+"t": "One hour at most",
 "ok": false
 },
 {
@@ -683,7 +683,7 @@
 "ok": false
 },
 {
-"t": "Twenty hours",
+"t": "Twenty hours or more",
 "ok": false
 }
 ]
@@ -704,15 +704,15 @@
 "ok": true
 },
 {
-"t": "The Care Group manual requires every volunteer to be paid",
+"t": "The Care Group manual requires every volunteer to be paid, and the project follows the manual in all of its rules",
 "ok": false
 },
 {
-"t": "Volunteers are not allowed to measure blood pressure unless they are paid",
+"t": "Volunteers are not allowed to measure blood pressure unless they are paid, under the rules of the health service",
 "ok": false
 },
 {
-"t": "The stipend replaces supervision and recognition",
+"t": "The stipend replaces supervision and recognition, which the project then does not need to plan or to pay for",
 "ok": false
 }
 ]

@@ -46,7 +46,7 @@
 "icon": "handshake"
 },
 {
-"t": "Take out the blood pressure machine",
+"t": "Take out the blood pressure machine and check them both",
 "ok": false,
 "icon": "heart"
 }
@@ -64,7 +64,7 @@
 ]
 },
 "cap": "A new home. What first?",
-"nar": "First, try a question. It is fine to get it wrong.\nYou come to a home for the first time. A man and his wife are sitting outside.\nWhat do you do first? Tap one answer.\nThe first answer is: take out the blood pressure machine. The second answer is: greet them, say who you are, and ask if you may visit."
+"nar": "First, try a question. It is fine to get it wrong.\nYou come to a home for the first time. A man and his wife are sitting outside.\nWhat do you do first? Tap one answer.\nThe first answer is: take out the blood pressure machine and check them both. The second answer is: greet them, say who you are, and ask if you may visit."
 },
 {
 "id": "s03",
@@ -124,12 +124,12 @@
 "icon": "talk"
 },
 {
-"t": "Yes, I will bring them",
+"t": "Yes, I will bring the tablets to your home when I come next week",
 "ok": false,
 "icon": "sun"
 },
 {
-"t": "Say nothing and leave",
+"t": "Say nothing about the tablets, and talk about something else",
 "ok": false,
 "icon": "person"
 }
@@ -148,7 +148,7 @@
 ]
 },
 "cap": "He asks for medicine.",
-"nar": "Here is a question.\nA man asks: will you bring me blood pressure tablets next week? You have no medicine to give. What do you say? Tap one answer.\nThe first answer is: yes, I will bring them. The second answer is: I do not give medicine, but I can help you plan your visit to the clinic. The third answer is: say nothing and leave."
+"nar": "Here is a question.\nA man asks: will you bring me blood pressure tablets next week? You have no medicine to give. What do you say? Tap one answer.\nThe first answer is: yes, I will bring the tablets to your home when I come next week. The second answer is: I do not give medicine, but I can help you plan your visit to the clinic. The third answer is: say nothing about the tablets, and talk about something else."
 },
 {
 "id": "s07",
@@ -253,12 +253,12 @@
 "icon": "calendar"
 },
 {
-"t": "Tell them they must let you in",
+"t": "Tell them the leaders said they must let you in",
 "ok": false,
 "icon": "warning"
 },
 {
-"t": "Wait at the door until they agree",
+"t": "Wait at the door, and ask again and again until they agree",
 "ok": false,
 "icon": "house"
 }
@@ -283,12 +283,12 @@
 "icon": "talk"
 },
 {
-"t": "Yes, it is very high",
+"t": "Yes, it is very high. But tell no one",
 "ok": false,
 "icon": "warning"
 },
 {
-"t": "Ask her yourself, it is 170",
+"t": "Ask her yourself. I think it was 170",
 "ok": false,
 "icon": "cross"
 }
@@ -307,7 +307,7 @@
 ]
 },
 "cap": "Two more questions.",
-"nar": "Here are two more questions.\nA family says: we do not want a visit today. What do you do? Tap one answer.\nThe first answer is: tell them they must let you in. The second answer is: wait at the door until they agree. The third answer is: say thank you, and ask if you may come another day.\nSecond question. You know that your neighbor's blood pressure is high. Another neighbor asks you about it. What do you say? Tap one answer.\nThe first answer is: I do not talk about anyone's health. The second answer is: yes, it is very high. The third answer is: ask her yourself, it is 170."
+"nar": "Here are two more questions.\nA family says: we do not want a visit today. What do you do? Tap one answer.\nThe first answer is: tell them the leaders said they must let you in. The second answer is: wait at the door, and ask again and again until they agree. The third answer is: say thank you, and ask if you may come another day.\nSecond question. You know that your neighbor's blood pressure is high. Another neighbor asks you about it. What do you say? Tap one answer.\nThe first answer is: I do not talk about anyone's health. The second answer is: yes, it is very high. But tell no one. The third answer is: ask her yourself. I think it was 170."
 },
 {
 "id": "s12",
@@ -355,12 +355,12 @@
 "icon": "heart"
 },
 {
-"t": "Because the tablet needs it",
+"t": "The tablet will not open until the family trusts you",
 "ok": false,
 "icon": "phone"
 },
 {
-"t": "It does not come first",
+"t": "It does not come first. The checks and lessons come first",
 "ok": false,
 "icon": "person"
 }
@@ -380,7 +380,7 @@
 "icon": "talk"
 },
 {
-"t": "Telling neighbors what a family said",
+"t": "Telling a family's secrets",
 "ok": false,
 "icon": "talk"
 },
@@ -405,12 +405,12 @@
 "icon": "talk"
 },
 {
-"t": "Any answer that sounds good",
+"t": "Any answer that sounds good, so that they think you know",
 "ok": false,
 "icon": "listen"
 },
 {
-"t": "Nothing",
+"t": "Nothing. Talk about something else until they forget",
 "ok": false,
 "icon": "book"
 }
@@ -430,12 +430,12 @@
 "icon": "volunteer"
 },
 {
-"t": "I am a nurse",
+"t": "I am a nurse. I check you and I give you medicine",
 "ok": false,
 "icon": "nurse"
 },
 {
-"t": "I sell medicine",
+"t": "I am from the clinic. I can change your medicine for you",
 "ok": false,
 "icon": "money"
 }
@@ -455,12 +455,12 @@
 "icon": "handshake"
 },
 {
-"t": "Write the date",
+"t": "Write the date on the tablet",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Call your Trainer",
+"t": "Ask your Trainer if you may",
 "ok": false,
 "icon": "phone"
 }
@@ -505,12 +505,12 @@
 "icon": "listen"
 },
 {
-"t": "Scold him",
+"t": "Scold him so he does not forget",
 "ok": false,
 "icon": "warning"
 },
 {
-"t": "Tell his neighbors",
+"t": "Tell his neighbors to remind him",
 "ok": false,
 "icon": "talk"
 }
@@ -530,12 +530,12 @@
 "icon": "road"
 },
 {
-"t": "Come back next month",
+"t": "Tell him to rest, and come back to see him next month",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Only record it on the tablet",
+"t": "Record it on the tablet, and tell your Trainer next week",
 "ok": false,
 "icon": "phone"
 }
@@ -573,5 +573,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1311
+"words": 1344
 }

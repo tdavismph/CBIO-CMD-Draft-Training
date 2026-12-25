@@ -26,9 +26,9 @@ A project has seven Care Group areas of about the same size. In one year, six of
 What is the most likely explanation?
 MCQ[13.4]: Six Care Group areas each record three to six deaths in a year. The seventh records none. What is most likely?
 + Deaths are being missed in the seventh area
-- The seventh area has the best health
-- The seventh Trainer is the best
-- Deaths cannot be compared between areas
+- The seventh area has the best health of the seven
+- The seventh Trainer is the best at her work
+- Deaths cannot be compared from one area to another
 ! An area that reports nothing is far more often an area where nobody is asking than an area where nobody died. Go and find out.
 
 == teach | Five ways events are found
@@ -112,21 +112,21 @@ V: icon | question
 N: Decide what should happen in each case.
 MCQ[13.3]: A Leader Neighbor visits a man on her screening list. He says: "Last Tuesday my arm went weak and my words would not come. After an hour it passed. I feel fine now." What follows?
 + It is treated as an emergency: he goes to the health facility today, and the Promoter is called
-- Nothing, because the signs have passed
-- A note to check him again in four months
-- Advice to rest and drink water
+- Nothing is recorded, because the signs have passed and he says that he feels fine now
+- It is noted on his page, and she checks him again at his next screening visit in four months
+- It is treated as tiredness: he is advised to rest and drink water, and to tell her if it returns
 ! Signs of a stroke that came and passed within the last few days are a warning. A full stroke often follows within days.
 MCQ[13.2]: A man who lives in the project area dies in a hospital across the city. Is his death recorded by the project?
 + Yes. He was a resident on the register, wherever he died
-- No. He died outside the area
-- Only if the hospital reports it
-- Only if he was under 60
+- No. He died outside the area, so the hospital's area counts it
+- Only if the hospital reports the death to the project itself
+- Yes, but only if he was in care for high blood pressure
 ! Count the events of residents on the register, wherever they take place.
 MCQ[13.2]: A woman who came to stay with her daughter for two weeks is taken to hospital with a stroke. Is it counted as an event of the project?
 + No. She was a visitor and not on the register, though she is helped as any neighbor would be
-- Yes. It happened in the area
-- Yes, as a death
-- Only if she recovers
+- Yes. It happened inside the project area, so it is one of the project's events for the year
+- Yes. Every stroke that a Leader Neighbor hears of is counted, whoever the person is
+- Only if the hospital where she was taken is the one that uses the same Register
 ! She was never in the denominator. Help her family reach care all the same.
 ORDER[13.3]: A Leader Neighbor hears at the mosque that a man on her monthly list died yesterday. Put what follows in order.
 1. She records the death on his page, with the date and the cause as the family reports it
@@ -145,15 +145,15 @@ V: icon | clipboard
 N: Read the table. The figures are invented.
 MCQ[13.4]: Which area should the Promoter look at first, and why?
 + Area 3: it is the same size as the others and has recorded no death and no admission in a year
-- Area 4: it has the most deaths
-- Area 2: it has the fewest deaths of those that reported
-- None. The differences are chance
+- Area 4: it has the most deaths and the most admissions of the four, so its care must be the weakest
+- Area 2: it has fewer deaths and admissions than Areas 1 and 4, so events are missed there
+- None. With numbers this small, every difference between the four areas can be chance
 ! Three, four or five deaths are the same within chance. None at all, with no admissions either, suggests that nobody is asking.
 MCQ[13.4]: The Promoter finds that the Trainer of Area 3 has never asked about events at her meetings, and that two Leader Neighbors did not know how to record a death. What is the best response?
 + Show them how on the tablet, add the question to every meeting, and go through the list of people not seen for six months, name by name
-- Record four deaths for the area so that it matches the others
-- Replace the Trainer
-- Wait another year
+- Record four deaths for the area, the average of the other three, so that this year's report is complete and the areas can be compared
+- Replace the Trainer and the two Leader Neighbors with new people, because a year of missed events shows that they cannot do this work
+- Wait another year, and act only if Area 3 again records nothing, because one quiet year in a small area can be chance
 ! Never invent a figure. Fix the habit, and then look for the events that were missed.
 CALC[13.4]: The district says that about 12 of every 1,000 adults aged 35 or older die each year. A project follows 1,500 such adults. About how many deaths should it expect in a year?
 ? Deaths expected in a year = 18 ~ 0.5 | deaths
@@ -171,86 +171,86 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[13.2]: Which question belongs at the start of every home visit?
 + Have you had any of these signs now, or at any time since I last visited?
-- How much do you earn?
-- Who are your neighbors?
-- Why were you not at the last lesson?
+- How much has your household spent on medicine since I last visited?
+- Have you taken less salt in your food since the last group lesson?
+- Why were you not at the last group lesson, and will you come to the next one?
 ! A sign that came and went is as important as one that is present.
 
 MCQ[13.2]: Why are Leader Neighbors called the program's "eyes and ears"?
 + They live among their households and hear of a funeral or an illness the same day
-- They watch the clinic's staff
-- They report to the police
-- They read the hospital's records
+- They watch the clinic's staff and tell the Promoter when a person is turned away
+- They are asked to watch their neighbors and report anyone who does not take medicine
+- They read the hospital's records each month and copy the admissions into the Register
 ! Community members are in the best position to learn of events.
 
 MCQ[13.2]: Which source learns of a hospital admission without the family telling anyone?
 + The clinic's own record, where the clinic uses the same Register
-- The census
-- The KPC survey
-- The budget
+- The census, which counted every person in the household once
+- The KPC survey, which asks a sample of households at the end
+- The Leader Neighbor's monthly visit list, which the tablet draws up
 ! What the clinic records reaches the project directly. A hospital elsewhere does not, so ask for the discharge paper.
 
 MCQ[13.2]: What question should a Trainer ask at every Care Group meeting?
 + Who has died, moved, or been in hospital since we last met?
-- Who has the most households?
-- Who was late?
-- Who wants to stop?
+- Who has the most households still to visit before we next meet?
+- Who was late with a report, or absent, since we last met?
+- Who wants to stop being a Leader Neighbor after this month?
 ! A Trainer who never asks will never hear.
 
 MCQ[13.3]: How soon should a Leader Neighbor tell her Trainer of a stroke or a death?
 + The same day
-- At the end of the quarter
-- When the Trainer asks
-- After the funeral rites are complete, however long
+- Within the week
+- At the next meeting
+- After the funeral
 ! Each event starts something: closer follow-up, a check by the nurse, a visit of sympathy.
 
 MCQ[13.3]: A person had signs of a stroke four days ago, and feels well now. How does the Register treat the visit?
 + As an emergency: the person goes to the health facility today
-- As a normal visit
-- As a refusal
-- As a move
+- As a normal visit: the signs have passed and nothing more is done
+- As a routine referral: the person goes to the clinic when they can
+- As a visit to repeat: she comes back in a week to ask again
 ! Signs that pass are a warning. A full stroke often follows within days.
 
 MCQ[13.3]: Whose events are counted?
 + People on the register who live in the area, wherever the event takes place
-- Anyone who is in the area on the day
-- Only people who die at home
-- Only people under treatment
+- Anyone who is in the area on the day of the event, including people who are visiting
+- People on the register, but only if the event takes place inside the area
+- Only people who are under treatment at the clinic that uses the Register
 ! Visitors were never in the denominator. Residents are counted wherever they are when the event happens.
 
 MCQ[13.4]: Which of these is a reason why events are missed?
 + The family left the area after a death and took the news with it
-- Too many people report each event
-- The tablet records events by itself
-- The clinic reports every event twice
+- Too many people report each event, and the record becomes confused
+- The tablet records events by itself, so the Leader Neighbor stops asking
+- The clinic reports every event twice, and one of the two is deleted
 ! Shame, place, the visit schedule, movement and gaps in the program all push toward too few events on the record.
 
 MCQ[13.4]: Why does it matter that missed events nearly always mean too few on the record?
 + A program that misses strokes and deaths will seem to be preventing them when it is not
-- It does not matter
-- Too few events make the budget smaller
-- It makes the census wrong
+- It does not matter much, because every area misses about the same share of its events
+- A program that records too few events will be given a smaller budget in the next year
+- A program with few strokes and deaths on record will seem to be doing harm when it is not
 ! This is why completeness needs rigor and supervision.
 
 MCQ[13.4]: A person aged 60 on the register has had no contact for six months. What should the supervisor do?
 + Ask the Leader Neighbor about that person by name: refused, missed, moved or died?
-- Remove the person from the register
-- Assume the person is well
-- Wait for the next census
+- Remove the person from the register, because six months without contact means a move
+- Assume the person is well, since a family in trouble would have called
+- Wait for the next census, which will show whether the person still lives in the area
 ! The list of people not seen finds moves and deaths that nobody recorded.
 
 MCQ[13.4]: What does the program at SEARCH in India do to check its records?
 + Separate staff visit households and ask about the past six months, and the two lists are compared
-- It records only deaths in hospital
-- It asks the funder to count
-- It repeats the census each month
+- It records only the deaths that take place in hospital, where a doctor can confirm the cause
+- Its supervisors copy each health worker's register every month and add up the events again
+- It repeats the full census from time to time, and counts as dead or moved everyone not found
 ! By comparing two systems, SEARCH estimates that it captures 97 of every 100 events.
 
 MCQ[13.4]: A second look finds 10 deaths, of which 8 were already recorded. What does this show?
 + The routine system is catching most deaths, though not all
-- The routine system is useless
-- The second look made mistakes
-- Deaths have risen
+- The routine system is useless and the second look must replace it
+- The second look counted two deaths that did not happen
+- Deaths in the area have risen since the last check was made
 ! Eight of ten is good. Find out why the other two were missed.
 
 == jobaid | Job aid

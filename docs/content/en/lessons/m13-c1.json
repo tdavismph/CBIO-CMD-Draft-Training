@@ -50,7 +50,7 @@
 "icon": "register"
 },
 {
-"t": "No, because she is better now",
+"t": "No, she is well now",
 "ok": false,
 "icon": "cross"
 }
@@ -68,7 +68,7 @@
 ]
 },
 "cap": "She was in hospital. Do you record it?",
-"nar": "First, try a question. It is fine to get it wrong.\nA woman on your list was in hospital for three nights. Her sugar was very high. She is home now and feels better. Do you record it? Tap one answer.\nThe first answer is: yes, record it. The second answer is: no, because she is better now."
+"nar": "First, try a question. It is fine to get it wrong.\nA woman on your list was in hospital for three nights. Her sugar was very high. She is home now and feels better. Do you record it? Tap one answer.\nThe first answer is: yes, record it. The second answer is: no, she is well now."
 },
 {
 "id": "s03",
@@ -212,7 +212,7 @@
 "icon": "road"
 },
 {
-"t": "Keep writing nobody home",
+"t": "Keep writing nobody home, and wait for them to come back",
 "ok": false,
 "icon": "calendar"
 }
@@ -236,7 +236,7 @@
 "icon": "question"
 },
 {
-"t": "Stroke, because he had high blood pressure",
+"t": "Maybe a stroke",
 "ok": false,
 "icon": "warning"
 }
@@ -250,7 +250,7 @@
 ]
 },
 "cap": "A locked door for two months.",
-"nar": "Here are two questions.\nFor two months, a door on your list has been locked. A neighbor says the family has gone to live in another town. What do you do? Tap one answer.\nThe first answer is: record that they have moved away, and tell your Trainer. The second answer is: keep writing nobody home."
+"nar": "Here are two questions.\nFor two months, a door on your list has been locked. A neighbor says the family has gone to live in another town. What do you do? Tap one answer.\nThe first answer is: record that they have moved away, and tell your Trainer. The second answer is: keep writing nobody home, and wait for them to come back."
 },
 {
 "id": "s11",
@@ -298,12 +298,12 @@
 "icon": "clinic"
 },
 {
-"t": "A cold",
+"t": "A bad cold that kept the person in bed for days",
 "ok": false,
 "icon": "sun"
 },
 {
-"t": "A missed lesson",
+"t": "A lesson that the person did not come to",
 "ok": false,
 "icon": "book"
 }
@@ -323,12 +323,12 @@
 "icon": "calendar"
 },
 {
-"t": "The person comes off your list",
+"t": "The person comes off your list, and the clinic takes over",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Nothing",
+"t": "Nothing. You visit the same as you did before",
 "ok": false,
 "icon": "sun"
 }
@@ -348,12 +348,12 @@
 "icon": "talk"
 },
 {
-"t": "Once a year",
+"t": "Only the first time",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Never",
+"t": "When they look sick",
 "ok": false,
 "icon": "cross"
 }
@@ -373,7 +373,7 @@
 "icon": "person"
 },
 {
-"t": "On the map",
+"t": "On the map of your area",
 "ok": false,
 "icon": "houses"
 },
@@ -398,12 +398,12 @@
 "icon": "phone"
 },
 {
-"t": "At the next meeting in two weeks",
+"t": "Next week",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "You do not tell her",
+"t": "Never",
 "ok": false,
 "icon": "cross"
 }
@@ -423,7 +423,7 @@
 "icon": "listen"
 },
 {
-"t": "Yes. You examine the person",
+"t": "Yes. You look at the person and decide",
 "ok": false,
 "icon": "nurse"
 }
@@ -443,12 +443,12 @@
 "icon": "clinic"
 },
 {
-"t": "Stop your medicine until you are settled",
+"t": "Stop your medicine until you are settled and have found a new clinic",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Nothing",
+"t": "Nothing. The clinic in the new town will find them when they get there",
 "ok": false,
 "icon": "sun"
 }
@@ -506,5 +506,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1025
+"words": 1031
 }

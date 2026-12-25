@@ -49,7 +49,7 @@
 "icon": "volunteer"
 },
 {
-"t": "The doctor at the hospital",
+"t": "The doctor who comes from the big hospital",
 "ok": false,
 "icon": "clinic"
 }
@@ -67,7 +67,7 @@
 ]
 },
 "cap": "Who teaches the families?",
-"nar": "First, try a question. It is fine to get it wrong.\nIn a Care Group program, who teaches the lesson to each family? Tap one answer.\nThe first answer is: a neighbor who lives close to the family. The second answer is: the doctor at the hospital."
+"nar": "First, try a question. It is fine to get it wrong.\nIn a Care Group program, who teaches the lesson to each family? Tap one answer.\nThe first answer is: a neighbor who lives close to the family. The second answer is: the doctor who comes from the big hospital."
 },
 {
 "id": "s03",
@@ -224,12 +224,12 @@
 "icon": "phone"
 },
 {
-"t": "At the meeting next week",
+"t": "At the meeting",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "She does not tell her",
+"t": "She tells no one",
 "ok": false,
 "icon": "cross"
 }
@@ -254,7 +254,7 @@
 "icon": "calendar"
 },
 {
-"t": "Once a year",
+"t": "One time a month",
 "ok": false,
 "icon": "book"
 }
@@ -268,7 +268,7 @@
 ]
 },
 "cap": "Something urgent.",
-"nar": "Here are two questions.\nA Leader Neighbor sends a man to the health facility for a warning sign. The next Care Group meeting is in one week. When does she tell her Trainer? Tap one answer.\nThe first answer is: at the meeting next week. The second answer is: today, by phone. The third answer is: she does not tell her."
+"nar": "Here are two questions.\nA Leader Neighbor sends a man to the health facility for a warning sign. The next Care Group meeting is in one week. When does she tell her Trainer? Tap one answer.\nThe first answer is: at the meeting. The second answer is: today, by phone. The third answer is: she tells no one."
 },
 {
 "id": "s12",
@@ -316,7 +316,7 @@
 "icon": "group"
 },
 {
-"t": "A room in the health facility",
+"t": "A group of sick people who meet with the nurse at the clinic",
 "ok": false,
 "icon": "clinic"
 }
@@ -336,7 +336,7 @@
 "icon": "houses"
 },
 {
-"t": "All the nurses of the clinic",
+"t": "A group of Leader Neighbors who meet with their Trainer",
 "ok": false,
 "icon": "group"
 }
@@ -356,7 +356,7 @@
 "icon": "family"
 },
 {
-"t": "The person who pays most",
+"t": "The people who pay",
 "ok": false,
 "icon": "money"
 }
@@ -376,7 +376,7 @@
 "icon": "sun"
 },
 {
-"t": "All day",
+"t": "About half a day",
 "ok": false,
 "icon": "warning"
 }
@@ -396,7 +396,7 @@
 "icon": "volunteer"
 },
 {
-"t": "The nurse walks to every home herself",
+"t": "The nurse walks to every home herself, and she teaches each family there",
 "ok": false,
 "icon": "road"
 }
@@ -416,7 +416,7 @@
 "icon": "check"
 },
 {
-"t": "Thirty hours",
+"t": "Thirty hours or more",
 "ok": false,
 "icon": "warning"
 }
@@ -436,7 +436,7 @@
 "icon": "listen"
 },
 {
-"t": "Nothing. It is a rest day",
+"t": "The Trainer teaches the new lesson, and each Leader Neighbor practises it",
 "ok": false,
 "icon": "sun"
 }
@@ -456,7 +456,7 @@
 "icon": "houses"
 },
 {
-"t": "She waits for the next meeting",
+"t": "She waits at home until the day of the next Care Group meeting",
 "ok": false,
 "icon": "cross"
 }
@@ -476,7 +476,7 @@
 "icon": "phone"
 },
 {
-"t": "Never",
+"t": "At once, each time she records a visit, from any home she is in",
 "ok": false,
 "icon": "road"
 }

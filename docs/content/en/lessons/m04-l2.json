@@ -476,11 +476,11 @@
 "ok": true
 },
 {
-"t": "Fewer households for each Leader Neighbor than in scattered villages",
+"t": "Fewer households for each Leader Neighbor than in scattered villages, because visits in a city take much longer",
 "ok": false
 },
 {
-"t": "No Leader Neighbors at all, because the clinic is close",
+"t": "No Leader Neighbors at all, because the clinic is close and people with a raised reading can walk there themselves",
 "ok": false
 }
 ]
@@ -498,11 +498,11 @@
 "ok": true
 },
 {
-"t": "Tell the Leader Neighbor to visit each of the 21 households every second month",
+"t": "Tell the Leader Neighbor to visit each of the 21 households every second month, so that the hours still fit",
 "ok": false
 },
 {
-"t": "Remove 6 households from the list until other people improve",
+"t": "Remove 6 households from the monthly list until other people improve and leave room for them",
 "ok": false
 }
 ]
@@ -660,7 +660,7 @@
 "ok": false
 },
 {
-"t": "8 full groups, and leave the remaining Leader Neighbors without a group",
+"t": "10",
 "ok": false
 }
 ]
@@ -727,11 +727,11 @@
 "ok": true
 },
 {
-"t": "From the amount of money that the funder has made available",
+"t": "From the amount of money that the funder has made available for staff",
 "ok": false
 },
 {
-"t": "From the number of staff the organization already employs",
+"t": "From the number of staff that the organization already employs",
 "ok": false
 }
 ]
@@ -749,15 +749,15 @@
 "ok": true
 },
 {
-"t": "Leader Neighbors in Ghana work full-time",
+"t": "Leader Neighbors in Ghana work full-time for a salary; the limit of 15 is meant for volunteers who work a few hours a week",
 "ok": false
 },
 {
-"t": "The limit of 15 does not apply to projects in cities",
+"t": "The limit of 15 does not apply to projects in cities; homes there are close together and each visit takes a few minutes",
 "ok": false
 },
 {
-"t": "Each household is visited only once a year",
+"t": "Each of the 26 households is visited only once a year; the Leader Neighbor spends the rest of her time on group lessons",
 "ok": false
 }
 ]
@@ -797,15 +797,15 @@
 "ok": true
 },
 {
-"t": "Trainers in Ghana need daily supervision",
+"t": "Trainers in Ghana are new to the work and need a visit from their Promoter every day for the whole of the project",
 "ok": false
 },
 {
-"t": "Promoters are not allowed to travel",
+"t": "Promoters are not allowed to travel outside the clinic, so the Trainers have to come to them one at a time",
 "ok": false
 },
 {
-"t": "The Care Group manual sets a limit of four",
+"t": "The Care Group manual sets a limit of four Trainers for each supervisor, and the Ghana plan keeps to that limit",
 "ok": false
 }
 ]

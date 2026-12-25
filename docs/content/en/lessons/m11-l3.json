@@ -49,11 +49,11 @@
 "ok": true
 },
 {
-"t": "Suggest an answer, such as \"Is it the cost?\"",
+"t": "Suggest an answer: \"Is it the cost?\"",
 "ok": false
 },
 {
-"t": "Move to the next question",
+"t": "Move on to the next question",
 "ok": false
 },
 {
@@ -294,11 +294,11 @@
 "ok": false
 },
 {
-"t": "Not at all",
+"t": "Not at all, because he gave two answers to one question",
 "ok": false
 },
 {
-"t": "Once for each person he names",
+"t": "Once under \"pastor\" and once under \"elders at church\"",
 "ok": false
 }
 ]
@@ -482,7 +482,7 @@
 "ok": false
 },
 {
-"t": "They should not be coded",
+"t": "Not at all, since each was said only once",
 "ok": false
 }
 ]
@@ -500,15 +500,15 @@
 "ok": true
 },
 {
-"t": "\"Problems of access\"",
+"t": "\"Problems of access to medicine\"",
 "ok": false
 },
 {
-"t": "\"Many problems at home\"",
+"t": "\"Many kinds of problems at home\"",
 "ok": false
 },
 {
-"t": "\"Lack of resources\"",
+"t": "\"Lack of resources in the family\"",
 "ok": false
 }
 ]
@@ -526,15 +526,15 @@
 "ok": true
 },
 {
-"t": "Once only, under her first answer",
+"t": "Once only, under the first answer given",
 "ok": false
 },
 {
-"t": "Three times under one code",
+"t": "Three times under the first of the codes",
 "ok": false
 },
 {
-"t": "Not at all",
+"t": "Once, under the code most people gave",
 "ok": false
 }
 ]
@@ -552,15 +552,15 @@
 "ok": true
 },
 {
-"t": "The number of answers on each form",
+"t": "The number of answers written on each form",
 "ok": false
 },
 {
-"t": "The number of households in each area",
+"t": "The number of households in each Care Group",
 "ok": false
 },
 {
-"t": "The number of interviewers",
+"t": "The number of forms from each interviewer",
 "ok": false
 }
 ]
@@ -578,15 +578,15 @@
 "ok": true
 },
 {
-"t": "So that each interviewer walks less far",
+"t": "So that each interviewer walks less far, and can finish more forms in the half day of field work",
 "ok": false
 },
 {
-"t": "So that the forms are easier to sort afterward",
+"t": "So that the forms are easier to sort afterward into the two piles for counting",
 "ok": false
 },
 {
-"t": "Because Doers are shy with strangers",
+"t": "So that each interviewer gets practice with both versions of the research questions",
 "ok": false
 }
 ]
@@ -622,7 +622,7 @@
 "ok": true
 },
 {
-"t": "Waiting in silence",
+"t": "Waiting in silence for a reply",
 "ok": false
 },
 {
@@ -648,15 +648,15 @@
 "ok": true
 },
 {
-"t": "A group takes less time than interviews",
+"t": "A group takes more time than ninety interviews",
 "ok": false
 },
 {
-"t": "A group needs a room and a leader",
+"t": "A group needs a room, a leader and a note-taker",
 "ok": false
 },
 {
-"t": "One person alone gives shorter answers",
+"t": "One person alone gives shorter answers to code",
 "ok": false
 }
 ]
@@ -678,11 +678,11 @@
 "ok": false
 },
 {
-"t": "From the families of the project's staff",
+"t": "From the families of the project's staff and volunteers",
 "ok": false
 },
 {
-"t": "From the clinic's waiting room only",
+"t": "From the clinic's waiting room on a review day",
 "ok": false
 }
 ]
@@ -704,11 +704,11 @@
 "ok": false
 },
 {
-"t": "It is counted as ten",
+"t": "It is given its own code",
 "ok": false
 },
 {
-"t": "The study is repeated",
+"t": "It is added to the nearest code",
 "ok": false
 }
 ]
@@ -726,11 +726,11 @@
 "ok": true
 },
 {
-"t": "A month later, by one person working alone",
+"t": "A month later, by one member of staff working alone",
 "ok": false
 },
 {
-"t": "Never. A spreadsheet finds the groups by itself",
+"t": "Never. The guide's spreadsheet finds the groups by itself",
 "ok": false
 },
 {
@@ -752,15 +752,15 @@
 "ok": true
 },
 {
-"t": "Yes. The shortage will make the answers clearer",
+"t": "Yes. The shortage will make people's answers clearer to code",
 "ok": false
 },
 {
-"t": "Yes, if only Doers are interviewed",
+"t": "No. In a shortage nearly everyone is a Doer, so there is nobody to compare",
 "ok": false
 },
 {
-"t": "Yes, if the interviews are held at the dispensary",
+"t": "Yes, if the interviews are held at the dispensary on a review day",
 "ok": false
 }
 ]

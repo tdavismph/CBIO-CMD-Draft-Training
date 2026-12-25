@@ -158,19 +158,19 @@ MCQ[16.2]: A man of 63 was found slumped and unable to speak at six in the eveni
 + Recognising the warning sign
 - Reaching the facility
 - Receiving care at the facility
-- No time was lost
+- None of them. No time was lost
 ! Twelve hours passed at home before anyone decided to go. Teaching families the warning signs is aimed at this delay.
 MCQ[16.2]: A woman was referred after two raised readings. She went to the clinic twice. Both times she waited most of the day and left unseen, because she had to open her stall. Where was she lost, and who can act?
 + At the clinic, before treatment began. The Promoter and those in charge of the clinic can act
-- At home. She did not understand the referral
-- On the way. She had no transport
-- Nowhere. She chose not to be treated
+- At home, because she did not understand the referral. Her Leader Neighbor can explain it
+- On the way, because she had no transport. Her family and a companion can act
+- Nowhere, because she chose not to be treated. That is her right, and nobody needs to act
 ! She did everything asked of her. Another visit from the Leader Neighbor will not help. The clinic's hours or its queue must change.
 MCQ[16.1]: A man says: "I took the tablets for three months and my pressure came down to normal. So I am cured, and I stopped." What should he understand?
 + The medicine lowers the pressure only while it is taken. The benefit ends when it stops
-- He is right. Three months is a full course
-- He should take them one month in every three
-- He should take them only when he has a headache
+- He is right. Three months of tablets is a full course, and the pressure then stays down
+- The medicine is needed only in some months. One month of tablets in every three is enough
+- The medicine is needed only on days when he feels unwell, such as when he has a headache
 ! High blood pressure is controlled, not cured. A Leader Neighbor explains this. She does not advise on the medicine itself, and she refers him back to the clinic.
 
 == whatif | What if?
@@ -192,15 +192,15 @@ MCQ[16.1]: Which of these is a harm of long-standing high blood pressure?
 
 MCQ[16.1]: Which harms does diabetes add to those of high blood pressure?
 + Loss of sight, foot ulcers and amputation
-- Hearing loss and tooth decay only
-- None
-- Tuberculosis in every case
+- Hearing loss and tooth decay, and nothing else
+- None. The two conditions do the same harm
+- Tuberculosis and malaria in every case
 ! Raised sugar damages the eyes, the kidneys and the nerves, as well as the blood vessels.
 
 MCQ[16.1]: Why do people with high blood pressure or diabetes often go years without care?
 + They feel well
 - The medicines do not exist
-- The conditions are rare
+- Both are rare
 - They are always in pain
 ! In most illnesses, feeling well means being well. Here it does not.
 
@@ -226,51 +226,51 @@ ORDER[16.2]: Put the six places where people are lost in order, from first to la
 
 MCQ[16.2]: Which reason for not going to the clinic is the clinic's to remove?
 + Long waits or poor treatment at the facility
-- Feels well
-- A family member does not agree
-- Fear of the result
+- Feels well, and so sees no need for a clinic
+- A family member does not agree with the referral
+- Fear of what the tests at the clinic will show
 ! The Register records all of these. Some need explaining at home. Some need a change at the facility.
 
 MCQ[16.2]: A person knows exactly why the medicine matters, and has not taken it for two weeks because the clinic had none. What kind of problem is this?
 + A problem of supply, which more teaching will not solve
-- A problem of knowledge
-- A problem of attitude
-- No problem
+- A problem of knowledge, which a new lesson will solve
+- A problem of attitude, which firm words will put right
+- No problem, because two weeks without it does no harm
 ! Many reasons are not about knowledge. Record the reason, and the Promoter asks at the dispensary.
 
 MCQ[16.2]: In the Register's referrals report, what does "seen in time" mean for a routine referral?
 + Seen at the facility within 14 days
-- Seen within 1 hour
-- Seen within 1 year
-- Seen at any time
+- Seen at the facility within 1 day
+- Seen at the facility within 7 days
+- Seen at the facility at any later date
 ! One day for an emergency, seven days for a prompt referral, fourteen for a routine one.
 
 MCQ[16.2]: In an emergency such as a stroke, where is most of the time usually lost?
 + At home, in recognising the sign and deciding to go
-- In the ambulance
-- At the pharmacy
-- In the laboratory
+- On the road, in finding transport and reaching the facility
+- At the facility, in waiting to receive care on arrival
+- At the pharmacy, in waiting for the medicine to be given
 ! This is why every visit begins with the warning signs, and why households make an emergency plan.
 
 MCQ[16.2]: What is a pulse survey in the Register?
 + One question put to everyone in care for a few weeks, through the home visits
-- A count of each person's heartbeats
-- A yearly census of all households
-- A test of the Leader Neighbors' knowledge
+- A count of each person's heartbeats, taken at home visits for a few weeks
+- A census of all households, repeated each year with a few short questions
+- A short test of what the Leader Neighbors know, given at a Care Group meeting
 ! For example: the last time you went to the clinic for your medicine, did you get all of it?
 
 MCQ[16.2]: A project has had three strokes in a year. How should it use them?
 + Review each account for the delays it shows, and use district or national figures for the size of the problem
-- Ignore them, since three is too few
-- Publish a local stroke rate from them
-- Blame the three Leader Neighbors
+- Set them aside, since three is too few to show anything, and wait until there are enough to count
+- Work out a local stroke rate from the three, and report it to the district as the true size of the problem there
+- Find out which Leader Neighbors visited the three households, and hold them to account for the strokes
 ! Small numbers show how things happen. They do not show how often.
 
 MCQ[16.2]: Of the six places where people are lost, which belong mainly to the clinic?
 + Seen but not started on treatment, and on treatment but not controlled
-- Never measured, and measured once
-- Referred and never arrived
-- All six
+- Never measured at all, and measured once but never confirmed
+- Referred but never arrived, and started on treatment but then stopped
+- All six, because only the clinic can diagnose and give treatment
 ! A program that works only in the community will find people and lose them at the clinic's door.
 
 == jobaid | Job aid

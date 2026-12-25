@@ -27,9 +27,9 @@ V: icon | clipboard
 N: Try this first. A project manager describes her team's day. "My field staff visit homes from eight until noon. From one until five they fill in forms." What is your judgment?
 MCQ[3.5]: Field staff spend every afternoon filling in forms. What does this most likely show?
 + Too much data is being collected, leaving too little time to use it
-- The staff are well organized
-- The project needs more forms to capture missing information
-- Afternoon home visits are not possible
+- The staff are well organized and keep their records up to date
+- The project needs more forms to capture the information that is missing
+- Afternoon home visits are not possible, so forms are a good use of the time
 ! The trainer's guide describes exactly this case as a pitfall. Half the staff's time goes to forms. It advises collecting less, and spending most of the time on using the data.
 
 == teach | People: the largest need
@@ -146,23 +146,23 @@ draw: 5
 N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
 MCQ[3.4]: According to the trainer's guide, what is the largest resource CBIO needs?
 + People: front-line workers or volunteers, supervisors and managers
-- Vehicles: motorbikes for supervisors and a car for the manager
-- Computers: tablets for the census and a server for the data
-- Buildings: an office, a store and a training room
+- Vehicles: motorbikes for all the supervisors and a car for the manager
+- Computers: tablets for the census and a server to hold the data
+- Buildings: an office, a store for equipment and a training room
 ! The guide calls CBIO labor-intensive. Most of the expense is salaries, training and supervision.
 
 MCQ[3.4]: What decides how many families one front-line worker can cover?
-+ The distance between houses, the terrain, and how the worker travels
-- A fixed international standard of households for each worker
++ The distance between houses, and how much there is to do at each visit
+- A fixed international standard of households for each front-line worker
 - The age of the worker, and how long she has been in the post
-- The number of forms and registers that the project uses
+- The number of staff in the project office who are there to support her
 ! Ratios vary widely between scattered mountain hamlets and crowded towns. Work out a realistic number for your own area.
 
 MCQ[3.4]: Who needs training in a CBIO+ project?
 + Every level, from front-line workers up to Ministry of Health staff
-- Only the front-line workers, since they alone meet the families
-- Only the managers, who then pass on what the others need to know
-- Only the people who enter data, since errors come from them
+- The front-line workers alone, since no one else meets the families
+- Only the managers, who then pass on to the others what they need to know
+- Just the people who enter the data, since the errors come from them
 ! The guide says training begins at the grass roots and goes all the way up to the Ministry of Health level, and continues with regular sessions.
 
 BLANK[3.4]: About how long does the trainer's guide estimate it takes to put the system in place?
@@ -170,11 +170,11 @@ BLANK[3.4]: About how long does the trainer's guide estimate it takes to put the
 ! The guide says the system can be in place within about a year, with a first workshop to review deaths at the end of that year.
 
 MCQ[3.4]: What does the trainer's guide advise about computers?
-+ The system must also be able to work with paper and pencil, and the community must be able to see its own data
++ Staff and community members must be able to see and understand their own numbers, with a paper summary as a backup
 - Never use any electronic tool, because communities cannot read a screen and the data are lost when it fails
 - Buy the most advanced system available at the start, so that it will not need to be replaced as the project grows
 - Have a specialist write new software for each project, so that it fits the project's own forms and indicators exactly
-! Computers add training and support needs and can distance data from the community. A warning sign in the guide is a specialist "reinventing the wheel".
+! Computers add training and support needs and can take the data further away from the community.
 
 BLANK[3.5]: What does it mean to "flip the pyramid" of information?
 ? Spend the least time collecting data, more time analyzing it, and the most time ___ it. = using / use
@@ -183,28 +183,28 @@ BLANK[3.5]: What does it mean to "flip the pyramid" of information?
 MCQ[3.5]: Many people who were referred have dropped out of sight. What follows from the trainer's guide?
 + A list of every open referral, followed at each meeting until it is closed, and an outside check of the register
 - Waiting for each person to report back to the clinic, and adding a reminder at every Care Group meeting
-- Estimating how many went from last year's figure, and entering that number in the report
-- Stopping the follow-up until the next survey, which will find the people who were missed
+- Estimating how many went from last year's figure, and entering that number in the report until a count can be made
+- Stopping the follow-up until the next survey, which will find the people who were missed and say why they did not go
 ! People drop out of sight when workers rely on word of mouth. A list of everyone who is due lets each person be followed to the end.
 
 MCQ[3.5]: Which of these is an early warning sign that a project is going wrong?
 + Community leaders do not come to feedback meetings and have no part in setting priorities
 - Staff ask many questions during their training, and want more practice before they begin
-- The first census finds more households than expected, and the plan must be changed
+- The first census finds more households than expected, and the plan and the budget must be changed
 - The district health officer asks to see the project's data and to attend a review
 ! Without leaders at the table, the first step of the cycle, trust and partnership, has failed. The other three are healthy signs.
 
 MCQ[3.6]: Why should the health service be involved from the start?
 + Its facilities receive referrals, and it is the most likely body to continue the work
-- So that the project need not meet the community leaders itself
-- Because the Ministry must pay the salaries of all project staff
-- Because only Ministry staff are allowed to visit families at home
+- So that the project need not meet the community leaders itself, and can begin its census sooner
+- Because the Ministry must pay the salaries of all project staff from the first month of the work
+- Because only Ministry staff are allowed to visit families at home and measure blood pressure
 ! Referrals depend on government facilities. Where the approach has lasted, as in Montero and Kisii County, the government took on part of the support.
 
 MCQ[3.6]: Which is the best example of involving the health service from the start?
 + Meeting the district team before work begins, agreeing roles, and sharing data regularly
-- Sending the district a full final report, with all the data, when the project ends
-- Asking the district for vehicles and fuel at the start, and for nothing else
+- Sending the district a full final report, with all the data, when the project comes to an end
+- Asking the district for vehicles and fuel at the start, and for nothing else after that
 - Running the project quietly, so as not to add to the work of government staff
 ! Involvement means planning together and sharing information throughout, not informing the government at the end.
 

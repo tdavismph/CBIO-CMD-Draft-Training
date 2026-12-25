@@ -13,12 +13,12 @@
 "icon": "clinic"
 },
 {
-"t": "A cold",
+"t": "A bad cold that kept the person in bed for days",
 "ok": false,
 "icon": "sun"
 },
 {
-"t": "A missed lesson",
+"t": "A lesson that the person did not come to",
 "ok": false,
 "icon": "book"
 }
@@ -43,12 +43,12 @@
 "icon": "calendar"
 },
 {
-"t": "The person comes off your list",
+"t": "The person comes off your list, and the clinic takes over",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Nothing",
+"t": "Nothing. You visit the same as you did before",
 "ok": false,
 "icon": "sun"
 }
@@ -73,12 +73,12 @@
 "icon": "talk"
 },
 {
-"t": "Once a year",
+"t": "Only the first time",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Never",
+"t": "When they look sick",
 "ok": false,
 "icon": "cross"
 }
@@ -103,7 +103,7 @@
 "icon": "person"
 },
 {
-"t": "On the map",
+"t": "On the map of your area",
 "ok": false,
 "icon": "houses"
 },
@@ -133,12 +133,12 @@
 "icon": "phone"
 },
 {
-"t": "At the next meeting in two weeks",
+"t": "Next week",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "You do not tell her",
+"t": "Never",
 "ok": false,
 "icon": "cross"
 }
@@ -163,7 +163,7 @@
 "icon": "listen"
 },
 {
-"t": "Yes. You examine the person",
+"t": "Yes. You look at the person and decide",
 "ok": false,
 "icon": "nurse"
 }
@@ -188,12 +188,12 @@
 "icon": "clinic"
 },
 {
-"t": "Stop your medicine until you are settled",
+"t": "Stop your medicine until you are settled and have found a new clinic",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Nothing",
+"t": "Nothing. The clinic in the new town will find them when they get there",
 "ok": false,
 "icon": "sun"
 }
@@ -243,12 +243,12 @@
 "icon": "heart"
 },
 {
-"t": "To fill in a form",
+"t": "To fill in a form about him",
 "ok": false,
 "icon": "clipboard"
 },
 {
-"t": "To teach a lesson",
+"t": "To teach them about blood pressure",
 "ok": false,
 "icon": "book"
 }
@@ -273,12 +273,12 @@
 "icon": "talk"
 },
 {
-"t": "I am sorry",
+"t": "I am sorry that he has died",
 "ok": false,
 "icon": "heart"
 },
 {
-"t": "I am here if you want to talk",
+"t": "I am here if you want to talk with me",
 "ok": false,
 "icon": "listen"
 }
@@ -328,12 +328,12 @@
 "icon": "nurse"
 },
 {
-"t": "You, alone",
+"t": "You, because you know the family",
 "ok": false,
 "icon": "volunteer"
 },
 {
-"t": "The landlord",
+"t": "The landlord of the home",
 "ok": false,
 "icon": "leader"
 }
@@ -358,7 +358,7 @@
 "icon": "group"
 },
 {
-"t": "To find who is to blame",
+"t": "To see who to blame",
 "ok": false,
 "icon": "warning"
 }
@@ -383,7 +383,7 @@
 "icon": "handshake"
 },
 {
-"t": "Tell them they must",
+"t": "Tell them the project says they must",
 "ok": false,
 "icon": "sun"
 },
@@ -418,7 +418,7 @@
 "icon": "cross"
 },
 {
-"t": "Wait four months",
+"t": "Wait four months, then visit as before",
 "ok": false,
 "icon": "calendar"
 }
@@ -443,12 +443,12 @@
 "icon": "talk"
 },
 {
-"t": "Stop being a Leader Neighbor",
+"t": "Stop being a Leader Neighbor, so it cannot happen again",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Tell nobody",
+"t": "Tell nobody. Keep it in your heart and go on working",
 "ok": false,
 "icon": "book"
 }
@@ -480,7 +480,7 @@
 "ok": false
 },
 {
-"t": "Census interviews",
+"t": "Census interviews and maps",
 "ok": false
 }
 ],
@@ -503,7 +503,7 @@
 "ok": true
 },
 {
-"t": "A cold",
+"t": "A bad cold",
 "ok": false
 },
 {
@@ -565,7 +565,7 @@
 "ok": true
 },
 {
-"t": "She examines the person and decides",
+"t": "She examines the person and decides what the illness was",
 "ok": false
 },
 {
@@ -573,7 +573,7 @@
 "ok": false
 },
 {
-"t": "The neighbors vote",
+"t": "She asks the neighbors, and records what most of them say",
 "ok": false
 }
 ],
@@ -596,15 +596,15 @@
 "ok": true
 },
 {
-"t": "The cost of the funeral",
+"t": "The cost of the funeral and who paid for it",
 "ok": false
 },
 {
-"t": "The names of everyone who attended",
+"t": "The names of everyone who attended the funeral",
 "ok": false
 },
 {
-"t": "A medical certificate",
+"t": "A medical certificate signed by the hospital doctor",
 "ok": false
 }
 ],
@@ -627,15 +627,15 @@
 "ok": true
 },
 {
-"t": "The whole household is removed",
+"t": "The whole household leaves the lists, because the person in care has died",
 "ok": false
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes until the Trainer confirms the death at a meeting",
 "ok": false
 },
 {
-"t": "The household moves to another Leader Neighbor",
+"t": "The household moves to another Leader Neighbor, who starts new records",
 "ok": false
 }
 ],
@@ -658,15 +658,15 @@
 "ok": true
 },
 {
-"t": "It is recorded as moved away",
+"t": "It is recorded as moved away, and its people leave the lists",
 "ok": false
 },
 {
-"t": "It is removed from the project",
+"t": "It is removed from the project until the next census finds it",
 "ok": false
 },
 {
-"t": "It stays with the first Leader Neighbor",
+"t": "It stays with the first Leader Neighbor, who knows the family best",
 "ok": false
 }
 ],
@@ -689,15 +689,15 @@
 "ok": true
 },
 {
-"t": "It makes the population look larger than the census",
+"t": "It makes the population look smaller than the census found, and coverage look too high",
 "ok": false
 },
 {
-"t": "It cannot harm them",
+"t": "It cannot harm them, because the figures count only the visits that were really made",
 "ok": false
 },
 {
-"t": "It lowers the number of Leader Neighbors",
+"t": "The Leader Neighbor is credited with visits that she did not make to that household",
 "ok": false
 }
 ],
@@ -720,15 +720,15 @@
 "ok": true
 },
 {
-"t": "For one month only",
+"t": "For one month only, until the midwife takes over her care",
 "ok": false
 },
 {
-"t": "Only if her first reading is raised",
+"t": "Only for as long as her readings at home stay raised",
 "ok": false
 },
 {
-"t": "She is not visited",
+"t": "She is not visited, because antenatal care replaces the visits",
 "ok": false
 }
 ],
@@ -751,15 +751,15 @@
 "ok": true
 },
 {
-"t": "A second reading next month",
+"t": "A second reading on another day, and a referral only if that is raised too",
 "ok": false
 },
 {
-"t": "Nothing, if she feels well",
+"t": "Nothing, if she feels well. She rests and is checked again next month",
 "ok": false
 },
 {
-"t": "Advice to eat less salt, and no referral",
+"t": "Advice to eat less salt, and no referral unless her next reading is raised",
 "ok": false
 }
 ],
@@ -782,15 +782,15 @@
 "ok": true
 },
 {
-"t": "Because the funder pays for each event",
+"t": "To show the funder each year that strokes and deaths fell, which is the proof that the work succeeded",
 "ok": false
 },
 {
-"t": "To blame the volunteers",
+"t": "To find which Leader Neighbors missed a person, so that their supervisors can correct them one by one",
 "ok": false
 },
 {
-"t": "There is no reason",
+"t": "There is no real reason. A small project could leave events out and record them when it grows larger",
 "ok": false
 }
 ],
@@ -836,15 +836,15 @@
 "ok": true
 },
 {
-"t": "How much do you earn?",
+"t": "How much has your household spent on medicine since I last visited?",
 "ok": false
 },
 {
-"t": "Who are your neighbors?",
+"t": "Have you taken less salt in your food since the last group lesson?",
 "ok": false
 },
 {
-"t": "Why were you not at the last lesson?",
+"t": "Why were you not at the last group lesson, and will you come to the next one?",
 "ok": false
 }
 ],
@@ -867,15 +867,15 @@
 "ok": true
 },
 {
-"t": "They watch the clinic's staff",
+"t": "They watch the clinic's staff and tell the Promoter when a person is turned away",
 "ok": false
 },
 {
-"t": "They report to the police",
+"t": "They are asked to watch their neighbors and report anyone who does not take medicine",
 "ok": false
 },
 {
-"t": "They read the hospital's records",
+"t": "They read the hospital's records each month and copy the admissions into the Register",
 "ok": false
 }
 ],
@@ -898,15 +898,15 @@
 "ok": true
 },
 {
-"t": "The census",
+"t": "The census, which counted every person in the household once",
 "ok": false
 },
 {
-"t": "The KPC survey",
+"t": "The KPC survey, which asks a sample of households at the end",
 "ok": false
 },
 {
-"t": "The budget",
+"t": "The Leader Neighbor's monthly visit list, which the tablet draws up",
 "ok": false
 }
 ],
@@ -929,15 +929,15 @@
 "ok": true
 },
 {
-"t": "Who has the most households?",
+"t": "Who has the most households still to visit before we next meet?",
 "ok": false
 },
 {
-"t": "Who was late?",
+"t": "Who was late with a report, or absent, since we last met?",
 "ok": false
 },
 {
-"t": "Who wants to stop?",
+"t": "Who wants to stop being a Leader Neighbor after this month?",
 "ok": false
 }
 ],
@@ -960,15 +960,15 @@
 "ok": true
 },
 {
-"t": "At the end of the quarter",
+"t": "Within the week",
 "ok": false
 },
 {
-"t": "When the Trainer asks",
+"t": "At the next meeting",
 "ok": false
 },
 {
-"t": "After the funeral rites are complete, however long",
+"t": "After the funeral",
 "ok": false
 }
 ],
@@ -991,15 +991,15 @@
 "ok": true
 },
 {
-"t": "As a normal visit",
+"t": "As a normal visit: the signs have passed and nothing more is done",
 "ok": false
 },
 {
-"t": "As a refusal",
+"t": "As a routine referral: the person goes to the clinic when they can",
 "ok": false
 },
 {
-"t": "As a move",
+"t": "As a visit to repeat: she comes back in a week to ask again",
 "ok": false
 }
 ],
@@ -1022,15 +1022,15 @@
 "ok": true
 },
 {
-"t": "Anyone who is in the area on the day",
+"t": "Anyone who is in the area on the day of the event, including people who are visiting",
 "ok": false
 },
 {
-"t": "Only people who die at home",
+"t": "People on the register, but only if the event takes place inside the area",
 "ok": false
 },
 {
-"t": "Only people under treatment",
+"t": "Only people who are under treatment at the clinic that uses the Register",
 "ok": false
 }
 ],
@@ -1053,15 +1053,15 @@
 "ok": true
 },
 {
-"t": "Too many people report each event",
+"t": "Too many people report each event, and the record becomes confused",
 "ok": false
 },
 {
-"t": "The tablet records events by itself",
+"t": "The tablet records events by itself, so the Leader Neighbor stops asking",
 "ok": false
 },
 {
-"t": "The clinic reports every event twice",
+"t": "The clinic reports every event twice, and one of the two is deleted",
 "ok": false
 }
 ],
@@ -1084,15 +1084,15 @@
 "ok": true
 },
 {
-"t": "It does not matter",
+"t": "It does not matter much, because every area misses about the same share of its events",
 "ok": false
 },
 {
-"t": "Too few events make the budget smaller",
+"t": "A program that records too few events will be given a smaller budget in the next year",
 "ok": false
 },
 {
-"t": "It makes the census wrong",
+"t": "A program with few strokes and deaths on record will seem to be doing harm when it is not",
 "ok": false
 }
 ],
@@ -1115,15 +1115,15 @@
 "ok": true
 },
 {
-"t": "Remove the person from the register",
+"t": "Remove the person from the register, because six months without contact means a move",
 "ok": false
 },
 {
-"t": "Assume the person is well",
+"t": "Assume the person is well, since a family in trouble would have called",
 "ok": false
 },
 {
-"t": "Wait for the next census",
+"t": "Wait for the next census, which will show whether the person still lives in the area",
 "ok": false
 }
 ],
@@ -1146,15 +1146,15 @@
 "ok": true
 },
 {
-"t": "It records only deaths in hospital",
+"t": "It records only the deaths that take place in hospital, where a doctor can confirm the cause",
 "ok": false
 },
 {
-"t": "It asks the funder to count",
+"t": "Its supervisors copy each health worker's register every month and add up the events again",
 "ok": false
 },
 {
-"t": "It repeats the census each month",
+"t": "It repeats the full census from time to time, and counts as dead or moved everyone not found",
 "ok": false
 }
 ],
@@ -1177,15 +1177,15 @@
 "ok": true
 },
 {
-"t": "The routine system is useless",
+"t": "The routine system is useless and the second look must replace it",
 "ok": false
 },
 {
-"t": "The second look made mistakes",
+"t": "The second look counted two deaths that did not happen",
 "ok": false
 },
 {
-"t": "Deaths have risen",
+"t": "Deaths in the area have risen since the last check was made",
 "ok": false
 }
 ],
@@ -1208,15 +1208,15 @@
 "ok": true
 },
 {
-"t": "A medical examination of the body",
+"t": "A medical examination of the body by a doctor, to establish the cause of death and to write the certificate",
 "ok": false
 },
 {
-"t": "A court hearing",
+"t": "A hearing before the local authorities, at which the family and the health workers each give an account",
 "ok": false
 },
 {
-"t": "A form filled in by the hospital",
+"t": "A form filled in by the hospital where the person died, and sent to the project with the discharge paper",
 "ok": false
 }
 ],
@@ -1239,15 +1239,15 @@
 "ok": true
 },
 {
-"t": "The high road and the low road",
+"t": "The high road, through the clinic, and the low road, through the home",
 "ok": false
 },
 {
-"t": "The census and the survey",
+"t": "The census, at the beginning, and the survey, at the end of the project",
 "ok": false
 },
 {
-"t": "The numerator and the denominator",
+"t": "The numerator, the events found, and the denominator, the people",
 "ok": false
 }
 ],
@@ -1301,15 +1301,15 @@
 "ok": true
 },
 {
-"t": "Yes. It is in the Register",
+"t": "Yes. It is in the CMD Register, on the page that opens when a death or a stroke is recorded",
 "ok": false
 },
 {
-"t": "Yes. It is required by law",
+"t": "Yes. It is required by law after every death, and the project only carries it out",
 "ok": false
 },
 {
-"t": "Yes. It is done at the census",
+"t": "Yes. It is done at the census, as one of the questions asked of every household",
 "ok": false
 }
 ],
@@ -1332,15 +1332,15 @@
 "ok": true
 },
 {
-"t": "To fill the nurses' time",
+"t": "The manual requires it for every project, the Register asks for it, and the funder counts the reviews",
 "ok": false
 },
 {
-"t": "Because the funder counts them",
+"t": "Each review finds who was at fault, so leaving one out would let a mistake go without correction",
 "ok": false
 },
 {
-"t": "There is no reason",
+"t": "There is no strong reason. A few well-chosen reviews would teach as much as all",
 "ok": false
 }
 ],
@@ -1363,15 +1363,15 @@
 "ok": true
 },
 {
-"t": "Ask the neighbors what they think",
+"t": "Ask the neighbors what they saw and what they think happened",
 "ok": false
 },
 {
-"t": "Decide who was at fault",
+"t": "Decide who was at fault, so that the questions can be kept short",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Going with an open mind means not reading the record beforehand",
 "ok": false
 }
 ],
@@ -1394,15 +1394,15 @@
 "ok": true
 },
 {
-"t": "On the day of the death",
+"t": "On the day of the death, while memories are fresh",
 "ok": false
 },
 {
-"t": "After one year",
+"t": "After one year, when the mourning is over",
 "ok": false
 },
 {
-"t": "At the funeral",
+"t": "At the funeral, when the whole family is present",
 "ok": false
 }
 ],
@@ -1425,15 +1425,15 @@
 "ok": true
 },
 {
-"t": "She cannot write",
+"t": "She is a volunteer, and the project's rules allow only paid staff to enter a home after a death",
 "ok": false
 },
 {
-"t": "She is too busy",
+"t": "She already has many households to visit each month, and the interview would take too much of her time",
 "ok": false
 },
 {
-"t": "The family does not know her",
+"t": "The family does not know her well enough to trust her, and will say more to a nurse it has met at the clinic",
 "ok": false
 }
 ],
@@ -1456,15 +1456,15 @@
 "ok": true
 },
 {
-"t": "With the list of dates, read aloud",
+"t": "With the list of dates from the record, read aloud to be confirmed",
 "ok": false
 },
 {
-"t": "With advice about salt",
+"t": "With advice about salt and medicine for the rest of the household",
 "ok": false
 },
 {
-"t": "With the question \"why did you wait?\"",
+"t": "With the question \"why did you wait so long before you went?\"",
 "ok": false
 }
 ],
@@ -1506,15 +1506,15 @@
 "ok": true
 },
 {
-"t": "It does not matter, because it passed",
+"t": "It does not matter for the review, because the weakness passed and did no harm that day",
 "ok": false
 },
 {
-"t": "It shows that the family is careless",
+"t": "It shows that the family was careless, and the summary should say that they were warned",
 "ok": false
 },
 {
-"t": "It shows that it was not a stroke",
+"t": "It shows that the later illness was not a stroke, because the signs of a stroke do not pass",
 "ok": false
 }
 ],
@@ -1537,15 +1537,15 @@
 "ok": true
 },
 {
-"t": "Conclude that people are careless",
+"t": "Conclude that people are careless with their medicine, and ask the Leader Neighbors to warn them more firmly",
 "ok": false
 },
 {
-"t": "Hold five more reviews before acting",
+"t": "Hold five more reviews before acting, because three stories out of five are too few to show a pattern",
 "ok": false
 },
 {
-"t": "Stop referring people",
+"t": "Stop referring people back to the clinic, because the referrals did not bring them back onto medicine",
 "ok": false
 }
 ],
@@ -1568,15 +1568,15 @@
 "ok": true
 },
 {
-"t": "The families concerned",
+"t": "The families who took part",
 "ok": false
 },
 {
-"t": "The funder only",
+"t": "Someone from the funder",
 "ok": false
 },
 {
-"t": "Nobody",
+"t": "Nobody from outside",
 "ok": false
 }
 ],

@@ -65,11 +65,11 @@ V: icon | question
 C: A wrong answer.
 N: Here is a question.
 You ask what a picture means. One neighbor gives a wrong answer. What do you do? Tap one answer.
-The first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong. The third answer is: laugh.
+The first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong, and give the answer. The third answer is: say nothing, and show the next picture.
 MCQ[15.12]: A neighbor gives a wrong answer about a picture. What do you do?
 + {handshake} Thank her, and ask what the others think
-- {cross} Tell her she is wrong
-- {warning} Laugh
+- {cross} Tell her she is wrong, and give the answer
+- {warning} Say nothing, and show the next picture
 ! Thank her and ask the others. Then read the message clearly. No one should feel shame for speaking.
 
 == teach | Step five: do it together
@@ -115,15 +115,15 @@ V: icon | question
 C: Time is short.
 N: Here are two questions.
 Your lesson is running late. Which step must you still do before people go home? Tap one answer.
-The first answer is: a second game. The second answer is: a long talk from you. The third answer is: each person says what she will do.
+The first answer is: a second game before they go. The second answer is: a long talk from you about the pictures. The third answer is: each person says what she will do.
 MCQ[15.12]: Your lesson is running late. Which step must you still do before people go home?
 + {handshake} Each person says what she will do
-- {talk} A long talk from you
-- {sun} A second game
+- {talk} A long talk from you about the pictures
+- {sun} A second game before they go
 ! The commitment. Something said out loud, and asked about next time, is more often done.
 MCQ[15.7]: What do you do in step two?
 + {register} Note who is here, and ask how last month's commitments went
-- {flipchart} Read the story
+- {flipchart} Read the story from the flipchart, and then ask the questions
 ! Who is here, and how did it go? Then the story.
 
 == whatif | What if?
@@ -141,52 +141,52 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[15.7]: What is step one of a group lesson?
 + {group} The game
-- {register} Writing a report
+- {register} Who is here?
 ! Begin with the game. People who have laughed together speak more freely.
 
 MCQ[15.7]: After you read the story, what do you do?
 + {listen} Ask what people here do now, and listen
-- {talk} Tell them what they do wrong
+- {talk} Tell them what they do wrong, and why
 ! Listen first. Do not correct yet. The pictures come next.
 
 MCQ[15.7]: How do you use each picture?
 + {question} Show it and ask what people think it means
-- {book} Keep the tablet in your bag
+- {book} Show it and tell them at once what it means
 ! Ask first. Then read the messages in bold.
 
 MCQ[15.7]: In the activity, who does the new thing with her hands?
 + {group} Your neighbors
-- {guide} Only you, while they watch
+- {guide} You, as they watch
 ! Your neighbors. Watching is not doing.
 
 MCQ[15.7]: What do you ask in step six?
 + {question} What might stop your household from doing this?
-- {money} How much does the project pay?
+- {money} How much money do you spend on salt each week?
 ! Ask what is hard, and let the group find ways.
 
 MCQ[15.7]: What is the last step?
 + {handshake} Each person says what she will do
-- {sun} Everyone goes home early
+- {sun} You tell each person what she must do
 ! One small thing, chosen by the person, said out loud. Do not force anyone.
 
 MCQ[15.12]: About how long is the whole lesson?
 + {sun} About ninety minutes
-- {warning} Five hours
+- {warning} About five hours
 ! About ninety minutes. Ask, and read the bold messages, so that there is time to do and to commit.
 
 MCQ[15.12]: After the lesson, what do you do on the tablet?
 + {register} Touch the name of each person who came, and save the meeting
-- {cross} Nothing
+- {cross} Nothing. Your Trainer records who came to your lesson
 ! Your Trainer and the nurse see how many came. A person who missed the lesson moves up your visit list.
 
 MCQ[15.12]: Whom do you invite to your monthly lesson?
 + {family} The people in care in your Neighbor Group, each with someone from home
-- {houses} Nobody. People come if they hear of it
+- {houses} Nobody. You wait at the place, and people come if they hear of it
 ! Invite each person yourself, at home, before the day.
 
 MCQ[15.12]: A neighbor asks at the lesson whether she should stop one of her tablets. What do you say?
 + {clinic} That is a question for the clinic. I will help you to ask it
-- {talk} Yes, stop it
+- {talk} Yes. You can stop that one for now if it makes you feel unwell
 ! You never advise on medicine. Help her to ask the nurse or the clinic.
 
 == jobaid | Well done

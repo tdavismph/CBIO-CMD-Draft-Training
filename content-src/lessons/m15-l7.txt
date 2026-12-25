@@ -154,15 +154,15 @@ CALC[15.10]: How many attendances at Care Group meetings were there this month, 
 ! 2 + 0 + 2 + 2 + 2 + 1 + 2 = 11. 11 of 14 is 79 percent.
 MCQ[15.10]: B shows 2 of 11 visits done. What should the Trainer do first?
 + Phone or visit her. Her tablet has not connected for 31 days, so her visits may not have been sent
-- Report her to the Promoter as not working
-- Ask her Neighbor Group to choose another Leader Neighbor
-- Nothing. The figure will correct itself
+- Report her to the Promoter as not working. Two visits of 11 and no meetings is far below any guide
+- Ask her Neighbor Group to choose another Leader Neighbor, since she has missed both meetings this month
+- Nothing yet. The figure will correct itself when her tablet connects at the next Care Group meeting
 ! A low figure can mean work not done, or work not yet sent. Find out which, and find out why she has missed two meetings.
 MCQ[15.10]: C has done every visit and attended every meeting, and only 4 of her 12 people in care came to her lesson. What should the Trainer look at?
 + When and where the lesson is held, and how she teaches it. Observe it with the checklist
-- Her blood pressure readings, since they are probably wrong as well
-- Nothing. Home visits matter, and lessons do not
-- Whether the eight people who stayed away should be removed from her list
+- Her blood pressure readings, since a poor lesson suggests that they are probably wrong as well
+- Nothing. Home visits are what matter for people in care, and the lesson adds little to them
+- Whether the eight people who stayed away should be removed from her list of people in care
 ! She is working. The lesson is not drawing people. Ask them why, and watch one.
 
 == practice | Practice: read the report
@@ -179,14 +179,14 @@ CALC[15.10]: Work out the monthly home visits done for each Care Group, to the n
 ! 72 / 80 = 90 percent. 49 / 82 = 60 percent.
 MCQ[15.10]: In Care Group 2 nearly every Leader Neighbor attends, and the lessons are well attended, yet only 60 percent of monthly visits are done. What should the Promoter look at first?
 + The Trainer's table, row by row: whether one or two Leader Neighbors have done few visits, or all are a little behind, and how many monthly households each has
-- The attendance at Care Group meetings, since that is always the cause
-- The number of deaths recorded in the Care Group this month
-- The spelling of names in the list of households
+- The attendance at Care Group meetings, month by month for the past year, since poor attendance is always the cause when visits fall behind in a group
+- The number of referrals seen at the facility, since people who have been to the clinic no longer need a monthly visit from their Leader Neighbor
+- The total for all her Care Groups together: if the total for the whole area is above the guide, one Care Group at 60 percent needs no closer look
 ! The meetings are working and the visits are not arriving. Some Leader Neighbors may have too many monthly households, or visits may be counted as not done because one member of the household is still due.
 MCQ[15.10]: A Leader Neighbor's record shows every visit done on the first two days of every month, each with a reading of exactly 130 over 80. What should her Trainer do?
 + Go with her on her visits, and ask a few households, kindly, when they were last seen
-- Praise her before the group as its best Leader Neighbor
-- Nothing
+- Praise her before the group as its best Leader Neighbor, since every visit was done on time
+- Nothing. Complete records with steady readings show that her households are doing well
 - Report her to the leaders for false records, and ask for a new Leader Neighbor to be chosen
 ! Records with no variation at all are unusual. Check with care, and without accusing. She may need help with the machine, or with reporting honestly.
 
@@ -239,51 +239,51 @@ MCQ[15.10]: By the manual's guide, what share of households should be reached ea
 
 MCQ[15.10]: A Care Group's total is 69 of 81 visits done. One Leader Neighbor has done 4 of 11. What does this show?
 + A fair total can hide one Neighbor Group that has had almost nothing. Read across the rows
-- The total is 85 percent, above the guide, and nothing more need be done
-- The Register is wrong. No Leader Neighbor does so few
-- Her households do not wish to take part, and should be taken off the list
+- The total is 85 percent, which is above the guide, so nothing more need be done this month
+- The Register has made a mistake in adding up, since no Leader Neighbor does so few visits
+- Her households do not wish to take part, and should be taken off the list of monthly visits
 ! Read the rows as well as the columns.
 
 MCQ[15.10]: A Leader Neighbor's tablet last connected 24 days ago, and her figures are low. What is the first thing to find out?
 + Whether the work was not done, or was done and has not been sent
-- Whether she should be replaced
-- Whether the other Leader Neighbors are also low
-- Nothing. Low figures speak for themselves
+- Whether she should be replaced by her Neighbor Group this month
+- Whether the other Leader Neighbors of the Care Group are also low
+- Nothing. Low figures speak for themselves, and she must be told so
 ! Her records reach the Trainer only when her tablet connects.
 
 MCQ[15.10]: A Leader Neighbor makes an emergency referral on a Tuesday. The next Care Group meeting is in nine days. How does the Trainer learn of it?
 + The Leader Neighbor phones the same day
 - From the tablet, at the next meeting
-- From the monthly report
+- From the Promoter's monthly report
 - From the clinic, if the person goes
 ! Urgent news does not wait for the tablet to connect.
 
 MCQ[15.10]: Why does the manual advise keeping records simple?
 + Extra questions take time and invite guesses
-- Tablets hold only a few records
-- Volunteers dislike numbers
-- Supervisors have no time to read them
+- Tablets can hold only a small number of records
+- Volunteers dislike numbers and forms
+- Supervisors have no time to read long reports
 ! Collect only what you will use.
 
 MCQ[15.10]: A figure in a report is low. What does it tell the Promoter?
 + Where to look. She must go and ask to learn why
-- Who is to blame
+- Who is to blame. The figure names the person at fault
 - That the Leader Neighbors should be replaced
-- Nothing
+- Nothing. Figures in a report are seldom true
 ! Ask in the place before deciding. Then act, and look again next month.
 
 MCQ[15.10]: Why read the number and what it is out of, and not only the percentage?
 + A percentage of a very small number can mislead
-- Percentages are always wrong
-- The number is easier to say aloud
-- The Register does not show percentages
+- Percentages in the Register are often added up wrongly
+- The number is easier to say aloud at a meeting
+- The Register does not show percentages at all
 ! Fifty percent of four is two people.
 
 MCQ[15.10]: Why does it help that each Leader Neighbor can see her own results?
 + She can check them, and has more reason to keep her records true
-- She can compare herself with others and win a prize
-- It saves the Trainer from visiting her
-- It does not help. Results are for supervisors
+- She can compare her figures with the others' and show that she is the best
+- It saves the Trainer from going with her on home visits
+- It does not help. Results are meant for supervisors to read
 ! Figures should go back to the people who produced them.
 
 == jobaid | Job aid

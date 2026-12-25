@@ -52,10 +52,10 @@ V: icon | question
 C: A reading from the census.
 N: Here is a question.
 At the census, a woman's blood pressure was raised. It was her first raised reading. Does this mean she has high blood pressure? Tap one answer.
-The first answer is: yes, she has it for certain. The second answer is: not yet. She needs to be checked again on another day.
+The first answer is: yes. One raised reading is enough. She has it for certain. The second answer is: not yet. She needs to be checked again on another day.
 MCQ[7.3]: At the census, a woman had one raised reading. Does this mean she has high blood pressure?
 + {calendar} Not yet. She needs to be checked again on another day
-- {cross} Yes, she has it for certain
+- {cross} Yes. One raised reading is enough. She has it for certain
 ! One raised reading is not enough. She is checked again on another day. If it is raised again, she is referred to the clinic.
 
 == teach | From the census to your group
@@ -129,26 +129,26 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[7.3]: What is the census?
 + {houses} The count of every household in our area
-- {clinic} A list of people at the clinic
-- {money} A list of people who pay
+- {clinic} A list of the sick people who go to the clinic
+- {money} A list of homes that must pay tax or rent
 ! The census is the count of every household. Everyone counts, and everyone is counted.
 
 MCQ[7.3]: Why did the census team go to every home?
 + {heart} Many people with high blood pressure feel well and do not know
-- {money} To collect money
-- {warning} To find people who broke a rule
+- {money} To collect a little money from every family for the health work
+- {warning} To find the people who broke a rule and tell the leaders
 ! High blood pressure hides. We find it only by going to every door.
 
 MCQ[7.3]: Who was measured at the census in Ghana?
 + {person} Adults aged 35 or older who agreed
-- {family} Every child
-- {cross} Nobody
+- {family} Every child in each household
+- {cross} Nobody. The team only made a list
 ! Adults aged 35 or older who agreed had their blood pressure, height and waist measured.
 
 MCQ[7.1]: What is a Neighbor Group?
 + {houses} Households that stand close together, with one Leader Neighbor
-- {clinic} The staff of the clinic
-- {group} All the Trainers
+- {clinic} The nurses and other staff who work together at the clinic
+- {group} All the Leader Neighbors who work together with the same Trainer
 ! A Neighbor Group is a set of households close together. It chooses its own Leader Neighbor.
 
 MCQ[7.2]: How do we know who is one household?
@@ -159,20 +159,20 @@ MCQ[7.2]: How do we know who is one household?
 
 MCQ[7.1]: You find a door in your group that is not on your list. What do you do?
 + {talk} Tell your Trainer, so the household can be added
-- {cross} Leave it. It is not your work
-- {calendar} Wait for the next census
+- {cross} Leave it. Only homes on the list are your work
+- {calendar} Wait until the next census. That team will add it
 ! Every home counts. Tell your Trainer, and the household is added.
 
 MCQ[7.2]: A neighbor asks which families have high blood pressure. What do you say?
 + {handshake} I do not talk about other families
-- {talk} You tell her
-- {phone} You show her your tablet
+- {talk} I will tell you, but tell nobody
+- {phone} Here is my tablet. You can look
 ! What you know is private. People trust you only if you keep secrets.
 
 MCQ[7.3]: One raised reading at the census means the person must be:
 + {calendar} Checked again on another day
-- {clinic} Given medicine by you
-- {cross} Taken off the list
+- {clinic} Given medicine by you that same day
+- {cross} Left alone until the next census
 ! One reading is not enough. The person is checked again.
 
 == jobaid | Well done

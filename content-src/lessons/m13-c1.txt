@@ -21,10 +21,10 @@ V: icon | question
 C: She was in hospital. Do you record it?
 N: First, try a question. It is fine to get it wrong.
 A woman on your list was in hospital for three nights. Her sugar was very high. She is home now and feels better. Do you record it? Tap one answer.
-The first answer is: yes, record it. The second answer is: no, because she is better now.
+The first answer is: yes, record it. The second answer is: no, she is well now.
 MCQ[13.1]: A woman on your list was in hospital three nights for high sugar. She is home and feels better. Do you record it?
 + {register} Yes, record it
-- {cross} No, because she is better now
+- {cross} No, she is well now
 ! Record it. Every time a person is kept in hospital for blood pressure or sugar, we record it. It helps the nurse to follow her more closely.
 
 == teach | Why we record these things
@@ -100,14 +100,14 @@ V: icon | question
 C: A locked door for two months.
 N: Here are two questions.
 For two months, a door on your list has been locked. A neighbor says the family has gone to live in another town. What do you do? Tap one answer.
-The first answer is: record that they have moved away, and tell your Trainer. The second answer is: keep writing nobody home.
+The first answer is: record that they have moved away, and tell your Trainer. The second answer is: keep writing nobody home, and wait for them to come back.
 MCQ[13.3]: A door is locked for two months. A neighbor says the family has gone to another town. What do you do?
 + {road} Record that they have moved away, and tell your Trainer
-- {calendar} Keep writing nobody home
+- {calendar} Keep writing nobody home, and wait for them to come back
 ! Record the move. Then your list is true again.
 MCQ[13.3]: A man on your list died last night. The family does not know the cause. What do you choose in the tablet?
 + {question} Not known
-- {warning} Stroke, because he had high blood pressure
+- {warning} Maybe a stroke
 ! Do not guess. Not known is an honest answer.
 
 == whatif | What if?
@@ -125,43 +125,43 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[13.1]: Which of these do you record?
 + {clinic} A stay in hospital because of blood pressure
-- {sun} A cold
-- {book} A missed lesson
+- {sun} A bad cold that kept the person in bed for days
+- {book} A lesson that the person did not come to
 ! We record a stroke, a heart attack, a stay in hospital for blood pressure or sugar, a foot sore that will not heal, and an amputation.
 
 MCQ[13.1]: A person has had a stroke and it is recorded. What changes?
 + {calendar} You visit every month and ask about the medicine every time
-- {cross} The person comes off your list
-- {sun} Nothing
+- {cross} The person comes off your list, and the clinic takes over
+- {sun} Nothing. You visit the same as you did before
 ! A person who has had a stroke can have another. We follow them closely.
 
 MCQ[13.2]: When do you ask about warning signs?
 + {talk} At every visit
-- {calendar} Once a year
-- {cross} Never
+- {calendar} Only the first time
+- {cross} When they look sick
 ! Ask about now, and about any time since your last visit.
 
 MCQ[13.3]: Where is the button to record an event, a death or a move?
 + {person} On the person's own page
-- {houses} On the map
+- {houses} On the map of your area
 - {group} On the Trainer's tablet only
 ! Open the household, touch Health record on the person's card, then touch the button.
 
 MCQ[13.3]: You hear that a man on your list had a stroke this morning. When do you tell your Trainer?
 + {phone} Today
-- {calendar} At the next meeting in two weeks
-- {cross} You do not tell her
+- {calendar} Next week
+- {cross} Never
 ! For a stroke, a heart attack or a death, tell your Trainer the same day.
 
 MCQ[13.3]: Do you decide what illness a person had?
 + {listen} No. You record what the family tells you
-- {nurse} Yes. You examine the person
+- {nurse} Yes. You look at the person and decide
 ! You are not a nurse. Choose the words that fit what the family said.
 
 MCQ[13.8]: A person in care is going to move to another town. What do you tell them?
 + {clinic} Carry your card and your medicine, and find a clinic in the first week
-- {cross} Stop your medicine until you are settled
-- {sun} Nothing
+- {cross} Stop your medicine until you are settled and have found a new clinic
+- {sun} Nothing. The clinic in the new town will find them when they get there
 ! A move is a time when many people stop their medicine. Help them plan.
 
 MCQ[13.3]: After you record a death, who is still on your list?

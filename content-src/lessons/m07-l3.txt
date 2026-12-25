@@ -32,9 +32,9 @@ A project will work on high blood pressure in adults. To save time, the coordina
 What is wrong with this?
 MCQ[7.3]: A project on high blood pressure proposes to visit only the houses where someone is known to have it. What is wrong?
 + Many people with high blood pressure do not know they have it, so the people the project most needs to find are in the houses it would skip
-- Nothing. It saves time and reaches the people who need care
-- It is wrong only because the clinic's list may be out of date
-- The neighbors might be offended
+- Nothing is wrong. The plan saves time, and it takes the census pairs straight to the people who are known to need care for high blood pressure
+- The only fault is that the clinic's list may be out of date, so a few of the known cases may have moved away or changed their address
+- The neighbors of those houses might be offended, because they would see that the census pairs went to some doors and passed their own
 ! High blood pressure usually has no symptoms. The World Health Organization estimates that 44 of every 100 adults who have it do not know. A census that goes only to known cases finds nobody new, and it gives no total to measure against. Everyone counts, and everyone is counted.
 
 == teach | The census in five tasks
@@ -197,65 +197,65 @@ BLANK[7.3]: Complete the manual's phrase about the census.
 
 MCQ[7.3]: Why does a project on high blood pressure go to every door, and not only to the homes of people known to have it?
 + Many people with high blood pressure have never been told, and the census must also give the total to measure against
-- Because the funder pays for each door
-- Because known cases are already cured
-- Because the clinic's records are secret
+- The funder pays the project for each door that is visited, so every door adds to what the project receives
+- People who are known to have it are already in care at the clinic, so the project has nothing more to do for them
+- The clinic's records are secret, so the project has no way to learn which homes have a person with high blood pressure
 ! The people the project most needs to find are those who do not know.
 
 MCQ[7.3]: In the Ghana census, which adults are measured?
 + Adults aged 35 or older who agree
-- Every person in the household, including children
-- Only adults who say they feel unwell
-- Only adults already told that they have high blood pressure
+- Everyone in the household, children too
+- Adults who say they feel unwell
+- Every adult aged 18 or older who agrees
 ! Every adult is listed. Adults aged 35 or older who agree are asked the health questions and measured. Children are counted only. Another project may choose another age.
 
 MCQ[7.4]: Which of these is NOT done at the Ghana census?
 + A finger-prick test of blood sugar
-- Two blood pressure readings
-- Height and waist
-- Questions about what a health worker has already told the person
+- Two readings of blood pressure
+- A measure of height and waist
+- Questions about what a health worker has said
 ! Blood is handled by the nurses, later. The census asks the questions that show who is at higher risk of diabetes.
 
 MCQ[7.4]: Why are adults who are out still listed at the census?
 + So that the total is complete and the pair knows whom to come back for
-- So that they can be fined for being absent
-- Because the tablet will not save a household with one adult
-- They are not listed
+- So that the person who answers can agree to the census on their behalf
+- Because the tablet will not save a household that has only one adult
+- They are not listed. The pair lists only the adults it can see and measure
 ! The person who answers gives their names and ages, and they are marked as out.
 
 MCQ[7.4]: How should a person sit for a blood pressure reading?
 + Rested for five minutes, back supported, feet flat, legs not crossed, arm at heart level, not talking
-- Standing, straight after walking to the door
-- Lying down with the arm above the head
-- Any way that is comfortable, while answering the questions
+- Standing up straight with the arm hanging down at the side, as soon as the person has come to the door
+- Lying down on a bed or a mat for five minutes, with the arm raised above the level of the head
+- Seated in any way that is comfortable, with legs crossed if the person likes, while answering the questions
 ! Method changes the number. The same method is used at every door.
 
 MCQ[7.5]: Who may answer the census questions for a household?
 + An adult aged 18 or older who lives there
-- The oldest child at home
+- The oldest child, if no adult is at home
 - A neighbor who knows the family well
-- Any visitor who is present
+- Any adult who is present, even a visitor
 ! A child is never asked, and a visitor or neighbor cannot answer for the household.
 
 MCQ[7.5]: An enumerator finds a reading of 150 over 94 in a woman who feels well and has never been told she has high blood pressure. What does the enumerator do?
 + Reads the words the Register shows, and adds no advice of her own
 - Tells her she has high blood pressure and should buy medicine
-- Tells her it is nothing to worry about
-- Says nothing about the reading
+- Tells her it is nothing to worry about, since she feels well
+- Says nothing about the reading, and leaves it to the volunteer
 ! One raised reading is not a diagnosis. She is told that someone from the project will come to check it again.
 
 MCQ[7.5]: A man agrees to the census for his household. Does that mean his wife, aged 40, will be measured?
 + No. She is asked herself, and may say Yes, Census only or No
 - Yes. The head of the household decides for everyone
-- Yes, unless she is pregnant
-- No. Women are not measured at the census
+- Yes, unless she is pregnant, when the nurse measures her later
+- No. Women are not measured at the census, only at the clinic
 ! Each adult answers for themselves.
 
 MCQ[7.6]: The interview is complete, and a man of 58 who lives in the household is at work. What happens?
 + The household is saved for those at home, and the pair returns once to measure him
-- The whole household is done again from the start
-- He is removed from the list
-- His wife's reading is recorded for him
+- The household is not saved, and the interview is done again when he is home
+- He is removed from the list, since only adults who are at home can be recorded
+- His wife answers the health questions for him, and her reading is recorded as his
 ! One call-back is made for each adult aged 35 or older who was away.
 
 BLANK[7.6]: A family refuses the census. Why is the refusal recorded?
@@ -264,9 +264,9 @@ BLANK[7.6]: A family refuses the census. Why is the refusal recorded?
 
 MCQ[7.6]: Why should some census shifts be in the evening or at the weekend?
 + Working adults are out during the day, and they are the people least likely to have been measured before
-- Blood pressure is more accurate at night
-- Enumerators are paid more in the evening
-- Families refuse less often after dark
+- A blood pressure reading is more accurate in the evening, after the person has rested from the day's work
+- Enumerators are paid more for evening and weekend shifts, so these shifts are easier to fill with good pairs
+- Families refuse less often after dark, because the neighbors cannot see the census pair at their door
 ! A census that works only in the middle of the day measures the old and misses the working.
 
 == jobaid | Job aid

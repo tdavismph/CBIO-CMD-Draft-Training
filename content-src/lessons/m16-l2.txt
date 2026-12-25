@@ -27,9 +27,9 @@ N: Try this first.
 A clinic is fifteen minutes' walk from a neighborhood. The medicines are covered by health insurance. Of forty people referred there in three months, fourteen went. Several of those did not go back for their review. What is the most likely reason?
 MCQ[16.3]: A clinic is near and the medicines are covered. Of 40 people referred, 14 went, and several did not return. What is the most likely reason?
 + Something about what a visit costs people, or how they are treated there, keeps them away
-- These people care less about their health than about their work
-- Fifteen minutes is too far for a person who feels well
-- Treatment at home with herbs is safer than treatment at a clinic
+- These people care less about their own health than about their work and their earnings
+- Fifteen minutes on foot is too far for a person who feels well and sees no reason to go
+- People have found that treatment at home with herbs is safer than care at a clinic
 ! Distance and price are not the barrier here. Ask people what they have experienced or heard about the clinic.
 
 == teach | What drives people away
@@ -146,15 +146,15 @@ B: A man who uses herbs is told that he is ignorant
 ! Respect, plain words, privacy, a say in the plan, family when the person wishes, and regard for time, faith and customs.
 MCQ[16.3]: How does disrespectful care lead to strokes?
 + People stay away or stop their medicine, and their blood pressure rises again without any sign
-- It does not. Rude staff are unpleasant, and have no effect on health
-- Scolding raises blood pressure for life
-- It makes medicines stop working
+- It does not. Rude staff are unpleasant, and that has no effect on anyone's health in the end
+- The anger a person feels after a scolding raises the blood pressure for the rest of life
+- Worry about the next visit makes the medicines stop working, even when they are taken daily
 ! The harm comes through lost care. A person who feels well needs little reason to stay away.
 MCQ[16.6]: A man tells his Leader Neighbor that he takes a herbal drink for his blood pressure, along with his tablets. What does she do?
 + Listens without mocking, and encourages him to tell the clinic what he is taking
-- Tells him to stop the herbal drink at once
-- Tells him the herbal drink is good, and that he may take fewer tablets
-- Reports him to his pastor
+- Tells him to stop the herbal drink at once, and says that herbs are for the ignorant
+- Tells him the herbal drink is good, and that he may now take fewer of his tablets
+- Reports him to his pastor, so that the pastor can tell him to give up the drink
 ! She neither forbids nor approves a remedy, and she never advises on medicine. The clinic needs to know everything he takes.
 
 == practice | Practice: a clinic that people avoid
@@ -183,100 +183,100 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[16.3]: Which of these is one of the six components of respectful care in this lesson?
 + Privacy for readings and conditions
-- A small fee at each visit
+- A small fee paid at each clinic visit
 - A scolding for each missed tablet
 - A different clinician at each visit
 ! The six: respect without scolding, plain words, privacy, a say in the plan, family when the person wishes, and regard for time, faith and customs.
 
 MCQ[16.3]: Why does respectful care matter even more for long-term conditions than for a single illness?
 + The person feels well and must keep coming back for life, so one bad visit can end years of treatment
-- People with long-term conditions are more easily offended than other people
-- Long-term conditions are less serious, so comfort matters more than treatment
-- It does not matter more
+- People with long-term conditions are more easily offended than people with a single illness
+- Long-term conditions are less serious than a single illness, so comfort matters more than treatment
+- It does not matter more. Respect is a courtesy added to good care, and it weighs the same in every illness
 ! Someone in pain will put up with a hard visit. Someone who feels well needs little reason to stay away.
 
 MCQ[16.3]: By the World Health Organization's description, what does people-centred care respond to?
 + A person's preferences, needs and values
-- The clinic's opening hours
-- The funder's indicators
-- The cheapest medicine
+- A clinic's opening hours, staffing and budget
+- The funder's indicators and targets
+- The cheapest medicines, tests and equipment
 ! Quality care is effective, safe and people-centred.
 
 MCQ[16.3]: Which is a right of every person receiving care?
 + To be given information, and to consent or refuse
-- To be measured without being asked
-- To be told a relative's diagnosis
-- To be seen only if a family member agrees
+- To receive any medicine that he or she asks for by name
+- To be told the diagnosis of a husband, a wife or a parent
+- To be seen first, if a community leader asks
 ! Also freedom from harm, privacy, dignity, equal care, the best care possible, and liberty.
 
 MCQ[16.3]: A person declines a referral after it has been explained. What does the Leader Neighbor do?
 + Records it, leaves the door open, and asks again another day
-- Returns every day until the person agrees
+- Returns every day and explains it again, until the person agrees
 - Tells the neighbors, so that they can persuade the person
-- Removes the person from her list
+- Removes the person from her list, and stops the monthly visits
 ! The right to refuse is real. The task is to make sure the choice is understood. It is not to wear the person down.
 
 MCQ[16.3]: What does a Leader Neighbor ask before she speaks about readings or medicines in a home?
 + Who may stay
 - Who earns the most
 - Who owns the house
-- Nothing. The family should hear everything
+- Nothing. All may hear
 ! A wife is not told her husband's diagnosis unless he agrees.
 
 MCQ[16.3]: On the Register's maps, who can see which households have a person with a condition?
 + The Administrator, the Promoters and the clinic
 - Every Leader Neighbor, for every household
-- Anyone with a tablet
-- The community leaders
+- Anyone with a tablet that has the Register on it
+- The community leaders and the faith leaders
 ! A Leader Neighbor's map shows only which of her households are visited monthly and which for screening.
 
 MCQ[16.3]: Who is well placed to ask a person how the clinic treated him or her?
 + The Leader Neighbor, at home, since she is not the person's nurse
 - The nurse who saw the person, before the person leaves the room
-- The clerk, in front of the queue
-- No one. People will complain if they wish
+- The clerk at the desk, in front of the queue, since it takes least time
+- No one. People will complain by themselves if they wish to
 ! The person must be free to answer honestly. The pulse survey puts one question through the home visits.
 
 MCQ[16.3]: Who defines what good care means in a place?
 + The people served and the health staff together
-- The funder, in its guidelines
-- The health staff, by themselves
-- A textbook
+- The funder, in the guidelines it gives to the project
+- The health staff alone, since they have the training
+- A textbook of nursing, the same in every place
 ! What matters most differs from place to place: the waiting, the language, the privacy.
 
 MCQ[16.3]: A nurse sees eighty people in a morning with half the medicines out of stock, and is short with them. What does this lesson say?
 + Respectful care needs a clinic that respects its staff: enough of them, working as a team, with support
-- Rudeness is a fault of character, and she should be dismissed
-- Rudeness does not matter in a nurse who is skilled
-- People should stop coming on busy mornings
+- Rudeness is a fault of character, so a nurse who is short with people ought to be dismissed
+- Rudeness does not matter in a nurse who is skilled, since people come for the medicine and no more
+- People who are referred ought to stay away on busy mornings, and come back when the clinic is quiet
 ! Rudeness often grows from exhaustion and fear of blame.
 
 MCQ[16.6]: Why does the Ghana project meet faith leaders before the census begins?
 + People trust them, and when they are included they encourage people to be checked and to take their medicine
-- To ask them to pay for the tablets
-- So that they can diagnose high blood pressure
-- There is no reason beyond courtesy
+- The congregations have money, and the project asks their leaders to pay for the tablets of members who are poor
+- The leaders see many people each week, and can be trained to diagnose high blood pressure among them
+- It is a courtesy that custom requires of any visitor, and it has no effect on whether people come forward
 ! A leader who says in public that prayer and medicine go together does more than many home visits.
 
 MCQ[16.6]: A project tells people that herbs and prayer are ignorance. What is likely?
 + People hide what they take, and trusted leaders advise against the clinic
-- Everyone stops using herbs
-- More people come to the clinic
-- Nothing changes
+- People stop using herbs, and put their trust in the clinic's medicine
+- More people come to the clinic, because they now know that herbs do not work
+- Nothing changes, since what a project says has little effect on anyone
 ! A healer or leader who is pushed aside works against the program.
 
 MCQ[16.6]: What does a Leader Neighbor say about a herbal remedy?
 + She neither forbids nor approves it, and encourages the person to tell the clinic what is being taken
-- She forbids it
-- She recommends it in place of tablets
-- She tells the person to halve the tablets while taking it
+- She forbids it, and explains that anything not given by the clinic is a danger to health
+- She recommends it in place of the tablets for anyone who feels unwell on the clinic's medicine
+- She tells the person to take half of the tablets for as long as the remedy is being used
 ! She has no training to judge a remedy, and she never advises on medicine.
 
 MCQ[16.6]: How do congregations help a referred person in the Ghana design?
 + A member can go with the person to the clinic
-- They decide who may be referred
-- They keep the person's readings
-- They sell the medicine
+- The leaders decide which members may be referred
+- The congregation keeps a record of the person's readings
+- The congregation sells the medicine at a lower price
 ! A companion makes a first visit to a clinic far easier.
 
 == jobaid | Job aid

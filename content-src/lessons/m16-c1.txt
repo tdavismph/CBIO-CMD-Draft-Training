@@ -21,10 +21,10 @@ V: icon | question
 C: She has not gone. What do you say first?
 N: First, try a question. It is fine to get it wrong.
 Three weeks ago you told a woman to go to the clinic. Today she says she has not gone. What do you say first? Tap one answer.
-The first answer is: what made it hard to go? The second answer is: I told you to go.
+The first answer is: what made it hard to go? The second answer is: I told you to go last time.
 MCQ[16.9]: A woman has not gone to the clinic. What do you say first?
 + {listen} What made it hard to go?
-- {cross} I told you to go
+- {cross} I told you to go last time
 ! Ask, and listen. When you know the reason, you can help. Scolding closes the door.
 
 == teach | Why people do not go
@@ -66,12 +66,12 @@ V: icon | question
 C: Two questions.
 N: Here are two questions.
 Your tablet shows a referral that is not urgent. You have explained it and given the slip. What do you do next? Tap one answer.
-The first answer is: plan the day and the way together. The second answer is: say goodbye and leave. The third answer is: tell her which medicine to buy.
+The first answer is: plan the day and the way together. The second answer is: say goodbye and go to the next house. The third answer is: tell her which medicine to buy.
 The second question. During a visit, a man's speech becomes unclear and one arm is weak. What do you do?
 The first answer is: finish the lesson, then tell him to go tomorrow. The second answer is: stop, see that he goes now, and phone.
 MCQ[16.9]: You have explained the referral and given the slip. What next?
 + {calendar} Plan the day and the way together
-- {house} Say goodbye and leave
+- {house} Say goodbye and go to the next house
 - {cross} Tell her which medicine to buy
 ! Plan it together: which day, how, with whom, and the card. Medicine is for the clinic to decide.
 MCQ[16.9]: A man's speech becomes unclear and one arm is weak. What do you do?
@@ -116,17 +116,17 @@ V: icon | question
 C: Two more questions.
 N: Here are two more questions.
 A woman in care says she has taken no tablets this week, because the clinic had none. What do you do? Tap one answer.
-The first answer is: record that reason, so the Promoter can ask at the clinic. The second answer is: tell her to take her husband's tablets. The third answer is: tell her she should have tried harder.
+The first answer is: record that reason, so the Promoter can ask at the clinic. The second answer is: tell her to take her husband's tablets. The third answer is: tell her she must try harder to get her tablets next time.
 The second question. A man in care feels well. He says he will stop his medicine. What do you say?
-The first answer is: the medicine is the reason your pressure is good, so please keep taking it. The second answer is: yes, stop if you feel well.
+The first answer is: the medicine is why your pressure is good. Please keep taking it. The second answer is: yes. You feel well now, so the sickness has gone. You can stop.
 MCQ[16.6]: A woman has no tablets because the clinic had none. What do you do?
 + {register} Record that reason, so the Promoter can ask at the clinic
 - {cross} Tell her to take her husband's tablets
-- {warning} Tell her she should have tried harder
+- {warning} Tell her she must try harder to get her tablets next time
 ! She did nothing wrong. Record the reason. The Promoter asks at the clinic, and the answer comes back to you.
 MCQ[16.9]: A man in care feels well and wants to stop his medicine. What do you say?
 + {heart} The medicine is why your pressure is good. Please keep taking it
-- {cross} Yes, stop if you feel well
+- {cross} Yes. You feel well now, so the sickness has gone. You can stop
 ! High blood pressure is often not felt. The medicine works only on the days it is taken. Ask him to speak with the clinic before he changes anything.
 
 == whatif | What if?
@@ -144,8 +144,8 @@ C: Four questions. Tap your answers.
 N: Now four questions. Tap your answers. You need three correct to pass.
 MCQ[16.6]: Why do many people with high blood pressure not go to the clinic?
 + {heart} They often feel well, and going costs time and money
-- {cross} They are lazy
-- {sun} The clinic is always closed
+- {cross} They are lazy, and do not care about their health
+- {sun} The clinic is always closed, so nobody can go there
 ! High blood pressure is often not felt. Cost, distance and time are real reasons.
 
 MCQ[16.9]: When a person has not gone to the clinic, what do you do first?
@@ -156,24 +156,24 @@ MCQ[16.9]: When a person has not gone to the clinic, what do you do first?
 
 MCQ[16.9]: Which is a plan for a clinic visit?
 + {calendar} Thursday morning, with your daughter
-- {talk} You should go some time
+- {talk} You should go to the clinic some time soon
 ! A day, a way to get there, and someone to go along.
 
 MCQ[16.9]: Which four things do you ask when you plan a visit?
 + {calendar} Which day, how you will get there, who goes with you, and the card
-- {money} How much you earn, and what you ate today
-- {book} Which medicine you want, and how much
+- {money} How much you earn, what you eat, how you sleep, and your age
+- {book} Which medicine you want, how much, how often, and for how long
 ! Which day? How? With whom? Is the insurance card active?
 
 MCQ[16.9]: You see a warning sign during a visit. What do you do?
 + {warning} Stop, see that the person goes now, and phone
-- {calendar} Plan a visit for next week
-- {book} Finish the teaching first
+- {calendar} Plan a clinic visit together for next week
+- {book} Finish the teaching first, then plan the visit
 ! A warning sign cannot wait. The teaching can.
 
 MCQ[16.9]: When is a referral finished?
 + {clinic} When the clinic has seen the person
-- {clipboard} When you have given the slip
+- {clipboard} When you have given the referral slip
 - {talk} When the person says "I will go"
 ! Until the clinic records the visit, keep asking.
 
@@ -184,26 +184,26 @@ MCQ[16.9]: Who can close a referral when a person has decided not to go?
 
 MCQ[16.6]: Why do you record the reason a person did not go?
 + {group} All the reasons are added up, so the project and the clinic can act
-- {cross} So the person can be punished
-- {money} So the person pays a fine
+- {cross} So the Trainer knows which people did wrong and must be punished
+- {money} So the person can be made to pay a fine for not going to the clinic
 ! Your record speaks for your neighbors.
 
 MCQ[16.9]: A person asks whether to take less of a medicine. What do you say?
 + {clinic} Please ask at the clinic
-- {check} Yes, take half
-- {cross} Stop it for a week
+- {check} Yes, take half each day
+- {cross} Stop it for one week, then see
 ! You never tell a person to change a medicine. That is for the clinic.
 
 MCQ[16.6]: A person on insulin says the clinic had none. How soon must the Promoter know?
 + {phone} The same day, so you phone your Trainer
-- {calendar} At next month's meeting
-- {sun} When the rains end
+- {calendar} At next month's Care Group meeting
+- {sun} Any day this week, when you see your Trainer
 ! For insulin, the same day. Your tablet tells you how soon for each medicine.
 
 MCQ[16.9]: What do you do at each monthly visit to a person in care?
 + {calendar} Say the review day, and ask about each medicine by name
-- {money} Ask for payment
-- {cross} Tell the person which medicines to stop
+- {money} Ask the person to pay you for the visit and the reading
+- {cross} Tell the person which medicines to stop and which to keep
 ! Remind the review day. Ask about each medicine. Listen for "the clinic had none".
 
 MCQ[16.9]: At which meeting are the open referrals gone through, one by one?

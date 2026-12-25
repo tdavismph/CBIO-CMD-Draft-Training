@@ -27,9 +27,9 @@ V: icon | clinic ; houses
 N: Try this first. Two programs work in similar parts of a city. Read what each one reports at the end of the year, and decide which report tells you more about whether adults are being protected from strokes.
 MCQ[1.7]: Program A reports: "Our clinic saw 2,400 patients with high blood pressure and gave out medicine at every visit." Program B reports: "We know every household. Of 1,365 adults aged 35 or older, 1,297 were measured. 480 have high blood pressure, 350 of them are on treatment, and 190 have it under control." Which report tells you more about whether adults are being protected?
 + Program B, because it counts the whole population and shows how many are still not treated or not controlled
-- Program A, because seeing many patients always means fewer strokes
-- Program A, because giving out medicine is the same thing as blood pressure under control
-- Neither, because control can only be measured by a national survey
+- Program A, because a clinic that sees so many patients is sure to be preventing more strokes than Program B
+- Program A, because giving out medicine at every visit is the same thing as having blood pressure under control
+- Neither, because blood pressure control in a population can only be measured by a large national survey
 ! Services are needed, but a count of visits does not show what happened to the people who never came. Program B knows every adult, so it can see who has been found, who is treated and who is under control.
 
 == teach | Three kinds of public health work
@@ -157,16 +157,16 @@ BLANK[1.7]: In Dr. Wyon's picture of three kinds of public health work, which ki
 
 MCQ[1.7]: According to Dr. Ari Johnson, when does a census-based program's responsibility for a person begin?
 + As soon as the person needs care, wherever they are
-- When the person arrives at the clinic
-- When the person pays the registration fee
+- When the person arrives at the door of the clinic
+- When the person pays the registration fee at the clinic
 - When the district office adds the person to its records
 ! Most systems act as if responsibility begins at the clinic door. A census-based program is responsible for everyone in its area, including those who never reach the door.
 
 MCQ[1.7]: Which statement is true of CBIO+ and not of a program that only waits for patients?
 + It can say which adults in its area have never had their blood pressure measured
-- It treats people with high blood pressure who come to the clinic
-- It employs health workers who have been trained
-- It reports its services to the health service
+- It treats the people with high blood pressure who come to the clinic and ask for care
+- It employs health workers who have been trained to measure blood pressure
+- It reports the services it gives each month to the district health service
 ! A program that knows every household can see its own gaps. Treating patients, employing workers and reporting are common to most programs.
 
 MCQ[1.7]: What is "elite capture"?
@@ -193,14 +193,14 @@ MCQ[1.6]: Why does a CBIO+ project on high blood pressure need a clinic that wor
 + Volunteers only measure and refer, and a referral helps only if the person is received, confirmed and treated
 - The clinic has the trained staff and the records that are needed to carry out the census and to draw the map
 - All blood pressure readings must be taken in a clinic, so volunteers bring every adult there once a month
-- Volunteers are paid by the clinic, and a clinic that does not work well cannot pay them on time
+- Volunteers are paid by the clinic, and a clinic that does not work well cannot pay them their stipend on time
 ! CBIO+ finds people who need care and refers them. The clinic must then confirm and treat, so the partnership runs both ways.
 
 MCQ[1.6]: Which of these is an effect of Care Groups that helps the clinic?
 + People take their medicine every day and use less salt, so fewer arrive with a stroke or another serious problem
 - Volunteers take over part of the nurses' clinical work, so that the nurses have more time for serious cases
 - People stop using the clinic for review visits, so that its staff have fewer people to see each week
-- Volunteers record every clinic visit that people make, so the clinic no longer needs to keep its own records
+- Volunteers record every clinic visit that people make, so the clinic no longer needs to keep any records of its own
 ! Care Groups change practices in the home. Less preventable disease means a clinic with few resources has fewer serious cases to treat.
 
 MCQ[1.8]: In the Ghana project, which of these stays the same as in a CBIO+ project for mothers and children?
@@ -212,16 +212,16 @@ MCQ[1.8]: In the Ghana project, which of these stays the same as in a CBIO+ proj
 
 MCQ[1.8]: Why can the CBIO method be used for high blood pressure and diabetes?
 + It starts by asking which conditions are most frequent, serious, and preventable or treatable in the population, whatever they are
-- It was first designed for the diseases of adults, and was only later adapted for other needs
+- It was first designed for the long-term diseases of adults, and was only later adapted for mothers and children
 - It uses the same list of priority diseases in every country, and that list already includes the main diseases of adults
 - It works only where clinics are already strong, and in such places the health problems of adults are the ones that remain
 ! The method follows the epidemiological and community priorities. When they change, the program's work changes.
 
 MCQ[1.8]: Why is home-to-home work well suited to high blood pressure?
 + People with high blood pressure usually feel well, and many do not know they have it, so they do not come to a clinic by themselves
-- Blood pressure can only be measured correctly in a person's own home
-- Clinics are not allowed to treat high blood pressure
-- High blood pressure spreads from one household member to another
+- Blood pressure can only be measured correctly in a person's own home, so a reading taken at a clinic cannot be used
+- Clinics are not allowed to treat high blood pressure, so the whole of a person's care has to be given at home visits
+- High blood pressure spreads from one household member to another, so a visitor has to check everyone who lives in the home
 ! Dr. Perry's example: a visitor who goes to every home can measure every adult, find those with raised readings and help them start and stay on treatment.
 
 == jobaid | Job aid

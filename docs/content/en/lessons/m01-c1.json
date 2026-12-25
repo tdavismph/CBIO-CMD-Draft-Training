@@ -124,12 +124,12 @@
 "icon": "houses"
 },
 {
-"t": "Because the clinic is closed",
+"t": "Because the clinic is closed and no one can go there",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "To count how much money each family has",
+"t": "To count how much money each family has at home",
 "ok": false,
 "icon": "money"
 }
@@ -148,7 +148,7 @@
 ]
 },
 "cap": "Why do we visit homes?",
-"nar": "Here is a question about what you just heard.\nWhy do we visit homes? Tap one answer.\nThe first answer is: so that no one with high blood pressure is missed. The second answer is: because the clinic is closed. The third answer is: to count how much money each family has."
+"nar": "Here is a question about what you just heard.\nWhy do we visit homes? Tap one answer.\nThe first answer is: so that no one with high blood pressure is missed. The second answer is: because the clinic is closed and no one can go there. The third answer is: to count how much money each family has at home."
 },
 {
 "id": "s07",
@@ -208,12 +208,12 @@
 "icon": "volunteer"
 },
 {
-"t": "She gives out medicine",
+"t": "She gives medicine to sick people in their homes",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "She works in the hospital",
+"t": "She works in the hospital with the doctors and nurses",
 "ok": false,
 "icon": "clinic"
 }
@@ -238,12 +238,12 @@
 "icon": "nurse"
 },
 {
-"t": "The Leader Neighbor",
+"t": "The Leader Neighbor who visits",
 "ok": false,
 "icon": "volunteer"
 },
 {
-"t": "The neighbors",
+"t": "The neighbors who live near the person",
 "ok": false,
 "icon": "group"
 }
@@ -262,7 +262,7 @@
 ]
 },
 "cap": "What does a Leader Neighbor do?",
-"nar": "Here are two questions about the three parts.\nFirst question. What does a Leader Neighbor do? Tap one answer.\nThe first answer is: she teaches and visits the families near her home. The second answer is: she gives out medicine. The third answer is: she works in the hospital.\nSecond question. Who says that a person has high blood pressure? Tap one answer.\nThe first answer is: the health worker at the clinic. The second answer is: the Leader Neighbor. The third answer is: the neighbors."
+"nar": "Here are two questions about the three parts.\nFirst question. What does a Leader Neighbor do? Tap one answer.\nThe first answer is: she teaches and visits the families near her home. The second answer is: she gives medicine to sick people in their homes. The third answer is: she works in the hospital with the doctors and nurses.\nSecond question. Who says that a person has high blood pressure? Tap one answer.\nThe first answer is: the health worker at the clinic. The second answer is: the Leader Neighbor who visits. The third answer is: the neighbors who live near the person."
 },
 {
 "id": "s11",
@@ -302,12 +302,12 @@
 "icon": "houses"
 },
 {
-"t": "Only homes near the clinic",
+"t": "Homes near the clinic",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "Only homes where someone is sick",
+"t": "Homes with a sick person",
 "ok": false,
 "icon": "warning"
 }
@@ -332,7 +332,7 @@
 "icon": "money"
 },
 {
-"t": "Fear",
+"t": "Worry",
 "ok": false,
 "icon": "warning"
 }
@@ -357,7 +357,7 @@
 "icon": "talk"
 },
 {
-"t": "The clinic keeps it secret",
+"t": "The clinic keeps it secret from the person",
 "ok": false,
 "icon": "clinic"
 }
@@ -402,12 +402,12 @@
 "icon": "heart"
 },
 {
-"t": "Every home in the city",
+"t": "Every home in her Neighbor Group, with sick people or with well people",
 "ok": false,
 "icon": "houses"
 },
 {
-"t": "Only her own home",
+"t": "Homes where a person feels sick and asks her to come and visit",
 "ok": false,
 "icon": "house"
 }
@@ -427,12 +427,12 @@
 "icon": "talk"
 },
 {
-"t": "\"You have high blood pressure. Take two tablets.\"",
+"t": "\"You have high blood pressure. Take two tablets each morning.\"",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "\"Nothing. I keep it secret.\"",
+"t": "\"I cannot tell you the reading. I keep it secret.\"",
 "ok": false,
 "icon": "warning"
 }
@@ -457,7 +457,7 @@
 "icon": "clinic"
 },
 {
-"t": "The chief",
+"t": "The chief of the whole community",
 "ok": false,
 "icon": "leader"
 }
@@ -495,5 +495,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1167
+"words": 1192
 }

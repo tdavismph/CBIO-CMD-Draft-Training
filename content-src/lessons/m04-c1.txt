@@ -20,11 +20,11 @@ V: icon | question
 C: Who do you tell?
 N: First, try a question. It is fine to get it wrong.
 A Leader Neighbor (Care Group Volunteer) visits a home. The man there asks if he can take half of his blood pressure tablet to make it last longer. She does not know the answer. What should she do?
-Tap one answer. The first answer is: tell him to ask the health worker, and tell her Trainer. The second answer is: tell him yes. The third answer is: say nothing.
+Tap one answer. The first answer is: tell him to ask the health worker, and tell her Trainer. The second answer is: tell him yes, half a tablet is fine if it lasts longer. The third answer is: say nothing to him, and go on with the home visit.
 MCQ[4.6]: A man asks if he can take half of his tablet. What does the Leader Neighbor do?
 + {nurse} Tell him to ask the health worker, and tell her Trainer
-- {check} Tell him yes
-- {cross} Say nothing
+- {check} Tell him yes, half a tablet is fine if it lasts longer
+- {cross} Say nothing to him, and go on with the home visit
 ! A Leader Neighbor does not advise on medicine. She sends the question to the health worker and tells her Trainer. Then the team can help him.
 
 == teach | The Leader Neighbor
@@ -51,10 +51,10 @@ She does this to help, not to punish.
 V: icon | question
 C: Why does the Trainer watch?
 N: Here is a question. Why does the Trainer watch a Leader Neighbor at a home visit? Tap one answer.
-The first answer is: to help her get better. The second answer is: to punish her.
+The first answer is: to help her get better. The second answer is: to punish mistakes.
 MCQ[4.6]: Why does the Trainer watch a Leader Neighbor at a home visit?
 + {handshake} To help her get better
-- {warning} To punish her
+- {warning} To punish mistakes
 ! The Trainer watches to help. She says what went well and shows what to do better.
 
 == teach | The Promoter is a nurse
@@ -71,11 +71,11 @@ So when you have a problem you cannot solve, there is a line of help. The Leader
 V: icon | question
 C: Who tests blood sugar?
 N: Here is a question. Who does the finger-prick test for blood sugar? Tap one answer.
-The first answer is: the Promoter, who is a nurse. The second answer is: the Leader Neighbor. The third answer is: any neighbor.
+The first answer is: the Promoter, who is a nurse. The second answer is: the Leader Neighbor, at the visit. The third answer is: any neighbor who knows how.
 MCQ[4.6]: Who does the finger-prick test for blood sugar?
 + {nurse} The Promoter, who is a nurse
-- {volunteer} The Leader Neighbor
-- {group} Any neighbor
+- {volunteer} The Leader Neighbor, at the visit
+- {group} Any neighbor who knows how
 ! In Ghana only a nurse may do the finger-prick test. The Promoter comes to the group meeting to do it.
 
 == teach | The clinic
@@ -99,11 +99,11 @@ Other news matters too. Someone has moved away. Someone has died. A new family h
 V: icon | question
 C: A neighbor has moved away.
 N: Here is a question. A Leader Neighbor learns that a family in her group has moved away. What does she do? Tap one answer.
-The first answer is: record it on the tablet and tell her Trainer. The second answer is: keep it to herself. The third answer is: wait one year.
+The first answer is: record it on the tablet and tell her Trainer. The second answer is: keep it to herself and visit the next home. The third answer is: wait one year to see if the family comes back.
 MCQ[4.6]: A family in the group has moved away. What does the Leader Neighbor do?
 + {register} Record it on the tablet and tell her Trainer
-- {cross} Keep it to herself
-- {calendar} Wait one year
+- {cross} Keep it to herself and visit the next home
+- {calendar} Wait one year to see if the family comes back
 ! The list of homes must stay true. Record a move, a death or a new family, and tell your Trainer.
 
 == teach | Leaders and helpers in your community
@@ -119,18 +119,18 @@ V: icon | question
 C: Two more questions.
 N: Here are two more questions.
 A man was sent to the clinic. He is afraid to go alone. What can help? Tap one answer.
-The first answer is: a helper from the community goes with him. The second answer is: nothing can help. The third answer is: you give him medicine yourself.
+The first answer is: a helper from the community goes with him. The second answer is: nothing can help a man who is afraid. The third answer is: you give him medicine yourself, at his home.
 MCQ[4.6]: A man is afraid to go to the clinic alone. What can help?
 + {handshake} A helper from the community goes with him
-- {cross} Nothing can help
-- {warning} You give him medicine yourself
+- {cross} Nothing can help a man who is afraid
+- {warning} You give him medicine yourself, at his home
 ! A helper can go with him. Tell your Trainer, so that it is written with the referral.
 
 N: Second question. Which homes does the project serve? Tap one answer.
-The first answer is: every home. The second answer is: only homes of church members.
+The first answer is: every home. The second answer is: only church homes.
 MCQ[4.6]: Which homes does the project serve?
 + {houses} Every home
-- {house} Only homes of church members
+- {house} Only church homes
 ! Every home is served, whatever its faith.
 
 == whatif | What if?
@@ -160,20 +160,20 @@ MCQ[4.6]: What are the four words for a Leader Neighbor's work at a visit?
 
 MCQ[4.6]: What does the Trainer do with the list of people sent to the clinic?
 + {clipboard} At every meeting she asks about each one: did the person go?
-- {cross} She throws it away
-- {calendar} She looks at it once a year
+- {cross} She throws it away after the first meeting, and starts a new one
+- {calendar} She looks at it once a year, when the Promoter asks for it
 ! The Trainer goes through every open referral at every meeting, until the person has been seen.
 
 MCQ[4.6]: Who says that a person has diabetes?
 + {clinic} The health worker at the clinic
-- {volunteer} The Leader Neighbor
-- {group} The Care Group
+- {volunteer} The Leader Neighbor, at a home visit
+- {group} The Care Group, at its meeting
 ! Only the clinic says that a person has a condition. The Leader Neighbor checks and refers.
 
 MCQ[4.6]: The tablet has no internet during your visits. What do you do?
 + {phone} Go on working. The tablet keeps the visits and sends them later
-- {cross} Stop all visits
-- {warning} Throw the tablet away
+- {cross} Stop all visits. The tablet cannot work with no internet
+- {warning} Visit, but do not use the tablet. Tell the Trainer later
 ! The tablet works with no internet. It sends the visits at the Care Group meeting.
 
 MCQ[4.6]: A person has a warning sign and you have sent her to the clinic today. The tablet asks you to find internet or to phone. What do you do?
@@ -184,8 +184,8 @@ MCQ[4.6]: A person has a warning sign and you have sent her to the clinic today.
 
 MCQ[4.6]: You have a problem you cannot solve. Who do you tell first?
 + {handshake} Your Trainer. A Trainer tells her Promoter
-- {money} A shopkeeper
-- {cross} Nobody
+- {money} A shopkeeper near your home. He knows everyone
+- {cross} Nobody. You keep the problem to yourself
 ! There is a line of help. The Leader Neighbor tells her Trainer. The Trainer tells the Promoter.
 
 == jobaid | Well done

@@ -31,7 +31,7 @@ MCQ[7.1]: A manager plans to map the area from satellite pictures only. What is 
 + A picture shows roofs. It does not show which are homes, who lives there, where the boundary runs, or the houses hidden from above
 - Satellite pictures are always about ten years out of date, so every house built since then will be missing from the map
 - A picture cannot be loaded on the tablets that the census teams use, so the teams would have to work without any map
-- There is no weakness. A picture from above is more exact than a sketch, and saves the team the work of walking the area
+- There is no weakness. A picture from above is more exact than a sketch drawn by hand, and it saves the team the work of walking the whole area
 ! The Kenya team warns that there are many corners in a community that outsiders do not know. A roof may be a store, a kitchen or an empty house. New houses, houses under trees and the edge of the area are known only to people who live there. Use the picture, and draw the map with the community.
 
 == teach | What the map is for
@@ -178,34 +178,34 @@ MCQ[7.1]: Which is one of the jobs of the map?
 MCQ[7.1]: Why are empty houses and buildings that are not homes drawn on the map?
 + So that nobody later wonders whether a building was missed
 - Because they will be numbered and visited every month
-- To make the map look full
-- They should not be drawn
+- Because each one is counted as a household in the census
+- They are not drawn. The map shows only homes where people live
 ! If only homes are drawn, a missing building cannot be told apart from a building left off on purpose.
 MCQ[7.1]: Who should draw the map?
 + The team, together with leaders and community members who act as guides
 - The manager, working alone from satellite pictures and old maps
 - A map company in the capital, under a contract with the project
-- The district office, from the maps that it already holds
+- The district health office, from the maps and records that it already holds
 ! The Kenya team advises mapping locally, because there are many corners in a community that outsiders do not know.
 MCQ[7.1]: What are the three things a draft sketch is based on?
 + What can be seen, what the community knows, and maps that already exist
-- What the team remembers, what it guesses, and what it hopes
-- The project's budget, its timeline and its list of staff
-- Satellite pictures, printed at three different scales
+- The census records, the house numbers and the lists of the volunteers
+- The project's budget, its timeline and the number of mapping teams
+- Satellite pictures of the same area, printed at three different scales
 ! The manual says to base the sketch on observation, community knowledge and existing maps.
 BLANK[7.1]: How many supervisors does the manual advise for mapping teams?
 ? One for every ___ teams. = 2
 ! One supervisor for every two teams lets each team's work be checked as it is done.
 MCQ[7.1]: A house is missing from the map. What follows?
 + It is likely to be missing from the census, the visit lists and every result the project reports
-- Nothing follows. The census teams will find it when they reach that part
-- It is likely to be counted twice, once by each of two census teams
-- The family must come to the office to be added to the list
+- Nothing follows. The census teams walk every path, so they will find it when they reach that part
+- It is likely to be counted twice in the census, once by each of the two teams working nearby
+- The family must come to the project office and ask to be added to the census and the visit list
 ! The map is the list of houses that everything else is built on. The families most likely to be missed are those at the edge and those who are new.
 MCQ[7.1]: How should a doubtful house at the edge of the area be settled?
 + With the leaders, by one rule that is written down and applied everywhere
-- By whichever census team reaches the house first, on the day
-- By asking each family at the edge which side it would prefer
+- By whichever census team reaches the house first, as it thinks best on the day
+- By asking each family at the edge of the area which side it would prefer to belong to
 - By leaving it off the map, since doubtful houses cause errors
 ! One written rule, agreed with the leaders, keeps the boundary clear for every team and for later years.
 MCQ[7.1]: In the CMD Register, what does the tablet do when a house is recorded outside the boundary?
@@ -216,9 +216,9 @@ MCQ[7.1]: In the CMD Register, what does the tablet do when a house is recorded 
 ! The Register warns the team, and the supervisor decides. The house can still be recorded.
 MCQ[7.1]: What is done with the map after the census?
 + It is checked against the census records, corrected, and a dated final copy is made
-- It is thrown away, since the census records now hold every house
-- It is locked in the office as it stands, as a record of the first sketch
-- It is sent to the funder with the report, and no copy is kept
+- It is thrown away, since the census records now hold every house and its location
+- It is locked in the office just as it stands, so that nobody changes the first sketch
+- It is sent to the funder with the census report, and the project keeps no copy
 ! The census tests the map. Every building should be a recorded household or have a reason why not.
 BLANK[7.1]: On a Leader Neighbor's map in the CMD Register, what does an orange square mean?
 ? A household that she visits every ___. = month

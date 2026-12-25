@@ -58,15 +58,15 @@
 "ok": true
 },
 {
-"t": "A screening visit to a household where everyone was normal four months ago",
+"t": "A screening visit to a household where every adult had a normal reading four months ago",
 "ok": false
 },
 {
-"t": "A monthly visit to a woman whose blood pressure has been under control for a year",
+"t": "A monthly visit to a woman in care whose blood pressure has been under control for more than a year",
 "ok": false
 },
 {
-"t": "Preparing the pictures for next week's group lesson",
+"t": "Preparing the pictures and the story for the group lesson that she will give next week",
 "ok": false
 }
 ]
@@ -386,15 +386,15 @@
 "ok": true
 },
 {
-"t": "A second reading next month",
+"t": "A second reading within one month, as for any first raised reading",
 "ok": false
 },
 {
-"t": "Advice to rest, and no referral",
+"t": "Advice to rest and eat less salt, and no referral yet",
 "ok": false
 },
 {
-"t": "Nothing, because she feels well",
+"t": "Nothing, because she feels well and has no warning sign",
 "ok": false
 }
 ]
@@ -516,15 +516,15 @@
 "ok": true
 },
 {
-"t": "Report 77 percent as a good result, and move on",
+"t": "Report 77 percent as a fair result for a first year, note that two areas are near ninety, and move on to the other figures in the report",
 "ok": false
 },
 {
-"t": "Ask every Leader Neighbor in every area to work faster",
+"t": "Ask every Leader Neighbor in all three areas to make more visits next month, so that the whole project reaches ninety percent",
 "ok": false
 },
 {
-"t": "Lower the target to 75 percent",
+"t": "Lower the target to 75 percent, which the project has already passed, so that the areas are not discouraged by a figure they cannot reach",
 "ok": false
 }
 ]
@@ -630,15 +630,15 @@
 "ok": true
 },
 {
-"t": "An upper number of 120 or more",
+"t": "An upper number of 160 or more, or a lower number of 100 or more",
 "ok": false
 },
 {
-"t": "Only 180 over 110 or more",
+"t": "A reading of 180 over 110 or more, with or without a sign",
 "ok": false
 },
 {
-"t": "Any reading in a person over 60",
+"t": "An upper number of 140 or more together with a lower number of 90 or more",
 "ok": false
 }
 ]
@@ -656,15 +656,15 @@
 "ok": true
 },
 {
-"t": "A referral today",
+"t": "A routine referral to the clinic today, on the strength of this reading",
 "ok": false
 },
 {
-"t": "Nothing for four months",
+"t": "Nothing more until his next screening visit, in about four months",
 "ok": false
 },
 {
-"t": "Medicine from the Leader Neighbor",
+"t": "The Leader Neighbor advises him to begin medicine, and checks again next month",
 "ok": false
 }
 ]
@@ -726,15 +726,15 @@
 "ok": true
 },
 {
-"t": "The household is done for the month",
+"t": "The household is done for the month, because one of its members in care was seen",
 "ok": false
 },
 {
-"t": "The husband is removed from the list",
+"t": "The husband is removed from the list until the next month's visits begin",
 "ok": false
 },
 {
-"t": "The visit to the wife is deleted",
+"t": "The visit to the wife is deleted, and both must be seen again together",
 "ok": false
 }
 ]
@@ -752,15 +752,15 @@
 "ok": true
 },
 {
-"t": "Nothing, because the reading is normal",
+"t": "Nothing more today, because the reading is normal",
 "ok": false
 },
 {
-"t": "A second reading next month",
+"t": "A second reading within seven days, to be sure",
 "ok": false
 },
 {
-"t": "A lesson on salt",
+"t": "The visit goes on as planned, with the counselling page",
 "ok": false
 }
 ]
@@ -804,15 +804,15 @@
 "ok": true
 },
 {
-"t": "It adds more questions",
+"t": "It adds the counselling page on warning signs, which is to be shared before the person leaves",
 "ok": false
 },
 {
-"t": "It deletes the person",
+"t": "It closes the form without saving, and the visit must be entered again at the clinic",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing changes. The five steps follow in order, and the referral is made at the end",
 "ok": false
 }
 ]
@@ -848,15 +848,15 @@
 "ok": true
 },
 {
-"t": "A referral back to the clinic",
+"t": "A referral back to the clinic, as for any diagnosed person who is not taking the medicine",
 "ok": false
 },
 {
-"t": "A warning to the person",
+"t": "A warning to the person that missed tablets are recorded, and a second check next month",
 "ok": false
 },
 {
-"t": "The Leader Neighbor lends her own tablets",
+"t": "The Leader Neighbor finds tablets from another household to cover the days until the shelf is filled",
 "ok": false
 }
 ]
@@ -874,15 +874,15 @@
 "ok": true
 },
 {
-"t": "When anyone in it was seen",
+"t": "When any one member who was due has been seen",
 "ok": false
 },
 {
-"t": "When the Leader Neighbor walked past",
+"t": "When the Leader Neighbor has opened its card",
 "ok": false
 },
 {
-"t": "When the month ends",
+"t": "When the month ends, whoever was seen",
 "ok": false
 }
 ]
@@ -900,15 +900,15 @@
 "ok": true
 },
 {
-"t": "Households with too many visits",
+"t": "Households on the monthly list that were visited twice in the same month",
 "ok": false
 },
 {
-"t": "Leader Neighbors who ask questions",
+"t": "Leader Neighbors who called the Promoter with a question in the middle of a visit",
 "ok": false
 },
 {
-"t": "People whose readings are normal",
+"t": "People in care whose readings have been under control for several months",
 "ok": false
 }
 ]

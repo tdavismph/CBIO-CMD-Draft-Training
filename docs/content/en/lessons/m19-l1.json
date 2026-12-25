@@ -56,7 +56,7 @@
 "ok": true
 },
 {
-"t": "The district agrees at once, since the volunteers are trained",
+"t": "The district agrees at once, since the volunteers are already trained",
 "ok": false
 },
 {
@@ -258,15 +258,15 @@
 "ok": true
 },
 {
-"t": "A new census of every household each year",
+"t": "A new census of every household in the area each year",
 "ok": false
 },
 {
-"t": "The project's own office and vehicle",
+"t": "The project's own office and vehicle in the district",
 "ok": false
 },
 {
-"t": "The printed reports of the project",
+"t": "The printed reports and maps that the project made",
 "ok": false
 }
 ]
@@ -284,15 +284,15 @@
 "ok": true
 },
 {
-"t": "Those volunteers were nurses of the health service",
+"t": "Those volunteers were nurses of the health service, with a duty to go on visiting",
 "ok": false
 },
 {
-"t": "Those studies found that volunteers always stop",
+"t": "Those studies looked at one country, and nothing found there applies elsewhere",
 "ok": false
 },
 {
-"t": "Mozambique has no high blood pressure",
+"t": "Those volunteers had a stipend, which the government kept paying for years after",
 "ok": false
 }
 ]
@@ -475,15 +475,15 @@
 "ok": true
 },
 {
-"t": "All the volunteers had stopped within the first year",
+"t": "Almost all the volunteers had stopped their visits within the first year",
 "ok": false
 },
 {
-"t": "Most volunteers were being paid by the government",
+"t": "Most volunteers were being paid by the government to go on visiting",
 "ok": false
 },
 {
-"t": "The projects had restarted with new outside funds",
+"t": "The projects had started again with new funds from outside",
 "ok": false
 }
 ]
@@ -501,15 +501,15 @@
 "ok": true
 },
 {
-"t": "More households for each volunteer every year",
+"t": "More households for each volunteer every year, to build her skill",
 "ok": false
 },
 {
-"t": "A promise of payment that nobody has agreed to keep",
+"t": "A promise of payment that nobody has yet agreed to keep",
 "ok": false
 },
 {
-"t": "Independence from the health service and its staff",
+"t": "Full independence from the health service and its nurses",
 "ok": false
 }
 ]
@@ -545,15 +545,15 @@
 "ok": true
 },
 {
-"t": "High blood pressure is rare, so few people need care",
+"t": "High blood pressure is rare, so few people need care for long",
 "ok": false
 },
 {
-"t": "Mothers never stop needing monthly visits",
+"t": "Mothers never leave their groups, while people with high blood pressure do",
 "ok": false
 },
 {
-"t": "Volunteers cannot learn to measure blood pressure",
+"t": "Volunteers cannot learn to measure blood pressure correctly",
 "ok": false
 }
 ]
@@ -571,15 +571,15 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbors' stipend",
+"t": "The stipend of the Leader Neighbors and the Trainers",
 "ok": false
 },
 {
-"t": "The census enumerators",
+"t": "The enumerators who visit every household for the census",
 "ok": false
 },
 {
-"t": "The project's tablets",
+"t": "The project's tablets and blood pressure machines",
 "ok": false
 }
 ]
@@ -623,11 +623,11 @@
 "ok": true
 },
 {
-"t": "It trained staff, and put the method in place everywhere within a year",
+"t": "It trained staff, and put the method in place in every district within a year",
 "ok": false
 },
 {
-"t": "It studied the model, and rejected it as poor in quality",
+"t": "It studied the model for some years, and rejected it as poor in quality",
 "ok": false
 },
 {
@@ -649,15 +649,15 @@
 "ok": true
 },
 {
-"t": "A new hospital in each district that has Care Groups",
+"t": "A new hospital in each district that has Care Groups, with staff of its own",
 "ok": false
 },
 {
-"t": "A motorbike for each volunteer",
+"t": "A motorbike for each volunteer, with fuel, so that every home can be reached",
 "ok": false
 },
 {
-"t": "Nothing more. Care Groups run by themselves once trained",
+"t": "Nothing more. Care Groups run by themselves once the volunteers are trained",
 "ok": false
 }
 ]
@@ -675,15 +675,15 @@
 "ok": true
 },
 {
-"t": "A task that needs a new kind of worker, recruited and paid",
+"t": "A task that needs a new kind of worker, recruited and paid by the district",
 "ok": false
 },
 {
-"t": "A task that needs transport the district does not have",
+"t": "A task that needs transport or supplies the district does not have yet",
 "ok": false
 },
 {
-"t": "A task no one there has seen done, handed over with a guide",
+"t": "A task no one there has seen done, handed over on the last day with a written guide",
 "ok": false
 }
 ]
@@ -701,15 +701,15 @@
 "ok": true
 },
 {
-"t": "Hand it over as it is, and let the health service adapt it",
+"t": "Hand it over as it is, and let the health service adapt it in its own time",
 "ok": false
 },
 {
-"t": "Leave it out of the plan that the health service is shown",
+"t": "Leave it out of the plan that the health service is shown and signs",
 "ok": false
 },
 {
-"t": "End the whole program, since one part cannot last",
+"t": "End the whole program early, since a part of it cannot last",
 "ok": false
 }
 ]
@@ -727,15 +727,15 @@
 "ok": true
 },
 {
-"t": "The holiday list of the project's staff",
+"t": "The holiday list of the project's staff for the year",
 "ok": false
 },
 {
-"t": "The price paid for each tablet",
+"t": "The price the project paid for each tablet",
 "ok": false
 },
 {
-"t": "The readings of every person in care",
+"t": "The latest readings of every person in care",
 "ok": false
 }
 ]

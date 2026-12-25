@@ -134,9 +134,9 @@ draw: 5
 N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
 MCQ[1.4]: In this course, what does a cardiometabolic disease project add to the CBIO foundation?
 + Care Groups and a strong link to the clinic
-- A second census and a national survey
-- A hospital and an ambulance
-- Paid nurses in every household
+- A second census and a national survey of adults
+- A hospital of its own and an ambulance service
+- Paid nurses to visit every household
 ! The Ghana project describes CBIO+ as CBIO with Care Groups. It also depends on a working link to the clinic, which confirms and treats.
 
 MATCH[1.4]: Match each part of CBIO+ to what it does.
@@ -152,37 +152,37 @@ BLANK[1.4]: What limit do the Care Group criteria set for one volunteer?
 
 MCQ[1.4]: In the Ghana project, which households does a Leader Neighbor visit every month?
 + Households with a person who has high blood pressure or diabetes, or who is at risk
-- Every household in her Neighbor Group, whatever the readings were
-- Only households where a person has had a stroke
-- Only households that ask for a visit
+- Every household in her Neighbor Group, whatever the readings were at the last screening visit
+- Only households where a person has already had a stroke or has a warning sign
+- Households that ask for a visit because a person there feels unwell that month
 ! Monthly contact goes where the risk is. The other households get a screening visit about three times a year.
 
 MCQ[1.4]: What happens to a household with no person in care or at risk?
 + It gets a screening visit about three times a year, and joins the monthly list if a reading is raised
-- It is taken off the list until the next census
-- It is visited every month like all the others
-- It is asked to come to the clinic once a year
+- It is taken off the Leader Neighbor's list, and is measured again only at the next census
+- It is visited every month like all the others, but the visit is shorter and has no lesson
+- It is asked to come to the clinic once a year, where the adults have their blood pressure checked
 ! No household is dropped. Screening visits check blood pressure again, so new cases are found.
 
 MCQ[1.4]: Why does a Leader Neighbor refer a person with raised blood pressure, and not tell the person that he or she has high blood pressure?
 + A reading is not a diagnosis; a health worker must confirm the condition before treatment starts
-- The tablet does not show the reading to the Leader Neighbor
-- Leader Neighbors are not allowed to speak about blood pressure
-- The person would have to pay the Leader Neighbor for a diagnosis
+- The tablet does not show the reading to the Leader Neighbor; it sends it straight to the clinic
+- Leader Neighbors are not allowed to speak about blood pressure; they only teach the monthly lesson
+- The person would have to pay the Leader Neighbor for a diagnosis; a referral to the clinic is free
 ! A Leader Neighbor measures and refers. Confirming the condition and choosing treatment belong to clinic staff.
 
 MCQ[1.4]: What does it mean to pace referrals?
 + To spread new patients over time, at a number each week that the clinic has agreed it can see
-- To send every person with a raised reading to the clinic on the same day
-- To refer only people who can pay for transport
-- To wait a year before referring anyone
+- To send every person with a raised reading to the clinic on the same day, so that no one waits
+- To refer only the people who can pay for transport, and to visit the others at home instead
+- To wait a year after the census before referring anyone, so that the clinic has time to prepare
 ! A census finds many people at once. Booking them into agreed places over the first months keeps the clinic from being overwhelmed.
 
 MCQ[1.4]: A project asks each unpaid volunteer to work ten hours a week. What does Dr. Perry's guidance say?
 + At eight hours or more a week the work should be paid, or the tasks reduced
-- Ten hours a week is the usual load for a volunteer
-- Volunteers should never be given a fixed number of hours
-- Hours do not matter if the volunteers agree
+- Ten hours a week is the usual load for a volunteer, so nothing needs to change
+- Volunteers should never be given a fixed number of hours, because they are not staff
+- Hours do not matter if the volunteers agree to them when they are chosen
 ! Three to four hours a week is described as a fair request. At eight hours or more, it is right to pay.
 
 ORDER[1.4]: Put these steps for one person in order, from the census to control.

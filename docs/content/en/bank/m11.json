@@ -12,15 +12,15 @@
 "ok": true
 },
 {
-"t": "Counting how many people in an area do a behavior",
+"t": "Counting how many people in an area do a behavior, and how often",
 "ok": false
 },
 {
-"t": "Measuring the strokes that a behavior prevents",
+"t": "Measuring the strokes and deaths that a behavior prevents in an area",
 "ok": false
 },
 {
-"t": "Testing what people know about a behavior",
+"t": "Testing what people know about a behavior and about its benefits",
 "ok": false
 }
 ],
@@ -66,15 +66,15 @@
 "ok": true
 },
 {
-"t": "The team should teach this more often, since both groups value it",
+"t": "The team should teach this more often, since both groups value it so highly",
 "ok": false
 },
 {
-"t": "The survey has failed, since the groups should always differ",
+"t": "The survey has failed, since the two groups should differ on every question",
 "ok": false
 },
 {
-"t": "The medicine does not prevent strokes in this area",
+"t": "This knowledge is what makes people take the medicine, since most Doers named it",
 "ok": false
 }
 ],
@@ -151,15 +151,15 @@
 "ok": true
 },
 {
-"t": "It is always the main barrier",
+"t": "It is almost always the main barrier",
 "ok": false
 },
 {
-"t": "It cannot be studied by survey",
+"t": "It cannot be studied in a short survey",
 "ok": false
 },
 {
-"t": "It matters only for men",
+"t": "It is the first thing to put right",
 "ok": false
 }
 ],
@@ -182,15 +182,15 @@
 "ok": true
 },
 {
-"t": "How many people gave each reason",
+"t": "How many people in care gave each of the reasons",
 "ok": false
 },
 {
-"t": "Which medicine was out of stock",
+"t": "At which visits the reasons were recorded",
 "ok": false
 },
 {
-"t": "Which Care Group the reasons came from",
+"t": "Which Care Group area the reasons came from",
 "ok": false
 }
 ],
@@ -213,15 +213,15 @@
 "ok": true
 },
 {
-"t": "Before anything else, in the first week",
+"t": "Before anything else, in the first week, so that lessons can be written",
 "ok": false
 },
 {
-"t": "At the final evaluation only, to explain the results",
+"t": "At the final evaluation only, to explain the results to the funder",
 "ok": false
 },
 {
-"t": "In place of the census, where time is short",
+"t": "In place of the census, where time is too short to visit every home",
 "ok": false
 }
 ],
@@ -265,15 +265,15 @@
 "ok": true
 },
 {
-"t": "Yes. A figure as high as that shows the behavior matters",
+"t": "Yes. A figure as high as that shows how much the behavior matters",
 "ok": false
 },
 {
-"t": "Yes. Every behavior that is promoted needs its own study",
+"t": "Yes. Every behavior that the project promotes needs a study of its own",
 "ok": false
 },
 {
-"t": "Yes, if a funder asks for one",
+"t": "No. Barrier Analysis is only for behaviors that nobody does yet",
 "ok": false
 }
 ],
@@ -296,15 +296,15 @@
 "ok": true
 },
 {
-"t": "Do a Barrier Analysis, to find out why people do not come",
+"t": "Do a Barrier Analysis first, to find out why people do not come to collect their medicine",
 "ok": false
 },
 {
-"t": "Teach the benefits of the medicine again at every visit",
+"t": "Teach the benefits of the medicine again at every home visit and group lesson",
 "ok": false
 },
 {
-"t": "Stop promoting the medicine",
+"t": "Stop promoting the medicine, and promote less salt and more walking in its place",
 "ok": false
 }
 ],
@@ -331,7 +331,7 @@
 "ok": false
 },
 {
-"t": "The two that are easiest to ask about",
+"t": "The two that are easiest for interviewers to ask about",
 "ok": false
 },
 {
@@ -358,15 +358,15 @@
 "ok": true
 },
 {
-"t": "Interview Non-Doers only",
+"t": "Interview the Non-Doers only, and act on the reasons they give most",
 "ok": false
 },
 {
-"t": "Invent the Doers' answers",
+"t": "Wait until about half of the people do it, and study it only then",
 "ok": false
 },
 {
-"t": "Call half of the Non-Doers \"Doers\"",
+"t": "Let the team list the barriers that it already believes are there",
 "ok": false
 }
 ],
@@ -478,15 +478,15 @@
 "ok": true
 },
 {
-"t": "The people with high blood pressure, whoever cooks",
+"t": "The people in care",
 "ok": false
 },
 {
-"t": "The sellers of seasoning cubes",
+"t": "The people who sell cubes",
 "ok": false
 },
 {
-"t": "The clinic's nurses",
+"t": "The nurses at the clinic",
 "ok": false
 }
 ],
@@ -509,15 +509,15 @@
 "ok": true
 },
 {
-"t": "A person who meets at least one condition",
+"t": "A person who meets at least one condition of the statement",
 "ok": false
 },
 {
-"t": "A person who says that the behavior is good",
+"t": "A person who says that the behavior is good and worth doing",
 "ok": false
 },
 {
-"t": "Anyone the interviewer judges to be doing it",
+"t": "Anyone the interviewer judges to be doing the behavior well",
 "ok": false
 }
 ],
@@ -540,15 +540,15 @@
 "ok": true
 },
 {
-"t": "\"Do people here take their medicine every day?\"",
+"t": "\"Do people around here take their medicine every day of the week?\"",
 "ok": false
 },
 {
-"t": "\"You always take your tablets, don't you?\"",
+"t": "\"You have taken your tablets every day this week, haven't you?\"",
 "ok": false
 },
 {
-"t": "\"Why is it important to take medicine daily?\"",
+"t": "\"Why is it important for a person to take medicine every day?\"",
 "ok": false
 }
 ],
@@ -571,15 +571,15 @@
 "ok": true
 },
 {
-"t": "To promote an easier version of the behavior from now on",
+"t": "To promote an easier version of the behavior from now on, so that more people can manage to do it",
 "ok": false
 },
 {
-"t": "To count some Non-Doers as Doers, so the groups are equal",
+"t": "To count some of the Non-Doers as Doers after the interviews, so that the two groups are equal",
 "ok": false
 },
 {
-"t": "To drop the screening, and let each person choose a group",
+"t": "To drop the screening questions, and let each person choose which of the two groups to join",
 "ok": false
 }
 ],
@@ -625,15 +625,15 @@
 "ok": true
 },
 {
-"t": "A person's belief that the problem is serious",
+"t": "A person's belief that the problem is serious, and that he or she is likely to suffer from it",
 "ok": false
 },
 {
-"t": "A person's income, and what it can buy",
+"t": "A person's belief that the behavior works, and that it will prevent the problem",
 "ok": false
 },
 {
-"t": "The approval of a person's family and neighbors",
+"t": "The approval of a person's family and neighbors, and of others who matter to him or her",
 "ok": false
 }
 ],
@@ -660,11 +660,11 @@
 "ok": false
 },
 {
-"t": "Cues for action",
+"t": "Cues for action: whether the person remembers",
 "ok": false
 },
 {
-"t": "Policy",
+"t": "Severity: whether the problem would be serious",
 "ok": false
 }
 ],
@@ -687,15 +687,15 @@
 "ok": true
 },
 {
-"t": "All twelve of the determinants in the guide's list",
+"t": "All twelve of the determinants in the guide's list, since people must answer in their own words",
 "ok": false
 },
 {
-"t": "None of them",
+"t": "None of them: every question in the questionnaire has set answers to choose from",
 "ok": false
 },
 {
-"t": "Divine will and culture only",
+"t": "The eight that are added: access, cues for action, susceptibility and the rest",
 "ok": false
 }
 ],
@@ -741,15 +741,15 @@
 "ok": true
 },
 {
-"t": "Nobody. Testing wastes copies",
+"t": "Fifteen to twenty of the interviewers",
 "ok": false
 },
 {
-"t": "All ninety of the sample",
+"t": "All ninety people of the study sample",
 "ok": false
 },
 {
-"t": "Two members of the staff",
+"t": "Two or three members of the project staff",
 "ok": false
 }
 ],
@@ -772,15 +772,15 @@
 "ok": true
 },
 {
-"t": "Leader Neighbors cannot read a questionnaire",
+"t": "Leader Neighbors cannot read a questionnaire well enough to ask it",
 "ok": false
 },
 {
-"t": "The guide forbids volunteers from interviewing",
+"t": "The guide forbids all volunteers from taking part in interviews",
 "ok": false
 },
 {
-"t": "The Leader Neighbor would finish too quickly",
+"t": "The Leader Neighbor would hurry, since she already knows the person well",
 "ok": false
 }
 ],
@@ -834,7 +834,7 @@
 "ok": false
 },
 {
-"t": "They should not be coded",
+"t": "Not at all, since each was said only once",
 "ok": false
 }
 ],
@@ -857,15 +857,15 @@
 "ok": true
 },
 {
-"t": "\"Problems of access\"",
+"t": "\"Problems of access to medicine\"",
 "ok": false
 },
 {
-"t": "\"Many problems at home\"",
+"t": "\"Many kinds of problems at home\"",
 "ok": false
 },
 {
-"t": "\"Lack of resources\"",
+"t": "\"Lack of resources in the family\"",
 "ok": false
 }
 ],
@@ -888,15 +888,15 @@
 "ok": true
 },
 {
-"t": "Once only, under her first answer",
+"t": "Once only, under the first answer given",
 "ok": false
 },
 {
-"t": "Three times under one code",
+"t": "Three times under the first of the codes",
 "ok": false
 },
 {
-"t": "Not at all",
+"t": "Once, under the code most people gave",
 "ok": false
 }
 ],
@@ -919,15 +919,15 @@
 "ok": true
 },
 {
-"t": "The number of answers on each form",
+"t": "The number of answers written on each form",
 "ok": false
 },
 {
-"t": "The number of households in each area",
+"t": "The number of households in each Care Group",
 "ok": false
 },
 {
-"t": "The number of interviewers",
+"t": "The number of forms from each interviewer",
 "ok": false
 }
 ],
@@ -950,15 +950,15 @@
 "ok": true
 },
 {
-"t": "So that each interviewer walks less far",
+"t": "So that each interviewer walks less far, and can finish more forms in the half day of field work",
 "ok": false
 },
 {
-"t": "So that the forms are easier to sort afterward",
+"t": "So that the forms are easier to sort afterward into the two piles for counting",
 "ok": false
 },
 {
-"t": "Because Doers are shy with strangers",
+"t": "So that each interviewer gets practice with both versions of the research questions",
 "ok": false
 }
 ],
@@ -1004,7 +1004,7 @@
 "ok": true
 },
 {
-"t": "Waiting in silence",
+"t": "Waiting in silence for a reply",
 "ok": false
 },
 {
@@ -1035,15 +1035,15 @@
 "ok": true
 },
 {
-"t": "A group takes less time than interviews",
+"t": "A group takes more time than ninety interviews",
 "ok": false
 },
 {
-"t": "A group needs a room and a leader",
+"t": "A group needs a room, a leader and a note-taker",
 "ok": false
 },
 {
-"t": "One person alone gives shorter answers",
+"t": "One person alone gives shorter answers to code",
 "ok": false
 }
 ],
@@ -1070,11 +1070,11 @@
 "ok": false
 },
 {
-"t": "From the families of the project's staff",
+"t": "From the families of the project's staff and volunteers",
 "ok": false
 },
 {
-"t": "From the clinic's waiting room only",
+"t": "From the clinic's waiting room on a review day",
 "ok": false
 }
 ],
@@ -1101,11 +1101,11 @@
 "ok": false
 },
 {
-"t": "It is counted as ten",
+"t": "It is given its own code",
 "ok": false
 },
 {
-"t": "The study is repeated",
+"t": "It is added to the nearest code",
 "ok": false
 }
 ],
@@ -1128,11 +1128,11 @@
 "ok": true
 },
 {
-"t": "A month later, by one person working alone",
+"t": "A month later, by one member of staff working alone",
 "ok": false
 },
 {
-"t": "Never. A spreadsheet finds the groups by itself",
+"t": "Never. The guide's spreadsheet finds the groups by itself",
 "ok": false
 },
 {
@@ -1159,15 +1159,15 @@
 "ok": true
 },
 {
-"t": "Yes. The shortage will make the answers clearer",
+"t": "Yes. The shortage will make people's answers clearer to code",
 "ok": false
 },
 {
-"t": "Yes, if only Doers are interviewed",
+"t": "No. In a shortage nearly everyone is a Doer, so there is nobody to compare",
 "ok": false
 },
 {
-"t": "Yes, if the interviews are held at the dispensary",
+"t": "Yes, if the interviews are held at the dispensary on a review day",
 "ok": false
 }
 ],
@@ -1309,15 +1309,15 @@
 "ok": true
 },
 {
-"t": "Non-Doers are 4 times more likely than Doers to give it",
+"t": "Non-Doers are 4 times more likely than Doers to give this answer",
 "ok": false
 },
 {
-"t": "Four percent of Doers, and two percent of Non-Doers, gave it",
+"t": "Four percent of Doers, and two percent of Non-Doers, gave this answer",
 "ok": false
 },
 {
-"t": "It is not a finding",
+"t": "It is not a finding, because the p-value of 0.02 is too low",
 "ok": false
 }
 ],
@@ -1340,15 +1340,15 @@
 "ok": true
 },
 {
-"t": "Yes. Sixty percent of the Doers stands for sixty percent of everyone",
+"t": "Yes. Sixty percent of the Doers stands for sixty percent of everyone on medicine",
 "ok": false
 },
 {
-"t": "Yes, as long as the study had the full 90 people",
+"t": "No. The figure must first be worked out on all 90 people, Doers and Non-Doers together",
 "ok": false
 },
 {
-"t": "Yes, if the report says the figure applies to Doers",
+"t": "Yes, if the report says that the figure applies to the Doers of the whole area",
 "ok": false
 }
 ],
@@ -1371,15 +1371,15 @@
 "ok": true
 },
 {
-"t": "A list of the activities that the project will carry out",
+"t": "A list of the activities that the project will carry out, written by the team once the findings are known",
 "ok": false
 },
 {
-"t": "A line in the budget for the activities that follow",
+"t": "A line in the budget that joins each finding to the cost of the activities that follow from it",
 "ok": false
 },
 {
-"t": "The percentage of Non-Doers who gave an answer",
+"t": "The percentage of Non-Doers who gave an answer, set beside the percentage of Doers who gave it",
 "ok": false
 }
 ],
@@ -1402,15 +1402,15 @@
 "ok": true
 },
 {
-"t": "Hold three cooking demonstrations without seasoning cubes",
+"t": "Increase the number of cooking demonstrations without seasoning cubes that are held in each area",
 "ok": false
 },
 {
-"t": "Forty percent of Non-Doers said that food without cubes has no taste",
+"t": "Forty percent of Non-Doers said that food cooked without seasoning cubes has no taste for the family",
 "ok": false
 },
 {
-"t": "Teach everyone the harm that salt does",
+"t": "Teach everyone in the Priority Group the harm that salt and seasoning cubes can do to the body",
 "ok": false
 }
 ],
@@ -1433,15 +1433,15 @@
 "ok": true
 },
 {
-"t": "Decrease the perception that a stroke is serious",
+"t": "Increase the perception that high blood pressure can harm a person who feels quite well",
 "ok": false
 },
 {
-"t": "Increase the perception that faith leaders approve of medicine",
+"t": "Increase the perception that faith leaders approve of taking medicine every day",
 "ok": false
 },
 {
-"t": "Increase the availability of blood pressure machines",
+"t": "Increase the availability of enough tablets to last until the next review date",
 "ok": false
 }
 ],
@@ -1495,15 +1495,15 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor advises taking half a tablet",
+"t": "The Leader Neighbor advises taking half a tablet until the dizziness has passed",
 "ok": false
 },
 {
-"t": "The Leader Neighbor advises stopping for a week",
+"t": "The Leader Neighbor advises stopping for a week, to see whether the dizziness goes",
 "ok": false
 },
 {
-"t": "The lesson tells people that dizziness is not real",
+"t": "The group lesson tells people that the dizziness is not real, and to carry on",
 "ok": false
 }
 ],
@@ -1526,15 +1526,15 @@
 "ok": true
 },
 {
-"t": "To make the report of the study longer",
+"t": "So that every finding gets one activity of its own, and none is shared between two findings",
 "ok": false
 },
 {
-"t": "Because funders will not pay for an activity without one",
+"t": "Because funders will not pay for any activity unless a bridge has been written and sent to them first",
 "ok": false
 },
 {
-"t": "To give the team more time before it must begin",
+"t": "So that the team has more time to rest after the interviews before the activities must begin",
 "ok": false
 }
 ],
@@ -1557,15 +1557,15 @@
 "ok": true
 },
 {
-"t": "It repeats the same lessons, and counts who attends",
+"t": "It repeats the same lessons, and counts how many people attend each one",
 "ok": false
 },
 {
-"t": "It asks the Trainers whether the activities went well",
+"t": "It asks the Trainers whether the activities went well in their groups",
 "ok": false
 },
 {
-"t": "It cannot know without a second Barrier Analysis",
+"t": "It cannot know without a second Barrier Analysis of the same behavior",
 "ok": false
 }
 ],

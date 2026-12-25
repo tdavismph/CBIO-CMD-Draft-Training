@@ -13,7 +13,7 @@
 "icon": "calendar"
 },
 {
-"t": "Never",
+"t": "Once a year",
 "ok": false,
 "icon": "cross"
 }
@@ -68,7 +68,7 @@
 "icon": "question"
 },
 {
-"t": "A shame to hide",
+"t": "A shame: you hide it from others",
 "ok": false,
 "icon": "warning"
 }
@@ -93,7 +93,7 @@
 "icon": "cross"
 },
 {
-"t": "Yes, to make the number look good",
+"t": "Yes, sometimes",
 "ok": false,
 "icon": "check"
 }
@@ -143,12 +143,12 @@
 "icon": "clinic"
 },
 {
-"t": "A person whose blood pressure is now good",
+"t": "A person who has been to the clinic and now has good blood pressure",
 "ok": false,
 "icon": "check"
 },
 {
-"t": "A lesson you have not taught yet",
+"t": "A lesson for your group that you have not taught yet",
 "ok": false,
 "icon": "book"
 }
@@ -173,7 +173,7 @@
 "icon": "calendar"
 },
 {
-"t": "Yes. One person is enough",
+"t": "Yes. You saw the wife, so the household is done",
 "ok": false,
 "icon": "check"
 }
@@ -198,7 +198,7 @@
 "icon": "house"
 },
 {
-"t": "A very great change",
+"t": "She did much better. It is a big change",
 "ok": false,
 "icon": "sun"
 }
@@ -223,7 +223,7 @@
 "icon": "person"
 },
 {
-"t": "In front of the whole Care Group",
+"t": "In front of the Care Group",
 "ok": false,
 "icon": "group"
 }
@@ -248,7 +248,7 @@
 "icon": "phone"
 },
 {
-"t": "Mark her as failing",
+"t": "Mark her as failing. Her work is poor",
 "ok": false,
 "icon": "cross"
 }
@@ -273,7 +273,7 @@
 "icon": "chart"
 },
 {
-"t": "Forget about it",
+"t": "Forget about it and move on",
 "ok": false,
 "icon": "cross"
 }
@@ -305,7 +305,7 @@
 "ok": false
 },
 {
-"t": "To prepare the figures on deaths for the funder's yearly report",
+"t": "To prepare the figures on deaths and strokes for the funder's yearly report",
 "ok": false
 }
 ],
@@ -328,15 +328,15 @@
 "ok": true
 },
 {
-"t": "The coordinator alone, so that the accounts stay private",
+"t": "The coordinator alone, so that each family's account stays private",
 "ok": false
 },
 {
-"t": "Only doctors, since the causes are a medical matter",
+"t": "Doctors from the clinic, since the causes are a medical matter",
 "ok": false
 },
 {
-"t": "Only the families concerned and their Leader Neighbor",
+"t": "The families concerned, with their Leader Neighbor to support them",
 "ok": false
 }
 ],
@@ -359,15 +359,15 @@
 "ok": true
 },
 {
-"t": "Every week, whatever the number of events",
+"t": "Every week, whatever the number of events in that week",
 "ok": false
 },
 {
-"t": "Once only, at the end of the project",
+"t": "Once only, at the end of the project, when all events are known",
 "ok": false
 },
 {
-"t": "Only after a death, and never after a stroke",
+"t": "After each death only, and never after a stroke or heart attack",
 "ok": false
 }
 ],
@@ -444,15 +444,15 @@
 "ok": true
 },
 {
-"t": "Read the smallest number first",
+"t": "Find the smallest number first, and ask why that row is so low",
 "ok": false
 },
 {
-"t": "Work out a rate for each cell",
+"t": "Work out a rate for each cell, so that the rows can be compared",
 "ok": false
 },
 {
-"t": "Compare it at once with another country",
+"t": "Compare it at once with the table of another country",
 "ok": false
 }
 ],
@@ -475,7 +475,7 @@
 "ok": true
 },
 {
-"t": "At least fifteen",
+"t": "At least fifteen, so nothing is missed",
 "ok": false
 },
 {
@@ -506,15 +506,15 @@
 "ok": true
 },
 {
-"t": "The treatment does not work",
+"t": "The treatment does not work, as it did not stop a stroke",
 "ok": false
 },
 {
-"t": "The Leader Neighbor recorded false readings",
+"t": "The Leader Neighbor recorded readings that were false",
 "ok": false
 },
 {
-"t": "The clinic gave the wrong medicine",
+"t": "The clinic gave this person the wrong medicine or dose",
 "ok": false
 }
 ],
@@ -537,15 +537,15 @@
 "ok": true
 },
 {
-"t": "Teach people again why the medicine matters",
+"t": "Teach each person again why the medicine matters, at the next monthly home visit",
 "ok": false
 },
 {
-"t": "Put up a poster about the signs of a stroke",
+"t": "Put up a poster at the clinic about the signs of a stroke, and how to act",
 "ok": false
 },
 {
-"t": "Tell families to go to the clinic earlier in the day",
+"t": "Tell families to go to the clinic earlier in the day, before the tablets run out",
 "ok": false
 }
 ],
@@ -568,15 +568,15 @@
 "ok": true
 },
 {
-"t": "Tells families to travel faster next time",
+"t": "Tells families to set out sooner and to travel faster next time",
 "ok": false
 },
 {
-"t": "Leaves it, since the hospital is not part of the project",
+"t": "Leaves it out of the plan, since the hospital is not part of the project",
 "ok": false
 },
 {
-"t": "Asks the Leader Neighbors to treat such cases at home",
+"t": "Asks the Leader Neighbors to treat such cases at home in future",
 "ok": false
 }
 ],
@@ -630,15 +630,15 @@
 "ok": true
 },
 {
-"t": "It is taking a sample of homes",
+"t": "It is in effect taking a sample of the homes",
 "ok": false
 },
 {
-"t": "Families never report a stroke",
+"t": "Families never report a stroke to a Leader Neighbor",
 "ok": false
 },
 {
-"t": "Leader Neighbors cannot count",
+"t": "Leader Neighbors often miscount the events they record",
 "ok": false
 }
 ],
@@ -684,15 +684,15 @@
 "ok": true
 },
 {
-"t": "A proven fall in deaths from stroke",
+"t": "A proven fall in deaths from stroke, since every home is visited and counted",
 "ok": false
 },
 {
-"t": "Nothing at all",
+"t": "Nothing at all, because every number it has is too small to trust",
 "ok": false
 },
 {
-"t": "A fall in the national death rate",
+"t": "A fall in the national death rate for stroke and heart attack",
 "ok": false
 }
 ],
@@ -715,15 +715,15 @@
 "ok": true
 },
 {
-"t": "As the number of strokes counted this year",
+"t": "As a count of the strokes that did not happen in the area this year",
 "ok": false
 },
 {
-"t": "As proof that the project saved those lives",
+"t": "As proof that the project's work saved that number of lives",
 "ok": false
 },
 {
-"t": "It should never be reported",
+"t": "Not at all, since a figure that is not a count should stay unreported",
 "ok": false
 }
 ],
@@ -769,15 +769,15 @@
 "ok": true
 },
 {
-"t": "Nothing. It is still above the target",
+"t": "Nothing for now. It is still above the target, which is what counts",
 "ok": false
 },
 {
-"t": "Raise the target to 85, the best figure",
+"t": "Raise the target to 85, the best figure reached so far",
 "ok": false
 },
 {
-"t": "Stop measuring it, since it is met",
+"t": "Stop measuring it, since the target has been met twice",
 "ok": false
 }
 ],
@@ -800,15 +800,15 @@
 "ok": true
 },
 {
-"t": "A large improvement in a single month",
+"t": "A large improvement. Her home visits have worked well this month",
 "ok": false
 },
 {
-"t": "A recording error. Control cannot move so fast",
+"t": "A recording error. Control cannot move so fast in one month",
 "ok": false
 },
 {
-"t": "She has gained two new households this month",
+"t": "Two new households. Her group has grown during this month",
 "ok": false
 }
 ],
@@ -831,15 +831,15 @@
 "ok": true
 },
 {
-"t": "In the effort of its Leader Neighbors",
+"t": "In the effort of its Leader Neighbors, who need closer supervision",
 "ok": false
 },
 {
-"t": "In the census, which counted too many adults",
+"t": "In the census, which counted too many adults in that one area",
 "ok": false
 },
 {
-"t": "In the season, which affects every indicator alike",
+"t": "In the season of the year, which affects every indicator alike",
 "ok": false
 }
 ],
@@ -862,15 +862,15 @@
 "ok": true
 },
 {
-"t": "Whether the clinic has changed its opening hours",
+"t": "Whether the clinic it uses has changed its opening hours or its staff",
 "ok": false
 },
 {
-"t": "Whether the district has changed its report form",
+"t": "Whether the district has changed the form for its monthly report",
 "ok": false
 },
 {
-"t": "Whether the targets were set too high for everyone",
+"t": "Whether the targets were set too high for every Care Group",
 "ok": false
 }
 ],
@@ -893,15 +893,15 @@
 "ok": true
 },
 {
-"t": "A percentage only",
+"t": "A percentage and the target, with no numbers behind them",
 "ok": false
 },
 {
-"t": "The names of the people concerned",
+"t": "The names of the people concerned, and their last readings",
 "ok": false
 },
 {
-"t": "The amount spent on that activity",
+"t": "The amount spent on that activity, and the budget for it",
 "ok": false
 }
 ],
@@ -944,15 +944,15 @@
 "ok": true
 },
 {
-"t": "The survey is cheaper than the Register",
+"t": "The survey is cheaper and faster than the Register, and will replace it in time",
 "ok": false
 },
 {
-"t": "The Register cannot count percentages",
+"t": "The Register cannot work out percentages, so the survey has to supply them",
 "ok": false
 },
 {
-"t": "The district requires two reports",
+"t": "The district health office requires two reports from every project, one of them from a survey",
 "ok": false
 }
 ],
@@ -975,15 +975,15 @@
 "ok": true
 },
 {
-"t": "As the full table, with every percentage",
+"t": "As the full table, with every percentage and how it was counted",
 "ok": false
 },
 {
-"t": "Successes only, to keep people encouraged",
+"t": "With successes only, so that people stay encouraged and keep coming",
 "ok": false
 },
 {
-"t": "By reading out each household's result",
+"t": "By reading out the result of each household, so that all can learn",
 "ok": false
 }
 ],
@@ -1006,15 +1006,15 @@
 "ok": true
 },
 {
-"t": "Only pictures, with no numbers",
+"t": "Simple pictures and plain words, with no numbers at all",
 "ok": false
 },
 {
-"t": "The names of people who refused the clinic",
+"t": "The names of the people who refused to go to the clinic",
 "ok": false
 },
 {
-"t": "Nothing. It has its own figures",
+"t": "Nothing from the project, since it already has its own figures",
 "ok": false
 }
 ],
@@ -1037,15 +1037,15 @@
 "ok": true
 },
 {
-"t": "Every person's readings, with names",
+"t": "Every person's readings, with names, so the clinic can follow up",
 "ok": false
 },
 {
-"t": "Each Leader Neighbor's checklist scores",
+"t": "Each Leader Neighbor's checklist scores and visits done",
 "ok": false
 },
 {
-"t": "Nothing, until the project ends",
+"t": "Nothing at all, until the project ends and hands over",
 "ok": false
 }
 ],
@@ -1068,15 +1068,15 @@
 "ok": true
 },
 {
-"t": "As a complaint about the clinic's staff",
+"t": "As a formal complaint about the clinic's staff, signed by the coordinator",
 "ok": false
 },
 {
-"t": "Not at all, since supply is not the project's business",
+"t": "Not at all: supply is the health service's business and not the project's",
 "ok": false
 },
 {
-"t": "At a community meeting, with the district present, by surprise",
+"t": "By surprise, at a community meeting with the district officer present",
 "ok": false
 }
 ],

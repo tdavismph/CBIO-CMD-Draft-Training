@@ -125,12 +125,12 @@
 "icon": "heart"
 },
 {
-"t": "Yes, you should have",
+"t": "Yes, you should have made him take them every day",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "Say nothing, and leave",
+"t": "Say nothing, and leave the home as soon as you can",
 "ok": false,
 "icon": "road"
 }
@@ -149,7 +149,7 @@
 ]
 },
 "cap": "The wife says: it is my fault.",
-"nar": "Here is a question.\nThe wife says: it is my fault. I should have made him take his tablets. What do you say? Tap one answer.\nThe first answer is: yes, you should have. The second answer is: you cared for him as well as you could. I am so sorry. The third answer is: say nothing, and leave."
+"nar": "Here is a question.\nThe wife says: it is my fault. I should have made him take his tablets. What do you say? Tap one answer.\nThe first answer is: yes, you should have made him take them every day. The second answer is: you cared for him as well as you could. I am so sorry. The third answer is: say nothing, and leave the home as soon as you can."
 },
 {
 "id": "s07",
@@ -209,12 +209,12 @@
 "icon": "calendar"
 },
 {
-"t": "On the day of the death",
+"t": "On the day of the death, before they forget",
 "ok": false,
 "icon": "listen"
 },
 {
-"t": "At the funeral",
+"t": "At the funeral, when all the family is there",
 "ok": false,
 "icon": "group"
 }
@@ -239,12 +239,12 @@
 "icon": "calendar"
 },
 {
-"t": "At the visit of sympathy",
+"t": "At the visit of sympathy, as you are there",
 "ok": false,
 "icon": "heart"
 },
 {
-"t": "Never",
+"t": "Never, because she was not the one who was sick",
 "ok": false,
 "icon": "cross"
 }
@@ -258,7 +258,7 @@
 ]
 },
 "cap": "When is the talk?",
-"nar": "Here are two questions.\nWhen does the nurse have the talk to learn what happened? Tap one answer.\nThe first answer is: on the day of the death. The second answer is: at the funeral. The third answer is: some weeks later, when the family is ready."
+"nar": "Here are two questions.\nWhen does the nurse have the talk to learn what happened? Tap one answer.\nThe first answer is: on the day of the death, before they forget. The second answer is: at the funeral, when all the family is there. The third answer is: some weeks later, when the family is ready."
 },
 {
 "id": "s11",
@@ -306,12 +306,12 @@
 "icon": "heart"
 },
 {
-"t": "To fill in a form",
+"t": "To fill in a form about him",
 "ok": false,
 "icon": "clipboard"
 },
 {
-"t": "To teach a lesson",
+"t": "To teach them about blood pressure",
 "ok": false,
 "icon": "book"
 }
@@ -331,12 +331,12 @@
 "icon": "talk"
 },
 {
-"t": "I am sorry",
+"t": "I am sorry that he has died",
 "ok": false,
 "icon": "heart"
 },
 {
-"t": "I am here if you want to talk",
+"t": "I am here if you want to talk with me",
 "ok": false,
 "icon": "listen"
 }
@@ -376,12 +376,12 @@
 "icon": "nurse"
 },
 {
-"t": "You, alone",
+"t": "You, because you know the family",
 "ok": false,
 "icon": "volunteer"
 },
 {
-"t": "The landlord",
+"t": "The landlord of the home",
 "ok": false,
 "icon": "leader"
 }
@@ -401,7 +401,7 @@
 "icon": "group"
 },
 {
-"t": "To find who is to blame",
+"t": "To see who to blame",
 "ok": false,
 "icon": "warning"
 }
@@ -421,7 +421,7 @@
 "icon": "handshake"
 },
 {
-"t": "Tell them they must",
+"t": "Tell them the project says they must",
 "ok": false,
 "icon": "sun"
 },
@@ -451,7 +451,7 @@
 "icon": "cross"
 },
 {
-"t": "Wait four months",
+"t": "Wait four months, then visit as before",
 "ok": false,
 "icon": "calendar"
 }
@@ -471,12 +471,12 @@
 "icon": "talk"
 },
 {
-"t": "Stop being a Leader Neighbor",
+"t": "Stop being a Leader Neighbor, so it cannot happen again",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Tell nobody",
+"t": "Tell nobody. Keep it in your heart and go on working",
 "ok": false,
 "icon": "book"
 }
@@ -527,5 +527,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1123
+"words": 1145
 }

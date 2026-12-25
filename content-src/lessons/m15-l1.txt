@@ -26,9 +26,9 @@ N: Try this first.
 A project trains one volunteer in each neighborhood. Each volunteer gives a health talk to the whole neighborhood once a month. Is this a Care Group program?
 MCQ[15.3]: One volunteer in each neighborhood gives a monthly health talk to everyone. Is this a Care Group program?
 + No. There is no group of volunteers meeting to learn together, and no volunteer has her own small set of households
-- Yes. It uses volunteers who are chosen locally, as a Care Group program does
-- Yes. The talks are held every month, which meets the rule on how often to meet
-- Yes, as long as the talks use picture pages and each one ends with a commitment
+- Yes. It uses volunteers who are chosen locally and live in the neighborhood, as a Care Group program does
+- Yes. The talks are held every month, which meets the manual's rule on how often each household must be contacted
+- Yes, as long as the talks use picture pages and people take part, because the teaching method is what makes a Care Group
 ! A Care Group is a group of volunteers who meet regularly, each responsible for a small number of nearby households.
 
 == teach | What a Care Group is
@@ -137,9 +137,9 @@ B: No record is kept of who attended
 ! No more than 15 nearby households in close contact, 6 to 16 volunteers in a group, no more than 9 groups for a paid worker, meetings of two hours or less, attendance and events recorded.
 MCQ[15.1]: How does one lesson reach every household?
 + Staff teach the paid workers, each of them teaches her Care Group, and each volunteer teaches her own households within about two weeks
-- Staff teach the nurse, and each household comes to the health center to hear the lesson within about a month
-- Staff record the lesson, a radio program repeats it each evening, and volunteers remind their households to listen
-- Staff teach the paid workers, and each of them visits every household in her area herself within about two weeks
+- Staff teach the nurse at the health center, and each household comes there to hear the lesson from her within about a month
+- Staff record the lesson, a local radio program repeats it each evening, and volunteers remind their own households to listen to it
+- Staff teach the paid workers, and each of them then visits every household in her own area herself within about two weeks
 ! This is the cascade. One paid worker could never reach every household twice a month herself.
 
 == practice | Practice: is it a Care Group program?
@@ -168,21 +168,21 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[15.1]: What is a Care Group?
 + A group of about 10 to 15 volunteers who meet regularly with a paid worker, each responsible for a small number of nearby households
-- A group of about 10 to 15 patients who meet regularly at the clinic to collect medicine and to hear a health talk
-- A committee of about 10 to 15 community members, chosen by the leaders, that meets to manage the health center
-- All the households of a neighborhood, which meet once a month with a paid worker to hear a lesson together
+- A group of about 10 to 15 patients who meet regularly at the clinic with a nurse to collect their medicine and to hear a short health talk
+- A committee of about 10 to 15 community members, chosen by the local leaders, that meets regularly to manage the health center
+- All the households of one neighborhood, which meet once a month with a paid worker to hear a lesson and to discuss it together
 ! The volunteers are the Care Group. Their neighbors are the households they serve.
 MCQ[15.1]: In the cascade, who teaches the households?
 + The Leader Neighbor, each to her own neighbors
-- The Promoter, at a monthly meeting
+- The Promoter, at a monthly meeting of the whole area
 - The coordinator, at the yearly assembly
-- The clinic nurse, when patients come to her
+- The clinic nurse, when patients come to see her
 ! The Trainer teaches the Leader Neighbors. The Leader Neighbors teach their neighbors.
 MCQ[15.1]: What do Care Groups share with CBIO?
 + The aim of reaching every household, and the reporting of events such as deaths
-- A hospital to which patients are referred, and a census
-- The payment of volunteers, and a list of all households
-- Nothing. The two approaches have different aims
+- A referral hospital for the sickest patients, and a census of all the households each year
+- The payment of every volunteer each month, and a list of all the households
+- Nothing. The two approaches were made separately and have different aims
 ! Several features of CBIO were built into Care Groups.
 BLANK[15.2]: In the manual's criteria, what is the largest number of households for one volunteer?
 ? No more than ___ households. = 15
@@ -198,15 +198,15 @@ BLANK[15.2]: In the manual's criteria, what is the largest number of Care Groups
 ! About 150 volunteers is as many as she can know and be trusted by.
 MCQ[15.2]: Why is the number of households for each volunteer limited?
 + A person can keep close ties with about 10 to 15 others, and beyond that the work becomes a job
-- A small number saves paper, and makes the registers quicker to fill in
-- The registers have 15 lines to a page, one line for each household
-- A larger number would bring volunteers together too often to meet
+- A small number saves paper, and makes the registers quicker for the paid worker to fill in
+- The registers have 15 lines to a page, with one line for each household that the volunteer visits
+- A larger number of households would need longer Care Group meetings, beyond two hours
 ! Above 15, quality falls and volunteers reasonably ask for pay.
 MCQ[15.3]: A program has groups of 12 volunteers with 10 households each, meeting every two weeks for two hours. It keeps no record of attendance or of deaths and other events. Does it meet the criteria?
 + Not yet. Attendance and events must be recorded
-- Yes. It meets them all
-- No. The groups are too large
-- No. It meets too often
+- Yes. The size and the meetings are what count
+- No. Groups of 12 volunteers are too large
+- No. Meeting every two weeks is too often to keep up
 ! Without records no one knows who is missed.
 MCQ[15.3]: A program has groups of 10 volunteers, each with 14 households within a short walk, chosen by their neighbors, meeting twice a month for 90 minutes with a flip chart and practice, with records kept. Is it a Care Group program?
 + Yes. It meets the main criteria
@@ -216,23 +216,23 @@ MCQ[15.3]: A program has groups of 10 volunteers, each with 14 households within
 ! Size, closeness, choice by neighbors, regular short meetings, participation and records are all in place.
 MCQ[15.3]: A visitor says, "Care Groups failed in my district." What should you ask first?
 + What was actually done: how many households for each volunteer, how large the groups were, and how often they met
-- Who the funder was, how much it gave, how long the project ran, and which organization carried it out
-- Whether the volunteers were paid, how much they were paid, and whether payment came on time each month
-- Nothing. If Care Groups failed in a whole district, the approach does not suit that country
+- Who the funder was, how much money it gave, how many years the project ran, and which organization carried it out
+- Whether the volunteers were paid, how much each one was paid, and whether the payment came on time every month
+- Nothing. If Care Groups failed across a whole district, that shows the approach does not suit that kind of country
 ! Programs that keep the name and drop the criteria do not get the results.
 
 MCQ[15.3]: In Ghana a Leader Neighbor has about 26 households. How does the design keep her close contacts inside the manual's limit of 15?
 + Only the households with a person in care or at risk, about 12 and 15 at most, are visited every month; the others are visited about three times a year
-- She visits all 26 every month, in shorter visits
-- She visits only the 15 nearest
-- It does not. The limit is ignored
+- She visits all 26 households every month, but the visits are kept short, so that the total time stays the same as for 15 households
+- She visits only the 15 households nearest to her own home every month; the others are not visited at all until someone falls ill
+- It does not keep inside the limit. The design sets the manual's limit aside, because the stipend is said to make up for the extra households
 ! Visits go where the risk is. The criterion of monthly contact is not met for the screening households, and the design says so.
 
 MCQ[15.3]: A design differs from the Care Group criteria in two ways. What should the program do?
 + State the differences and the reasons, and watch for the troubles the criteria were written to prevent
-- Hide the differences, so that the name can be kept
-- Drop the name Care Group at once
-- Nothing. Criteria do not matter
+- Hide the differences in its reports, so that the name and the evidence for Care Groups can still be used
+- Drop the name Care Group at once, since any difference from the criteria means the name no longer applies
+- Nothing. The criteria are suggestions from the manual, and each program is free to set them aside
 ! An adaptation is honest when it is stated. Watch for tired volunteers, thin contact, and visits that stop when the money does.
 
 == jobaid | Job aid

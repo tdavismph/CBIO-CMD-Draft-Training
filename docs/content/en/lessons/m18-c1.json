@@ -47,7 +47,7 @@
 "icon": "listen"
 },
 {
-"t": "Hide the number from your Trainer",
+"t": "Hide the number from your Trainer, and say nothing",
 "ok": false,
 "icon": "person"
 }
@@ -65,7 +65,7 @@
 ]
 },
 "cap": "Eight of twelve households visited.",
-"nar": "First, try a question. It is fine to get it wrong.\nYour numbers show that you visited eight of your twelve monthly households last month. What do you do? Tap one answer.\nThe first answer is: hide the number from your Trainer. The second answer is: look at which four were missed, and ask why."
+"nar": "First, try a question. It is fine to get it wrong.\nYour numbers show that you visited eight of your twelve monthly households last month. What do you do? Tap one answer.\nThe first answer is: hide the number from your Trainer, and say nothing. The second answer is: look at which four were missed, and ask why."
 },
 {
 "id": "s03",
@@ -125,12 +125,12 @@
 "icon": "clinic"
 },
 {
-"t": "Three people are cured",
+"t": "Three people went to the clinic and are now cured",
 "ok": false,
 "icon": "check"
 },
 {
-"t": "Nothing",
+"t": "Nothing. That number is for the nurse only",
 "ok": false,
 "icon": "talk"
 }
@@ -149,7 +149,7 @@
 ]
 },
 "cap": "Three open referrals.",
-"nar": "Here is a question.\nYour page shows three open referrals. What does this tell you? Tap one answer.\nThe first answer is: three people have not yet been seen at the clinic. The second answer is: three people are cured. The third answer is: nothing."
+"nar": "Here is a question.\nYour page shows three open referrals. What does this tell you? Tap one answer.\nThe first answer is: three people have not yet been seen at the clinic. The second answer is: three people went to the clinic and are now cured. The third answer is: nothing. That number is for the nurse only."
 },
 {
 "id": "s07",
@@ -209,12 +209,12 @@
 "icon": "sun"
 },
 {
-"t": "Stop visiting those households",
+"t": "Stop visiting those households, as they are never home",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Record that you visited them",
+"t": "Record that you visited them, so your number looks good this month",
 "ok": false,
 "icon": "register"
 }
@@ -257,7 +257,7 @@
 ]
 },
 "cap": "Two questions.",
-"nar": "Here are two questions.\nThe households you missed are all people who work until dark. What do you choose to do? Tap one answer.\nThe first answer is: stop visiting those households. The second answer is: record that you visited them. The third answer is: visit them early, or on their day of rest, and tell your Trainer.\nThe second question. How many things do you choose to do differently in a month? The first answer is: one thing. The second answer is: ten things."
+"nar": "Here are two questions.\nThe households you missed are all people who work until dark. What do you choose to do? Tap one answer.\nThe first answer is: stop visiting those households, as they are never home. The second answer is: record that you visited them, so your number looks good this month. The third answer is: visit them early, or on their day of rest, and tell your Trainer.\nThe second question. How many things do you choose to do differently in a month? The first answer is: one thing. The second answer is: ten things."
 },
 {
 "id": "s11",
@@ -305,7 +305,7 @@
 "icon": "calendar"
 },
 {
-"t": "Never",
+"t": "Once a year",
 "ok": false,
 "icon": "cross"
 }
@@ -350,7 +350,7 @@
 "icon": "question"
 },
 {
-"t": "A shame to hide",
+"t": "A shame: you hide it from others",
 "ok": false,
 "icon": "warning"
 }
@@ -370,7 +370,7 @@
 "icon": "cross"
 },
 {
-"t": "Yes, to make the number look good",
+"t": "Yes, sometimes",
 "ok": false,
 "icon": "check"
 }
@@ -410,12 +410,12 @@
 "icon": "clinic"
 },
 {
-"t": "A person whose blood pressure is now good",
+"t": "A person who has been to the clinic and now has good blood pressure",
 "ok": false,
 "icon": "check"
 },
 {
-"t": "A lesson you have not taught yet",
+"t": "A lesson for your group that you have not taught yet",
 "ok": false,
 "icon": "book"
 }
@@ -435,7 +435,7 @@
 "icon": "calendar"
 },
 {
-"t": "Yes. One person is enough",
+"t": "Yes. You saw the wife, so the household is done",
 "ok": false,
 "icon": "check"
 }
@@ -455,7 +455,7 @@
 "icon": "house"
 },
 {
-"t": "A very great change",
+"t": "She did much better. It is a big change",
 "ok": false,
 "icon": "sun"
 }
@@ -475,7 +475,7 @@
 "icon": "person"
 },
 {
-"t": "In front of the whole Care Group",
+"t": "In front of the Care Group",
 "ok": false,
 "icon": "group"
 }
@@ -495,7 +495,7 @@
 "icon": "phone"
 },
 {
-"t": "Mark her as failing",
+"t": "Mark her as failing. Her work is poor",
 "ok": false,
 "icon": "cross"
 }
@@ -515,7 +515,7 @@
 "icon": "chart"
 },
 {
-"t": "Forget about it",
+"t": "Forget about it and move on",
 "ok": false,
 "icon": "cross"
 }
@@ -553,5 +553,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1115
+"words": 1143
 }

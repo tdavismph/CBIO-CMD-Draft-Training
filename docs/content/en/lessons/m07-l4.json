@@ -330,15 +330,15 @@
 "ok": true
 },
 {
-"t": "Praise the pair for neat figures",
+"t": "Praise the pair in front of the others, because figures that end in 0 show that they take care to record neat and tidy readings",
 "ok": false
 },
 {
-"t": "Delete all of the pair's households",
+"t": "Delete all of that pair's households from the Register at once, and send another pair to do every one of them again from the start",
 "ok": false
 },
 {
-"t": "Wait until the end of the census and compare again",
+"t": "Wait until the end of the census, compare the pairs again, and act only if that pair's readings still end in 0 more often than the others",
 "ok": false
 }
 ]
@@ -488,15 +488,15 @@
 "ok": true
 },
 {
-"t": "The tablet refuses to save it",
+"t": "The tablet refuses to save it, and the pair must go on to the next door inside the line",
 "ok": false
 },
 {
-"t": "It is deleted at the end of the day",
+"t": "It is saved like any other household, and then deleted from the tablet at the end of the day",
 "ok": false
 },
 {
-"t": "It is given to the nearest Leader Neighbor",
+"t": "It is saved, and passed to the Leader Neighbor whose Neighbor Group lies nearest to it",
 "ok": false
 }
 ]
@@ -514,15 +514,15 @@
 "ok": true
 },
 {
-"t": "Only doors where an interview was completed",
+"t": "Doors where the interview was completed",
 "ok": false
 },
 {
-"t": "Only doors where someone has high blood pressure",
+"t": "Homes where someone has a raised reading",
 "ok": false
 },
 {
-"t": "Only doors where an adult aged 35 or older lives",
+"t": "Every door with an adult aged 35 or older",
 "ok": false
 }
 ]
@@ -568,15 +568,15 @@
 "ok": true
 },
 {
-"t": "Tablets are slower than paper",
+"t": "A census that measures is recorded on tablets, and tablets are slower than paper forms",
 "ok": false
 },
 {
-"t": "Measured households must be visited twice by rule",
+"t": "Each household where someone is measured must be visited a second time, by rule",
 "ok": false
 },
 {
-"t": "Enumerators who measure work shorter weeks",
+"t": "Enumerators who take measurements are allowed to work fewer shifts in each week",
 "ok": false
 }
 ]
@@ -597,11 +597,11 @@
 "ok": true
 },
 {
-"t": "Once, when the census is finished",
+"t": "At the end of the census",
 "ok": false
 },
 {
-"t": "Once a week",
+"t": "At the end of each week",
 "ok": false
 },
 {
@@ -623,15 +623,15 @@
 "ok": true
 },
 {
-"t": "The machines are of high quality",
+"t": "The pair's machine is of high quality and gives exact figures",
 "ok": false
 },
 {
-"t": "The people measured are healthier",
+"t": "The people this pair measured are healthier than the others",
 "ok": false
 },
 {
-"t": "The pair is working fast",
+"t": "The pair is working fast and finishing more households",
 "ok": false
 }
 ]
@@ -649,15 +649,15 @@
 "ok": true
 },
 {
-"t": "Which pair is slowest",
+"t": "Which pair has measured the fewest adults, so that this pair can be replaced",
 "ok": false
 },
 {
-"t": "Whether the tablets are charged",
+"t": "Whether every tablet was fully charged at the start of each of the shifts",
 "ok": false
 },
 {
-"t": "Nothing. Fifty-five in a hundred is enough",
+"t": "Nothing. Fifty-five in every hundred is enough to describe all the adults of the area",
 "ok": false
 }
 ]
@@ -675,15 +675,15 @@
 "ok": true
 },
 {
-"t": "By the number of buildings",
+"t": "By the number of households in each group",
 "ok": false
 },
 {
-"t": "By the size of the area in square metres",
+"t": "By the size of the area that each group covers",
 "ok": false
 },
 {
-"t": "By the number of children",
+"t": "By the number of children under 18 in each group",
 "ok": false
 }
 ]
@@ -745,15 +745,15 @@
 "ok": true
 },
 {
-"t": "The Survey supervisor, from the enumerators",
+"t": "The Survey supervisor, from the enumerators who did the census in that group",
 "ok": false
 },
 {
-"t": "The clinic, from its patients",
+"t": "The clinic, from its patients with high blood pressure who live in the group",
 "ok": false
 },
 {
-"t": "The Register, at random",
+"t": "The Administrator, from the adults aged 35 or older listed at the census",
 "ok": false
 }
 ]

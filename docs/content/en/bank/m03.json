@@ -116,15 +116,15 @@
 "ok": true
 },
 {
-"t": "CBIO+ cannot be used in an area where clinics exist",
+"t": "CBIO+ cannot be used in an area where clinics are already at work",
 "ok": false
 },
 {
-"t": "The clinics are not wanted, and should be replaced by home visits",
+"t": "The clinics are not wanted, and should be replaced by a program of home visits",
 "ok": false
 },
 {
-"t": "The area has clinics, and so it has no need of any program",
+"t": "The area has clinics that treat, and so it has no need of any other program",
 "ok": false
 }
 ],
@@ -266,15 +266,15 @@
 "ok": true
 },
 {
-"t": "Vehicles: motorbikes for supervisors and a car for the manager",
+"t": "Vehicles: motorbikes for all the supervisors and a car for the manager",
 "ok": false
 },
 {
-"t": "Computers: tablets for the census and a server for the data",
+"t": "Computers: tablets for the census and a server to hold the data",
 "ok": false
 },
 {
-"t": "Buildings: an office, a store and a training room",
+"t": "Buildings: an office, a store for equipment and a training room",
 "ok": false
 }
 ],
@@ -292,11 +292,11 @@
 "why": "Ratios vary widely between scattered mountain hamlets and crowded towns. Work out a realistic number for your own area.",
 "opts": [
 {
-"t": "The distance between houses, the terrain, and how the worker travels",
+"t": "The distance between houses, and how much there is to do at each visit",
 "ok": true
 },
 {
-"t": "A fixed international standard of households for each worker",
+"t": "A fixed international standard of households for each front-line worker",
 "ok": false
 },
 {
@@ -304,7 +304,7 @@
 "ok": false
 },
 {
-"t": "The number of forms and registers that the project uses",
+"t": "The number of staff in the project office who are there to support her",
 "ok": false
 }
 ],
@@ -326,15 +326,15 @@
 "ok": true
 },
 {
-"t": "Only the front-line workers, since they alone meet the families",
+"t": "The front-line workers alone, since no one else meets the families",
 "ok": false
 },
 {
-"t": "Only the managers, who then pass on what the others need to know",
+"t": "Only the managers, who then pass on to the others what they need to know",
 "ok": false
 },
 {
-"t": "Only the people who enter data, since errors come from them",
+"t": "Just the people who enter the data, since the errors come from them",
 "ok": false
 }
 ],
@@ -371,10 +371,10 @@
 "3.4"
 ],
 "q": "What does the trainer's guide advise about computers?",
-"why": "Computers add training and support needs and can distance data from the community. A warning sign in the guide is a specialist \"reinventing the wheel\".",
+"why": "Computers add training and support needs and can take the data further away from the community.",
 "opts": [
 {
-"t": "The system must also be able to work with paper and pencil, and the community must be able to see its own data",
+"t": "Staff and community members must be able to see and understand their own numbers, with a paper summary as a backup",
 "ok": true
 },
 {
@@ -435,11 +435,11 @@
 "ok": false
 },
 {
-"t": "Estimating how many went from last year's figure, and entering that number in the report",
+"t": "Estimating how many went from last year's figure, and entering that number in the report until a count can be made",
 "ok": false
 },
 {
-"t": "Stopping the follow-up until the next survey, which will find the people who were missed",
+"t": "Stopping the follow-up until the next survey, which will find the people who were missed and say why they did not go",
 "ok": false
 }
 ],
@@ -465,7 +465,7 @@
 "ok": false
 },
 {
-"t": "The first census finds more households than expected, and the plan must be changed",
+"t": "The first census finds more households than expected, and the plan and the budget must be changed",
 "ok": false
 },
 {
@@ -491,15 +491,15 @@
 "ok": true
 },
 {
-"t": "So that the project need not meet the community leaders itself",
+"t": "So that the project need not meet the community leaders itself, and can begin its census sooner",
 "ok": false
 },
 {
-"t": "Because the Ministry must pay the salaries of all project staff",
+"t": "Because the Ministry must pay the salaries of all project staff from the first month of the work",
 "ok": false
 },
 {
-"t": "Because only Ministry staff are allowed to visit families at home",
+"t": "Because only Ministry staff are allowed to visit families at home and measure blood pressure",
 "ok": false
 }
 ],
@@ -521,11 +521,11 @@
 "ok": true
 },
 {
-"t": "Sending the district a full final report, with all the data, when the project ends",
+"t": "Sending the district a full final report, with all the data, when the project comes to an end",
 "ok": false
 },
 {
-"t": "Asking the district for vehicles and fuel at the start, and for nothing else",
+"t": "Asking the district for vehicles and fuel at the start, and for nothing else after that",
 "ok": false
 },
 {
@@ -551,15 +551,15 @@
 "ok": true
 },
 {
-"t": "Census first, survey first, or hospital first",
+"t": "The census first, the survey first, or the hospital first",
 "ok": false
 },
 {
-"t": "Year one, year two, or year three",
+"t": "One block first, one town first, or the whole district at once",
 "ok": false
 },
 {
-"t": "Managers first, nurses first, or volunteers first",
+"t": "Managers trained first, nurses first, or volunteers first",
 "ok": false
 }
 ],
@@ -629,15 +629,15 @@
 "ok": true
 },
 {
-"t": "The program will have no list of households, and so it cannot tell who is missed",
+"t": "The program will have no list of households for a year or more, and so it cannot tell who is being missed",
 "ok": false
 },
 {
-"t": "Volunteers will be overworked in the first month, when all of them begin teaching at once",
+"t": "Volunteers will be overworked in the first month, when all of them begin teaching and measuring at once",
 "ok": false
 },
 {
-"t": "The health service will be left out until the census and the baseline are finished",
+"t": "The health service will be left out of the work until the census and the baseline are finished",
 "ok": false
 }
 ],
@@ -659,15 +659,15 @@
 "ok": true
 },
 {
-"t": "Any way to teach, since lessons need a census first",
+"t": "Any way to teach the households, since lessons can be chosen only after a census",
 "ok": false
 },
 {
-"t": "Any way to measure blood pressure in the households in groups",
+"t": "Any way to measure blood pressure in the households that are in the groups",
 "ok": false
 },
 {
-"t": "Any regular contact with the households that are in the groups",
+"t": "Any regular contact with the households that the volunteers have listed",
 "ok": false
 }
 ],
@@ -689,15 +689,15 @@
 "ok": true
 },
 {
-"t": "Care Groups first, with the census in the second year",
+"t": "Care Groups first: groups formed and volunteers trained in the first months, then lessons and visits, with the census in the second year",
 "ok": false
 },
 {
-"t": "The foundation first, with Care Groups after three years",
+"t": "The foundation first: census, baseline and community diagnosis in the first year, with Care Groups and home visits after three years",
 "ok": false
 },
 {
-"t": "No fixed order: each Leader Neighbor decides",
+"t": "No fixed order: each Leader Neighbor decides when to list her households, when to begin her lessons and when to start home visits",
 "ok": false
 }
 ],
@@ -719,15 +719,15 @@
 "ok": true
 },
 {
-"t": "After the first year, when the number of patients is known",
+"t": "After the first year, when the census is complete and the number of new patients is known",
 "ok": false
 },
 {
-"t": "Only at the end, when the project hands over",
+"t": "Only at the end, when the project hands over its patients and its records to the district health service",
 "ok": false
 },
 {
-"t": "It is not needed if volunteers are well trained",
+"t": "It is not needed at any stage if the volunteers are well trained to measure and to counsel",
 "ok": false
 }
 ],
@@ -749,15 +749,15 @@
 "ok": true
 },
 {
-"t": "Send all 400 to the clinic in the first week, so that nobody waits",
+"t": "Send all 400 to the clinic in the first week, so that nobody waits, and ask the clinic to open on extra days until every one of them has been seen",
 "ok": false
 },
 {
-"t": "Refer nobody until the clinic has hired more staff",
+"t": "Refer nobody until the clinic has hired more staff and can see every person with a raised reading within one month",
 "ok": false
 },
 {
-"t": "Ask the volunteers to start people on medicine while they wait",
+"t": "Ask the volunteers to start people on medicine while they wait, and send them to the clinic when a place becomes free in a later month",
 "ok": false
 }
 ],
@@ -787,7 +787,7 @@
 "ok": false
 },
 {
-"t": "Nothing, since a sequence cannot be changed once it has been chosen",
+"t": "Nothing, since a sequence cannot be changed once it has been chosen and begun",
 "ok": false
 }
 ],

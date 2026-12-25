@@ -32,7 +32,7 @@ MCQ[6.6]: A chief says the community needs no written agreement. What should the
 + Thank him, and explain that a short written agreement protects both sides when people change or memories differ
 - Respect his view, and begin work at once on his word, without anything in writing between the two sides
 - Tell him that the project cannot work without a signed agreement, and move to another community
-- Write the agreement yourself that evening, and ask him to sign it the next day before work begins
+- Write the agreement yourself that evening, and ask him to sign it in private the next day, before any work begins
 ! The chief's trust is real, and it belongs to him and to this manager. Chiefs, managers and district officers change. A short agreement, written together and signed in public, lets those who come later know what was promised by each side.
 
 == teach | Why write it down
@@ -157,9 +157,9 @@ B: The salary of the project manager
 ! An agreement states who is agreeing, the purpose, what each side will do, how long it lasts, and what happens when there is a problem. It holds no promise that depends on hope, and no private information.
 MCQ[6.6]: How should the agreement with a community be signed?
 + In public, read aloud in the local language, with the community invited
-- In the manager's office, with one witness from each side
-- By post, with each side signing its own copy at home
-- By the project staff, signing on behalf of the leaders
+- In the manager's office, read by a lawyer, with one witness from each side
+- By post, in the official language, with each side signing its own copy
+- In private, by the project staff, who sign on behalf of the leaders
 ! The manual asks for a public event that is both important and joyous. Everyone hears what was agreed, including those who cannot read.
 
 == practice | Practice: a committee for the community
@@ -169,12 +169,12 @@ MCQ[6.7]: A community has no health committee. A helpful teacher offers to pick 
 + Thank him, and ask the leaders to arrange for the community to choose its own members, with women and men and every part of the community included
 - Accept his offer, to save time, and ask the leaders to confirm the five members he has picked at their next meeting
 - Thank him, and appoint the five members yourself from among the people you met at the assembly and at the first visits
-- Thank him, and work in this community without a committee until the community asks for one of its own accord
+- Thank him, and go on working in this community without a committee until the community asks for one of its own accord
 ! Members are chosen by the community, not appointed by the program or by the first person who offers. Time spent on a fair choice is repaid for years.
 MCQ[6.7]: A committee has met four times. Each time, staff presented a report and asked the members to approve it. Attendance is falling. What is the most likely reason?
 + The committee has no real say, so members see no reason to come
 - The meetings are too short for members to read the reports
-- The members want to be paid for each meeting they attend
+- The members want to be paid for each of the meetings that they attend
 - The reports contain too few figures to hold their interest
 ! A committee keeps meeting when it is given real information and its views change what happens. Ask what the members make of the figures, and act on what they decide where you can.
 FLIP[6.1]: Recall Module 6. Say each answer aloud before you turn the card.
@@ -200,15 +200,15 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[6.6]: How does the stage of community entry end?
 + With a written agreement, for a set time and able to be renewed, signed by both sides
-- With the first home visit by a trained health worker in each community
-- With a celebration for the whole community, paid for by the program
-- With the arrival of the tablets and registers for the census teams
+- With the first home visit by a trained health worker in each community that agreed
+- With a celebration for the whole community, paid for by the program and its funder
+- With the arrival of the tablets and registers for the census teams in each area
 ! The manual describes the formal signing of a time-limited, renewable agreement with the communities, and a separate one with the health service.
 MCQ[6.6]: Whom does a written agreement protect?
 + Both sides, and above all the community, which can hold the program to its word
-- Only the program, which can show it to the funder
-- Only the funder, which requires one for every project
-- Nobody. It is a formality that custom asks for
+- Only the program, which can show it to the funder as proof that it has permission
+- Only the funder, which requires a signed paper for every project that it pays for
+- Nobody. It is a formality that custom asks for, and trust alone does all the real work
 ! An organization from outside has more power than a community. A signed agreement in the leaders' hands evens this a little.
 MCQ[6.6]: Which of these is a part of the agreement?
 + What happens if one side does not do its part
@@ -225,38 +225,38 @@ BLANK[6.6]: In the Bolivian model, what does the health center commit to report 
 MCQ[6.6]: Why draft the agreement within a short, set time?
 + To build on the goodwill from the meetings while it is fresh
 - Because agreements expire if they are not signed in a week
-- To prevent the community from reading it
-- To save paper
+- To leave the leaders little time to ask for changes to it
+- To save the cost of holding more meetings with the leaders
 ! The manual says the drafting itself should be time-limited, to build on the enthusiasm of the meetings.
 MCQ[6.7]: Who chooses the members of a community health committee?
 + The community
 - The project manager
 - The funder
-- The district health officer alone
+- The district health officer
 ! The committee is made up of community members selected by the community.
 MCQ[6.7]: The committee is called the "guarantor" of the community's access to services. What does that mean?
 + It speaks up when services fail
-- It pays for the services
+- It pays when the clinic has no funds
 - It delivers the services itself
-- It decides who may be treated
+- It decides who may be treated first
 ! The committee represents the community to the health service and the program.
 MCQ[6.7]: Which of these is a task of the committee?
 + Sharing results with the community and making sure current figures are posted
 - Measuring blood pressure and advising on medicine at a member's house
-- Paying the Trainers and volunteers from funds the committee holds
-- Entering the census forms in the register after each day's work
+- Paying the Trainers and volunteers from funds that the committee itself holds
+- Entering the census forms in the register after each day's work by enumerators
 ! The committee follows the work, supports the workers, shares results, speaks to officials and takes part in the yearly review and plan.
 MCQ[6.7]: A community already has a health committee set up by the government. What should the project do?
 + Work with the existing committee
 - Form a second committee for the project
-- Ignore committees
+- Work without any committee at all
 - Ask the committee to disband
 ! Where a committee exists, work with it. Two committees divide the community's attention.
 MCQ[6.7]: Who selects the health volunteers?
 + Community members, with support from program staff
-- The Promoter, from her own knowledge
-- The first people who offer themselves
-- The funder
+- The Promoter, from her own knowledge of the area
+- The program staff, from the first people who offer themselves
+- The district health office, which keeps the lists
 ! Volunteers selected by their own community have its backing.
 
 == jobaid | Job aid

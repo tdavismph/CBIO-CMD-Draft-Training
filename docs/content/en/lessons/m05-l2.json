@@ -52,15 +52,15 @@
 "ok": true
 },
 {
-"t": "It falls by exactly 15 percent",
+"t": "It falls by exactly 15 percent, because every cost in the budget follows the number of people",
 "ok": false
 },
 {
-"t": "It falls by much more than 15 percent",
+"t": "It falls by much more than 15 percent, because a smaller area needs far fewer staff and far fewer tablets",
 "ok": false
 },
 {
-"t": "It does not change at all",
+"t": "It does not change at all, because the structure, the prices and the length stay the same",
 "ok": false
 }
 ]
@@ -183,15 +183,15 @@
 "ok": true
 },
 {
-"t": "The calculator makes an error with 18 months",
+"t": "The calculator makes an error when a project lasts 18 months and not a full two years",
 "ok": false
 },
 {
-"t": "Stipends are paid only in the first year",
+"t": "Every stipend is paid in the first year, and no worker receives anything in the second year",
 "ok": false
 },
 {
-"t": "Prices are higher in the first year",
+"t": "Prices are higher in the first year, and they fall once the project is known in the area",
 "ok": false
 }
 ]
@@ -287,18 +287,18 @@
 "5.4"
 ],
 "q": "Which pair of changes reaches about one tenth and stays inside the quality limits?",
-"why": "The first pair keeps every limit. The others break a limit or change the purpose of the project.",
+"why": "Care Groups of 10 with a somewhat smaller area keep every limit. The other pairs break a limit or change the purpose of the project.",
 "opts": [
 {
 "t": "Care Groups of 10, with the Trainer's hours checked, and a somewhat smaller area",
 "ok": true
 },
 {
-"t": "40 households for each Leader Neighbor, and no survey",
+"t": "40 households for each Leader Neighbor, and no survey at the start or at the end of the project",
 "ok": false
 },
 {
-"t": "12 months in all, and four people to a machine",
+"t": "12 months in all, not 18, and four people sharing one blood pressure machine",
 "ok": false
 },
 {
@@ -391,15 +391,15 @@
 "ok": true
 },
 {
-"t": "Only the cost for each person in the area, because it is lower",
+"t": "Only the cost for each person in the area, because it is the lower figure and a funder will prefer the lower one",
 "ok": false
 },
 {
-"t": "Only the cost for each adult, because it is higher",
+"t": "Only the cost for each adult aged 35 or older, because adults are the only people in the area the project works with",
 "ok": false
 },
 {
-"t": "Neither. Unit costs should be kept secret",
+"t": "Neither. A cost for each person invites unfair comparison, so a funder is shown the total and nothing else",
 "ok": false
 }
 ]
@@ -417,15 +417,15 @@
 "ok": true
 },
 {
-"t": "Agree at once, since any saving helps",
+"t": "Agree at once, since any saving helps and the survey at the start already shows what the project needs to know",
 "ok": false
 },
 {
-"t": "Agree, and report the planning estimates as results",
+"t": "Agree, and at the end report the figures from the panel Estimated impact as the results the project has reached",
 "ok": false
 },
 {
-"t": "Refuse to discuss the budget",
+"t": "Refuse, and tell the funder that no line of the budget, however small, can be changed once the calculator has produced the total",
 "ok": false
 }
 ]
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "About half",
+"t": "A little over one half",
 "ok": false
 },
 {
-"t": "About one third",
+"t": "A little under one third",
 "ok": false
 },
 {
-"t": "All of it",
+"t": "All of it, with nothing in year 2",
 "ok": false
 }
 ]
@@ -660,15 +660,15 @@
 "ok": true
 },
 {
-"t": "A Care Group of 10 Leader Neighbors, with the Trainer's hours checked",
+"t": "A Care Group of 10 Leader Neighbors, once the Trainer's hours have been checked and still fit",
 "ok": false
 },
 {
-"t": "An area that is somewhat smaller and fully served",
+"t": "An area that is somewhat smaller, in which every household is still fully served",
 "ok": false
 },
 {
-"t": "A local price for tablets that is lower than the example",
+"t": "A local quotation for tablets that is lower than the placeholder price in the example",
 "ok": false
 }
 ]
@@ -686,15 +686,15 @@
 "ok": true
 },
 {
-"t": "Smaller areas have higher prices",
+"t": "Prices are higher in a smaller area: for tablets, stipends, training and local transport",
 "ok": false
 },
 {
-"t": "The calculator adds a penalty for small projects",
+"t": "The reserve grows as the area shrinks: the calculator adds a larger percentage to small projects",
 "ok": false
 },
 {
-"t": "Leader Neighbors in small areas are paid more",
+"t": "Stipends rise in a smaller area: each Leader Neighbor is paid more for visiting fewer households",
 "ok": false
 }
 ]
@@ -712,7 +712,7 @@
 "ok": true
 },
 {
-"t": "It doubles",
+"t": "It roughly doubles",
 "ok": false
 },
 {
@@ -738,15 +738,15 @@
 "ok": true
 },
 {
-"t": "As the first cut to make, without discussion",
+"t": "As the first cut to make, which the coordinator can decide alone to save 7 percent",
 "ok": false
 },
 {
-"t": "As a false saving, because it breaks the limit of 15",
+"t": "As a false saving like the others, because it breaks the limit of 15 households on a monthly list",
 "ok": false
 },
 {
-"t": "As impossible, because the calculator does not allow it",
+"t": "As impossible, because the calculator has no switch that turns blood sugar testing off",
 "ok": false
 }
 ]
@@ -764,15 +764,15 @@
 "ok": true
 },
 {
-"t": "The placeholder prices",
+"t": "The study visit for staff, which cannot be replaced by advice given at a distance",
 "ok": false
 },
 {
-"t": "The number of scenarios tested",
+"t": "The size of the area, which has to stay as it was first planned whatever the funding",
 "ok": false
 },
 {
-"t": "The colour of the T-shirts",
+"t": "The placeholder prices in the calculator, which no local quotation is allowed to replace",
 "ok": false
 }
 ]

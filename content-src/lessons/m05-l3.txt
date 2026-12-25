@@ -30,9 +30,9 @@ N: Try this first. A wrong answer costs nothing.
 You have downloaded the budget. At the top is a list of inputs: the population, the ratios and the length of the project. Lower down, each cost has a row with its price and its number of units. You learn that your project will have forty Leader Neighbors (Care Group Volunteers), not sixty. How should you change the spreadsheet?
 MCQ[5.6]: The project will have 40 Leader Neighbors, not 60. How should you change the spreadsheet?
 + Change the input at the top, such as households for each Leader Neighbor, so that every row that depends on Leader Neighbors is updated
-- Type 40 over the number of units in the row for Leader Neighbor kits, and leave the other rows as they are
-- Delete the row for Leader Neighbor kits, and insert a new row with 40 units and the same unit cost
-- Leave 60 in the row, and lower the price of a kit until the total is what 40 would cost
+- Type 40 over the number of units in the row for Leader Neighbor kits, and leave the other rows alone, since they will follow that row
+- Delete the row for Leader Neighbor kits, and insert a new row with 40 units and the same unit cost, below the last line of the category
+- Leave 60 in the row for Leader Neighbor kits, and lower the price of a kit until the total of the row is what 40 kits would cost
 ! The number of Leader Neighbors feeds many rows: kits, training materials, tablets, blood pressure machines and more. If you change the input at the top, all of them follow. If you type over one row, the others are left wrong.
 
 == teach | Download and save
@@ -137,9 +137,9 @@ ORDER[5.6]: Put these four steps for adapting the downloaded budget in order.
 ! Prices come first, because every later judgment depends on them. Checking comes after all changes, and a dated copy records the result. Removing lines, adding lines and adding account codes can be done in any order in between.
 MCQ[5.6]: You add a line for per diems below the last line of its category. The total does not change. What is the most likely reason?
 + The category's subtotal does not include the new row
-- Per diems are free
-- The reserve has absorbed the cost
-- The spreadsheet rounds small costs to zero
+- The total is updated only when the file is saved with a new date
+- The reserve has absorbed the cost of the new line
+- The spreadsheet rounds a small cost down to zero
 ! A subtotal adds a fixed range of rows. A row placed below the range is left out. Insert new rows between existing lines of the category, then check the subtotal.
 
 == practice | Assignment: adapt the budget for your own project
@@ -202,15 +202,15 @@ MCQ[5.6]: You want fewer Trainers in the budget, by making each Care Group large
 ! Change the input. The number of Trainers, and every line that depends on it, will follow. Then check that a Care Group still has 6 to 16 members.
 MCQ[5.6]: Where should a new row be inserted?
 + Between two existing lines of the category it belongs to
-- Below the grand total, at the foot of the sheet
-- On the Settings sheet, under the last setting
-- Above the heading of the first category
+- Below the grand total, at the very foot of the Budget sheet
+- On the Settings sheet, under the last setting in the list
+- Above the heading of the first category of the budget
 ! Inside the category, the subtotal can include the new row. Check the subtotal's range afterwards.
 MCQ[5.6]: A line does not apply to your project. What is a sound way to remove it?
 + Set its unit cost to zero, or switch the item off in the calculator before downloading
-- Type zero over the line's total, and over the grand total at the bottom
-- Delete the Settings sheet, so that the item is no longer listed in the file
-- Change the name of the line to "not needed", and leave its cost in the total
+- Type zero over the line's total, and then over the grand total at the bottom of the sheet
+- Delete the Settings sheet, so that the item is no longer listed anywhere in the file
+- Change the name of the line to "not needed", and leave its cost in the total as it is
 ! A line set to zero stays visible and costs nothing. A reader can see that it was considered.
 MCQ[5.6]: Why save a copy with the date in its name?
 + So that you can show what changed and when
@@ -221,14 +221,14 @@ MCQ[5.6]: Why save a copy with the date in its name?
 MCQ[5.5]: Which of these would you add to the downloaded budget, if your staff travel for supervision and training?
 + Per diems
 - A second reserve
-- Salaries for the clinic's doctors
-- A new census every month
+- Clinic staff salaries
+- A monthly census
 ! A per diem is a daily allowance for staff who travel. The calculator has no line for it, so you add one.
 MCQ[5.5]: What does the calculator count for the census, as a task with its own lines?
 + The pairs of enumerators, the shifts they work, their training and a supervisor
-- Only the price of the tablets
-- The salaries of the clinic's staff
-- Nothing. The census has no cost
+- Only the price of the tablets that the enumerators carry from house to house
+- The salaries of the clinic's staff during the weeks in which the census is done
+- Nothing. The census has no lines of its own, and its cost is paid out of the reserve
 ! Each large task can have its own small budget. For a task the calculator does not cover, build one on a new sheet and bring its total into the main budget as one line.
 MCQ[5.6]: After the census, the real number of households is higher than the estimate. What do you do with the budget?
 + Enter the real number, see what changes, and discuss the result with the funder if needed

@@ -30,9 +30,9 @@ N: Try this first.
 Here are four things a coordinator wants to know. Which one can only a household survey tell her?
 MCQ[10.1]: Which of these can only a household survey answer?
 + What share of adults always or often add salt at the table or in cooking
-- How many households there are in the program area today
-- How many home visits the Leader Neighbors made last month
-- How many adults aged 35 or older are on the register today
+- How many households there are in each Care Group area of the program today
+- How many home visits each Leader Neighbor made and recorded in the past month
+- How many adults aged 35 or older are listed on the register today
 ! The census counts households and adults. Visit records count visits. Only asking a sample of adults shows what people do at home.
 
 == teach | Knowledge, practices and coverage
@@ -129,14 +129,14 @@ C: What share of people on medicine went without it for lack of money or stock?
 ! The census counts everyone. The routine records follow the people who are visited. The KPC asks a sample of adults what they know and do.
 MCQ[10.2]: A program has finished its census. Why can it now use a simple random sample for its KPC?
 + It has a list of every household, so each can be chosen at random
-- Its staff were trained for the census, so they can now be trusted to choose people
-- Its area has now been measured, and a larger area allows a simpler kind of sample
-- The Ministry of Health requires a simple random sample once a census is complete
+- Its staff were trained for the census, so they can be trusted to choose people
+- Its area has now been measured, and a large area allows a simpler sample
+- The Ministry of Health requires a simple random sample after a census
 ! A simple random sample needs a list to draw from. The census provides it.
 MCQ[10.2]: Why does a cluster sample need more interviews than a simple random sample for the same precision?
 + People who live near one another tend to give similar answers, so each adds less information
-- Interviews in a cluster are shorter, so more of them are needed for the same result
-- Clusters are chosen by the community, so extra interviews are added to correct for it
+- Interviews in a cluster are shorter than usual, so more of them are needed to reach the same result
+- Clusters are chosen by the community, so extra interviews are added to correct for that choice
 - Thirty clusters is a large number, and each one must have the same number of people
 ! Ten neighbors tell you less than ten people spread across the whole area.
 
@@ -155,15 +155,15 @@ BLANK[10.1]: What do the letters KPC stand for?
 ! The survey measures what people know, what they do, and which services reach them.
 MCQ[10.1]: Which is an indicator of practice?
 + Percentage of adults who always or often add salt at the table or in cooking
-- Percentage of adults who can name two signs of a stroke
-- Number of households with an adult aged 35 or older in the census
+- Percentage of adults who can name at least two signs of a stroke when asked
+- Number of households with an adult aged 35 or older counted in the census
 - Percentage of adults measured by a health worker in the past 12 months
 ! A practice is something a person does. Naming signs is knowledge. Being measured by a health worker is coverage.
 MCQ[10.1]: Why is a KPC survey not used to measure rates of stroke or death?
 + These events are uncommon, so a survey would need a very large sample
-- People refuse to answer questions about illness
-- The rules for KPC surveys do not allow such questions
-- A survey gives percentages, and events are counted as rates
+- Most families refuse to answer an interviewer's questions about illness or death
+- The rules for KPC surveys do not allow questions on such events
+- A survey gives percentages, and such events can only be counted as rates
 ! Dr. Perry explains that measuring mortality by survey needs a far larger sample than visiting every home.
 MATCH[10.1]: Match each tool to what it tells you.
 Census => Who lives where: the denominator
@@ -172,15 +172,15 @@ KPC survey => What people know and do, and which services reach them
 ! The census goes to every household. The records follow those who are visited. The KPC survey goes to a sample of adults.
 MCQ[10.1]: Why must later KPC rounds use the same questions and method as the baseline?
 + So that a change in the result reflects a real change, and not a change in the question
-- To save the cost of printing and translating a new questionnaire
-- Because a question cannot be translated a second time without errors
-- So that the interviewers can learn the questions by heart over time
+- So that the project saves the cost of printing and translating a new questionnaire each time
+- Because a question cannot be translated a second time without adding new errors
+- So that the interviewers can learn the questions by heart and ask them more quickly each round
 ! Results can only be compared when they were measured in the same way.
 MCQ[10.1]: In the Ghana survey, how is the person to interview chosen within a household?
 + The tablet picks one adult aged 35 to 79 at random
 - The interviewer speaks to whoever opens the door
-- The head of the household always answers
-- The oldest person is chosen
+- The head of the household always answers for everyone
+- The oldest adult at home on the day is the one chosen
 ! Whoever opens the door is more often a woman or an older person. A random choice keeps working adults in the sample.
 MCQ[10.1]: What does the 2005 manual warn about the KPC questionnaire?
 + Too many questions lower the quality of answers and lengthen the analysis
@@ -190,30 +190,30 @@ MCQ[10.1]: What does the 2005 manual warn about the KPC questionnaire?
 ! Keep it to the indicators you will use. Opinions are often better gathered in group discussions.
 MCQ[10.1]: A survey finds that 60 percent of adults add salt at the table. What does it not tell you?
 + Why they do
-- The percentage who do
-- How many adults were asked
-- Which indicator was measured
+- What share do
+- How many were asked
+- What was measured
 ! A survey gives numbers and not reasons. Module 11 covers the studies that find reasons.
 BLANK[10.2]: According to Dr. Perry, how many respondents does a simple random sample need to measure an indicator within about 10 percentage points?
 ? ___ respondents. = 96
 ! A cluster sample needs 210 or 300 for similar precision.
 MCQ[10.2]: What does the census provide that makes simple random sampling possible?
 + A list of every household
-- A larger budget for the survey
+- A larger survey budget
 - Vehicles for the interviewers
 - A permit from the Ministry
 ! Each household can be drawn at random from the list.
 MCQ[10.2]: Why are KPC interviews in the Register done by Enumerator pairs and not by Leader Neighbors?
 + So that the survey stays independent of the workers whose results it checks
 - Most Leader Neighbors cannot read the questionnaire well enough to ask it
-- Enumerators are paid less, so the survey costs the project less
+- Enumerators are paid less, so the survey costs the project less money
 - Leader Neighbors do not know the households well enough to find the people
 ! A worker asking her own neighbors about her own work will hear kind answers.
 MCQ[10.2]: What is the Register's pulse survey best used for?
 + A quick reading on one matter among people in care, such as waiting time at the clinic
-- Judging whether the project met its targets
-- Replacing the endline KPC survey
-- Measuring strokes in the whole population
+- Judging at the end of the project whether it met the targets it set for itself
+- Replacing the endline KPC survey when there is too little time left to interview a full sample
+- Measuring how common strokes and deaths are among all adults in the program area
 ! It is asked by Leader Neighbors of the people they visit, so it is quick and not independent.
 
 == jobaid | Job aid

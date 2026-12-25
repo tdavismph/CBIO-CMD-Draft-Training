@@ -28,9 +28,9 @@ N: Try this first.
 It is Saturday. A Leader Neighbor (Care Group Volunteer) has four tasks and time for three. Which one must she not leave until next week?
 MCQ[14.4]: A Leader Neighbor has four tasks and time for three. Which must not wait?
 + A man referred ten days ago with a reading of 182 over 112, who has not yet gone to the clinic
-- A screening visit to a household where everyone was normal four months ago
-- A monthly visit to a woman whose blood pressure has been under control for a year
-- Preparing the pictures for next week's group lesson
+- A screening visit to a household where every adult had a normal reading four months ago
+- A monthly visit to a woman in care whose blood pressure has been under control for more than a year
+- Preparing the pictures and the story for the group lesson that she will give next week
 ! An open referral for a very high reading is the most urgent. He should have been seen within days. The others matter, and they can wait a week.
 
 == teach | Who comes first
@@ -176,9 +176,9 @@ ORDER[14.4]: Put these in the order she should see them.
 ! Open urgent referrals come first, then second readings due within seven days, then monthly visits with a problem, then screening visits.
 MCQ[14.3]: A woman is five months pregnant. Her reading is 144 over 92. She feels well and has never had high blood pressure. What follows?
 + A referral now. In pregnancy one raised reading is enough
-- A second reading next month
-- Advice to rest, and no referral
-- Nothing, because she feels well
+- A second reading within one month, as for any first raised reading
+- Advice to rest and eat less salt, and no referral yet
+- Nothing, because she feels well and has no warning sign
 ! The rule of two readings does not apply in pregnancy. At 160 over 110 or more it is an emergency.
 
 == practice | Practice: a warning sign
@@ -203,9 +203,9 @@ CALC[14.9]: In Area 3, 38 of 76 monthly households were visited in full. What is
 ! 38 / 76 = 0.50. Times 100 = 50 percent.
 MCQ[14.9]: The whole project's coverage is 77 percent. What should the coordinator do next?
 + Look at each area, find that Area 3 is at 50 percent, and ask for the names of the households not visited and which Leader Neighbors they belong to
-- Report 77 percent as a good result, and move on
-- Ask every Leader Neighbor in every area to work faster
-- Lower the target to 75 percent
+- Report 77 percent as a fair result for a first year, note that two areas are near ninety, and move on to the other figures in the report
+- Ask every Leader Neighbor in all three areas to make more visits next month, so that the whole project reaches ninety percent
+- Lower the target to 75 percent, which the project has already passed, so that the areas are not discouraged by a figure they cannot reach
 ! A whole-project figure can hide a failing area. Coverage gives a percentage, and the records give the names.
 FLIP[14.1]: Recall Module 14. Say each answer aloud before you turn the card.
 Which households are visited every month? => Those with a person in care, a person at risk, or a pregnant woman => All others have a screening visit about three times a year.
@@ -230,16 +230,16 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[14.3]: From what reading is blood pressure counted as raised?
 + An upper number of 140 or more, or a lower number of 90 or more
-- An upper number of 120 or more
-- Only 180 over 110 or more
-- Any reading in a person over 60
+- An upper number of 160 or more, or a lower number of 100 or more
+- A reading of 180 over 110 or more, with or without a sign
+- An upper number of 140 or more together with a lower number of 90 or more
 ! Either number is enough.
 
 MCQ[14.3]: A man never diagnosed has a first reading of 150 over 94, with no warning sign. What follows?
 + The Leader Neighbor checks again at her next visit, within one month
-- A referral today
-- Nothing for four months
-- Medicine from the Leader Neighbor
+- A routine referral to the clinic today, on the strength of this reading
+- Nothing more until his next screening visit, in about four months
+- The Leader Neighbor advises him to begin medicine, and checks again next month
 ! One reading does not show a condition. A second raised reading on another day leads to a referral.
 
 MCQ[14.3]: A woman never diagnosed has a first reading of 166 over 104, with no warning sign. When is the second reading due?
@@ -255,16 +255,16 @@ BLANK[14.4]: Under which heading does the Today list show the people to see firs
 
 MCQ[14.4]: The wife in a monthly household was visited on Tuesday. The husband, who is also in care, was at work. What does the Today list show?
 + The household stays on the list, and its card names him as still to visit
-- The household is done for the month
-- The husband is removed from the list
-- The visit to the wife is deleted
+- The household is done for the month, because one of its members in care was seen
+- The husband is removed from the list until the next month's visits begin
+- The visit to the wife is deleted, and both must be seen again together
 ! A household is done only when every member who is due has been seen.
 
 MCQ[14.5]: A man has chest pain. His reading is 136 over 84. What follows?
 + An emergency: he goes to the health facility today
-- Nothing, because the reading is normal
-- A second reading next month
-- A lesson on salt
+- Nothing more today, because the reading is normal
+- A second reading within seven days, to be sure
+- The visit goes on as planned, with the counselling page
 ! The warning sign decides, not the reading.
 
 MATCH[14.5]: Match each finding to what follows.
@@ -276,9 +276,9 @@ Diagnosed, and not taking the medicine => Referral back to the clinic
 
 MCQ[14.5]: What does the Register do to the visit form when a warning sign is recorded as present now?
 + It hides the medicine questions, the habits, the counselling pages and the small actions
-- It adds more questions
-- It deletes the person
-- Nothing
+- It adds the counselling page on warning signs, which is to be shared before the person leaves
+- It closes the form without saving, and the visit must be entered again at the clinic
+- Nothing changes. The five steps follow in order, and the referral is made at the end
 ! Nothing is allowed to delay the person. The Leader Neighbor helps them to reach the facility first.
 
 BLANK[14.5]: Who closes a referral when the person has been seen?
@@ -287,23 +287,23 @@ BLANK[14.5]: Who closes a referral when the person has been seen?
 
 MCQ[14.5]: A person says the tablets were missed because the dispensary had none. What follows?
 + No referral for the missed medicine; the report goes to the Promoter, who asks at the dispensary
-- A referral back to the clinic
-- A warning to the person
-- The Leader Neighbor lends her own tablets
+- A referral back to the clinic, as for any diagnosed person who is not taking the medicine
+- A warning to the person that missed tablets are recorded, and a second check next month
+- The Leader Neighbor finds tablets from another household to cover the days until the shelf is filled
 ! An empty shelf is the system's problem. The Leader Neighbor carries the Promoter's answer back to the person.
 
 MCQ[14.9]: In the Register's report, when is a household counted as visited?
 + When every member who was due has been seen
-- When anyone in it was seen
-- When the Leader Neighbor walked past
-- When the month ends
+- When any one member who was due has been seen
+- When the Leader Neighbor has opened its card
+- When the month ends, whoever was seen
 ! The report also says how many households were visited in part.
 
 MCQ[14.9]: Which of these should a supervisor look for each month?
 + Referrals for very high readings that have been open for more than a few days
-- Households with too many visits
-- Leader Neighbors who ask questions
-- People whose readings are normal
+- Households on the monthly list that were visited twice in the same month
+- Leader Neighbors who called the Promoter with a question in the middle of a visit
+- People in care whose readings have been under control for several months
 ! Also second readings older than seven days, routine referrals open for more than a month, and monthly households with no visit for two months.
 
 == jobaid | Job aid

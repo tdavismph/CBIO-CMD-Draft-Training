@@ -22,9 +22,9 @@ N: Try this first.
 In a study of taking medicine every day, 36 of 45 Doers say that the medicine prevents a stroke. So do 34 of 45 Non-Doers. Should the project put more effort into teaching that the medicine prevents a stroke?
 MCQ[11.5]: 36 of 45 Doers and 34 of 45 Non-Doers say the medicine prevents a stroke. Should the project teach this more?
 + No. Both groups already say it, so it does not explain who takes the medicine
-- Yes. It is the answer most often given, so it matters most
-- Yes. Non-Doers gave it a little less often, which shows a gap
-- No. It shows that the medicine does not prevent strokes
+- Yes. It is the answer most often given, so it matters most to the people asked
+- Yes. Non-Doers gave it a little less often, which shows a gap in what they know
+- No. With 45 people in each group, nothing at all can be learned from the answers
 ! An answer that is common in both groups is not a finding. Look for the answers that differ.
 
 == teach | From counts to percentages
@@ -121,21 +121,21 @@ CALC[11.5]: Work out the percentages for "Forgets": 5 of 45 Doers, and 20 of 45 
 ! 5 / 45 = 11 percent. 20 / 45 = 44 percent. 44 - 11 = 33 points. Far above 15, so this is a finding.
 MCQ[11.5]: "No money for the journey": 14 of 45 Doers (31 percent) and 16 of 45 Non-Doers (36 percent). What does this show?
 + A difference of 5 points. Both groups say it about equally, so it does not explain who takes the medicine
-- Money is the main barrier, since about a third of each group says so
-- Doers are a little richer, which explains why they take it
-- The study has failed, since a real barrier must show a difference
+- Money for the journey is the main barrier, since about a third of each group says so. The project must pay fares
+- A difference of 5 points. Doers are a little richer, which explains why they take the medicine
+- The study has failed, since a real barrier such as money must show a large difference between the groups
 ! Many Doers lack money too, and take their medicine anyway. Paying fares would not address what separates the groups.
 MCQ[11.5]: "Feels well, so sees no need": 6 of 45 Doers (13 percent) and 18 of 45 Non-Doers (40 percent). Is this a finding by the hand rule?
 + Yes. The difference is 27 points, and Non-Doers say it more
-- No. Fewer than half of either group said it
-- No. The difference must be at least 50 points
+- No. Fewer than half of the people in either group said it
+- No. The difference must be at least 50 points to count
 - Yes. The difference is 27 points, and Doers say it more
 ! Only the gap matters. 40 - 13 = 27 points.
 MCQ[11.5]: The spreadsheet shows, for "pastor disapproves", a p-value of 0.01 and an Estimated Relative Risk of 0.25. How do you say this?
 + Non-Doers are 4 times more likely than Doers to say their pastor disapproves
-- Doers are 4 times more likely than Non-Doers to say so
-- Doers are 25 percent more likely than Non-Doers to say so
-- It is not a finding
+- Doers are 4 times more likely than Non-Doers to say their pastor disapproves
+- Doers are 25 percent more likely than Non-Doers to say their pastor disapproves
+- It is not a finding, because the Estimated Relative Risk of 0.25 is below 1
 ! Below 1, divide 1 by the figure: 1 / 0.25 = 4. Non-Doers are more likely to give the answer.
 
 == practice | Practice: bridges and activities
@@ -197,37 +197,37 @@ BLANK[11.5]: On the spreadsheet, which p-value marks a finding?
 
 MCQ[11.5]: The spreadsheet shows a p-value of 0.02 and an Estimated Relative Risk of 4.0 for "someone at home reminds". How do you say this?
 + Doers are 4 times more likely than Non-Doers to give this answer
-- Non-Doers are 4 times more likely than Doers to give it
-- Four percent of Doers, and two percent of Non-Doers, gave it
-- It is not a finding
+- Non-Doers are 4 times more likely than Doers to give this answer
+- Four percent of Doers, and two percent of Non-Doers, gave this answer
+- It is not a finding, because the p-value of 0.02 is too low
 ! Above 1, Doers are more likely, by that many times.
 
 MCQ[11.5]: 60 percent of the Doers in a study say someone at home reminds them. Can the team report that 60 percent of people on medicine in the area are reminded at home?
 + No. The people were not chosen at random. The percentages only compare the two groups
-- Yes. Sixty percent of the Doers stands for sixty percent of everyone
-- Yes, as long as the study had the full 90 people
-- Yes, if the report says the figure applies to Doers
+- Yes. Sixty percent of the Doers stands for sixty percent of everyone on medicine
+- No. The figure must first be worked out on all 90 people, Doers and Non-Doers together
+- Yes, if the report says that the figure applies to the Doers of the whole area
 ! How common something is comes from the survey or the Register.
 
 MCQ[11.6]: What is a Bridge to Activities?
 + A short statement of what must change for the Priority Group, written before the activity is chosen
-- A list of the activities that the project will carry out
-- A line in the budget for the activities that follow
-- The percentage of Non-Doers who gave an answer
+- A list of the activities that the project will carry out, written by the team once the findings are known
+- A line in the budget that joins each finding to the cost of the activities that follow from it
+- The percentage of Non-Doers who gave an answer, set beside the percentage of Doers who gave it
 ! It says what must change, not how.
 
 MCQ[11.6]: Which is a well-written bridge?
 + Increase the perception that the person who cooks can make tasty food without seasoning cubes
-- Hold three cooking demonstrations without seasoning cubes
-- Forty percent of Non-Doers said that food without cubes has no taste
-- Teach everyone the harm that salt does
+- Increase the number of cooking demonstrations without seasoning cubes that are held in each area
+- Forty percent of Non-Doers said that food cooked without seasoning cubes has no taste for the family
+- Teach everyone in the Priority Group the harm that salt and seasoning cubes can do to the body
 ! A word of direction, then "the perception that", with no activity and no percentage.
 
 MCQ[11.6]: Non-Doers far more often say they cannot remember which tablet to take at which time. Which bridge fits?
 + Increase the ability of people on several medicines to know which to take, and when
-- Decrease the perception that a stroke is serious
-- Increase the perception that faith leaders approve of medicine
-- Increase the availability of blood pressure machines
+- Increase the perception that high blood pressure can harm a person who feels quite well
+- Increase the perception that faith leaders approve of taking medicine every day
+- Increase the availability of enough tablets to last until the next review date
 ! The finding is about being able to do it. The activity might be a simple chart agreed with the clinic.
 
 MATCH[11.6]: Match each bridge to an activity that fits it.
@@ -239,23 +239,23 @@ Increase the perception that faith leaders approve => Leaders who take their own
 
 MCQ[11.6]: Non-Doers far more often say the medicine makes them dizzy. Which activity fits this project's rules?
 + The Leader Neighbor helps the person tell the clinician, who decides what to change
-- The Leader Neighbor advises taking half a tablet
-- The Leader Neighbor advises stopping for a week
-- The lesson tells people that dizziness is not real
+- The Leader Neighbor advises taking half a tablet until the dizziness has passed
+- The Leader Neighbor advises stopping for a week, to see whether the dizziness goes
+- The group lesson tells people that the dizziness is not real, and to carry on
 ! A Leader Neighbor never advises on a medicine or a dose.
 
 MCQ[11.6]: Why write the bridge before choosing the activity?
 + So that the team looks at what must change, and does not fall back on the activity it knows best
-- To make the report of the study longer
-- Because funders will not pay for an activity without one
-- To give the team more time before it must begin
+- So that every finding gets one activity of its own, and none is shared between two findings
+- Because funders will not pay for any activity unless a bridge has been written and sent to them first
+- So that the team has more time to rest after the interviews before the activities must begin
 ! Many different activities could serve one bridge.
 
 MCQ[11.6]: After the new activities have run for a time, how does the team know whether the bridges were sound?
 + It watches whether the behavior rises, in the Register and its next survey
-- It repeats the same lessons, and counts who attends
-- It asks the Trainers whether the activities went well
-- It cannot know without a second Barrier Analysis
+- It repeats the same lessons, and counts how many people attend each one
+- It asks the Trainers whether the activities went well in their groups
+- It cannot know without a second Barrier Analysis of the same behavior
 ! Measure, act, and measure again.
 
 == jobaid | Job aid

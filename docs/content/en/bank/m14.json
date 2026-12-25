@@ -13,12 +13,12 @@
 "icon": "heart"
 },
 {
-"t": "Every home on your list",
+"t": "Every home on your list, so that not one person is left out",
 "ok": false,
 "icon": "houses"
 },
 {
-"t": "No home",
+"t": "No home. Each home is visited three times a year only",
 "ok": false,
 "icon": "cross"
 }
@@ -43,12 +43,12 @@
 "icon": "calendar"
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes. You check again next time",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "The family leaves the project",
+"t": "The home leaves your list and the clinic takes over",
 "ok": false,
 "icon": "road"
 }
@@ -73,12 +73,12 @@
 "icon": "warning"
 },
 {
-"t": "Talk about salt",
+"t": "Greet, and talk about salt in the food",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "Ask to see the medicine",
+"t": "Greet, and ask to see the medicine",
 "ok": false,
 "icon": "clinic"
 }
@@ -103,12 +103,12 @@
 "icon": "check"
 },
 {
-"t": "Standing, just after walking",
+"t": "Standing by the door, just after walking home",
 "ok": false,
 "icon": "road"
 },
 {
-"t": "Any way, while telling you a story",
+"t": "Any way they like, while telling you their story",
 "ok": false,
 "icon": "talk"
 }
@@ -133,7 +133,7 @@
 "icon": "cross"
 },
 {
-"t": "Every day",
+"t": "Yes, every day",
 "ok": false,
 "icon": "check"
 }
@@ -158,12 +158,12 @@
 "icon": "listen"
 },
 {
-"t": "Read all the messages aloud",
+"t": "Read all the messages aloud, from the top",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "Give the tablet to the person",
+"t": "Give the tablet to the person to read",
 "ok": false,
 "icon": "book"
 }
@@ -188,12 +188,12 @@
 "icon": "family"
 },
 {
-"t": "Only the person",
+"t": "Only the person who is in care",
 "ok": false,
 "icon": "person"
 },
 {
-"t": "The neighbors",
+"t": "The son, as head of the home",
 "ok": false,
 "icon": "houses"
 }
@@ -218,12 +218,12 @@
 "icon": "clinic"
 },
 {
-"t": "Choose one to stop",
+"t": "Choose one to stop, the one that makes them feel unwell",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Say to stop them all",
+"t": "Say to stop them all until they feel well again",
 "ok": false,
 "icon": "sun"
 }
@@ -278,12 +278,12 @@
 "icon": "heart"
 },
 {
-"t": "Feeling hungry",
+"t": "Hunger",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "A sore knee for many years",
+"t": "An old sore knee",
 "ok": false,
 "icon": "house"
 }
@@ -313,7 +313,7 @@
 "icon": "calendar"
 },
 {
-"t": "Only if it gets worse",
+"t": "If it gets worse",
 "ok": false,
 "icon": "cross"
 }
@@ -338,7 +338,7 @@
 "icon": "warning"
 },
 {
-"t": "The reading",
+"t": "The normal reading",
 "ok": false,
 "icon": "check"
 }
@@ -363,12 +363,12 @@
 "icon": "warning"
 },
 {
-"t": "It opens a lesson on salt",
+"t": "It opens a lesson on salt for you to share with them",
 "ok": false,
 "icon": "book"
 },
 {
-"t": "Nothing",
+"t": "Nothing new. You go on with the other questions",
 "ok": false,
 "icon": "cross"
 }
@@ -393,12 +393,12 @@
 "icon": "clinic"
 },
 {
-"t": "A check again in four months",
+"t": "A check again on another day, as for any raised reading",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Nothing",
+"t": "Nothing today, because the person has no warning sign",
 "ok": false,
 "icon": "cross"
 }
@@ -423,7 +423,7 @@
 "icon": "check"
 },
 {
-"t": "When you save the visit",
+"t": "When you have saved the visit today",
 "ok": false,
 "icon": "cross"
 }
@@ -448,7 +448,7 @@
 "icon": "cross"
 },
 {
-"t": "Yes, when the reading is high",
+"t": "Yes, sometimes",
 "ok": false,
 "icon": "check"
 }
@@ -502,12 +502,12 @@
 "icon": "check"
 },
 {
-"t": "Money, hours and days",
+"t": "Money spent, hours worked, and days left in the month",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Men, women and children",
+"t": "The men, the women, and the children in your homes",
 "ok": false,
 "icon": "group"
 }
@@ -531,12 +531,12 @@
 "icon": "clinic"
 },
 {
-"t": "A home where everyone was normal last time",
+"t": "A home where every adult had a normal reading the last time",
 "ok": false,
 "icon": "houses"
 },
 {
-"t": "Next month's lesson",
+"t": "The card at the top for this month's group lesson",
 "ok": false,
 "icon": "book"
 }
@@ -565,7 +565,7 @@
 "icon": "sun"
 },
 {
-"t": "Never",
+"t": "Next month",
 "ok": false,
 "icon": "cross"
 }
@@ -594,7 +594,7 @@
 "icon": "cross"
 },
 {
-"t": "At the home nearest to you",
+"t": "At the nearest home",
 "ok": false,
 "icon": "houses"
 }
@@ -642,12 +642,12 @@
 "icon": "talk"
 },
 {
-"t": "Keep it to yourself",
+"t": "Keep it until they ask you",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Wait for the group lesson",
+"t": "Wait for the next group lesson",
 "ok": false,
 "icon": "book"
 }
@@ -717,15 +717,15 @@
 "ok": true
 },
 {
-"t": "A normal reading in every adult",
+"t": "A normal reading in every adult aged 35 or older",
 "ok": false
 },
 {
-"t": "A child under five",
+"t": "A neighbor who asks for a visit to that home",
 "ok": false
 },
 {
-"t": "A new roof",
+"t": "A move to another room within the project area",
 "ok": false
 }
 ],
@@ -748,15 +748,15 @@
 "ok": true
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes until it is confirmed",
 "ok": false
 },
 {
-"t": "It leaves the project",
+"t": "It passes to the clinic's list",
 "ok": false
 },
 {
-"t": "It is visited once a year",
+"t": "It is visited again in 120 days",
 "ok": false
 }
 ],
@@ -779,15 +779,15 @@
 "ok": true
 },
 {
-"t": "Low-risk households refuse visits",
+"t": "Low-risk households refuse visits, so the program stopped asking them each month",
 "ok": false
 },
 {
-"t": "The tablet allows only twelve households",
+"t": "The tablet allows only twelve households on a list, so the others must wait",
 "ok": false
 },
 {
-"t": "The clinic forbids it",
+"t": "The clinic forbids monthly visits to any person it has not yet diagnosed",
 "ok": false
 }
 ],
@@ -810,15 +810,15 @@
 "ok": true
 },
 {
-"t": "Salt",
+"t": "Salt in the food, and who cooks for the household",
 "ok": false
 },
 {
-"t": "The health insurance card",
+"t": "The health insurance card, and whether it is still active",
 "ok": false
 },
 {
-"t": "The neighbors",
+"t": "The medicine, and whether it is taken every day",
 "ok": false
 }
 ],
@@ -841,15 +841,15 @@
 "ok": true
 },
 {
-"t": "Step five, at the end",
+"t": "Step five, at the end, after the small actions are agreed",
 "ok": false
 },
 {
-"t": "Only when the person asks",
+"t": "Step four, after she has asked the question and listened",
 "ok": false
 },
 {
-"t": "Only at the first visit",
+"t": "Step one, before she asks about warning signs",
 "ok": false
 }
 ],
@@ -872,15 +872,15 @@
 "ok": true
 },
 {
-"t": "\"Yes, take two.\"",
+"t": "\"Yes, take two on the days when your head aches, and go back to one when the pain has passed.\"",
 "ok": false
 },
 {
-"t": "\"No, stop the tablets.\"",
+"t": "\"No. A headache may come from the tablets, so stop them for a few days and see how you feel.\"",
 "ok": false
 },
 {
-"t": "\"Take one of your husband's.\"",
+"t": "\"Take one of yours and one of your husband's, because his tablets are stronger for a headache.\"",
 "ok": false
 }
 ],
@@ -903,15 +903,15 @@
 "ok": true
 },
 {
-"t": "Visits her anyway",
+"t": "Visits her at home anyway, because every household on her list must be seen",
 "ok": false
 },
 {
-"t": "Removes her from the project",
+"t": "Records \"No\", and removes her from the list for the monthly lesson",
 "ok": false
 },
 {
-"t": "Asks her husband to decide",
+"t": "Records \"Not now\", and asks her husband to decide for the household",
 "ok": false
 }
 ],
@@ -934,15 +934,15 @@
 "ok": true
 },
 {
-"t": "Only the man",
+"t": "Only the man, because the condition and the medicine are his own",
 "ok": false
 },
 {
-"t": "The neighbors",
+"t": "The man's son, because he is the head of the whole household",
 "ok": false
 },
 {
-"t": "Nobody. Salt cannot be changed",
+"t": "Nobody. What a household eats cannot be changed from outside",
 "ok": false
 }
 ],
@@ -965,15 +965,15 @@
 "ok": true
 },
 {
-"t": "A list of everything they do wrong",
+"t": "A list of everything the family does wrong",
 "ok": false
 },
 {
-"t": "A warning about stroke",
+"t": "A warning about stroke, to get their attention",
 "ok": false
 },
 {
-"t": "A lecture",
+"t": "The messages on the page, read out in full",
 "ok": false
 }
 ],
@@ -1019,15 +1019,15 @@
 "ok": true
 },
 {
-"t": "The date of the final report",
+"t": "The date of the final report, and who will write each of its sections",
 "ok": false
 },
 {
-"t": "The color of the T-shirts",
+"t": "The color of the T-shirts and badges that the Leader Neighbors will wear",
 "ok": false
 },
 {
-"t": "The name of the next project",
+"t": "How the results will be presented to the district office at the end of the year",
 "ok": false
 }
 ],
@@ -1050,15 +1050,15 @@
 "ok": true
 },
 {
-"t": "Nothing. She will manage",
+"t": "Nothing for now. A willing volunteer will manage, and the limit of 15 is only a guide",
 "ok": false
 },
 {
-"t": "She should visit only the first ten",
+"t": "She should visit the first 15 on her list each month, and the other four when she has time",
 "ok": false
 },
 {
-"t": "She should make shorter visits and skip the reading",
+"t": "She should make shorter visits, and skip the reading for people whose last one was normal",
 "ok": false
 }
 ],
@@ -1081,15 +1081,15 @@
 "ok": true
 },
 {
-"t": "Only between nine and three",
+"t": "Between nine and three on weekdays, when the clinic and the project office are open",
 "ok": false
 },
 {
-"t": "Only when the clinic is open",
+"t": "In the hours that suit the Leader Neighbor best, whether or not people are in",
 "ok": false
 },
 {
-"t": "At any time, without asking",
+"t": "At any time of day, without asking the family when its adults are at home",
 "ok": false
 }
 ],
@@ -1112,15 +1112,15 @@
 "ok": true
 },
 {
-"t": "An upper number of 120 or more",
+"t": "An upper number of 160 or more, or a lower number of 100 or more",
 "ok": false
 },
 {
-"t": "Only 180 over 110 or more",
+"t": "A reading of 180 over 110 or more, with or without a sign",
 "ok": false
 },
 {
-"t": "Any reading in a person over 60",
+"t": "An upper number of 140 or more together with a lower number of 90 or more",
 "ok": false
 }
 ],
@@ -1143,15 +1143,15 @@
 "ok": true
 },
 {
-"t": "A referral today",
+"t": "A routine referral to the clinic today, on the strength of this reading",
 "ok": false
 },
 {
-"t": "Nothing for four months",
+"t": "Nothing more until his next screening visit, in about four months",
 "ok": false
 },
 {
-"t": "Medicine from the Leader Neighbor",
+"t": "The Leader Neighbor advises him to begin medicine, and checks again next month",
 "ok": false
 }
 ],
@@ -1228,15 +1228,15 @@
 "ok": true
 },
 {
-"t": "The household is done for the month",
+"t": "The household is done for the month, because one of its members in care was seen",
 "ok": false
 },
 {
-"t": "The husband is removed from the list",
+"t": "The husband is removed from the list until the next month's visits begin",
 "ok": false
 },
 {
-"t": "The visit to the wife is deleted",
+"t": "The visit to the wife is deleted, and both must be seen again together",
 "ok": false
 }
 ],
@@ -1259,15 +1259,15 @@
 "ok": true
 },
 {
-"t": "Nothing, because the reading is normal",
+"t": "Nothing more today, because the reading is normal",
 "ok": false
 },
 {
-"t": "A second reading next month",
+"t": "A second reading within seven days, to be sure",
 "ok": false
 },
 {
-"t": "A lesson on salt",
+"t": "The visit goes on as planned, with the counselling page",
 "ok": false
 }
 ],
@@ -1321,15 +1321,15 @@
 "ok": true
 },
 {
-"t": "It adds more questions",
+"t": "It adds the counselling page on warning signs, which is to be shared before the person leaves",
 "ok": false
 },
 {
-"t": "It deletes the person",
+"t": "It closes the form without saving, and the visit must be entered again at the clinic",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing changes. The five steps follow in order, and the referral is made at the end",
 "ok": false
 }
 ],
@@ -1375,15 +1375,15 @@
 "ok": true
 },
 {
-"t": "A referral back to the clinic",
+"t": "A referral back to the clinic, as for any diagnosed person who is not taking the medicine",
 "ok": false
 },
 {
-"t": "A warning to the person",
+"t": "A warning to the person that missed tablets are recorded, and a second check next month",
 "ok": false
 },
 {
-"t": "The Leader Neighbor lends her own tablets",
+"t": "The Leader Neighbor finds tablets from another household to cover the days until the shelf is filled",
 "ok": false
 }
 ],
@@ -1406,15 +1406,15 @@
 "ok": true
 },
 {
-"t": "When anyone in it was seen",
+"t": "When any one member who was due has been seen",
 "ok": false
 },
 {
-"t": "When the Leader Neighbor walked past",
+"t": "When the Leader Neighbor has opened its card",
 "ok": false
 },
 {
-"t": "When the month ends",
+"t": "When the month ends, whoever was seen",
 "ok": false
 }
 ],
@@ -1437,15 +1437,15 @@
 "ok": true
 },
 {
-"t": "Households with too many visits",
+"t": "Households on the monthly list that were visited twice in the same month",
 "ok": false
 },
 {
-"t": "Leader Neighbors who ask questions",
+"t": "Leader Neighbors who called the Promoter with a question in the middle of a visit",
 "ok": false
 },
 {
-"t": "People whose readings are normal",
+"t": "People in care whose readings have been under control for several months",
 "ok": false
 }
 ],

@@ -67,11 +67,11 @@ V: icon | question
 C: The wife says: it is my fault.
 N: Here is a question.
 The wife says: it is my fault. I should have made him take his tablets. What do you say? Tap one answer.
-The first answer is: yes, you should have. The second answer is: you cared for him as well as you could. I am so sorry. The third answer is: say nothing, and leave.
+The first answer is: yes, you should have made him take them every day. The second answer is: you cared for him as well as you could. I am so sorry. The third answer is: say nothing, and leave the home as soon as you can.
 MCQ[13.8]: The wife says: it is my fault. I should have made him take his tablets. What do you say?
 + {heart} You cared for him as well as you could. I am so sorry
-- {talk} Yes, you should have
-- {road} Say nothing, and leave
+- {talk} Yes, you should have made him take them every day
+- {road} Say nothing, and leave the home as soon as you can
 ! Do not blame her, and do not leave her alone with those words.
 
 == teach | The talk that may come later
@@ -112,16 +112,16 @@ V: icon | question
 C: When is the talk?
 N: Here are two questions.
 When does the nurse have the talk to learn what happened? Tap one answer.
-The first answer is: on the day of the death. The second answer is: at the funeral. The third answer is: some weeks later, when the family is ready.
+The first answer is: on the day of the death, before they forget. The second answer is: at the funeral, when all the family is there. The third answer is: some weeks later, when the family is ready.
 MCQ[13.8]: When does the nurse have the talk to learn what happened?
 + {calendar} Some weeks later, when the family is ready
-- {listen} On the day of the death
-- {group} At the funeral
+- {listen} On the day of the death, before they forget
+- {group} At the funeral, when all the family is there
 ! We wait. The family needs time first.
 MCQ[13.8]: A man has died. His wife is 60. When do you offer to check her blood pressure?
 + {calendar} On another day, after the visit of sympathy
-- {heart} At the visit of sympathy
-- {cross} Never
+- {heart} At the visit of sympathy, as you are there
+- {cross} Never, because she was not the one who was sick
 ! Not at the visit of sympathy. Come back on another day and ask gently. Her own health matters.
 
 == whatif | What if?
@@ -139,14 +139,14 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[13.8]: Why do you visit a family after a death?
 + {heart} To be with them, because you care
-- {clipboard} To fill in a form
-- {book} To teach a lesson
+- {clipboard} To fill in a form about him
+- {book} To teach them about blood pressure
 ! You go as a neighbor.
 
 MCQ[13.8]: Which of these should you never say?
 + {talk} He should have taken his medicine
-- {heart} I am sorry
-- {listen} I am here if you want to talk
+- {heart} I am sorry that he has died
+- {listen} I am here if you want to talk with me
 ! We never blame the family, or the person who died.
 
 MCQ[13.8]: What do you do with what the family tells you?
@@ -156,31 +156,31 @@ MCQ[13.8]: What do you do with what the family tells you?
 
 MCQ[13.8]: Who asks the questions in the talk to learn what happened?
 + {nurse} A nurse, with your Trainer
-- {volunteer} You, alone
-- {leader} The landlord
+- {volunteer} You, because you know the family
+- {leader} The landlord of the home
 ! The family may not want to say some things to the person who visited every month.
 
 MCQ[13.8]: Why does the project have the talk to learn what happened?
 + {group} To help other families
-- {warning} To find who is to blame
+- {warning} To see who to blame
 ! We want to see what stops families from getting help in time.
 
 MCQ[13.8]: The family says they do not want the talk. What do you do?
 + {handshake} Say thank you, and tell your Trainer
-- {sun} Tell them they must
+- {sun} Tell them the project says they must
 - {calendar} Come back every day until they agree
 ! It is their right to say no. You still visit the family as before.
 
 MCQ[13.8]: A widow now lives alone. What do you do in the weeks after?
 + {house} Visit a little more often for a while
 - {cross} Stop visiting, because the patient has died
-- {calendar} Wait four months
+- {calendar} Wait four months, then visit as before
 ! A person alone after a loss may stop eating well or stop taking medicine. She still needs you.
 
 MCQ[13.8]: You feel that the death was your fault. What do you do?
 + {talk} Talk with your Trainer. You do not have to carry it alone
-- {cross} Stop being a Leader Neighbor
-- {book} Tell nobody
+- {cross} Stop being a Leader Neighbor, so it cannot happen again
+- {book} Tell nobody. Keep it in your heart and go on working
 ! These feelings are normal. You did your work with care.
 
 == jobaid | Well done

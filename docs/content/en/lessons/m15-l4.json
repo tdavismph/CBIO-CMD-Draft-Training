@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The lesson was thorough, and the Leader Neighbors had time to ask questions",
+"t": "Nothing. The lesson was thorough, and the Leader Neighbors had twenty minutes to ask their questions",
 "ok": false
 },
 {
-"t": "A written test at the end, to show what each Leader Neighbor had understood",
+"t": "A written test at the end, to show the Trainer what each Leader Neighbor had understood of the lesson",
 "ok": false
 },
 {
-"t": "A longer explanation, since 70 minutes is short for a whole lesson",
+"t": "A longer explanation, since 70 minutes is short for a whole lesson that each of them will have to teach",
 "ok": false
 }
 ]
@@ -429,15 +429,15 @@
 "ok": true
 },
 {
-"t": "The leader reports her own hours and travel for the month",
+"t": "The leader reports her own hours and travel for the month, and the group checks them",
 "ok": false
 },
 {
-"t": "The group agrees the price of salt and other goods at the market",
+"t": "The leader names those who were absent last time, and warns them in front of the group",
 "ok": false
 },
 {
-"t": "The leader reads out each person's last blood pressure",
+"t": "The leader reads out each person's last blood pressure, and the group discusses the readings",
 "ok": false
 }
 ]
@@ -455,15 +455,15 @@
 "ok": true
 },
 {
-"t": "The Trainer reads the story again, and the Leader Neighbors listen",
+"t": "The Trainer reads the story again, and the Leader Neighbors listen and take notes",
 "ok": false
 },
 {
-"t": "Each Leader Neighbor takes a short written test on the lesson",
+"t": "Each Leader Neighbor takes a short written test on the month's lesson",
 "ok": false
 },
 {
-"t": "The Promoter speaks to the group about its results",
+"t": "The Promoter speaks to the group about its results and how to improve them",
 "ok": false
 }
 ]
@@ -507,7 +507,7 @@
 "ok": true
 },
 {
-"t": "Asks whether they have memorised the messages",
+"t": "Asks whether they have memorised the messages of the last lesson",
 "ok": false
 },
 {
@@ -515,7 +515,7 @@
 "ok": false
 },
 {
-"t": "Explains each picture at length",
+"t": "Explains each picture at length, before anyone speaks",
 "ok": false
 }
 ]
@@ -533,15 +533,15 @@
 "ok": true
 },
 {
-"t": "The taking of attendance",
+"t": "The taking of attendance and troubleshooting",
 "ok": false
 },
 {
-"t": "The story",
+"t": "The reading of the flipchart story",
 "ok": false
 },
 {
-"t": "The game",
+"t": "The game at the start of the meeting",
 "ok": false
 }
 ]
@@ -559,7 +559,7 @@
 "ok": true
 },
 {
-"t": "With a short test on what was taught in the lesson",
+"t": "With a short test on what was taught in the lesson that day",
 "ok": false
 },
 {
@@ -585,15 +585,15 @@
 "ok": true
 },
 {
-"t": "It is a different lesson, chosen by the Leader Neighbor, and has only three of the steps",
+"t": "It is a different lesson, chosen by the Leader Neighbor for her group, and it has only three of the eight steps",
 "ok": false
 },
 {
-"t": "It has the same steps except the activity and the commitment",
+"t": "It has the same steps except the activity and the commitment, which are kept for the Leader Neighbors only",
 "ok": false
 },
 {
-"t": "It has the same steps and lasts twice as long, about three hours",
+"t": "It has the same steps and lasts twice as long, about three hours, because family members come as well",
 "ok": false
 }
 ]
@@ -629,15 +629,15 @@
 "ok": true
 },
 {
-"t": "Every adult in all 26 households",
+"t": "Every adult aged 35 or older in all 26 households of the group",
 "ok": false
 },
 {
-"t": "Only people who have had a stroke",
+"t": "Only the people in care, since family members would take too much room",
 "ok": false
 },
 {
-"t": "The Leader Neighbors of the whole Care Group",
+"t": "The Leader Neighbors of the whole Care Group, with their Trainer",
 "ok": false
 }
 ]
@@ -655,15 +655,15 @@
 "ok": true
 },
 {
-"t": "The person is removed from the program",
+"t": "The person is taken off the Leader Neighbor's monthly list until he or she attends a meeting again",
 "ok": false
 },
 {
-"t": "The person must wait for next month's lesson",
+"t": "The person must wait for next month's lesson, since each lesson is taught to the group only once",
 "ok": false
 },
 {
-"t": "Nothing. Attendance is not noted",
+"t": "Nothing happens. Attendance at the monthly lesson is not noted, and the home visits go on as before",
 "ok": false
 }
 ]
@@ -733,15 +733,15 @@
 "ok": true
 },
 {
-"t": "To lead the whole lesson in place of the Leader Neighbor",
+"t": "To lead the whole lesson in place of the Leader Neighbor when she is absent",
 "ok": false
 },
 {
-"t": "To measure blood pressure at the meeting",
+"t": "To measure each person's blood pressure at the meeting, before the game",
 "ok": false
 },
 {
-"t": "To record attendance on the tablet",
+"t": "To record attendance on the tablet, and to report it to the Trainer",
 "ok": false
 }
 ]

@@ -290,15 +290,15 @@
 "ok": true
 },
 {
-"t": "A second census and a national survey",
+"t": "A second census and a national survey of adults",
 "ok": false
 },
 {
-"t": "A hospital and an ambulance",
+"t": "A hospital of its own and an ambulance service",
 "ok": false
 },
 {
-"t": "Paid nurses in every household",
+"t": "Paid nurses to visit every household",
 "ok": false
 }
 ]
@@ -361,15 +361,15 @@
 "ok": true
 },
 {
-"t": "Every household in her Neighbor Group, whatever the readings were",
+"t": "Every household in her Neighbor Group, whatever the readings were at the last screening visit",
 "ok": false
 },
 {
-"t": "Only households where a person has had a stroke",
+"t": "Only households where a person has already had a stroke or has a warning sign",
 "ok": false
 },
 {
-"t": "Only households that ask for a visit",
+"t": "Households that ask for a visit because a person there feels unwell that month",
 "ok": false
 }
 ]
@@ -387,15 +387,15 @@
 "ok": true
 },
 {
-"t": "It is taken off the list until the next census",
+"t": "It is taken off the Leader Neighbor's list, and is measured again only at the next census",
 "ok": false
 },
 {
-"t": "It is visited every month like all the others",
+"t": "It is visited every month like all the others, but the visit is shorter and has no lesson",
 "ok": false
 },
 {
-"t": "It is asked to come to the clinic once a year",
+"t": "It is asked to come to the clinic once a year, where the adults have their blood pressure checked",
 "ok": false
 }
 ]
@@ -413,15 +413,15 @@
 "ok": true
 },
 {
-"t": "The tablet does not show the reading to the Leader Neighbor",
+"t": "The tablet does not show the reading to the Leader Neighbor; it sends it straight to the clinic",
 "ok": false
 },
 {
-"t": "Leader Neighbors are not allowed to speak about blood pressure",
+"t": "Leader Neighbors are not allowed to speak about blood pressure; they only teach the monthly lesson",
 "ok": false
 },
 {
-"t": "The person would have to pay the Leader Neighbor for a diagnosis",
+"t": "The person would have to pay the Leader Neighbor for a diagnosis; a referral to the clinic is free",
 "ok": false
 }
 ]
@@ -439,15 +439,15 @@
 "ok": true
 },
 {
-"t": "To send every person with a raised reading to the clinic on the same day",
+"t": "To send every person with a raised reading to the clinic on the same day, so that no one waits",
 "ok": false
 },
 {
-"t": "To refer only people who can pay for transport",
+"t": "To refer only the people who can pay for transport, and to visit the others at home instead",
 "ok": false
 },
 {
-"t": "To wait a year before referring anyone",
+"t": "To wait a year after the census before referring anyone, so that the clinic has time to prepare",
 "ok": false
 }
 ]
@@ -465,15 +465,15 @@
 "ok": true
 },
 {
-"t": "Ten hours a week is the usual load for a volunteer",
+"t": "Ten hours a week is the usual load for a volunteer, so nothing needs to change",
 "ok": false
 },
 {
-"t": "Volunteers should never be given a fixed number of hours",
+"t": "Volunteers should never be given a fixed number of hours, because they are not staff",
 "ok": false
 },
 {
-"t": "Hours do not matter if the volunteers agree",
+"t": "Hours do not matter if the volunteers agree to them when they are chosen",
 "ok": false
 }
 ]

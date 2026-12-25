@@ -214,13 +214,13 @@ SCEN[4.4]: Scattered villages
 # raise (bad): Households are left out :: With more households for each worker and long walks between them, the furthest homes are visited least. The structure no longer reaches every household.
 MCQ[4.4]: Your project works in a crowded part of a city. Homes are side by side and a Leader Neighbor walks a few minutes between them. The census shows that only 5 households in each group of 26 need a monthly visit. What can you consider?
 + More households for each Leader Neighbor, as long as the monthly list stays at 15 or below and the hours still fit
-- Fewer households for each Leader Neighbor than in scattered villages
-- No Leader Neighbors at all, because the clinic is close
+- Fewer households for each Leader Neighbor than in scattered villages, because visits in a city take much longer
+- No Leader Neighbors at all, because the clinic is close and people with a raised reading can walk there themselves
 ! Where homes are close together and the monthly list is short, one Leader Neighbor can serve more households. Test the new ratio against the workload before you fix it.
 MCQ[4.4]: After the census, one Neighbor Group has 21 households on the monthly list. What should the coordinator do?
 + Redraw the groups so that no monthly list is longer than 15, adding a Leader Neighbor if needed
-- Tell the Leader Neighbor to visit each of the 21 households every second month
-- Remove 6 households from the list until other people improve
+- Tell the Leader Neighbor to visit each of the 21 households every second month, so that the hours still fit
+- Remove 6 households from the monthly list until other people improve and leave room for them
 ! The monthly list should not go above 15. Every household that needs a monthly visit must get one, so the answer is to redraw the groups.
 FLIP[4.3]: Recall Module 4. Say each answer aloud before you turn the card.
 In the Ghana plan, about how many households does one Leader Neighbor serve? => About 26 => About 11 or 12 are visited monthly. The others are screened about three times a year.
@@ -255,7 +255,7 @@ CALC[4.3]: An area has 12,000 people. About 30 percent are aged 35 or older. How
 MCQ[4.3]: A division gives 8.6 Care Groups. How many do you plan for?
 + 9
 - 8
-- 8 full groups, and leave the remaining Leader Neighbors without a group
+- 10
 ! Round up. If you round down, some Leader Neighbors have no Care Group and no Trainer.
 BLANK[4.3]: What is the greatest number of households that should be on one Leader Neighbor's monthly list?
 ? No more than ___ households. = 15 / fifteen
@@ -269,14 +269,14 @@ Share of the population aged 35 or older => About 30 percent
 ! These are starting points from one project. Each project replaces them with its own figures after the census, and keeps inside the limits.
 MCQ[4.3]: Where does staffing start in CBIO+?
 + From the households to be reached and the services each level gives
-- From the amount of money that the funder has made available
-- From the number of staff the organization already employs
+- From the amount of money that the funder has made available for staff
+- From the number of staff that the organization already employs
 ! CBIO+ aims to reach every household, so the structure is built from the households up. If funds do not cover it, serve a smaller area fully.
 MCQ[4.3]: Why can a Leader Neighbor in Ghana serve about 26 households, when the Care Group limit is 15?
 + Only about 11 or 12 of the 26 are visited every month; the others get a short screening visit about three times a year
-- Leader Neighbors in Ghana work full-time
-- The limit of 15 does not apply to projects in cities
-- Each household is visited only once a year
+- Leader Neighbors in Ghana work full-time for a salary; the limit of 15 is meant for volunteers who work a few hours a week
+- The limit of 15 does not apply to projects in cities; homes there are close together and each visit takes a few minutes
+- Each of the 26 households is visited only once a year; the Leader Neighbor spends the rest of her time on group lessons
 ! The limit applies to households visited regularly. Screening households need far less time.
 MCQ[4.4]: Homes in your area are far apart and workers travel on foot. What happens to the ratios?
 + Each worker is given fewer households
@@ -285,9 +285,9 @@ MCQ[4.4]: Homes in your area are far apart and workers travel on foot. What happ
 ! Travel time uses up the hours. The furthest home a volunteer serves should be no more than about 45 minutes' walk from her own.
 MCQ[4.4]: In Ghana one Promoter supports only about four Trainers. Why so few?
 + The Promoter also does every finger-prick blood sugar test, re-checks the highest readings and works with the clinic
-- Trainers in Ghana need daily supervision
-- Promoters are not allowed to travel
-- The Care Group manual sets a limit of four
+- Trainers in Ghana are new to the work and need a visit from their Promoter every day for the whole of the project
+- Promoters are not allowed to travel outside the clinic, so the Trainers have to come to them one at a time
+- The Care Group manual sets a limit of four Trainers for each supervisor, and the Ghana plan keeps to that limit
 ! A ratio follows from everything a person does. If testing is done by others, a Promoter can support more Trainers.
 
 == jobaid | Job aid

@@ -130,15 +130,15 @@ B: Medicine is in stock at the clinic
 ! Parts that depend only on families and Leader Neighbors are the most likely to last. The others last only if someone takes them up.
 MCQ[15.11]: Which condition is most often missing when Care Groups fade after a project?
 + A person in the health service with time to support the groups
-- Volunteers who are willing to go on with the visits
+- Volunteers who are willing to go on with the visits unpaid
 - Neighbors who are willing to go on attending the lessons
-- Pictures for the remaining lessons
+- Pictures and flipcharts for the lessons that remain to be taught
 ! Governments have found it hard to give a worker's time to this.
 MCQ[15.11]: How do Care Groups for long-term conditions differ from Care Groups for mothers, when a project ends?
 + People stay in care for life, so the readings, the medicine and the visits must go on
-- Nothing differs. The same plan serves for both
+- Nothing differs. A plan for ending that serves mothers' groups serves these as well
 - People with long-term conditions need no follow-up once they have been taught
-- Volunteers for long-term conditions never stop
+- Volunteers for long-term conditions are paid, so they go on when the project has left
 ! Nobody graduates, and the number in care grows.
 
 == practice | Practice: the last six months
@@ -187,72 +187,72 @@ Rwanda => Well-organized groups can still fade when policy changes around them
 
 MCQ[15.11]: What is the limit of this evidence for a project on high blood pressure and diabetes?
 + It all comes from programs for mothers and young children
-- It all comes from one country
+- It all comes from one country, where conditions were unusual
 - It was collected by the projects' own volunteers
-- There is no limit. It applies fully
+- There is no limit. It applies fully to this work as well
 ! No follow-up of Care Groups for long-term conditions was found. A project of this kind has to go back and count for itself.
 
 MCQ[15.11]: Which of these helps Care Groups continue?
 + Light work for volunteers
-- Twenty-five monthly households for each volunteer
-- A stipend that ends without warning
-- No contact with the clinic
+- Twenty-five monthly visits each
+- A stipend that ends suddenly
+- No link with the clinic
 ! Tired volunteers stop.
 
 MCQ[15.11]: What should Leader Neighbors be told at the start?
 + That the project will train them and will then end
 - That the project will stay as long as they work
-- That the best of them will be hired later
-- Nothing about what happens when it ends
+- That the best of them will be hired by the clinic later
+- Nothing yet about what happens when it ends
 ! Honesty at the start prevents disappointment at the end.
 
 MCQ[15.11]: What does a health service need in order to support Care Groups?
 + A person with time for it, as part of her duties
-- A new hospital in each district
-- A motorbike for each volunteer
-- Nothing
+- A new hospital in each district of the project
+- A motorbike for each Trainer and each volunteer
+- Nothing. Once trained, the groups need no support from it
 ! This is the condition most often missing.
 
 MCQ[15.11]: A program pays a stipend that nobody will be able to pay after the grant. What does this lesson advise?
 + Find out before the end what level of support partners can carry, move to that level, and watch what happens
-- Raise the stipend in the last months, as thanks
-- Say nothing until the last day
-- Ask the households to pay for each visit
+- Raise the stipend in the last months, as thanks, so that the Leader Neighbors leave the project with goodwill toward it
+- Say nothing about the stipend until the last day, so that no Leader Neighbor stops visiting before the end
+- Ask the households to pay the Leader Neighbor for each visit, in place of the stipend that the grant has paid
 ! Move to the level that can last while you are still there to see.
 
 MCQ[15.11]: Which condition applies to Care Groups for long-term conditions and has no parallel in a program that teaches with pictures alone?
 + The tools keep working: machines, batteries, test strips, tablets and the Register
-- The community values the volunteers
-- The work stays light
-- People were told the truth from the start
+- The community values the volunteers, and its leaders know who they are and what they do
+- The work stays light, within the hours and the number of households that were agreed
+- People were told the truth from the start, that the project would train them and leave
 ! Name the person and the budget before the project ends.
 
 MCQ[15.11]: Why is ending a program for long-term conditions harder than ending one for mothers and children?
 + People stay in care for life, and when visits stop some stop their medicine
-- Long-term conditions are less serious
-- Volunteers for long-term conditions are older
-- It is not harder
+- The volunteers for long-term conditions are older, and fewer of them can go on with visits
+- People with long-term conditions forget the lessons sooner than mothers of young children do
+- It is not harder. In both, people keep what they learned when the lessons come to an end
 ! Decide which contacts must not stop, and who will see that they go on.
 
 MCQ[15.11]: How can a group of people in care help after a project?
 + Its members walk, cook and remind one another about medicine, with very little help from outside
-- It takes the place of the clinic
-- It decides each member's medicine
-- It cannot help. Only staff can support people in care
+- It takes the place of the clinic for routine checks, so that members need to travel there less often
+- It agrees each member's medicine and dose, drawing on what the members have learned from one another
+- It cannot help. Only trained staff can support people in care once a project has come to its end
 ! In Ghana the congregations are asked to host such groups.
 
 MCQ[15.11]: What should happen in each community at the end of a project?
 + A public ceremony, and a clear word on whom the Leader Neighbors and the people in care now turn to
-- Nothing
-- The tablets are collected without a word
-- The Leader Neighbors are thanked and told that their work has ended
+- Nothing in public. The visits simply stop, so that nobody is troubled or saddened by a formal ending
+- The tablets and machines are collected from the Leader Neighbors, and the reason is explained later
+- The Leader Neighbors are thanked in private, and told that their work has ended with the project
 ! Celebrate what was achieved, and say what happens next.
 
 MCQ[15.11]: The health service can support a meeting with the Trainers once a month, and no more. What should the project do?
 + Accept it, and plan around it. A lighter program that lasts is better than a full one that stops
-- Insist on the full program. Nothing should be changed for a handover
-- Give up on the handover
-- Pay the nurses a top-up from the project's last funds
+- Insist on the full program. Nothing should be changed for a handover, or the results will be lost
+- Give up on the handover. A service that offers so little cannot keep Care Groups going at all
+- Pay the nurses a top-up from the project's last funds, so that they agree to do more for a time
 ! Adjust the program to what the health service can carry.
 
 == jobaid | Job aid

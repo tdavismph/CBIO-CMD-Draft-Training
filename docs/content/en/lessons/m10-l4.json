@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "Yes. 41 is more than 33, and both were measured in the same way",
+"t": "Yes. 41 is more than 33, and both figures were measured in the same way by the same survey",
 "ok": false
 },
 {
-"t": "No. With so few answers, the true figure has probably fallen",
+"t": "No. With so few answers, the true figure has probably fallen since the start",
 "ok": false
 },
 {
-"t": "Yes. It has improved by exactly eight points",
+"t": "Yes. It has improved by exactly eight points, and the larger second survey proves it",
 "ok": false
 }
 ]
@@ -335,15 +335,15 @@
 "ok": true
 },
 {
-"t": "Nothing can be said from two surveys",
+"t": "Nothing can be said, because two surveys are too few to compare",
 "ok": false
 },
 {
-"t": "Added salt has risen",
+"t": "Adding salt has become more common since the baseline",
 "ok": false
 },
 {
-"t": "The baseline figure was wrong",
+"t": "The ranges overlap, so the fall may be no more than chance",
 "ok": false
 }
 ]
@@ -645,15 +645,15 @@
 "ok": true
 },
 {
-"t": "Nothing can be said from two surveys alone",
+"t": "Nothing can be said, because two surveys alone are too few to compare",
 "ok": false
 },
 {
-"t": "The change is exactly 42 points, with no doubt",
+"t": "The change is exactly 42 points, with no doubt at all",
 "ok": false
 },
 {
-"t": "The program is proven to have caused the change",
+"t": "The change is real, and the program is proven to have caused it",
 "ok": false
 }
 ]
@@ -671,15 +671,15 @@
 "ok": true
 },
 {
-"t": "That the survey is wrong and should be repeated",
+"t": "That the survey is wrong and should be repeated with a new sample, because the records cover everyone and the survey only a few",
 "ok": false
 },
 {
-"t": "That the records are wrong and should be deleted",
+"t": "That the records are wrong and should be deleted, because a survey by independent interviewers is always right",
 "ok": false
 },
 {
-"t": "Nothing. Records and surveys never agree",
+"t": "Nothing of use: records and surveys measure in different ways, so their figures can never be expected to agree",
 "ok": false
 }
 ]
@@ -697,15 +697,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure measured in the past 12 months",
+"t": "Blood pressure measured by a health worker in the past 12 months",
 "ok": false
 },
 {
-"t": "Names at least two signs of a stroke",
+"t": "Knows that too much salt can cause health problems",
 "ok": false
 },
 {
-"t": "Controlled, among those on treatment",
+"t": "Blood pressure controlled, among those on treatment",
 "ok": false
 }
 ]
@@ -723,7 +723,7 @@
 "ok": true
 },
 {
-"t": "National figures are always less exact than a project's own survey",
+"t": "National figures are always less exact than a project's own survey of its area",
 "ok": false
 },
 {
@@ -749,15 +749,15 @@
 "ok": true
 },
 {
-"t": "Eighty-one in a hundred know that salt is harmful",
+"t": "Eighty-one in a hundred adults know that too much salt can cause health problems, which is the highest result",
 "ok": false
 },
 {
-"t": "A result that has no denominator",
+"t": "A percentage that looks very poor but is reported with no denominator, so nobody knows how many people answered",
 "ok": false
 },
 {
-"t": "The highest result in the table",
+"t": "The result that rests on the most answers, because it has the narrowest range and is the most certain of all",
 "ok": false
 }
 ]
@@ -775,15 +775,15 @@
 "ok": true
 },
 {
-"t": "People were not telling the truth about what they know",
+"t": "People were not telling the truth about what they know, so the figure for knowledge must be set aside",
 "ok": false
 },
 {
-"t": "The survey made an error",
+"t": "The interviewers made an error somewhere, because the two figures cannot both be true of the same people",
 "ok": false
 },
 {
-"t": "Salt is not a problem here",
+"t": "Salt is not a problem here, because most people already know the harm that it can do",
 "ok": false
 }
 ]
@@ -801,15 +801,15 @@
 "ok": true
 },
 {
-"t": "Teach it again, more often",
+"t": "Teach it again, more often, at every home visit",
 "ok": false
 },
 {
-"t": "Remove it from the indicators",
+"t": "Remove it from the project's list of indicators",
 "ok": false
 },
 {
-"t": "Repeat the KPC next month",
+"t": "Repeat the whole KPC survey in the next month",
 "ok": false
 }
 ]
@@ -827,15 +827,15 @@
 "ok": true
 },
 {
-"t": "Do one for every indicator, before services begin",
+"t": "Do one for every poor result, before services begin, so that nothing is missed",
 "ok": false
 },
 {
-"t": "Never do them. The KPC gives the reasons",
+"t": "Never do them. The KPC survey already gives the reasons for each result",
 "ok": false
 },
 {
-"t": "Leave them to the funder's own researchers",
+"t": "Leave them to the funder's own researchers, who have the skills and the time",
 "ok": false
 }
 ]
@@ -857,11 +857,11 @@
 "ok": false
 },
 {
-"t": "A new set of questions",
+"t": "A new set of KPC questions",
 "ok": false
 },
 {
-"t": "A second, fuller census",
+"t": "A second and fuller census",
 "ok": false
 }
 ]

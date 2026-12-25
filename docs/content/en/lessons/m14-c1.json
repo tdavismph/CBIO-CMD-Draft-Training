@@ -50,7 +50,7 @@
 "icon": "warning"
 },
 {
-"t": "Salt in the food",
+"t": "Salt in the food that the family cooks every day",
 "ok": false,
 "icon": "talk"
 }
@@ -68,7 +68,7 @@
 ]
 },
 "cap": "What comes first?",
-"nar": "First, try a question. It is fine to get it wrong.\nYou arrive for a visit. What do you ask about first? Tap one answer.\nThe first answer is: salt in the food. The second answer is: warning signs, such as chest pain or a weak arm."
+"nar": "First, try a question. It is fine to get it wrong.\nYou arrive for a visit. What do you ask about first? Tap one answer.\nThe first answer is: salt in the food that the family cooks every day. The second answer is: warning signs, such as chest pain or a weak arm."
 },
 {
 "id": "s03",
@@ -141,7 +141,7 @@
 "icon": "check"
 },
 {
-"t": "One time",
+"t": "One time, if the person sat and rested",
 "ok": false,
 "icon": "cross"
 }
@@ -159,7 +159,7 @@
 ]
 },
 "cap": "How many readings?",
-"nar": "Here is a question.\nHow many times do you take the blood pressure at a visit? Tap one answer.\nThe first answer is: one time. The second answer is: two times, and a third if the tablet asks."
+"nar": "Here is a question.\nHow many times do you take the blood pressure at a visit? Tap one answer.\nThe first answer is: one time, if the person sat and rested. The second answer is: two times, and a third if the tablet asks."
 },
 {
 "id": "s08",
@@ -219,7 +219,7 @@
 "icon": "clinic"
 },
 {
-"t": "Yes, take two",
+"t": "Yes, take two today, because your head is aching",
 "ok": false,
 "icon": "cross"
 }
@@ -262,7 +262,7 @@
 ]
 },
 "cap": "Should I take two tablets?",
-"nar": "Here are two questions.\nA man says: my head aches today. Should I take two tablets? What do you say? Tap one answer.\nThe first answer is: yes, take two. The second answer is: that is for the clinic to decide. Take it as they told you."
+"nar": "Here are two questions.\nA man says: my head aches today. Should I take two tablets? What do you say? Tap one answer.\nThe first answer is: yes, take two today, because your head is aching. The second answer is: that is for the clinic to decide. Take it as they told you."
 },
 {
 "id": "s12",
@@ -310,12 +310,12 @@
 "icon": "heart"
 },
 {
-"t": "Every home on your list",
+"t": "Every home on your list, so that not one person is left out",
 "ok": false,
 "icon": "houses"
 },
 {
-"t": "No home",
+"t": "No home. Each home is visited three times a year only",
 "ok": false,
 "icon": "cross"
 }
@@ -335,12 +335,12 @@
 "icon": "calendar"
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes. You check again next time",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "The family leaves the project",
+"t": "The home leaves your list and the clinic takes over",
 "ok": false,
 "icon": "road"
 }
@@ -360,12 +360,12 @@
 "icon": "warning"
 },
 {
-"t": "Talk about salt",
+"t": "Greet, and talk about salt in the food",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "Ask to see the medicine",
+"t": "Greet, and ask to see the medicine",
 "ok": false,
 "icon": "clinic"
 }
@@ -385,12 +385,12 @@
 "icon": "check"
 },
 {
-"t": "Standing, just after walking",
+"t": "Standing by the door, just after walking home",
 "ok": false,
 "icon": "road"
 },
 {
-"t": "Any way, while telling you a story",
+"t": "Any way they like, while telling you their story",
 "ok": false,
 "icon": "talk"
 }
@@ -410,7 +410,7 @@
 "icon": "cross"
 },
 {
-"t": "Every day",
+"t": "Yes, every day",
 "ok": false,
 "icon": "check"
 }
@@ -430,12 +430,12 @@
 "icon": "listen"
 },
 {
-"t": "Read all the messages aloud",
+"t": "Read all the messages aloud, from the top",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "Give the tablet to the person",
+"t": "Give the tablet to the person to read",
 "ok": false,
 "icon": "book"
 }
@@ -455,12 +455,12 @@
 "icon": "family"
 },
 {
-"t": "Only the person",
+"t": "Only the person who is in care",
 "ok": false,
 "icon": "person"
 },
 {
-"t": "The neighbors",
+"t": "The son, as head of the home",
 "ok": false,
 "icon": "houses"
 }
@@ -480,12 +480,12 @@
 "icon": "clinic"
 },
 {
-"t": "Choose one to stop",
+"t": "Choose one to stop, the one that makes them feel unwell",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Say to stop them all",
+"t": "Say to stop them all until they feel well again",
 "ok": false,
 "icon": "sun"
 }
@@ -523,5 +523,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1027
+"words": 1045
 }

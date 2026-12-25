@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "Almost all of it is spent on monthly salaries",
+"t": "Almost all of it is spent every month, on things such as salaries, stipends, airtime and local transport for the staff",
 "ok": false
 },
 {
-"t": "Almost all of it is spent on medicines",
+"t": "More than half of it is spent on medicines, month after month, for the people found to have high blood pressure",
 "ok": false
 },
 {
-"t": "Equal amounts are spent in every month",
+"t": "About the same amount is spent in every month, because the costs are spread evenly from the first month to the last",
 "ok": false
 }
 ]
@@ -365,15 +365,15 @@
 "ok": true
 },
 {
-"t": "A second set of tablets, a second set of machines and a third survey",
+"t": "A second set of tablets, a second set of blood pressure machines for every worker, and a third household survey",
 "ok": false
 },
 {
-"t": "Salaries for the clinic's doctors and the price of all medicines",
+"t": "Salaries for the nurses and the clinic's staff, and the price of the medicines for every referred patient",
 "ok": false
 },
 {
-"t": "Nothing is missing",
+"t": "Nothing is missing, since a budget with equipment, stipends, training and surveys covers the whole project",
 "ok": false
 }
 ]
@@ -391,15 +391,15 @@
 "ok": true
 },
 {
-"t": "The partner is right, and nothing needs to be added",
+"t": "The partner is right: the cash budget shows the whole cost of the service, so a district needs that amount and nothing more",
 "ok": false
 },
 {
-"t": "The cash budget is too small because the volunteers are overpaid",
+"t": "The cash budget is small because volunteers do the work of nurses, so a district that copies it needs no clinic staff of its own",
 "ok": false
 },
 {
-"t": "Districts cannot run projects of this kind",
+"t": "A district cannot copy a project of this kind at all, because only an organization from outside can pay stipends and buy equipment",
 "ok": false
 }
 ]
@@ -483,15 +483,15 @@
 "ok": true
 },
 {
-"t": "Staff are not important in this kind of project",
+"t": "The stipends in the example are set too low and would be doubled in a real project",
 "ok": false
 },
 {
-"t": "The calculator contains an error",
+"t": "The calculator counts the Leader Neighbors but leaves out the Trainers by mistake",
 "ok": false
 },
 {
-"t": "Volunteers buy their own tablets",
+"t": "The volunteers buy their own tablets and blood pressure machines with their stipends",
 "ok": false
 }
 ]
@@ -509,15 +509,15 @@
 "ok": true
 },
 {
-"t": "The same",
+"t": "About the same, because stipends and running costs are paid in every month",
 "ok": false
 },
 {
-"t": "Much more, because stipends double each year",
+"t": "Much more, because stipends double and the tablets are replaced each year",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Almost nothing, because the health service takes over all costs after one year",
 "ok": false
 }
 ]
@@ -624,15 +624,15 @@
 "ok": true
 },
 {
-"t": "The colour of the chart",
+"t": "The chart of cost categories, to see that stipends and staff are the largest group, as in the example for Ghana",
 "ok": false
 },
 {
-"t": "The date on your computer",
+"t": "The reserve, to see that the percentage is high enough to cover every cost that the budget may have left out",
 "ok": false
 },
 {
-"t": "Nothing. The total is all that matters",
+"t": "Nothing. The total is what the funder reads, so the numbers of staff and equipment behind it can be checked later",
 "ok": false
 }
 ]
@@ -650,15 +650,15 @@
 "ok": true
 },
 {
-"t": "Leave it out, since the calculator does not have it",
+"t": "Leave it out, since a cost that the calculator does not list is not needed",
 "ok": false
 },
 {
-"t": "Take the money from the reserve",
+"t": "Pay it from the reserve, which is there for anything the budget did not list",
 "ok": false
 },
 {
-"t": "Cancel the training",
+"t": "Drop the per diems, and ask the staff to meet their own costs on the days of the training",
 "ok": false
 }
 ]
@@ -676,15 +676,15 @@
 "ok": true
 },
 {
-"t": "Nothing. People can stay unconfirmed",
+"t": "Nothing. A raised result from the Promoter's meter is enough to diagnose diabetes",
 "ok": false
 },
 {
-"t": "Remove blood sugar testing from the clinic",
+"t": "Switch off blood sugar testing, since a test that insurance does not pay cannot be used",
 "ok": false
 },
 {
-"t": "Ask volunteers to confirm diabetes at home",
+"t": "Ask the Leader Neighbors to confirm diabetes at home with a second test from the meter",
 "ok": false
 }
 ]
@@ -702,15 +702,15 @@
 "ok": true
 },
 {
-"t": "Stipends paid to Trainers by the project",
+"t": "The stipends and transport allowance the project pays to Trainers",
 "ok": false
 },
 {
-"t": "Tablets bought by the project",
+"t": "The tablets the project buys for the Leader Neighbors",
 "ok": false
 },
 {
-"t": "Enumerators hired for the census",
+"t": "The enumerators the project hires and trains for the census",
 "ok": false
 }
 ]

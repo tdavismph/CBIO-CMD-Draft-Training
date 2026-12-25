@@ -166,21 +166,21 @@ V: icon | question
 N: Two years have passed. Choose the best sentence for the report, then answer two questions.
 MCQ[8.7]: At the census, 30 of 300 people counted as having high blood pressure were under control. Two years later the records show 140 of 380. Which sentence should the report use?
 + "Control among adults counted as having high blood pressure rose from 30 of 300 (10 percent) at the census to 140 of 380 (37 percent) two years later. We cannot say how much of this change is due to the project."
-- "The project raised control by 27 percent."
-- "The project controlled the blood pressure of 140 people and prevented their strokes."
-- "Control is now 37 percent, the best in the district."
-! The first gives the number, the "out of" and the percentage for both dates, and states the limit. The rise is 27 points, not 27 percent, and a before and after cannot prove the cause.
+- "The project raised control among adults counted as having high blood pressure by 27 percent in two years, from 10 percent at the census to 37 percent now. This rise is the result of the home visits."
+- "The project brought the blood pressure of 140 people under control in two years, up from 30 at the census. By doing so it prevented the strokes that these 140 people would otherwise have had."
+- "Control among adults counted as having high blood pressure is now 37 percent, two years after the census. This is the best figure in the district, and other areas would reach it in the same way."
+! The best sentence gives the number, the "out of" and the percentage for both dates, and states the limit. The rise is 27 points, not 27 percent, and a before and after cannot prove the cause.
 MCQ[8.7]: A draft says: "Among the 180 people with a first raised reading, the average upper number fell from 156 at the census to 144 at their next visit, before any treatment. This shows that our counselling works." What is the main problem?
 + People picked for a high reading tend to read lower next time whatever is done, so the fall cannot be credited to counselling
-- The fall is too small to matter
-- Counselling is not part of the project
-- The upper number should not be averaged
+- The fall in the upper number is too small to matter for a person's health, so it is not worth reporting at all
+- Counselling is the work of the clinic and not of the project, so the fall has to be credited to the clinic's staff
+- The upper number of many people cannot be averaged, so the draft has to give each person's two readings one by one
 ! This is the first trap. Use the second reading as the starting point, and judge the project by the cascade for the whole population.
 MCQ[8.7]: The Register's report shows "modelled major cardiovascular events averted: 6 (3 to 9)". How should a coordinator present this?
 + As an estimate from a model, calculated from the fall in blood pressure and the results of large trials, with its range and its source
-- As six strokes that the project counted and prevented
-- As proof that deaths fell in the area
-- It should be hidden from the community
+- As six strokes, heart attacks or cases of heart failure that the project counted in its records and prevented in this area over the two years
+- As proof that deaths and strokes fell in the area during the project, shown as a single figure with the range left out
+- As a figure for the funder and the district only, kept out of what is shown to the community, who may misread a model
 ! Modelling is a sound way to express what a fall in blood pressure is worth. Say that it is a model, give the range, and cite the source.
 
 == whatif | What if?
@@ -195,9 +195,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[8.4]: Why turn the baseline percentages into numbers of people?
 + Volunteers, nurses and clinics plan their work in people, visits and weeks
-- Percentages are not allowed in reports
-- Counts are easier to compare between areas
-- Funders do not understand percentages
+- Percentages are not accepted in reports to the district or the funder
+- Counts are easier than percentages to compare between areas and years
+- A percentage is less exact than a count, and is often worked out wrongly by hand
 ! Use percentages to judge and counts to plan.
 
 CALC[8.4]: At a census, 400 people are counted as having high blood pressure. 160 have been told, and 100 take medicine. How many have a raised reading and have never been told?
@@ -210,9 +210,9 @@ CALC[8.4]: A project expects to refer 240 people. The clinic can take 12 new pat
 
 MCQ[8.4]: In what order are people sent to the clinic when referrals must be paced?
 + Urgent referrals at once; then people already diagnosed; then the newly confirmed
-- In the order of house numbers
-- Youngest first
-- Those who ask most often first
+- In the order of house numbers, so that every Neighbor Group has the same wait
+- Urgent referrals at once; then the newly confirmed; then people already diagnosed
+- People who ask most often first; then the oldest; then everyone else by age
 ! Urgent referrals are never held back. People already diagnosed need no second reading.
 
 CALC[8.4]: An area has 520 households to visit every month and 40 Leader Neighbors. What is the average monthly list?
@@ -221,9 +221,9 @@ CALC[8.4]: An area has 520 households to visit every month and 40 Leader Neighbo
 
 MCQ[8.4]: The average monthly list is 10 households, and one Leader Neighbor has 19. What should happen?
 + Act before visits begin: more support from her Trainer, or a few households moved to the group next door by the Administrator
-- Nothing. The average is under the limit
-- She should visit only the first 15 and ignore the rest
-- She should be replaced
+- Nothing needs to change: the average list is under the limit of 15, and other Leader Neighbors have fewer households
+- Tell her to visit the first 15 households every month, and to see the others only at the screening visits
+- Wait and see: if she falls behind after some months, replace her with a neighbor who has more free time
 ! The limit applies to each Leader Neighbor. A list that cannot be finished ends with a volunteer who stops.
 
 CALC[8.6]: The target is 70 percent aware. 500 people are counted as having high blood pressure, and 200 know. How many more must be found and told to reach the target?
@@ -232,30 +232,30 @@ CALC[8.6]: The target is 70 percent aware. 500 people are counted as having high
 
 MCQ[8.7]: What can a comparison of the cascade before and after show by itself?
 + How the cascade changed in this area, and whether the targets were met
-- That the project caused all of the change
-- That strokes and deaths fell
-- That any other area would change in the same way
+- That the project, and nothing else, caused all of the change that is seen
+- That strokes and deaths were counted and fell during the project
+- That any other area would change in the same way with the same work
 ! A baseline describes. To judge the cause, ask what else was happening and what national figures show.
 
 MCQ[8.7]: Why should change in blood pressure be measured from a person's second reading and not from the reading that put them on the list?
 + People picked for a high reading tend to read lower next time even with no treatment
-- The first reading is always wrong
-- The second reading is always higher
-- The Register cannot store first readings
+- The first reading is taken by an enumerator and is always wrong, whoever is measured
+- The second reading is always higher than the first, which makes the project look more modest
+- The Register stores only the latest reading of a person, so the first one is lost after a month
 ! Starting from the selecting reading makes every project look better than it is.
 
 MCQ[8.7]: Why does the Ghana project repeat its survey at the end with enumerators and the same method?
 + So that the end is measured in the same way as the start, apart from the volunteers' own records
-- Because volunteers cannot measure blood pressure
-- Because the census must be done every year
-- To give the enumerators more work
+- Because Leader Neighbors are not allowed to measure blood pressure after the first year of visits
+- Because the census of every household has to be done again each year, with new house numbers
+- So that the enumerators stay employed until the end and can replace volunteers who stop
 ! Readings by a familiar volunteer may be lower for that reason alone. The survey gives an independent figure to set beside the records.
 
 MCQ[8.7]: Which line belongs in an honest final report?
 + "We cannot say how much of this change is due to the project."
-- "No other factor could explain this change."
-- "The limits of this study are not worth listing."
-- "Control rose in every household."
+- "No factor other than the project could explain this change."
+- "The limits of this comparison are too small to be worth listing."
+- "Control rose in every household that a Leader Neighbor visited."
 ! Limits that you state yourself are part of the result, and they make the rest more credible.
 
 == jobaid | Job aid

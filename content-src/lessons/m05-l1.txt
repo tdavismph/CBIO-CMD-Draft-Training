@@ -28,9 +28,9 @@ Think about a small project like the one in Ghana. Nurses are paid by the health
 Which statement about its budget do you think is true?
 MCQ[5.1]: In a short project where nurses and clinical care are paid by others, which is true of the project's own budget?
 + More than half of it is spent once, at the start, on things such as equipment, the census, training and the first survey
-- Almost all of it is spent on monthly salaries
-- Almost all of it is spent on medicines
-- Equal amounts are spent in every month
+- Almost all of it is spent every month, on things such as salaries, stipends, airtime and local transport for the staff
+- More than half of it is spent on medicines, month after month, for the people found to have high blood pressure
+- About the same amount is spent in every month, because the costs are spread evenly from the first month to the last
 ! In the calculator's example for a cardiometabolic disease project, a little over half of the cash budget is spent once. A short project with low-paid volunteers and borrowed nurses is heavy at the start.
 
 == teach | What the budget is made of
@@ -164,15 +164,15 @@ V: icon | question
 N: A colleague shows you her first budget. Read the list and decide what is missing.
 MCQ[5.5]: A budget for a project like Ghana's lists: tablets, blood pressure machines, stipends for Trainers, the first training, community meetings, and two household surveys. The project will test blood sugar and will pay Leader Neighbors a small stipend. Which group of items is missing?
 + Leader Neighbor stipends, the census, blood sugar testing supplies with confirmatory tests, and a reserve
-- A second set of tablets, a second set of machines and a third survey
-- Salaries for the clinic's doctors and the price of all medicines
-- Nothing is missing
+- A second set of tablets, a second set of blood pressure machines for every worker, and a third household survey
+- Salaries for the nurses and the clinic's staff, and the price of the medicines for every referred patient
+- Nothing is missing, since a budget with equipment, stipends, training and surveys covers the whole project
 ! The census is a task with its own costs. Testing needs meters, strips and safe disposal, and raised results need a confirmatory test. Stipends for 48 or more people over a year are a large line. A reserve protects the last months. The clinic's staff and medicines are support in kind, not cash lines.
 MCQ[5.1]: A partner says: "This project serves 4,500 people for a very small cash budget. Any district could copy it for the same amount." What should you point out?
 + The cash budget leaves out the nurses, the clinic's care and the medicines, which others pay for; a district that copies it must have those too
-- The partner is right, and nothing needs to be added
-- The cash budget is too small because the volunteers are overpaid
-- Districts cannot run projects of this kind
+- The partner is right: the cash budget shows the whole cost of the service, so a district needs that amount and nothing more
+- The cash budget is small because volunteers do the work of nurses, so a district that copies it needs no clinic staff of its own
+- A district cannot copy a project of this kind at all, because only an organization from outside can pay stipends and buy equipment
 ! Support in kind is shown apart from the cash total. It is real cost carried by someone, and a copy of the project needs it as much as the original.
 
 == whatif | What if?
@@ -194,16 +194,16 @@ MCQ[5.1]: In the calculator's example for a cardiometabolic disease project, abo
 
 MCQ[5.1]: In the cardiometabolic example, stipends and staff are the largest group, at about 36 percent of the cash budget. Why would the share for people be far larger if everything were counted?
 + The nurses and clinic staff are paid by others and are outside the cash budget
-- Staff are not important in this kind of project
-- The calculator contains an error
-- Volunteers buy their own tablets
+- The stipends in the example are set too low and would be doubled in a real project
+- The calculator counts the Leader Neighbors but leaves out the Trainers by mistake
+- The volunteers buy their own tablets and blood pressure machines with their stipends
 ! Once the value of the nurses' time and the clinic's work is counted, people are far the largest part.
 
 MCQ[5.1]: What does a second year of the same project cost, compared with the first?
 + Much less, because equipment, the census and first training are not repeated
-- The same
-- Much more, because stipends double each year
-- Nothing
+- About the same, because stipends and running costs are paid in every month
+- Much more, because stipends double and the tablets are replaced each year
+- Almost nothing, because the health service takes over all costs after one year
 ! Costs that come once fall in the first year. This is a strong argument for continuing a project that works.
 
 MATCH[5.1]: Match each column of the calculator to what it holds.
@@ -230,30 +230,30 @@ CALC[5.2]: A project has 50 Leader Neighbors, 8 Trainers, 2 Promoters and 1 fiel
 
 MCQ[5.2]: Before you look at any total in the calculator, what should you check?
 + The box "Program shape", to see that the numbers of households, Leader Neighbors, Trainers and equipment match your own structure
-- The colour of the chart
-- The date on your computer
-- Nothing. The total is all that matters
+- The chart of cost categories, to see that stipends and staff are the largest group, as in the example for Ghana
+- The reserve, to see that the percentage is high enough to cover every cost that the budget may have left out
+- Nothing. The total is what the funder reads, so the numbers of staff and equipment behind it can be checked later
 ! A total built on the wrong structure is wrong. Check the people and equipment first.
 
 MCQ[5.5]: Your project will pay per diems to staff who travel to the central training. The calculator has no line for per diems. What do you do?
 + Add a line after download, with the number of people, the days and your own rate
-- Leave it out, since the calculator does not have it
-- Take the money from the reserve
-- Cancel the training
+- Leave it out, since a cost that the calculator does not list is not needed
+- Pay it from the reserve, which is there for anything the budget did not list
+- Drop the per diems, and ask the staff to meet their own costs on the days of the training
 ! The calculator is a starting point. Lines it lacks are added in the spreadsheet, as the third lesson shows.
 
 MCQ[5.5]: Health insurance in your country pays for medicines but not for the laboratory test that confirms diabetes. What follows for the budget?
 + Add a line for confirmatory tests, or people with raised results will not be diagnosed
-- Nothing. People can stay unconfirmed
-- Remove blood sugar testing from the clinic
-- Ask volunteers to confirm diabetes at home
+- Nothing. A raised result from the Promoter's meter is enough to diagnose diabetes
+- Switch off blood sugar testing, since a test that insurance does not pay cannot be used
+- Ask the Leader Neighbors to confirm diabetes at home with a second test from the meter
 ! The Ghana project pays for the confirmatory test for this reason. Always ask what insurance covers.
 
 MCQ[5.5]: Which of these is support in kind, not a cash line?
 + The salary of a health service nurse who acts as Promoter
-- Stipends paid to Trainers by the project
-- Tablets bought by the project
-- Enumerators hired for the census
+- The stipends and transport allowance the project pays to Trainers
+- The tablets the project buys for the Leader Neighbors
+- The enumerators the project hires and trains for the census
 ! Support in kind is what the project uses without paying for it. It is shown apart from the cash total.
 
 == jobaid | Job aid

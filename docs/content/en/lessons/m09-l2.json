@@ -57,7 +57,7 @@
 "ok": true
 },
 {
-"t": "Yes. 250 adults is a large number for one nurse in a year",
+"t": "Yes. 250 adults is a large number for one nurse to check in a year",
 "ok": false
 },
 {
@@ -65,7 +65,7 @@
 "ok": false
 },
 {
-"t": "Yes, as long as it is more than in the year before",
+"t": "Yes, as long as it is more than she checked in the year before",
 "ok": false
 }
 ]
@@ -283,15 +283,15 @@
 "ok": true
 },
 {
-"t": "The program is a success, since more visits were made than planned",
+"t": "The program is doing well, since more home visits were made than had been planned",
 "ok": false
 },
 {
-"t": "The census counted too many households",
+"t": "The census counted too many households, so the plan was set too high",
 "ok": false
 },
 {
-"t": "Coverage matters less when the number of visits is above the plan",
+"t": "Coverage matters less in a quarter when the number of visits is above the plan",
 "ok": false
 }
 ]
@@ -323,15 +323,15 @@
 "ok": true
 },
 {
-"t": "\"Number of people who attended a lesson on salt in the past six months: 320, which is a good result\"",
+"t": "\"Number of people who attended a lesson on salt in the past six months: 320, which is a good result for the area\"",
 "ok": false
 },
 {
-"t": "\"Many adults attended one or more lessons on salt in the past six months\"",
+"t": "\"Many adults aged 35 or older attended one or more group lessons on salt in the past six months\"",
 "ok": false
 },
 {
-"t": "\"Lessons on salt were popular with adults in all Neighbor Groups this half-year\"",
+"t": "\"Lessons on salt were popular with adults aged 35 or older in all Neighbor Groups in the past six months\"",
 "ok": false
 }
 ]
@@ -375,15 +375,15 @@
 "ok": true
 },
 {
-"t": "Many adults were measured twice",
+"t": "Many of the adults were measured twice in the same year",
 "ok": false
 },
 {
-"t": "The census counted too many adults",
+"t": "The census counted too many adults aged 35 or older",
 "ok": false
 },
 {
-"t": "Nothing. Coverage can pass 100 percent in a good year",
+"t": "Nothing is wrong. Coverage can pass 100 percent in a good year",
 "ok": false
 }
 ]
@@ -519,15 +519,15 @@
 "ok": true
 },
 {
-"t": "The name of the indicator, its cost, and the date",
+"t": "The name of the indicator, its cost, and the date it was set",
 "ok": false
 },
 {
-"t": "The Neighbor Group, the health worker, and the month",
+"t": "The Neighbor Group, the health worker, and the month of the report",
 "ok": false
 },
 {
-"t": "The target, the result, and the reason for a gap",
+"t": "The target, the result, and the reason for any gap between them",
 "ok": false
 }
 ]
@@ -613,7 +613,7 @@
 "ok": true
 },
 {
-"t": "The number of staff",
+"t": "The number of staff needed to do the work",
 "ok": false
 },
 {
@@ -661,15 +661,15 @@
 "ok": true
 },
 {
-"t": "Because health results cannot be measured at all, so services and coverage take their place",
+"t": "Health results cannot be measured at all in any project, so services and coverage have to take their place",
 "ok": false
 },
 {
-"t": "Because funders judge a report by its length, and services and coverage add tables to it",
+"t": "Funders judge a report by its length, and services and coverage add more tables to it",
 "ok": false
 },
 {
-"t": "Because funders and ministries ignore health results, and ask only about services and coverage",
+"t": "Funders and ministries ignore health results, and ask only about services and coverage",
 "ok": false
 }
 ]

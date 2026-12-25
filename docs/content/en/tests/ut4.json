@@ -16,15 +16,15 @@
 "ok": true
 },
 {
-"t": "Nothing. \"Nobody home\" is correct",
+"t": "Nothing. \"Nobody home\" is correct for as long as the door is locked, and the record can be put right if the widow ever comes back",
 "ok": false
 },
 {
-"t": "She should be recorded as having died",
+"t": "She should be recorded as having died, since that is the only way the Register can take a person off the visit lists for good",
 "ok": false
 },
 {
-"t": "The household should be given to another Leader Neighbor",
+"t": "The household should be given to another Leader Neighbor, who may have more time to look for the widow at home in the evenings",
 "ok": false
 }
 ]
@@ -42,15 +42,15 @@
 "ok": true
 },
 {
-"t": "Stroke, since he had high blood pressure",
+"t": "Stroke, the likely cause",
 "ok": false
 },
 {
-"t": "Heart attack, since it is common",
+"t": "Heart attack, as is common",
 "ok": false
 },
 {
-"t": "She leaves the death unrecorded until a cause is found",
+"t": "She records no death yet",
 "ok": false
 }
 ]
@@ -68,15 +68,15 @@
 "ok": true
 },
 {
-"t": "Wait for her next monthly visit to the household",
+"t": "Record it at her next monthly visit to the household",
 "ok": false
 },
 {
-"t": "Wait for the Care Group meeting in ten days",
+"t": "Raise it at the Care Group meeting in ten days",
 "ok": false
 },
 {
-"t": "Nothing, since the hospital is treating him",
+"t": "Nothing, since the hospital keeps its own record of him",
 "ok": false
 }
 ]
@@ -110,15 +110,15 @@
 "ok": true
 },
 {
-"t": "That area has the best care",
+"t": "That area has the best care, and its Trainer can show the other three how it is done",
 "ok": false
 },
 {
-"t": "The differences are chance, and nothing need be done",
+"t": "The differences are chance, as small numbers vary, and so nothing need be done",
 "ok": false
 },
 {
-"t": "The other three areas are over-reporting",
+"t": "The other three areas are over-reporting, and their records need to be checked",
 "ok": false
 }
 ]
@@ -136,15 +136,15 @@
 "ok": true
 },
 {
-"t": "Remove him from the register",
+"t": "Remove him from the register, since seven months with no contact means he has left",
 "ok": false
 },
 {
-"t": "Assume he is well",
+"t": "Assume he is well, since a man in trouble would have come to his Leader Neighbor",
 "ok": false
 },
 {
-"t": "Wait for the survey at the end",
+"t": "Wait for the survey at the end of the project, when enumerators will go to his household",
 "ok": false
 }
 ]
@@ -162,15 +162,15 @@
 "ok": true
 },
 {
-"t": "Let the Leader Neighbor ask tomorrow",
+"t": "Let the Leader Neighbor ask tomorrow, since the family knows her and details are soon forgotten",
 "ok": false
 },
 {
-"t": "Skip the conversation, because the family is grieving",
+"t": "Skip the conversation with this family, who are still grieving, and learn from another death instead",
 "ok": false
 },
 {
-"t": "Send a written form to the family",
+"t": "Send a written form for the family to fill in when they are ready, so that nobody needs to call on them",
 "ok": false
 }
 ]
@@ -188,15 +188,15 @@
 "ok": true
 },
 {
-"t": "To decide who was at fault",
+"t": "To decide before the visit who was at fault, the Leader Neighbor, the clinic or the family, so that the review can say so plainly",
 "ok": false
 },
 {
-"t": "To prepare a list of the family's mistakes",
+"t": "To prepare a list of the family's mistakes, such as tablets not taken and clinic visits missed, and go through it with them point by point",
 "ok": false
 },
 {
-"t": "There is no reason to",
+"t": "There is no good reason to: the record may bias her, and she learns more by hearing the family's account with an open mind",
 "ok": false
 }
 ]
@@ -214,15 +214,15 @@
 "ok": true
 },
 {
-"t": "\"Yes. You waited too long.\"",
+"t": "\"Yes. You waited too long, and with a stroke the hours matter. We are telling every family this so that it does not happen again.\"",
 "ok": false
 },
 {
-"t": "\"It was the clinic's fault.\"",
+"t": "\"No. It was the clinic's fault and not yours. His care was not followed as it ought to have been, and we will tell them so.\"",
 "ok": false
 },
 {
-"t": "She says nothing and writes it down",
+"t": "She says nothing in reply, writes the widow's words on her form, and goes on to the next question about that night",
 "ok": false
 }
 ]
@@ -268,15 +268,15 @@
 "ok": true
 },
 {
-"t": "That families are careless",
+"t": "That the families in this area are careless about illness, and that every Leader Neighbor must warn her households firmly of what a night of delay can cost",
 "ok": false
 },
 {
-"t": "To hold more reviews before doing anything",
+"t": "To hold more reviews before doing anything, because six stories are too few to show a pattern, and an action chosen too early may be the wrong one",
 "ok": false
 },
 {
-"t": "To stop reviewing",
+"t": "To stop reviewing, because the same finding keeps coming back, and to put the nurses' time into second readings and open referrals in its place",
 "ok": false
 }
 ]
@@ -294,15 +294,15 @@
 "ok": true
 },
 {
-"t": "A second reading in four months",
+"t": "A second reading at his next screening visit, about four months from now",
 "ok": false
 },
 {
-"t": "A routine referral today",
+"t": "A routine referral today, since one high reading shows the condition",
 "ok": false
 },
 {
-"t": "Nothing, since he feels well",
+"t": "Nothing this month, since he feels well and has no warning sign",
 "ok": false
 }
 ]
@@ -320,15 +320,15 @@
 "ok": true
 },
 {
-"t": "Yes, at once",
+"t": "Yes. A raised reading is always referred back",
 "ok": false
 },
 {
-"t": "Yes, as an emergency",
+"t": "Yes, as an emergency, since it is raised",
 "ok": false
 },
 {
-"t": "Only if she asks",
+"t": "Only if she asks for one at this visit",
 "ok": false
 }
 ]
@@ -360,15 +360,15 @@
 "ok": true
 },
 {
-"t": "Well done. Twenty-two visits is more than planned",
+"t": "Well done. Twenty-two visits is more than planned, and that is what the reports count",
 "ok": false
 },
 {
-"t": "She should make fewer visits",
+"t": "She should make fewer visits next month, so that she does not tire and give up",
 "ok": false
 },
 {
-"t": "Priority cards can wait until the screening visits are finished",
+"t": "Priority cards can wait until the screening visits are finished, as those people are already in care",
 "ok": false
 }
 ]
@@ -386,15 +386,15 @@
 "ok": true
 },
 {
-"t": "Nothing, because it passed and the reading is normal",
+"t": "Nothing more, because the signs passed and today's reading is normal",
 "ok": false
 },
 {
-"t": "A second reading next month",
+"t": "A second reading at next month's visit, to see whether anything has changed by then",
 "ok": false
 },
 {
-"t": "A routine referral for some time this month",
+"t": "A routine referral, so that the clinic sees him at some time this month",
 "ok": false
 }
 ]
@@ -412,15 +412,15 @@
 "ok": true
 },
 {
-"t": "It refers her back to the clinic as not taking her medicine",
+"t": "It refers her back to the clinic as a person not taking her medicine, so that the clinician can decide what to change",
 "ok": false
 },
 {
-"t": "It removes her from the monthly list",
+"t": "It removes her from the monthly list until the dispensary has the tablets again, since a visit cannot help her before then",
 "ok": false
 },
 {
-"t": "It tells her to borrow tablets",
+"t": "It tells her to borrow tablets from a relative or a neighbor until the dispensary has her own medicine again",
 "ok": false
 }
 ]
@@ -438,15 +438,15 @@
 "ok": true
 },
 {
-"t": "Yes, since he says he went",
+"t": "Yes. He says he went, and a Leader Neighbor who doubts a person's word will lose the trust that her visits depend on",
 "ok": false
 },
 {
-"t": "Yes, after one more week",
+"t": "Yes, after one more week, if the clinic has still found no record and he gives the same account when she asks him again",
 "ok": false
 },
 {
-"t": "No, and she should make a second referral",
+"t": "No. She makes a second referral the same day, so that the clinic sees him again and this time records the visit",
 "ok": false
 }
 ]
@@ -464,15 +464,15 @@
 "ok": true
 },
 {
-"t": "Explain again, more firmly, that salt is dangerous",
+"t": "Explain again, more firmly, that salt is dangerous for a man in care",
 "ok": false
 },
 {
-"t": "Tell him to cook for himself",
+"t": "Tell him to cook his own food from now on, apart from the family",
 "ok": false
 },
 {
-"t": "Stop raising the matter",
+"t": "Stop raising the matter with him, since the cooking is not his to decide",
 "ok": false
 }
 ]
@@ -506,15 +506,15 @@
 "ok": true
 },
 {
-"t": "Nothing. She can try",
+"t": "Nothing yet. Let her try for the first few months, and look at her load again if the reports show that visits are being missed",
 "ok": false
 },
 {
-"t": "Tell her to visit only the first 15",
+"t": "Tell her to visit only the first 15 households on her list each month, and to leave the other six for screening visits",
 "ok": false
 },
 {
-"t": "Tell her to make each visit shorter and skip the readings",
+"t": "Tell her to make each visit shorter, by leaving out the readings and the counselling, so that all 21 fit into her hours",
 "ok": false
 }
 ]
@@ -548,15 +548,15 @@
 "ok": true
 },
 {
-"t": "Report 80 percent and take no further step",
+"t": "Report 80 percent for the whole project and take no further step, since two of the three areas are at 90 or more",
 "ok": false
 },
 {
-"t": "Ask every area to work harder",
+"t": "Ask every area to work harder next month, so that no one area or Leader Neighbor is singled out",
 "ok": false
 },
 {
-"t": "Lower the target",
+"t": "Lower the target for monthly visits to a level that all three areas are able to reach this year",
 "ok": false
 }
 ]

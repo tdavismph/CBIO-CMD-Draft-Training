@@ -310,15 +310,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The score is 54 percent",
+"t": "Nothing. The score is 27 / 50, which is 54 percent, as she wrote",
 "ok": false
 },
 {
-"t": "She should have counted the steps that did not apply as yes",
+"t": "She left out 14 steps. Those that did not apply are counted as yes",
 "ok": false
 },
 {
-"t": "She should have divided 27 by 9",
+"t": "She used the wrong sum. The score is 27 divided by the 9 no answers",
 "ok": false
 }
 ]
@@ -450,15 +450,15 @@
 "ok": true
 },
 {
-"t": "Ask her neighbors to choose someone else in her place",
+"t": "Ask her neighbors to choose someone else to visit in her place",
 "ok": false
 },
 {
-"t": "Leave her alone, since she gives her time freely",
+"t": "Leave her alone, since she is a volunteer and gives her time freely",
 "ok": false
 },
 {
-"t": "Wait and see whether her score is better in six months",
+"t": "Wait and see whether her score is any better at the check in six months",
 "ok": false
 }
 ]
@@ -681,15 +681,15 @@
 "ok": true
 },
 {
-"t": "To make the arithmetic shorter for the supervisor",
+"t": "To make the arithmetic shorter and quicker for the supervisor",
 "ok": false
 },
 {
-"t": "So that every worker can reach 100 percent",
+"t": "So that every worker is able to reach a score of 100 percent",
 "ok": false
 },
 {
-"t": "Because the checklist counts each of them as a \"no\"",
+"t": "Because the checklist already counts each of them as a \"no\" answer",
 "ok": false
 }
 ]
@@ -707,15 +707,15 @@
 "ok": true
 },
 {
-"t": "The score is above target, so nothing needs to be said",
+"t": "The score is above target, so nothing needs to be said about that one step",
 "ok": false
 },
 {
-"t": "The checklist is wrong and should not be used",
+"t": "The checklist is wrong to give such a score, and it should not be used again",
 "ok": false
 },
 {
-"t": "She should be replaced before her next visit",
+"t": "She is careless, and must be replaced before she makes another visit",
 "ok": false
 }
 ]
@@ -751,11 +751,11 @@
 "ok": true
 },
 {
-"t": "With the score, as a percentage",
+"t": "With the score, and how far it is from the target",
 "ok": false
 },
 {
-"t": "With the most serious mistake",
+"t": "With the most serious mistake, so that it is not forgotten",
 "ok": false
 },
 {
@@ -821,11 +821,11 @@
 "ok": true
 },
 {
-"t": "The supervisor reads the list of faults once more",
+"t": "The supervisor reads the list of faults once more, so that none is forgotten",
 "ok": false
 },
 {
-"t": "She signs the checklist, and a warning if below target",
+"t": "She signs the checklist, and also a warning if she is below target",
 "ok": false
 },
 {
@@ -847,15 +847,15 @@
 "ok": true
 },
 {
-"t": "Five careless workers, who each need a warning",
+"t": "Five careless workers, who each need a warning from their Trainer",
 "ok": false
 },
 {
-"t": "A fault in the one worker who did not miss it",
+"t": "Five separate weaknesses, to be coached one worker at a time",
 "ok": false
 },
 {
-"t": "Nothing that a supervisor can act on",
+"t": "A chance result, which will most likely right itself next quarter",
 "ok": false
 }
 ]
@@ -873,15 +873,15 @@
 "ok": true
 },
 {
-"t": "Corrects each mistake at once, as it happens",
+"t": "Corrects each mistake at once, while the family is there",
 "ok": false
 },
 {
-"t": "Takes over the visit if the worker falters",
+"t": "Takes over the visit herself if the worker falters",
 "ok": false
 },
 {
-"t": "Talks with the neighbors about the worker",
+"t": "Talks quietly with the neighbors about the worker",
 "ok": false
 }
 ]
@@ -899,15 +899,15 @@
 "ok": true
 },
 {
-"t": "Whenever a step is done in the wrong order",
+"t": "Whenever a step of the checklist is left out or done in the wrong order",
 "ok": false
 },
 {
-"t": "When the visit is taking longer than planned",
+"t": "When the visit is taking much longer than planned, and other visits are waiting",
 "ok": false
 },
 {
-"t": "Never, whatever happens in the house",
+"t": "Never, whatever happens in the house, since the manual forbids any interruption",
 "ok": false
 }
 ]
@@ -929,11 +929,11 @@
 "ok": false
 },
 {
-"t": "Tells the family that the worker is being tested today",
+"t": "Tells the family that the worker is being tested today, and may make mistakes",
 "ok": false
 },
 {
-"t": "Opens the person's record and reads out the last readings",
+"t": "Opens the person's record, and reads out the last readings to the family",
 "ok": false
 }
 ]

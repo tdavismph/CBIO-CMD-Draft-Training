@@ -125,15 +125,15 @@
 "ok": true
 },
 {
-"t": "The claim is sound, because the fall was measured",
+"t": "The claim is sound, because the fall was measured on the same people with the same machine, so it shows what counselling did",
 "ok": false
 },
 {
-"t": "The fall proves that the machines were faulty",
+"t": "A fall this large before any treatment proves that the machines were faulty, so both readings must be left out",
 "ok": false
 },
 {
-"t": "Eleven points is too small to report",
+"t": "Eleven points is too small a fall to be worth reporting, so the sentence can be dropped and nothing said about the readings",
 "ok": false
 }
 ]
@@ -154,15 +154,15 @@
 "ok": true
 },
 {
-"t": "\"The project raised control by 25 percent.\"",
+"t": "\"The project raised control among adults with high blood pressure by 25 percent in two years, from 9 percent at the census to 34 percent. This rise is the result of our home visits.\"",
 "ok": false
 },
 {
-"t": "\"The project prevented 190 strokes.\"",
+"t": "\"At the census 45 adults had their blood pressure under control, and two years later 190 did. The project has therefore prevented 190 strokes among the adults counted as having high blood pressure.\"",
 "ok": false
 },
 {
-"t": "\"Control is now excellent in every household.\"",
+"t": "\"Control was poor at the census and is now excellent in every household of the area. Two years of home visits by the Leader Neighbors have brought high blood pressure under control.\"",
 "ok": false
 }
 ]
@@ -180,15 +180,15 @@
 "ok": true
 },
 {
-"t": "Set the community's complaints aside and concentrate on finding new cases",
+"t": "Set the community's complaints aside as matters for the clinic, and put the first effort into finding new cases, since that is the work a census-based program does best",
 "ok": false
 },
 {
-"t": "Give up home visits and build a clinic",
+"t": "Give up the home visits and use the staff and the means of the project to build a clinic nearer to the community, with its own stock of tablets",
 "ok": false
 },
 {
-"t": "Wait for a second survey before deciding",
+"t": "Wait for a second survey to confirm what people say about distance, waiting and cost, and choose no priority until its results have been studied",
 "ok": false
 }
 ]
@@ -206,15 +206,15 @@
 "ok": true
 },
 {
-"t": "Both areas should follow the same plan in the same order",
+"t": "Both areas should follow the same plan in the same order, so that their results can be compared fairly at the end of the project",
 "ok": false
 },
 {
-"t": "Neither area needs a plan until the losses are equal",
+"t": "The first work is the same in both: more lessons on salt and food, because lessons help everyone whatever the cascade shows",
 "ok": false
 },
 {
-"t": "The second area has no problem",
+"t": "The second area needs little work, because people there already know, and a person who knows will go for medicine in time",
 "ok": false
 }
 ]
@@ -232,15 +232,15 @@
 "ok": true
 },
 {
-"t": "Promise to do both by the end of the year",
+"t": "Promise to do both by the end of the year, to win the leaders' trust, and look for the means once the health work has begun",
 "ok": false
 },
 {
-"t": "Tell the leaders that such requests are not serious",
+"t": "Tell the leaders that such requests are not serious health matters, and that the meeting is only for high blood pressure and diabetes",
 "ok": false
 },
 {
-"t": "Ignore the requests and present the plan",
+"t": "Thank the leaders, say nothing more about the two requests, and go on to present the plan that the staff have prepared",
 "ok": false
 }
 ]
@@ -258,7 +258,7 @@
 "ok": true
 },
 {
-"t": "It passes all three",
+"t": "It passes all three, since more testing always helps",
 "ok": false
 },
 {
@@ -266,7 +266,7 @@
 "ok": false
 },
 {
-"t": "The tests do not apply to laboratory work",
+"t": "The three tests do not apply to laboratory work",
 "ok": false
 }
 ]
@@ -284,15 +284,15 @@
 "ok": true
 },
 {
-"t": "Nothing. Start everything at once",
+"t": "Nothing. Both interventions passed the three tests, so start everything at once and let the clinic catch up when the nurses return",
 "ok": false
 },
 {
-"t": "Everything. Cancel the home checks",
+"t": "Everything. Cancel the home checks for this year, because there is no use in finding people the clinic is not able to see",
 "ok": false
 },
 {
-"t": "Only the budget",
+"t": "Only the budget: the activities and their order stay as planned, and one month of waiting is added to the costs of the project",
 "ok": false
 }
 ]
@@ -310,15 +310,15 @@
 "ok": true
 },
 {
-"t": "\"Number of adults screened: 640, which exceeds the plan\"",
+"t": "\"Number of adults screened at home visits and at Neighbor Group meetings: 640, which is more than the plan asked for\"",
 "ok": false
 },
 {
-"t": "\"Many adults were screened this year\"",
+"t": "\"Many adults aged 35 or older had their blood pressure measured this year, and most Neighbor Groups took part in the screening\"",
 "ok": false
 },
 {
-"t": "\"Screening was well received in all Neighbor Groups\"",
+"t": "\"Screening was well received in all Neighbor Groups: 640 adults agreed to be measured and few refused\"",
 "ok": false
 }
 ]
@@ -352,15 +352,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The first area is doing better",
+"t": "Nothing. The first area is doing better and can teach the second",
 "ok": false
 },
 {
-"t": "The second area should be closed",
+"t": "The second area is doing poorly and its volunteers need more training",
 "ok": false
 },
 {
-"t": "Percentages cannot be used for control",
+"t": "Percentages cannot be used for control, only counts of people",
 "ok": false
 }
 ]
@@ -413,15 +413,15 @@
 "ok": true
 },
 {
-"t": "The same, in capital letters",
+"t": "The same, with a line added that every member of staff and every volunteer will be held to account for open referrals",
 "ok": false
 },
 {
-"t": "That referrals are important",
+"t": "That referrals are the most important activity of the project, and that all staff must give them their full attention each month",
 "ok": false
 },
 {
-"t": "Nothing. Plans cannot prevent this",
+"t": "Nothing different. A written plan cannot prevent this, since follow-up depends on the goodwill of each worker",
 "ok": false
 }
 ]
@@ -439,15 +439,15 @@
 "ok": true
 },
 {
-"t": "\"Improve referral\"",
+"t": "\"Improve referral from the home visit to the clinic for every person with a raised reading, in all Care Group areas\"",
 "ok": false
 },
 {
-"t": "\"Referrals should be better this year\"",
+"t": "\"Referrals should be much better by the end of month 12 than they are now, and referred people should be seen at the clinic quickly\"",
 "ok": false
 },
 {
-"t": "\"Work hard on referrals in all areas\"",
+"t": "\"Work hard on referrals in all areas, with the Trainers and the clinic, until most people reach the clinic in good time\"",
 "ok": false
 }
 ]
@@ -468,15 +468,15 @@
 "ok": true
 },
 {
-"t": "That the figure rests on 300 answers",
+"t": "That the figure rests on 300 answers, so it is precise to within a few points",
 "ok": false
 },
 {
-"t": "Nothing. The tablet worked it out",
+"t": "Nothing. The tablet worked the figure out, so it can be quoted as it stands",
 "ok": false
 },
 {
-"t": "That the other 273 people have no high blood pressure",
+"t": "That the other 273 people have no high blood pressure, so control in the area is better than it looks",
 "ok": false
 }
 ]
@@ -497,15 +497,15 @@
 "ok": true
 },
 {
-"t": "Interview his wife in his place",
+"t": "Interview his wife now, since she shares the household",
 "ok": false
 },
 {
-"t": "Interview the neighbor",
+"t": "Go next door and interview a neighbor of about the same age",
 "ok": false
 },
 {
-"t": "Record a refusal",
+"t": "Record a refusal and move on to the next household on the list",
 "ok": false
 }
 ]
@@ -557,15 +557,15 @@
 "ok": true
 },
 {
-"t": "Leader Neighbors cannot read",
+"t": "Leader Neighbors cannot read well enough to ask survey questions, and only health workers with a diploma can carry out a survey",
 "ok": false
 },
 {
-"t": "Home visits are too short",
+"t": "Home visits are too short for extra questions, and people in care would lose the time they need for their blood pressure reading",
 "ok": false
 },
 {
-"t": "The funder forbids surveys",
+"t": "The funder agreed to home visits and not to surveys, so asking survey questions at a visit would break the agreement",
 "ok": false
 }
 ]
@@ -586,15 +586,15 @@
 "ok": true
 },
 {
-"t": "Nothing. Two surveys can never be compared",
+"t": "Nothing. Two surveys of different samples of people can never be compared, so no rise can be claimed",
 "ok": false
 },
 {
-"t": "The rise is exactly 27 points and was caused by the project",
+"t": "The rise is exactly 27 points, and the survey shows that the project's lessons were the cause of it",
 "ok": false
 },
 {
-"t": "Knowledge has fallen",
+"t": "The ranges are too wide to judge, so knowledge of the signs may have stayed the same or even fallen",
 "ok": false
 }
 ]
@@ -615,15 +615,15 @@
 "ok": true
 },
 {
-"t": "Report 61 percent, because it is higher",
+"t": "Report 61 percent, because the records cover everyone on treatment and the survey covers only a sample of them",
 "ok": false
 },
 {
-"t": "Report 38 percent and delete the records",
+"t": "Report 38 percent as the true figure, because enumerators are independent, and remove the records' figure from the report",
 "ok": false
 },
 {
-"t": "Ignore the mark",
+"t": "Ignore the mark, because a gap between a sample and full records is expected, and report both figures without comment",
 "ok": false
 }
 ]
@@ -644,15 +644,15 @@
 "ok": true
 },
 {
-"t": "To more lessons saying that salt is harmful",
+"t": "To more lessons saying that salt is harmful, because six in ten adults still add it and salt raises blood pressure",
 "ok": false
 },
 {
-"t": "To a study of every result in the table",
+"t": "To a study of the reasons behind every result in the table, because no action is safe until each cause is understood",
 "ok": false
 },
 {
-"t": "To repeating the survey",
+"t": "To repeating the survey with a larger sample, because a figure of one in three is too uncertain to take to the district",
 "ok": false
 }
 ]
@@ -673,15 +673,15 @@
 "ok": true
 },
 {
-"t": "Teach the harm of salt more often",
+"t": "Teach the harm of salt more often and in more Neighbor Groups",
 "ok": false
 },
 {
-"t": "Drop salt from the plan",
+"t": "Drop salt from the plan, because people will not change it",
 "ok": false
 },
 {
-"t": "Start studies on ten behaviors at once",
+"t": "Start studies on ten behaviors at once, to save time later",
 "ok": false
 }
 ]

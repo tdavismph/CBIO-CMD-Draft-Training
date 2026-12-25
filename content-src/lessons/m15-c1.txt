@@ -22,10 +22,10 @@ V: icon | question
 C: Who teaches the families?
 N: First, try a question. It is fine to get it wrong.
 In a Care Group program, who teaches the lesson to each family? Tap one answer.
-The first answer is: a neighbor who lives close to the family. The second answer is: the doctor at the hospital.
+The first answer is: a neighbor who lives close to the family. The second answer is: the doctor who comes from the big hospital.
 MCQ[15.1]: In a Care Group program, who teaches the lesson to each family?
 + {volunteer} A neighbor who lives close to the family
-- {clinic} The doctor at the hospital
+- {clinic} The doctor who comes from the big hospital
 ! A neighbor who lives close by. She is known, and she comes often.
 
 == teach | Two groups
@@ -111,15 +111,15 @@ V: icon | question
 C: Something urgent.
 N: Here are two questions.
 A Leader Neighbor sends a man to the health facility for a warning sign. The next Care Group meeting is in one week. When does she tell her Trainer? Tap one answer.
-The first answer is: at the meeting next week. The second answer is: today, by phone. The third answer is: she does not tell her.
+The first answer is: at the meeting. The second answer is: today, by phone. The third answer is: she tells no one.
 MCQ[15.13]: A Leader Neighbor sends a man to the health facility for a warning sign. When does she tell her Trainer?
 + {phone} Today, by phone
-- {calendar} At the meeting next week
-- {cross} She does not tell her
+- {calendar} At the meeting
+- {cross} She tells no one
 ! Today. Urgent news does not wait for the meeting or for the tablet to connect.
 MCQ[15.1]: How often does a Care Group meet?
 + {calendar} Two times a month
-- {book} Once a year
+- {book} One time a month
 ! Two times a month. The first meeting is for the new lesson. The second is for referrals and problems.
 
 == whatif | What if?
@@ -137,47 +137,47 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[15.1]: What is a Care Group?
 + {group} A group of Leader Neighbors who meet with their Trainer
-- {clinic} A room in the health facility
+- {clinic} A group of sick people who meet with the nurse at the clinic
 ! About seven Leader Neighbors. They learn the lesson together, and each one teaches her own neighbors.
 
 MCQ[15.1]: Which of these is a Neighbor Group?
 + {houses} A group of homes close together, served by one Leader Neighbor
-- {group} All the nurses of the clinic
+- {group} A group of Leader Neighbors who meet with their Trainer
 ! About twenty-six homes. The adults chose their Leader Neighbor.
 
 MCQ[15.1]: Who chooses the Leader Neighbor?
 + {family} Her neighbors
-- {money} The person who pays most
+- {money} The people who pay
 ! Her neighbors choose her. People listen to someone they chose.
 
 MCQ[15.1]: How long is a Care Group meeting?
 + {sun} Two hours or less
-- {warning} All day
+- {warning} About half a day
 ! Two hours or less. Short meetings respect everyone's time.
 
 MCQ[15.1]: How does one lesson reach every home?
 + {volunteer} The Trainer teaches the Leader Neighbors, and each one teaches her neighbors
-- {road} The nurse walks to every home herself
+- {road} The nurse walks to every home herself, and she teaches each family there
 ! A few people are taught. They teach many.
 
 MCQ[15.1]: How many hours a week should a Leader Neighbor's work take?
 + {check} Six hours or less
-- {warning} Thirty hours
+- {warning} Thirty hours or more
 ! Six hours a week or less. If it takes more, she tells her Trainer.
 
 MCQ[15.13]: What happens at the second Care Group meeting of the month?
 + {listen} The group goes through every open referral and the problems of the month
-- {sun} Nothing. It is a rest day
+- {sun} The Trainer teaches the new lesson, and each Leader Neighbor practises it
 ! Every referral is followed until the person has been seen.
 
 MCQ[15.13]: What does a Trainer do between meetings?
 + {houses} She goes with two to four Leader Neighbors on their home visits
-- {cross} She waits for the next meeting
+- {cross} She waits at home until the day of the next Care Group meeting
 ! She watches, and afterward she helps each one do it better.
 
 MCQ[15.13]: When do a Leader Neighbor's records reach her Trainer?
 + {phone} When her tablet connects, usually at the Care Group meeting
-- {road} Never
+- {road} At once, each time she records a visit, from any home she is in
 ! This is one reason to come to every meeting. Urgent news goes by phone.
 
 == jobaid | Well done

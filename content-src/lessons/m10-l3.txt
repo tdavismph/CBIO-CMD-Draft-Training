@@ -187,21 +187,21 @@ CALC[10.4]: A survey needs 30 interviewer-days. There are 6 interviewers. How ma
 ! 30 / 6 = 5.
 MCQ[10.4]: Travel time between households doubles. What happens to the plan?
 + Fewer interviews fit in a day, so more interviewer-days are needed
-- Nothing changes, since the sample is the same size
-- Fewer interviewers are needed, since each walks further
+- Nothing changes in the plan, since the sample is the same size
+- Fewer interviewers are needed, since each one walks further in a day
 - The sample becomes smaller, since fewer households are reached
 ! Travel is part of the time each interview uses.
 MCQ[10.4]: Why does a simple random sample usually mean more travel for each interview than a cluster sample?
 + The chosen households are scattered across the whole area
-- The interviews are longer in a random sample
-- The interviewers walk more slowly on their own
-- It needs more places than the area has
+- The interviews take longer when the sample is random
+- The interviewers walk more slowly when they work alone
+- A random sample needs more interviews than a cluster sample
 ! A cluster sample groups interviews in a few places. A random sample spreads them out. It still needs far fewer interviews.
 MCQ[10.4]: Where should the figures for interview time and travel time come from?
 + A field test of your own questionnaire in your own area
-- The manager's estimate, from experience
-- The report of another country's survey
-- The figures in the funder's template
+- The manager's estimate, from her experience of other surveys
+- The published report of a survey in another country
+- The figures printed in the funder's planning template
 ! Measure them. They differ with the questionnaire and the ground.
 MCQ[10.4]: Why not count the whole working day as time in the field?
 + Travel to and from the area, the morning meeting and the check of forms take part of it
@@ -214,9 +214,9 @@ CALC[10.5]: Eight interviewers attend 4 days of training and then work 6 days in
 ! Each works 4 + 6 = 10 days. 8 x 10 = 80.
 MCQ[10.5]: Which of these does Ira Stollak ask teams to count for each activity when planning?
 + The means of transport and the fuel
-- The color of the forms
+- The number of questions in the survey
 - The number of pages in the report
-- The names of the donors
+- The names of the people to interview
 ! Teams reach the field on foot, by shared taxi, by motorbike or by vehicle. Count each by days, and count fuel or fares.
 BLANK[10.5]: According to the published field guide's estimate, which part of a KPC survey takes the most days?
 ? The ___ before the interviews. = preparation / preparing / planning

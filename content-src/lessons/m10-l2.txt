@@ -26,9 +26,9 @@ You want to measure whether people take their blood pressure medicine every day.
 Which of them should be asked the question about missed doses?
 MCQ[10.3]: A survey interviews 300 adults chosen at random. Who is asked about missed doses of blood pressure medicine?
 + Only those who have been prescribed medicine
-- All 300 adults
+- All 300 adults, whether or not they have medicine
 - Only those with a raised reading on the day
-- Only the women
+- Only those counted as having high blood pressure
 ! A person with no medicine cannot miss a dose. The question is asked of people who have been prescribed medicine, and the result is taken out of them. That may be only 30 or 40 of the 300.
 
 == teach | The indicator decides who answers
@@ -140,15 +140,15 @@ Controlled, among those treated => Adults on treatment
 ! The denominator of an indicator is the group that answers the question.
 MCQ[10.3]: A survey of 300 adults reports "control among people on treatment: 12 of 30, or 40 percent". What should a reader keep in mind?
 + The result rests on 30 people, so it is far less precise than a result that rests on 300
-- The result rests on 300 people, like every result in the survey
-- Forty percent is exact, because the tablet worked it out
-- The 270 others were wrongly left out
+- The result rests on 300 people, like every other result in the survey, so it is just as precise
+- Forty percent is exact, because the tablet worked it out from the answers without error
+- The 270 others were wrongly left out, so the survey must go back and ask them too
 ! Only people on treatment answer. With 30 answers, the true figure could be many points higher or lower.
 MCQ[10.3]: A coordinator asks for the survey's results for each of seven Care Group areas. What is the best reply?
 + A survey of 300 has about 43 interviews in each area, and only a few people on treatment, so it can describe the whole project area and not each part
-- The results by area will be ready next week
-- The survey should be repeated seven times
-- Results by area are forbidden
+- The tablet can sort the 300 interviews by Care Group area, so the results for each of the seven areas will be ready next week
+- A survey of 300 has about 43 interviews in each area, and that is more than enough to give every indicator separately for each of the seven Care Group areas
+- The Register does not record which area a person lives in, so nobody can ever work out the results for a single Care Group area
 ! Plan the sample for the smallest group that matters. This sample was planned for the whole area.
 
 == practice | Practice: drawing the sample
@@ -161,9 +161,9 @@ CALC[10.2]: 1,600 households expected, half with an adult aged 35 to 79, 200 int
 ! 1,600 x 0.5 = 800. 800 divided by 200 is 4. Take every fourth such household.
 MCQ[10.2]: The interval is 4. How should a pair's first household be chosen?
 + At random, from the first 4
-- Always the first household the pair completes
-- The household nearest to the office
-- The one that the supervisor prefers
+- The first one the pair completes
+- The one nearest to the office
+- The one the supervisor picks
 ! A random start gives every household the same chance.
 ORDER[10.2]: Put the steps for a simple random sample in order.
 1. List every household with an adult of the right age
@@ -186,9 +186,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[10.3]: In a survey, what is the denominator of an indicator?
 + The group of people who answer the question
-- Everyone who lives in the area
+- Everyone who lives in the program area
 - The people who gave the answer the project hoped for
-- The interviewers
+- All the adults interviewed, whatever the question
 ! The numerator and the denominator must describe the same group.
 
 BLANK[10.3]: In the Ghana survey, who is asked whether any doses were missed in the past 7 days?
@@ -197,23 +197,23 @@ BLANK[10.3]: In the Ghana survey, who is asked whether any doses were missed in 
 
 MCQ[10.3]: Why may a survey of 300 adults give an imprecise figure for control among people on treatment?
 + Only a small part of the 300 are on treatment, so few people answer
-- Blood pressure cannot be measured in a survey
-- People on treatment refuse surveys
-- The tablet rounds the figure
+- Blood pressure cannot be measured well during a survey interview
+- People on treatment refuse surveys more often than other adults do
+- The tablet rounds the figure when it works out the percentage
 ! The smaller the group that answers, the less precise the result.
 
 MCQ[10.3]: Which indicator is answered by every adult interviewed?
 + Blood pressure measured by a health worker in the past 12 months
-- Missed no doses in the past 7 days
-- Clinic visit for the condition in the past 3 months
-- Controlled, among those treated
+- Missed no doses of prescribed medicine in the past 7 days
+- Clinic visit for the diagnosed condition in the past 3 months
+- Blood pressure under control, among the adults who are on treatment
 ! Every adult can say whether a health worker measured the blood pressure in the past year.
 
 MCQ[10.3]: What should decide the size of the sample?
 + The smallest group whose result matters to the project
-- The number of interviewers who are free
-- The number of questions
-- The number of volunteers
+- The number of interviewers that the project can find and train
+- The number of questions that every person has to answer
+- The largest group that answers any one of the questions
 ! Plan the sample for the smallest group that matters.
 
 BLANK[10.8]: Complete the rule for a questionnaire.
@@ -222,9 +222,9 @@ BLANK[10.8]: Complete the rule for a questionnaire.
 
 MCQ[10.2]: Why must interviewers never choose whom to interview?
 + People who are easy to find differ from those who are not, so a sample of the easy ones gives a false picture
-- Interviewers are not trusted with lists
-- It would take longer
-- The funder forbids it
+- Interviewers are not trusted with lists of names, so the supervisor keeps each list until the morning of the interview
+- Choosing takes time, so the pairs would finish fewer interviews in a day and the survey would cost more
+- People chosen by an interviewer feel singled out, so they are more likely to refuse or to stop the interview
 ! If the chosen person is away, the pair returns. It does not take a neighbor or another member of the household.
 
 CALC[10.2]: A list has 900 households with an adult aged 35 to 79. You want to draw 150 at fixed intervals. What is the interval?
@@ -233,44 +233,44 @@ CALC[10.2]: A list has 900 households with an adult aged 35 to 79. You want to d
 
 MCQ[10.2]: Why does the Register choose the baseline households at intervals during the census?
 + There is no complete list to draw from until the census is finished
-- Intervals are more accurate than a random draw
-- The enumerators prefer it
-- It makes the interviews shorter
+- Intervals give a more accurate result than a random draw from a list
+- The Enumerator pairs find counting households easier than using a list
+- It makes each interview shorter, so the census can finish much sooner
 ! Later rounds are drawn at random from the full Register.
 
 MCQ[10.2]: Why must the numbers behind the sampling interval be set before the census starts and then left alone?
 + A change part-way gives households done earlier a different chance from those done later
-- The tablet cannot store a new number
-- The funder must approve each change
-- The census would have to start again
+- The tablet cannot store a new number once the first census record has been saved
+- The funder must approve each change, and that would stop the census for weeks
+- The census would have to start again from the first household of the area
 ! An uneven chance means that the sample no longer stands for the whole area.
 
 MCQ[10.8]: Why use standard questions, such as those of the World Health Organization's STEPS survey?
 + They have been tested, and results can be compared with national surveys
-- They are shorter than any other questions
-- They need no translation
-- They are required by law in every country
+- They are shorter than any other questions, so the interview takes less time
+- They need no translation, because every language already has them
+- They are required by law in every country that runs such surveys
 ! Use your Ministry of Health's definitions where it has them.
 
 MCQ[10.8]: Why does the Ghana interviewer ask to see the medicine and take the blood pressure?
 + People may say what they think is expected, so the survey looks and measures where it can
-- To check whether the person is telling lies, and report it
-- To sell medicine
-- Because the questions are too hard
+- To find out which people are telling lies, and report their names to the supervisor
+- So that the clinic can be told the names of the people who are not taking their medicine
+- Because the questions on medicine are too hard for most people to answer in an interview
 ! What is seen or measured is firmer than what is reported.
 
 MCQ[10.8]: An interviewer nods at each "correct" answer to the true-or-false statements. What is the result?
 + People follow her signals, and the survey shows knowledge that is not there
-- The interview is friendlier and so more accurate
-- Nothing changes
-- The interview becomes shorter and better
+- People feel at ease with her, and so their answers are more honest and accurate
+- The answers stay the same, because people already know what they believe
+- The interview goes faster, and the results are just as good as before
 ! Read each statement the same way to everyone. "Don't know" is an honest answer.
 
 MCQ[10.8]: When may a question be reworded?
 + During the test, before the baseline. After the baseline it must stay the same
-- At any time, to improve it
-- Only at the endline
-- Whenever an interviewer finds it awkward
+- At any time in the project, to improve it. Clear questions give better answers
+- Only at the endline. By then the team knows which questions did not work
+- Whenever an interviewer finds it awkward. She knows best how people respond
 ! A change of wording after the baseline makes the two rounds impossible to compare.
 
 == jobaid | Job aid

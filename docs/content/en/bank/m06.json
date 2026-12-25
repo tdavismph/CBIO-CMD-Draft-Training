@@ -13,12 +13,12 @@
 "icon": "heart"
 },
 {
-"t": "Because the tablet needs it",
+"t": "The tablet will not open until the family trusts you",
 "ok": false,
 "icon": "phone"
 },
 {
-"t": "It does not come first",
+"t": "It does not come first. The checks and lessons come first",
 "ok": false,
 "icon": "person"
 }
@@ -43,7 +43,7 @@
 "icon": "talk"
 },
 {
-"t": "Telling neighbors what a family said",
+"t": "Telling a family's secrets",
 "ok": false,
 "icon": "talk"
 },
@@ -73,12 +73,12 @@
 "icon": "talk"
 },
 {
-"t": "Any answer that sounds good",
+"t": "Any answer that sounds good, so that they think you know",
 "ok": false,
 "icon": "listen"
 },
 {
-"t": "Nothing",
+"t": "Nothing. Talk about something else until they forget",
 "ok": false,
 "icon": "book"
 }
@@ -103,12 +103,12 @@
 "icon": "volunteer"
 },
 {
-"t": "I am a nurse",
+"t": "I am a nurse. I check you and I give you medicine",
 "ok": false,
 "icon": "nurse"
 },
 {
-"t": "I sell medicine",
+"t": "I am from the clinic. I can change your medicine for you",
 "ok": false,
 "icon": "money"
 }
@@ -133,12 +133,12 @@
 "icon": "handshake"
 },
 {
-"t": "Write the date",
+"t": "Write the date on the tablet",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Call your Trainer",
+"t": "Ask your Trainer if you may",
 "ok": false,
 "icon": "phone"
 }
@@ -193,12 +193,12 @@
 "icon": "listen"
 },
 {
-"t": "Scold him",
+"t": "Scold him so he does not forget",
 "ok": false,
 "icon": "warning"
 },
 {
-"t": "Tell his neighbors",
+"t": "Tell his neighbors to remind him",
 "ok": false,
 "icon": "talk"
 }
@@ -223,12 +223,12 @@
 "icon": "road"
 },
 {
-"t": "Come back next month",
+"t": "Tell him to rest, and come back to see him next month",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Only record it on the tablet",
+"t": "Record it on the tablet, and tell your Trainer next week",
 "ok": false,
 "icon": "phone"
 }
@@ -252,15 +252,15 @@
 "ok": true
 },
 {
-"t": "The census is not allowed by law until trust is certified",
+"t": "The law does not allow a census until trust has been certified by an official",
 "ok": false
 },
 {
-"t": "Tablets cannot be used where leaders have not agreed",
+"t": "Enumerators cannot use their tablets in an area where leaders have not agreed",
 "ok": false
 },
 {
-"t": "Trust makes the census cheaper to print",
+"t": "Funders release the money for a census only when leaders have shown trust",
 "ok": false
 }
 ],
@@ -366,7 +366,7 @@
 "ok": false
 },
 {
-"t": "Explain that the project only does prevention",
+"t": "Explain to the family that the project only does prevention",
 "ok": false
 },
 {
@@ -393,15 +393,15 @@
 "ok": true
 },
 {
-"t": "Visit each community for a week once a year, and sleep in a family's home",
+"t": "Visit each community for a week once a year, and sleep in a family's home each time",
 "ok": false
 },
 {
-"t": "Hire nurses from elsewhere, and require them to move in",
+"t": "Hire trained nurses from elsewhere, and require them to live in the community for years",
 "ok": false
 },
 {
-"t": "Hold all meetings by telephone",
+"t": "Stay in the office, and keep in touch with each community by telephone and messages",
 "ok": false
 }
 ],
@@ -424,15 +424,15 @@
 "ok": true
 },
 {
-"t": "Listening before proposing",
+"t": "Listening to the leaders before proposing any plan",
 "ok": false
 },
 {
-"t": "Bringing the results back to the community",
+"t": "Bringing the census results back to the community",
 "ok": false
 },
 {
-"t": "Joining the community's own meetings",
+"t": "Joining the meetings that the community already holds",
 "ok": false
 }
 ],
@@ -455,15 +455,15 @@
 "ok": true
 },
 {
-"t": "A census can only be done in certain months of the year",
+"t": "A census gives true numbers only in certain months of the year, whatever the place",
 "ok": false
 },
 {
-"t": "Muslim households are left out of the census",
+"t": "Muslim households are counted later than the others, in a separate census of their own",
 "ok": false
 },
 {
-"t": "Enumerators do not work in the first quarter of the year",
+"t": "The grant's timetable decides when the census starts, and the community fits in with it",
 "ok": false
 }
 ],
@@ -486,15 +486,15 @@
 "ok": true
 },
 {
-"t": "The project's own enumerators",
+"t": "The project's own enumerators, who will go from door to door for the census",
 "ok": false
 },
 {
-"t": "The funder's accountant",
+"t": "The funder's accountant, who checks how the money for the census is spent",
 "ok": false
 },
 {
-"t": "Children under five",
+"t": "The children under five, who are the main concern of a project on child health",
 "ok": false
 }
 ],
@@ -517,15 +517,15 @@
 "ok": true
 },
 {
-"t": "Their age, the size of their house, and their blood pressure",
+"t": "Their name, their age, the size of their house, and their blood pressure",
 "ok": false
 },
 {
-"t": "Their name, their salary and their telephone number",
+"t": "Who they are, what they earn, where they live, and their telephone number",
 "ok": false
 },
 {
-"t": "Only their name",
+"t": "Who they are, and nothing else, so that the list stays short and easy to read",
 "ok": false
 }
 ],
@@ -548,15 +548,15 @@
 "ok": true
 },
 {
-"t": "Households first, then leaders if a problem arises",
+"t": "Households first, to show quick progress, then community leaders and the district health office if a problem arises",
 "ok": false
 },
 {
-"t": "The funder first, then nobody else",
+"t": "The community as a whole first, in a meeting the project calls, then its leaders in private, then households",
 "ok": false
 },
 {
-"t": "Any order, since everyone will hear in the end",
+"t": "Any order that fits the staff's travel plans, since every leader and household will hear of the project in the end",
 "ok": false
 }
 ],
@@ -579,15 +579,15 @@
 "ok": true
 },
 {
-"t": "Muslim leaders asked to be paid",
+"t": "The project planned a separate service for Muslim households, run from the mosque by its own volunteers",
 "ok": false
 },
 {
-"t": "The clinic is owned by a mosque",
+"t": "The clinic that receives the referrals is owned by a mosque, so its leaders have to approve the project first",
 "ok": false
 },
 {
-"t": "The law requires it for every project",
+"t": "The law requires every project of any kind to hold meetings with the leaders of each faith in its area",
 "ok": false
 }
 ],
@@ -634,15 +634,15 @@
 "ok": true
 },
 {
-"t": "Cancel the work there, and choose a community where women attend",
+"t": "Cancel the work there, and begin in another community where women attend the meetings",
 "ok": false
 },
 {
-"t": "Ask the men to tell the women, and to answer on their behalf",
+"t": "Ask the men to tell the women at home, and to give the women's answer on their behalf",
 "ok": false
 },
 {
-"t": "Go ahead, since the project is about adults in general",
+"t": "Go ahead with the census, since the men who came have agreed on behalf of the whole community",
 "ok": false
 }
 ],
@@ -665,15 +665,15 @@
 "ok": true
 },
 {
-"t": "The law forbids meetings in religious buildings",
+"t": "A health project is not allowed to use a religious building, so each meeting needs a different public place",
 "ok": false
 },
 {
-"t": "Halls are too small for any meeting",
+"t": "A single hall is too small for the whole community, so the same people have to be invited to several places",
 "ok": false
 },
 {
-"t": "People listen better outdoors",
+"t": "People of every faith listen better outdoors, so some meetings have to be moved out of the halls",
 "ok": false
 }
 ],
@@ -696,15 +696,15 @@
 "ok": true
 },
 {
-"t": "Say yes, to keep her support, and hope that a donor will provide",
+"t": "Say yes, to keep her support in the meeting, and hope that a donor will provide tablets later",
 "ok": false
 },
 {
-"t": "Say that the question will be answered later",
+"t": "Say that the question about medicine will be answered later, once the census has been done",
 "ok": false
 },
 {
-"t": "Change the subject to the census",
+"t": "Thank her, and move on to the census and the measurements without answering her question",
 "ok": false
 }
 ],
@@ -770,7 +770,7 @@
 "ok": false
 },
 {
-"t": "The names of the donors",
+"t": "The names of the project's donors",
 "ok": false
 }
 ],
@@ -793,15 +793,15 @@
 "ok": true
 },
 {
-"t": "The one furthest from the office",
+"t": "One far from the office and hard to reach, where no other project has worked and the need is therefore greatest",
 "ok": false
 },
 {
-"t": "The one whose leader asks for payment",
+"t": "One whose leader came forward first and decides for everyone, so that no further meetings with the community are needed",
 "ok": false
 },
 {
-"t": "The one with the fewest adults, so the work is lighter",
+"t": "One with few adults and few people at risk, so that the first volunteers have light work while they are learning",
 "ok": false
 }
 ],
@@ -824,15 +824,15 @@
 "ok": true
 },
 {
-"t": "Wrapping the cuff round the person's arm",
+"t": "The blood pressure check, with the cuff wrapped round the arm of the first adult",
 "ok": false
 },
 {
-"t": "Asking for the person's age",
+"t": "The age of each person in the household, and the names of those aged 35 or older",
 "ok": false
 },
 {
-"t": "Opening the tablet at the census page",
+"t": "The tablet, opened at the census page, and the first questions about the household",
 "ok": false
 }
 ],
@@ -855,15 +855,15 @@
 "ok": true
 },
 {
-"t": "Explain that listing and measuring cannot be separated",
+"t": "Explain that listing and measuring cannot be separated, and that she must accept both or neither",
 "ok": false
 },
 {
-"t": "Measure quickly before she can object",
+"t": "Measure her quickly while you ask the census questions, and tell her afterward what you did",
 "ok": false
 },
 {
-"t": "Remove the whole household from the census",
+"t": "Remove her whole household from the census, since one person has refused a part of it",
 "ok": false
 }
 ],
@@ -909,15 +909,15 @@
 "ok": true
 },
 {
-"t": "Explain again, more firmly, until they agree",
+"t": "Explain the project again, more firmly, until they agree",
 "ok": false
 },
 {
-"t": "Ask the neighbors to persuade them",
+"t": "Leave, and ask their neighbors to persuade them for you",
 "ok": false
 },
 {
-"t": "Write that nobody was at home",
+"t": "Leave, and write on the tablet that nobody was at home",
 "ok": false
 }
 ],
@@ -963,15 +963,15 @@
 "ok": true
 },
 {
-"t": "It will then pay every cost of the project",
+"t": "It will then pay every cost of the project, from stipends and equipment to the census and the surveys",
 "ok": false
 },
 {
-"t": "It will carry out the census for the project",
+"t": "It will carry out the census and the home visits with its own nurses, so that the project needs no volunteers of its own",
 "ok": false
 },
 {
-"t": "It is the only body allowed to visit households",
+"t": "It is the only body that is allowed to visit households, measure blood pressure or keep a list of people",
 "ok": false
 }
 ],
@@ -994,15 +994,15 @@
 "ok": true
 },
 {
-"t": "The menu for the training lunch",
+"t": "The design of the certificate for volunteers, and the date on which the certificates will be handed out to them",
 "ok": false
 },
 {
-"t": "The brand of tablet the project will buy",
+"t": "The brand of tablet the project will buy, and the shop from which the tablets will be ordered",
 "ok": false
 },
 {
-"t": "The names of the funder's staff",
+"t": "The date of the celebration at the end of the project, and who from the district will be invited",
 "ok": false
 }
 ],
@@ -1025,15 +1025,15 @@
 "ok": true
 },
 {
-"t": "The enumerators",
+"t": "The enumerators, who take the first readings at the census",
 "ok": false
 },
 {
-"t": "The Leader Neighbors",
+"t": "The Leader Neighbors, since they apply the rules on every home visit",
 "ok": false
 },
 {
-"t": "Nobody. The app's rules need no review",
+"t": "Nobody, because the rules built into the app are already correct",
 "ok": false
 }
 ],
@@ -1056,15 +1056,15 @@
 "ok": true
 },
 {
-"t": "The name and reading of every person",
+"t": "The name, address and latest reading of every adult measured, so that clinics can find them",
 "ok": false
 },
 {
-"t": "Nothing at all",
+"t": "Nothing at all, since the law on personal data forbids a project to share any figure with others",
 "ok": false
 },
 {
-"t": "Photographs of each household",
+"t": "A full copy of the Register every month, with each household, each visit and each referral in it",
 "ok": false
 }
 ],
@@ -1087,15 +1087,15 @@
 "ok": true
 },
 {
-"t": "It stopped counting until the health service agreed",
+"t": "It stopped its count of deaths until the health service agreed that the method could be trusted",
 "ok": false
 },
 {
-"t": "It published the figures without the health service",
+"t": "It published its figures in the newspapers, so that the health service was pressed to accept them",
 "ok": false
 },
 {
-"t": "It lowered its figures to match the clinic records",
+"t": "It lowered its figures to match the district's records, and reported the gap only to its funder",
 "ok": false
 }
 ],
@@ -1145,15 +1145,15 @@
 "ok": true
 },
 {
-"t": "Accept it, because the fee is small",
+"t": "Accept it, because the fee is small and the clinic has a real need that the project cannot meet",
 "ok": false
 },
 {
-"t": "Accept it, but charge only people from other areas",
+"t": "Accept it, but ask the clinic to charge the fee only to patients who come from outside the project area",
 "ok": false
 },
 {
-"t": "Accept it for the first year",
+"t": "Accept it for the first year, and ask the district to pay for the clerk from the second year on",
 "ok": false
 }
 ],
@@ -1176,15 +1176,15 @@
 "ok": true
 },
 {
-"t": "\"The district will support the project\"",
+"t": "\"The district will support the project with staff whenever it can\"",
 "ok": false
 },
 {
-"t": "\"The district is happy about the project\"",
+"t": "\"The district is happy with the project and will say so in public\"",
 "ok": false
 },
 {
-"t": "\"The district may help if it can\"",
+"t": "\"The district may lend some nurses if its clinics are not too busy\"",
 "ok": false
 }
 ],
@@ -1211,11 +1211,11 @@
 "ok": false
 },
 {
-"t": "Because funders forbid yearly costs",
+"t": "Because funders forbid a grant to pay any yearly cost",
 "ok": false
 },
 {
-"t": "Because yearly budgets are always larger",
+"t": "Because a yearly budget is always larger than a grant",
 "ok": false
 }
 ],
@@ -1238,15 +1238,15 @@
 "ok": true
 },
 {
-"t": "The halls may be too large",
+"t": "The halls of the congregations may be too small for the Care Group meetings",
 "ok": false
 },
 {
-"t": "The volunteers may measure too many people",
+"t": "The equipment depends on the project and its funders, who pay for it only once",
 "ok": false
 },
 {
-"t": "The census may finish early",
+"t": "The census depends on enumerators, who may finish their work sooner than planned",
 "ok": false
 }
 ],
@@ -1265,15 +1265,15 @@
 "ok": true
 },
 {
-"t": "With the first home visit by a trained health worker in each community",
+"t": "With the first home visit by a trained health worker in each community that agreed",
 "ok": false
 },
 {
-"t": "With a celebration for the whole community, paid for by the program",
+"t": "With a celebration for the whole community, paid for by the program and its funder",
 "ok": false
 },
 {
-"t": "With the arrival of the tablets and registers for the census teams",
+"t": "With the arrival of the tablets and registers for the census teams in each area",
 "ok": false
 }
 ],
@@ -1296,15 +1296,15 @@
 "ok": true
 },
 {
-"t": "Only the program, which can show it to the funder",
+"t": "Only the program, which can show it to the funder as proof that it has permission",
 "ok": false
 },
 {
-"t": "Only the funder, which requires one for every project",
+"t": "Only the funder, which requires a signed paper for every project that it pays for",
 "ok": false
 },
 {
-"t": "Nobody. It is a formality that custom asks for",
+"t": "Nobody. It is a formality that custom asks for, and trust alone does all the real work",
 "ok": false
 }
 ],
@@ -1413,11 +1413,11 @@
 "ok": false
 },
 {
-"t": "To prevent the community from reading it",
+"t": "To leave the leaders little time to ask for changes to it",
 "ok": false
 },
 {
-"t": "To save paper",
+"t": "To save the cost of holding more meetings with the leaders",
 "ok": false
 }
 ],
@@ -1448,7 +1448,7 @@
 "ok": false
 },
 {
-"t": "The district health officer alone",
+"t": "The district health officer",
 "ok": false
 }
 ],
@@ -1471,7 +1471,7 @@
 "ok": true
 },
 {
-"t": "It pays for the services",
+"t": "It pays when the clinic has no funds",
 "ok": false
 },
 {
@@ -1479,7 +1479,7 @@
 "ok": false
 },
 {
-"t": "It decides who may be treated",
+"t": "It decides who may be treated first",
 "ok": false
 }
 ],
@@ -1506,11 +1506,11 @@
 "ok": false
 },
 {
-"t": "Paying the Trainers and volunteers from funds the committee holds",
+"t": "Paying the Trainers and volunteers from funds that the committee itself holds",
 "ok": false
 },
 {
-"t": "Entering the census forms in the register after each day's work",
+"t": "Entering the census forms in the register after each day's work by enumerators",
 "ok": false
 }
 ],
@@ -1537,7 +1537,7 @@
 "ok": false
 },
 {
-"t": "Ignore committees",
+"t": "Work without any committee at all",
 "ok": false
 },
 {
@@ -1564,15 +1564,15 @@
 "ok": true
 },
 {
-"t": "The Promoter, from her own knowledge",
+"t": "The Promoter, from her own knowledge of the area",
 "ok": false
 },
 {
-"t": "The first people who offer themselves",
+"t": "The program staff, from the first people who offer themselves",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The district health office, which keeps the lists",
 "ok": false
 }
 ],

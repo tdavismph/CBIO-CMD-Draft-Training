@@ -46,12 +46,12 @@
 "icon": "nurse"
 },
 {
-"t": "Tell him yes",
+"t": "Tell him yes, half a tablet is fine if it lasts longer",
 "ok": false,
 "icon": "check"
 },
 {
-"t": "Say nothing",
+"t": "Say nothing to him, and go on with the home visit",
 "ok": false,
 "icon": "cross"
 }
@@ -70,7 +70,7 @@
 ]
 },
 "cap": "Who do you tell?",
-"nar": "First, try a question. It is fine to get it wrong.\nA Leader Neighbor (Care Group Volunteer) visits a home. The man there asks if he can take half of his blood pressure tablet to make it last longer. She does not know the answer. What should she do?\nTap one answer. The first answer is: tell him to ask the health worker, and tell her Trainer. The second answer is: tell him yes. The third answer is: say nothing."
+"nar": "First, try a question. It is fine to get it wrong.\nA Leader Neighbor (Care Group Volunteer) visits a home. The man there asks if he can take half of his blood pressure tablet to make it last longer. She does not know the answer. What should she do?\nTap one answer. The first answer is: tell him to ask the health worker, and tell her Trainer. The second answer is: tell him yes, half a tablet is fine if it lasts longer. The third answer is: say nothing to him, and go on with the home visit."
 },
 {
 "id": "s03",
@@ -117,7 +117,7 @@
 "icon": "handshake"
 },
 {
-"t": "To punish her",
+"t": "To punish mistakes",
 "ok": false,
 "icon": "warning"
 }
@@ -135,7 +135,7 @@
 ]
 },
 "cap": "Why does the Trainer watch?",
-"nar": "Here is a question. Why does the Trainer watch a Leader Neighbor at a home visit? Tap one answer.\nThe first answer is: to help her get better. The second answer is: to punish her."
+"nar": "Here is a question. Why does the Trainer watch a Leader Neighbor at a home visit? Tap one answer.\nThe first answer is: to help her get better. The second answer is: to punish mistakes."
 },
 {
 "id": "s06",
@@ -169,12 +169,12 @@
 "icon": "nurse"
 },
 {
-"t": "The Leader Neighbor",
+"t": "The Leader Neighbor, at the visit",
 "ok": false,
 "icon": "volunteer"
 },
 {
-"t": "Any neighbor",
+"t": "Any neighbor who knows how",
 "ok": false,
 "icon": "group"
 }
@@ -193,7 +193,7 @@
 ]
 },
 "cap": "Who tests blood sugar?",
-"nar": "Here is a question. Who does the finger-prick test for blood sugar? Tap one answer.\nThe first answer is: the Promoter, who is a nurse. The second answer is: the Leader Neighbor. The third answer is: any neighbor."
+"nar": "Here is a question. Who does the finger-prick test for blood sugar? Tap one answer.\nThe first answer is: the Promoter, who is a nurse. The second answer is: the Leader Neighbor, at the visit. The third answer is: any neighbor who knows how."
 },
 {
 "id": "s08",
@@ -240,12 +240,12 @@
 "icon": "register"
 },
 {
-"t": "Keep it to herself",
+"t": "Keep it to herself and visit the next home",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Wait one year",
+"t": "Wait one year to see if the family comes back",
 "ok": false,
 "icon": "calendar"
 }
@@ -264,7 +264,7 @@
 ]
 },
 "cap": "A neighbor has moved away.",
-"nar": "Here is a question. A Leader Neighbor learns that a family in her group has moved away. What does she do? Tap one answer.\nThe first answer is: record it on the tablet and tell her Trainer. The second answer is: keep it to herself. The third answer is: wait one year."
+"nar": "Here is a question. A Leader Neighbor learns that a family in her group has moved away. What does she do? Tap one answer.\nThe first answer is: record it on the tablet and tell her Trainer. The second answer is: keep it to herself and visit the next home. The third answer is: wait one year to see if the family comes back."
 },
 {
 "id": "s11",
@@ -298,12 +298,12 @@
 "icon": "handshake"
 },
 {
-"t": "Nothing can help",
+"t": "Nothing can help a man who is afraid",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "You give him medicine yourself",
+"t": "You give him medicine yourself, at his home",
 "ok": false,
 "icon": "warning"
 }
@@ -328,7 +328,7 @@
 "icon": "houses"
 },
 {
-"t": "Only homes of church members",
+"t": "Only church homes",
 "ok": false,
 "icon": "house"
 }
@@ -346,7 +346,7 @@
 ]
 },
 "cap": "Two more questions.",
-"nar": "Here are two more questions.\nA man was sent to the clinic. He is afraid to go alone. What can help? Tap one answer.\nThe first answer is: a helper from the community goes with him. The second answer is: nothing can help. The third answer is: you give him medicine yourself.\nSecond question. Which homes does the project serve? Tap one answer.\nThe first answer is: every home. The second answer is: only homes of church members."
+"nar": "Here are two more questions.\nA man was sent to the clinic. He is afraid to go alone. What can help? Tap one answer.\nThe first answer is: a helper from the community goes with him. The second answer is: nothing can help a man who is afraid. The third answer is: you give him medicine yourself, at his home.\nSecond question. Which homes does the project serve? Tap one answer.\nThe first answer is: every home. The second answer is: only church homes."
 },
 {
 "id": "s13",
@@ -444,12 +444,12 @@
 "icon": "clipboard"
 },
 {
-"t": "She throws it away",
+"t": "She throws it away after the first meeting, and starts a new one",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "She looks at it once a year",
+"t": "She looks at it once a year, when the Promoter asks for it",
 "ok": false,
 "icon": "calendar"
 }
@@ -469,12 +469,12 @@
 "icon": "clinic"
 },
 {
-"t": "The Leader Neighbor",
+"t": "The Leader Neighbor, at a home visit",
 "ok": false,
 "icon": "volunteer"
 },
 {
-"t": "The Care Group",
+"t": "The Care Group, at its meeting",
 "ok": false,
 "icon": "group"
 }
@@ -494,12 +494,12 @@
 "icon": "phone"
 },
 {
-"t": "Stop all visits",
+"t": "Stop all visits. The tablet cannot work with no internet",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Throw the tablet away",
+"t": "Visit, but do not use the tablet. Tell the Trainer later",
 "ok": false,
 "icon": "warning"
 }
@@ -544,12 +544,12 @@
 "icon": "handshake"
 },
 {
-"t": "A shopkeeper",
+"t": "A shopkeeper near your home. He knows everyone",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Nobody",
+"t": "Nobody. You keep the problem to yourself",
 "ok": false,
 "icon": "cross"
 }
@@ -587,5 +587,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1160
+"words": 1202
 }

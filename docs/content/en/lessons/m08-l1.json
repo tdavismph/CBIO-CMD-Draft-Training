@@ -59,15 +59,15 @@
 "ok": true
 },
 {
-"t": "Nothing. 150 is a large number",
+"t": "Nothing more. 150 people under control is a large number for any project",
 "ok": false
 },
 {
-"t": "How many tablets were bought",
+"t": "How many tablets the clinic gave out to the 400 during the project",
 "ok": false
 },
 {
-"t": "How many home visits were made",
+"t": "How many home visits the volunteers made to the 400 in each month",
 "ok": false
 }
 ]
@@ -275,15 +275,15 @@
 "ok": true
 },
 {
-"t": "She is not in the cascade, because her reading is normal",
+"t": "She is not in the cascade at all, because her reading at the census is below 140 over 90",
 "ok": false
 },
 {
-"t": "At the first step only",
+"t": "At the second step only: she was measured at the census, and her reading was normal",
 "ok": false
 },
 {
-"t": "She is counted as newly found",
+"t": "At the third step, as newly found: she is counted, and nobody has told her about it yet",
 "ok": false
 }
 ]
@@ -309,7 +309,7 @@
 "ok": false
 },
 {
-"t": "How many adults had a raised reading",
+"t": "How many adults had a raised blood pressure reading",
 "ok": false
 }
 ]
@@ -451,15 +451,15 @@
 "ok": true
 },
 {
-"t": "The lowest reading a person has ever had",
+"t": "The lowest blood pressure reading a person has had, with which later readings are compared",
 "ok": false
 },
 {
-"t": "The budget for the first year",
+"t": "The budget for the first year, with which the spending of later years is compared",
 "ok": false
 },
 {
-"t": "The list of volunteers",
+"t": "A target set before the work begins, which the project promises the funder to reach",
 "ok": false
 }
 ]
@@ -477,15 +477,15 @@
 "ok": true
 },
 {
-"t": "It is cheaper",
+"t": "It costs less to collect than the records that a clinic keeps each day",
 "ok": false
 },
 {
-"t": "Clinic records are always wrong",
+"t": "Clinic records are filled in with less care and are usually wrong",
 "ok": false
 },
 {
-"t": "It includes laboratory tests",
+"t": "It includes a laboratory test of blood sugar for every adult listed",
 "ok": false
 }
 ]
@@ -519,15 +519,15 @@
 "ok": true
 },
 {
-"t": "Only a person diagnosed at a hospital",
+"t": "A person whom a clinic or hospital has diagnosed, and nobody else, whatever the census reading",
 "ok": false
 },
 {
-"t": "Any person who feels unwell",
+"t": "A person with a raised reading on two separate days, as the project requires before it refers",
 "ok": false
 },
 {
-"t": "Only a person with a reading of 180 over 110 or more",
+"t": "Only a person with a reading of 180 over 110 or more at the census, with or without medicine",
 "ok": false
 }
 ]
@@ -553,7 +553,7 @@
 "ok": false
 },
 {
-"t": "48 percent",
+"t": "48 out of 100, or 48 percent",
 "ok": false
 }
 ]
@@ -575,7 +575,7 @@
 "ok": false
 },
 {
-"t": "All households",
+"t": "People with high blood pressure",
 "ok": false
 },
 {
@@ -597,15 +597,15 @@
 "ok": true
 },
 {
-"t": "Diabetes is measured twice by law",
+"t": "Blood sugar is tested by enumerators at the census and again by nurses in the first months, since one result is never enough",
 "ok": false
 },
 {
-"t": "The census is done twice",
+"t": "The census is done twice, at the start and at the end, and diabetes is counted on each of the two occasions",
 "ok": false
 },
 {
-"t": "The clinic reports once a year",
+"t": "The clinic reports its patients with diabetes once a year, so the project has to wait for the second report",
 "ok": false
 }
 ]
@@ -623,15 +623,15 @@
 "ok": true
 },
 {
-"t": "Deaths do not matter in this project",
+"t": "Lowering blood pressure has not been shown to prevent strokes or deaths, so there is nothing for the project to count",
 "ok": false
 },
 {
-"t": "Families refuse to talk about deaths",
+"t": "Families will not talk to enumerators about adults who died, so a study of past deaths would find almost nothing",
 "ok": false
 },
 {
-"t": "The Register cannot record a death",
+"t": "The Register has no place to record a stroke or a death, so the project keeps no count of them at any time",
 "ok": false
 }
 ]
@@ -653,11 +653,11 @@
 "ok": false
 },
 {
-"t": "The clinic's register",
+"t": "The clinic's register of patients",
 "ok": false
 },
 {
-"t": "The budget",
+"t": "The large trials from Module 2",
 "ok": false
 }
 ]
@@ -675,15 +675,15 @@
 "ok": true
 },
 {
-"t": "Nothing about it",
+"t": "Nothing about it: 70 in every 100 is enough to describe all the adults in the area",
 "ok": false
 },
 {
-"t": "That all adults were measured",
+"t": "That all adults were measured, because those who were out will be reached at the call-backs",
 "ok": false
 },
 {
-"t": "That the missing 30 are healthy",
+"t": "That the missing 30 in every 100 are likely to be healthy, since they were out at work or busy that day",
 "ok": false
 }
 ]
@@ -701,11 +701,11 @@
 "ok": true
 },
 {
-"t": "The funder",
+"t": "The funder of the project",
 "ok": false
 },
 {
-"t": "A journal",
+"t": "The district health office",
 "ok": false
 },
 {

@@ -59,11 +59,11 @@
 "ok": false
 },
 {
-"t": "Give up on this behavior, and choose an easier one",
+"t": "Give up on this behavior, and choose an easier one to promote",
 "ok": false
 },
 {
-"t": "Tell people that cooking with less salt is the rule",
+"t": "Tell people that cooking with less salt is the rule from now on",
 "ok": false
 }
 ]
@@ -259,7 +259,7 @@
 "ok": false
 },
 {
-"t": "To double the size of the survey sample",
+"t": "To double the number of people in the sample",
 "ok": false
 },
 {
@@ -395,15 +395,15 @@
 "ok": true
 },
 {
-"t": "Counting how many people in an area do a behavior",
+"t": "Counting how many people in an area do a behavior, and how often",
 "ok": false
 },
 {
-"t": "Measuring the strokes that a behavior prevents",
+"t": "Measuring the strokes and deaths that a behavior prevents in an area",
 "ok": false
 },
 {
-"t": "Testing what people know about a behavior",
+"t": "Testing what people know about a behavior and about its benefits",
 "ok": false
 }
 ]
@@ -439,15 +439,15 @@
 "ok": true
 },
 {
-"t": "The team should teach this more often, since both groups value it",
+"t": "The team should teach this more often, since both groups value it so highly",
 "ok": false
 },
 {
-"t": "The survey has failed, since the groups should always differ",
+"t": "The survey has failed, since the two groups should differ on every question",
 "ok": false
 },
 {
-"t": "The medicine does not prevent strokes in this area",
+"t": "This knowledge is what makes people take the medicine, since most Doers named it",
 "ok": false
 }
 ]
@@ -509,15 +509,15 @@
 "ok": true
 },
 {
-"t": "It is always the main barrier",
+"t": "It is almost always the main barrier",
 "ok": false
 },
 {
-"t": "It cannot be studied by survey",
+"t": "It cannot be studied in a short survey",
 "ok": false
 },
 {
-"t": "It matters only for men",
+"t": "It is the first thing to put right",
 "ok": false
 }
 ]
@@ -535,15 +535,15 @@
 "ok": true
 },
 {
-"t": "How many people gave each reason",
+"t": "How many people in care gave each of the reasons",
 "ok": false
 },
 {
-"t": "Which medicine was out of stock",
+"t": "At which visits the reasons were recorded",
 "ok": false
 },
 {
-"t": "Which Care Group the reasons came from",
+"t": "Which Care Group area the reasons came from",
 "ok": false
 }
 ]
@@ -561,15 +561,15 @@
 "ok": true
 },
 {
-"t": "Before anything else, in the first week",
+"t": "Before anything else, in the first week, so that lessons can be written",
 "ok": false
 },
 {
-"t": "At the final evaluation only, to explain the results",
+"t": "At the final evaluation only, to explain the results to the funder",
 "ok": false
 },
 {
-"t": "In place of the census, where time is short",
+"t": "In place of the census, where time is too short to visit every home",
 "ok": false
 }
 ]
@@ -603,15 +603,15 @@
 "ok": true
 },
 {
-"t": "Yes. A figure as high as that shows the behavior matters",
+"t": "Yes. A figure as high as that shows how much the behavior matters",
 "ok": false
 },
 {
-"t": "Yes. Every behavior that is promoted needs its own study",
+"t": "Yes. Every behavior that the project promotes needs a study of its own",
 "ok": false
 },
 {
-"t": "Yes, if a funder asks for one",
+"t": "No. Barrier Analysis is only for behaviors that nobody does yet",
 "ok": false
 }
 ]
@@ -629,15 +629,15 @@
 "ok": true
 },
 {
-"t": "Do a Barrier Analysis, to find out why people do not come",
+"t": "Do a Barrier Analysis first, to find out why people do not come to collect their medicine",
 "ok": false
 },
 {
-"t": "Teach the benefits of the medicine again at every visit",
+"t": "Teach the benefits of the medicine again at every home visit and group lesson",
 "ok": false
 },
 {
-"t": "Stop promoting the medicine",
+"t": "Stop promoting the medicine, and promote less salt and more walking in its place",
 "ok": false
 }
 ]
@@ -659,7 +659,7 @@
 "ok": false
 },
 {
-"t": "The two that are easiest to ask about",
+"t": "The two that are easiest for interviewers to ask about",
 "ok": false
 },
 {
@@ -681,15 +681,15 @@
 "ok": true
 },
 {
-"t": "Interview Non-Doers only",
+"t": "Interview the Non-Doers only, and act on the reasons they give most",
 "ok": false
 },
 {
-"t": "Invent the Doers' answers",
+"t": "Wait until about half of the people do it, and study it only then",
 "ok": false
 },
 {
-"t": "Call half of the Non-Doers \"Doers\"",
+"t": "Let the team list the barriers that it already believes are there",
 "ok": false
 }
 ]

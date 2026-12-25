@@ -16,7 +16,7 @@
 "ok": true
 },
 {
-"t": "It is a CBIO+ program: it has trained staff, and it reports each year on the services they give",
+"t": "It is a CBIO+ program: it has trained staff and medicine, and it reports each year on every service that they give to patients",
 "ok": false
 },
 {
@@ -24,7 +24,7 @@
 "ok": false
 },
 {
-"t": "It is a failing program: 9,600 patients in a year is too few, whatever else it counts",
+"t": "It is a failing program: 9,600 patients in a year is too few for a clinic with medicine in stock, whatever else it counts or reports",
 "ok": false
 }
 ]
@@ -80,15 +80,15 @@
 "ok": true
 },
 {
-"t": "The program raised control by 30 points in two years. Measuring every adult proves that the rise was the program's work",
+"t": "The program raised control by 30 points in two years. Every adult was measured at both times, so there is no sampling error. That proves the whole rise was the program's work",
 "ok": false
 },
 {
-"t": "Control rose across the whole country in the same years. The rise was therefore caused by the campaign, and the program had no effect",
+"t": "Control rose across the whole country in the same years, from 12 to 18 percent. The rise in our area was therefore caused by the radio campaign, and the program had no effect of its own",
 "ok": false
 },
 {
-"t": "Control rose, but nothing can be said about why. No statement about the program can be made until a randomized trial is done",
+"t": "Control rose by 30 points, but nothing can be said about why. With a national campaign in the same years, no statement about the program can be made until a randomized trial is done",
 "ok": false
 }
 ]
@@ -106,15 +106,15 @@
 "ok": true
 },
 {
-"t": "Announce it. A fall from 6 to 2 is a fall of two thirds, and every stroke was recorded, so the figure is exact and can be trusted",
+"t": "Announce it. A fall from 6 to 2 is a fall of two thirds. Every home is visited and every stroke was recorded, so the figure is exact and can be trusted",
 "ok": false
 },
 {
-"t": "Announce the fraction to funders only. Give the community and the health service the numbers without the fraction",
+"t": "Announce the fraction to funders only, since they expect a result. Give the community and the health service the two numbers without the fraction",
 "ok": false
 },
 {
-"t": "Stop recording strokes. With so few adults the numbers will always be too small to be of any use to the program",
+"t": "Stop recording strokes, and say nothing of them. With so few adults the numbers will always be too small to be of any use to the program, to the community or to the health service",
 "ok": false
 }
 ]
@@ -132,15 +132,15 @@
 "ok": true
 },
 {
-"t": "Four months is too long between two readings",
+"t": "Four months is too long between two readings, so the two averages are no longer measures of the same thing",
 "ok": false
 },
 {
-"t": "The upper reading cannot be averaged across people",
+"t": "The upper reading cannot be averaged across people, so a fall of 13 points in an average has no meaning",
 "ok": false
 },
 {
-"t": "One hundred and fifty people are too many to follow",
+"t": "The readings were taken at home, and only readings taken at a clinic by a nurse can be compared over time",
 "ok": false
 }
 ]
@@ -161,15 +161,15 @@
 "ok": true
 },
 {
-"t": "A census is required by every funder and by the health service, so the project has no choice in the matter",
+"t": "A census is required by every funder and by the health service, so the project has no choice in the matter. A screening day would have to be approved by both, and neither of them would agree",
 "ok": false
 },
 {
-"t": "Screening days never find anyone with high blood pressure, so they are of no use",
+"t": "A screening day never finds anyone with high blood pressure, because people who feel well do not come. Only a census finds them, so the register is the one tool that is of any use",
 "ok": false
 },
 {
-"t": "The census costs the project nothing, because volunteers do it in their free time",
+"t": "A census costs the project nothing, because volunteers do it in their free time, and the register is free as well. A screening day each month needs paid nurses and a hired place",
 "ok": false
 }
 ]
@@ -219,15 +219,15 @@
 "ok": true
 },
 {
-"t": "CBIO+ fits well here: traders are busy and seldom reach clinics, and the method was designed for people who are hard to reach",
+"t": "CBIO+ fits well here: traders are busy and seldom reach clinics, and the method was designed for people who are hard to reach. Begin the census at the market, where they can be found",
 "ok": false
 },
 {
-"t": "CBIO+ fits well here, on one condition: the census must be repeated every week, so that the register follows the traders as they move",
+"t": "CBIO+ fits well here, on one condition: the census must be repeated every week, so that the register follows the traders as they move between the city and their villages",
 "ok": false
 },
 {
-"t": "CBIO+ fits well here, on one condition: the volunteers must be paid, so that they can travel with the traders",
+"t": "CBIO+ fits well here, on one condition: the volunteers must be paid, so that they can travel with the traders at weekends and keep up the home visits in each village",
 "ok": false
 }
 ]
@@ -248,15 +248,15 @@
 "ok": true
 },
 {
-"t": "No. City people move too often for any census, whatever the local facts are",
+"t": "No. City people move too often for any census, whatever the local facts are, and a register of a city area is always out of date within a few months",
 "ok": false
 },
 {
-"t": "No. CBIO+ is meant for places with no clinic, and here a clinic already treats high blood pressure",
+"t": "No. CBIO+ is meant for places with no clinic, and here a clinic already treats high blood pressure and has medicine for those who come",
 "ok": false
 },
 {
-"t": "Only if the program first builds a hospital, so that the people found by the census have somewhere to be referred",
+"t": "Only if the program first builds a hospital of its own, so that the many people found by the census have somewhere to be referred",
 "ok": false
 }
 ]
@@ -277,15 +277,15 @@
 "ok": true
 },
 {
-"t": "Go ahead. Knowing one's blood pressure is useful even with no treatment",
+"t": "Go ahead. Knowing one's blood pressure is useful even with no treatment, and the figures will show the district how great the need is",
 "ok": false
 },
 {
-"t": "Go ahead, and train volunteers to advise people which tablets to buy in the market",
+"t": "Go ahead, and train the volunteers to advise people with raised readings which tablets to buy in the market until the supply returns",
 "ok": false
 },
 {
-"t": "Refuse all work in the district for good",
+"t": "Refuse the funds, and do no work in the district for good. A health center without medicine shows that the district cannot be a partner",
 "ok": false
 }
 ]
@@ -306,15 +306,15 @@
 "ok": true
 },
 {
-"t": "Volunteers are as good as nurses, so the difference does not matter",
+"t": "Volunteers are as good as nurses, so the difference does not matter. A machine gives the reading, not the person who holds it. In our design the volunteers need no checklist and no supervisor, and the nurses are free for other work",
 "ok": false
 },
 {
-"t": "You are right. We will ask the volunteers to guess who looks unwell and send those people to the clinic",
+"t": "You are right, and we will change the design. The volunteers will not measure. We will ask them to judge by eye who looks unwell at each home visit, and to send those people to the clinic, where a nurse will take the first reading",
 "ok": false
 },
 {
-"t": "The donor has already approved the design, so the question is closed",
+"t": "The donor has already approved the design, and our national office has seen it, so the question is closed. The volunteers begin measuring next month. If the district has concerns, it may write to the donor, and we will pass the letter on",
 "ok": false
 }
 ]
@@ -335,15 +335,15 @@
 "ok": true
 },
 {
-"t": "No warning signs. Careful recording shows a strong project, and the results will be looked at when the project ends",
+"t": "No warning signs. Careful recording shows a strong project, and a Trainer who works without her Promoter shows a confident one. The results will all be looked at together when the project ends",
 "ok": false
 },
 {
-"t": "Leader Neighbors who hide behind their tablets. Warn them, and replace those whose visits do not improve within a month",
+"t": "Leader Neighbors who hide behind their tablets, and a Trainer who lets them. Warn each of them, and replace those whose visits do not improve within a month of the warning",
 "ok": false
 },
 {
-"t": "Too little data reaching the office. Add a paper form for each visit, so that the office has more figures",
+"t": "Too little data reaching the office, and weak recording. Add a paper form for each visit and each referral, so that the office has more figures to send back to the Promoter",
 "ok": false
 }
 ]
@@ -364,15 +364,15 @@
 "ok": true
 },
 {
-"t": "Foundation first. Spend the first year on the census and the community diagnosis, and begin home visits in the last six months. It gives up nothing, because the data will be complete",
+"t": "Foundation first, as in every CBIO project. Spend the first year on the map, the census, the baseline and the community diagnosis, and begin home visits in the last six months. It gives up nothing, because by then the data will be complete and the plan will be sound",
 "ok": false
 },
 {
-"t": "All together, with no mentor. With short funding everything must start in the first month. It gives up nothing",
+"t": "All together, with no mentor. With short funding, the census, the baseline, the training and the home visits must all start in the first month. It gives up nothing, because a team that knows Care Groups can learn the CBIO method as it goes",
 "ok": false
 },
 {
-"t": "None of the three. The CBIO method cannot be added to Care Groups that are already running",
+"t": "None of the three. The CBIO method cannot be added to Care Groups that are already running, because their households were never chosen by a census. The organization should close its groups, and begin again in a new area when it has longer funding",
 "ok": false
 }
 ]
@@ -393,15 +393,15 @@
 "ok": true
 },
 {
-"t": "The census will be out of date after one month",
+"t": "The census will be out of date after one month, so every household will have to be listed and measured a second time",
 "ok": false
 },
 {
-"t": "The clinic will have too few patients during the year",
+"t": "The clinic will have too few patients during the year, since nobody is referred until the home visits begin",
 "ok": false
 },
 {
-"t": "The team will forget how to use the tablets",
+"t": "The team will forget how to use the tablets and the machines, and all of its training will have to be given again",
 "ok": false
 }
 ]
@@ -422,15 +422,15 @@
 "ok": true
 },
 {
-"t": "Start the census, and tell people with very high readings to wait for news",
+"t": "Start the census on Monday as planned, and tell people with very high readings to wait at home for news",
 "ok": false
 },
 {
-"t": "Start the census, and let the enumerators give out tablets to urgent cases",
+"t": "Start the census on Monday, and let the enumerators give out tablets to urgent cases until the clinic is ready",
 "ok": false
 },
 {
-"t": "Cancel the project",
+"t": "Cancel the project, since a clinic that was not part of the plan from the start cannot be brought in later",
 "ok": false
 }
 ]
@@ -498,15 +498,15 @@
 "ok": true
 },
 {
-"t": "Nothing. Twenty-six households is the planning figure, so the plan is sound",
+"t": "Nothing. Twenty-six households is the planning figure for every Leader Neighbor, so the plan is sound as it stands",
 "ok": false
 },
 {
-"t": "Keep 26 households, and ask her to visit the furthest homes every second month",
+"t": "Keep 26 households for her, and ask her to visit the furthest homes every second month in place of every month",
 "ok": false
 },
 {
-"t": "Leave that part out of the project area, and tell its families to come to the clinic",
+"t": "Leave that part out of the project area, and tell its families to come to the clinic to be measured",
 "ok": false
 }
 ]
@@ -524,15 +524,15 @@
 "ok": true
 },
 {
-"t": "Visit each of the 22 every second month",
+"t": "Keep the group as it is, and have the Leader Neighbor visit each of the 22 households every second month",
 "ok": false
 },
 {
-"t": "Move 7 households to the screening list until the others improve",
+"t": "Move the 7 households in least need to the screening list, until some of the others improve",
 "ok": false
 },
 {
-"t": "Ask the Trainer to visit the extra 7 households herself every month, for good",
+"t": "Ask the Trainer to take the extra 7 households and to visit them herself every month, for good",
 "ok": false
 }
 ]
@@ -553,15 +553,15 @@
 "ok": true
 },
 {
-"t": "Give the task to the Leader Neighbors. They live closest and can reach each home",
+"t": "Give the task to the Leader Neighbors, with one more day of training. They live closest and can reach each home every month, and a nurse can check their results at the Care Group meeting",
 "ok": false
 },
 {
-"t": "Give the task to community leaders. They are respected, and families will accept it from them",
+"t": "Give the task to community leaders, with the nurses' agreement. They are respected, families will accept the test from them, and the nurses can supply the strips and check the results",
 "ok": false
 },
 {
-"t": "Ignore the rule for the length of the project",
+"t": "Set the rule aside for the length of the project, as a trial. If the Leader Neighbors test safely for a year, the results can be shown to the Ministry, which may then change the rule",
 "ok": false
 }
 ]

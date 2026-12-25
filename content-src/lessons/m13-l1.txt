@@ -30,9 +30,9 @@ A Leader Neighbor hears at the market that a man on her monthly list was taken t
 What does the Leader Neighbor record?
 MCQ[13.1]: A man on the monthly list was taken to hospital. His wife says his face dropped and he could not speak. He is home now. What is recorded?
 + A stroke, as the family reports it, and a hospital admission
-- Nothing, because a volunteer cannot diagnose a stroke
-- Nothing, because he has recovered
-- Only that he missed a visit
+- Nothing, until the clinic confirms that it was a stroke
+- Nothing, because he has recovered and is walking again at home
+- Only that he missed a visit while he was in the hospital
 ! The volunteer records what the family tells her. She does not diagnose. The record changes how he is followed: from now on he is visited every month as a survivor, and his medicine is asked about at every visit.
 
 == teach | What is recorded, and why
@@ -131,15 +131,15 @@ D: "Her daughter had a baby"
 ! An admission for sugar and a foot ulcer are serious events. A death is recorded whatever its cause. People who have left for good are recorded as moved. An ordinary illness and a birth are not events for this register.
 MCQ[13.1]: A woman on the monthly list dies in a road accident. Is her death recorded?
 + Yes, with injury as the reported cause
-- No, because it had nothing to do with blood pressure
-- Only if the family asks
-- Only if she was under control
+- No, because it was not caused by blood pressure
+- Only if the family asks for it
+- Only if her blood pressure was under control
 ! Every death is recorded. The first purpose is to keep the list of people true.
 MCQ[13.1]: A family says of a man who died: "We do not know what it was. He was sick for a week." What cause is recorded?
 + Not known
-- Stroke, because he had high blood pressure
-- Heart attack, because it is the most common
-- Nothing. The death is left out until the cause is found
+- Stroke
+- Heart attack
+- No record yet
 ! The cause is recorded as the family reports it. Do not guess, and do not press them.
 
 == whatif | What if?
@@ -156,12 +156,12 @@ MCQ[13.1]: According to Dr. Perry, what are vital events?
 + Births, deaths and migrations
 - Clinic visits and laboratory tests
 - Home visits and group lessons
-- Census interviews
+- Census interviews and maps
 ! Migration means people who move into the area or out of it.
 
 MCQ[13.1]: Which of these is one of the five serious events recorded in the CMD Register?
 + A foot ulcer
-- A cold
+- A bad cold
 - A missed group lesson
 - A raised reading
 ! The five are stroke, heart attack, hospital admission for blood pressure or sugar, foot ulcer and amputation.
@@ -175,58 +175,58 @@ MCQ[13.1]: Why is a person followed more closely after a stroke or heart attack 
 
 MCQ[13.1]: Who decides what kind of event is recorded when a Leader Neighbor hears of one?
 + She records what the family reports, and does not diagnose
-- She examines the person and decides
+- She examines the person and decides what the illness was
 - She waits a year to see whether it happens again
-- The neighbors vote
+- She asks the neighbors, and records what most of them say
 ! Where the clinic has its own record, that record is the firmer one.
 
 MCQ[13.1]: What does the record of a death hold?
 + The date, and the cause as the family reports it
-- The cost of the funeral
-- The names of everyone who attended
-- A medical certificate
+- The cost of the funeral and who paid for it
+- The names of everyone who attended the funeral
+- A medical certificate signed by the hospital doctor
 ! "Not known" is an honest answer.
 
 MCQ[13.1]: What happens in the Register when a person's death is recorded?
 + The person no longer appears on any visit list, and the household stays
-- The whole household is removed
-- Nothing changes
-- The household moves to another Leader Neighbor
+- The whole household leaves the lists, because the person in care has died
+- Nothing changes until the Trainer confirms the death at a meeting
+- The household moves to another Leader Neighbor, who starts new records
 ! No worker will come and ask for someone who has died. The others in the household are still followed.
 
 MCQ[13.1]: A household moves to a room in another Neighbor Group inside the project area. What happens?
 + It passes to the Leader Neighbor of that group, with its records
-- It is recorded as moved away
-- It is removed from the project
-- It stays with the first Leader Neighbor
+- It is recorded as moved away, and its people leave the lists
+- It is removed from the project until the next census finds it
+- It stays with the first Leader Neighbor, who knows the family best
 ! It is still the project's responsibility. A household belongs to the group where it stands.
 
 MCQ[13.1]: Why does an unrecorded move harm the figures?
 + The person is counted as not visited or lost from care, when the person lives somewhere else
-- It makes the population look larger than the census
-- It cannot harm them
-- It lowers the number of Leader Neighbors
+- It makes the population look smaller than the census found, and coverage look too high
+- It cannot harm them, because the figures count only the visits that were really made
+- The Leader Neighbor is credited with visits that she did not make to that household
 ! It also leaves the Leader Neighbor with a visit she cannot make, month after month.
 
 MCQ[13.1]: In the Ghana project, for how long is a pregnant woman visited every month?
 + Through the pregnancy and for six weeks after it ends
-- For one month only
-- Only if her first reading is raised
-- She is not visited
+- For one month only, until the midwife takes over her care
+- Only for as long as her readings at home stay raised
+- She is not visited, because antenatal care replaces the visits
 ! High blood pressure in pregnancy can appear within weeks, and it is a leading cause of the death of mothers.
 
 MCQ[13.1]: A pregnant woman has one raised reading at a home visit. What follows?
 + A referral at once, without waiting for a second reading on another day
-- A second reading next month
-- Nothing, if she feels well
-- Advice to eat less salt, and no referral
+- A second reading on another day, and a referral only if that is raised too
+- Nothing, if she feels well. She rests and is checked again next month
+- Advice to eat less salt, and no referral unless her next reading is raised
 ! The rule of two readings does not apply in pregnancy.
 
 MCQ[13.1]: Why does the project record events when it is too small to show that it reduced them?
 + To keep the list true, to follow survivors closely, to learn from each event, and to prepare for a larger program
-- Because the funder pays for each event
-- To blame the volunteers
-- There is no reason
+- To show the funder each year that strokes and deaths fell, which is the proof that the work succeeded
+- To find which Leader Neighbors missed a person, so that their supervisors can correct them one by one
+- There is no real reason. A small project could leave events out and record them when it grows larger
 ! A small project records events to learn, not to prove.
 
 BLANK[13.1]: Complete Dr. Perry's standard for registering events.

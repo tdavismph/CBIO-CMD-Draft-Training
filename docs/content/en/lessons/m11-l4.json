@@ -51,15 +51,15 @@
 "ok": true
 },
 {
-"t": "Yes. It is the answer most often given, so it matters most",
+"t": "Yes. It is the answer most often given, so it matters most to the people asked",
 "ok": false
 },
 {
-"t": "Yes. Non-Doers gave it a little less often, which shows a gap",
+"t": "Yes. Non-Doers gave it a little less often, which shows a gap in what they know",
 "ok": false
 },
 {
-"t": "No. It shows that the medicine does not prevent strokes",
+"t": "No. With 45 people in each group, nothing at all can be learned from the answers",
 "ok": false
 }
 ]
@@ -288,15 +288,15 @@
 "ok": true
 },
 {
-"t": "Money is the main barrier, since about a third of each group says so",
+"t": "Money for the journey is the main barrier, since about a third of each group says so. The project must pay fares",
 "ok": false
 },
 {
-"t": "Doers are a little richer, which explains why they take it",
+"t": "A difference of 5 points. Doers are a little richer, which explains why they take the medicine",
 "ok": false
 },
 {
-"t": "The study has failed, since a real barrier must show a difference",
+"t": "The study has failed, since a real barrier such as money must show a large difference between the groups",
 "ok": false
 }
 ]
@@ -314,11 +314,11 @@
 "ok": true
 },
 {
-"t": "No. Fewer than half of either group said it",
+"t": "No. Fewer than half of the people in either group said it",
 "ok": false
 },
 {
-"t": "No. The difference must be at least 50 points",
+"t": "No. The difference must be at least 50 points to count",
 "ok": false
 },
 {
@@ -340,15 +340,15 @@
 "ok": true
 },
 {
-"t": "Doers are 4 times more likely than Non-Doers to say so",
+"t": "Doers are 4 times more likely than Non-Doers to say their pastor disapproves",
 "ok": false
 },
 {
-"t": "Doers are 25 percent more likely than Non-Doers to say so",
+"t": "Doers are 25 percent more likely than Non-Doers to say their pastor disapproves",
 "ok": false
 },
 {
-"t": "It is not a finding",
+"t": "It is not a finding, because the Estimated Relative Risk of 0.25 is below 1",
 "ok": false
 }
 ]
@@ -644,15 +644,15 @@
 "ok": true
 },
 {
-"t": "Non-Doers are 4 times more likely than Doers to give it",
+"t": "Non-Doers are 4 times more likely than Doers to give this answer",
 "ok": false
 },
 {
-"t": "Four percent of Doers, and two percent of Non-Doers, gave it",
+"t": "Four percent of Doers, and two percent of Non-Doers, gave this answer",
 "ok": false
 },
 {
-"t": "It is not a finding",
+"t": "It is not a finding, because the p-value of 0.02 is too low",
 "ok": false
 }
 ]
@@ -670,15 +670,15 @@
 "ok": true
 },
 {
-"t": "Yes. Sixty percent of the Doers stands for sixty percent of everyone",
+"t": "Yes. Sixty percent of the Doers stands for sixty percent of everyone on medicine",
 "ok": false
 },
 {
-"t": "Yes, as long as the study had the full 90 people",
+"t": "No. The figure must first be worked out on all 90 people, Doers and Non-Doers together",
 "ok": false
 },
 {
-"t": "Yes, if the report says the figure applies to Doers",
+"t": "Yes, if the report says that the figure applies to the Doers of the whole area",
 "ok": false
 }
 ]
@@ -696,15 +696,15 @@
 "ok": true
 },
 {
-"t": "A list of the activities that the project will carry out",
+"t": "A list of the activities that the project will carry out, written by the team once the findings are known",
 "ok": false
 },
 {
-"t": "A line in the budget for the activities that follow",
+"t": "A line in the budget that joins each finding to the cost of the activities that follow from it",
 "ok": false
 },
 {
-"t": "The percentage of Non-Doers who gave an answer",
+"t": "The percentage of Non-Doers who gave an answer, set beside the percentage of Doers who gave it",
 "ok": false
 }
 ]
@@ -722,15 +722,15 @@
 "ok": true
 },
 {
-"t": "Hold three cooking demonstrations without seasoning cubes",
+"t": "Increase the number of cooking demonstrations without seasoning cubes that are held in each area",
 "ok": false
 },
 {
-"t": "Forty percent of Non-Doers said that food without cubes has no taste",
+"t": "Forty percent of Non-Doers said that food cooked without seasoning cubes has no taste for the family",
 "ok": false
 },
 {
-"t": "Teach everyone the harm that salt does",
+"t": "Teach everyone in the Priority Group the harm that salt and seasoning cubes can do to the body",
 "ok": false
 }
 ]
@@ -748,15 +748,15 @@
 "ok": true
 },
 {
-"t": "Decrease the perception that a stroke is serious",
+"t": "Increase the perception that high blood pressure can harm a person who feels quite well",
 "ok": false
 },
 {
-"t": "Increase the perception that faith leaders approve of medicine",
+"t": "Increase the perception that faith leaders approve of taking medicine every day",
 "ok": false
 },
 {
-"t": "Increase the availability of blood pressure machines",
+"t": "Increase the availability of enough tablets to last until the next review date",
 "ok": false
 }
 ]
@@ -800,15 +800,15 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor advises taking half a tablet",
+"t": "The Leader Neighbor advises taking half a tablet until the dizziness has passed",
 "ok": false
 },
 {
-"t": "The Leader Neighbor advises stopping for a week",
+"t": "The Leader Neighbor advises stopping for a week, to see whether the dizziness goes",
 "ok": false
 },
 {
-"t": "The lesson tells people that dizziness is not real",
+"t": "The group lesson tells people that the dizziness is not real, and to carry on",
 "ok": false
 }
 ]
@@ -826,15 +826,15 @@
 "ok": true
 },
 {
-"t": "To make the report of the study longer",
+"t": "So that every finding gets one activity of its own, and none is shared between two findings",
 "ok": false
 },
 {
-"t": "Because funders will not pay for an activity without one",
+"t": "Because funders will not pay for any activity unless a bridge has been written and sent to them first",
 "ok": false
 },
 {
-"t": "To give the team more time before it must begin",
+"t": "So that the team has more time to rest after the interviews before the activities must begin",
 "ok": false
 }
 ]
@@ -852,15 +852,15 @@
 "ok": true
 },
 {
-"t": "It repeats the same lessons, and counts who attends",
+"t": "It repeats the same lessons, and counts how many people attend each one",
 "ok": false
 },
 {
-"t": "It asks the Trainers whether the activities went well",
+"t": "It asks the Trainers whether the activities went well in their groups",
 "ok": false
 },
 {
-"t": "It cannot know without a second Barrier Analysis",
+"t": "It cannot know without a second Barrier Analysis of the same behavior",
 "ok": false
 }
 ]

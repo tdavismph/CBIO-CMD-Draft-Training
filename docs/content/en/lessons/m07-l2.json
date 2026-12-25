@@ -51,11 +51,11 @@
 "ok": true
 },
 {
-"t": "One household, because there is one gate",
+"t": "One household, because all four doors are behind one gate",
 "ok": false
 },
 {
-"t": "Four households, because there are four doors",
+"t": "Four households, because there are four doors round the yard",
 "ok": false
 },
 {
@@ -248,11 +248,11 @@
 "ok": true
 },
 {
-"t": "How much the kiosk earns",
+"t": "How much money the kiosk earns",
 "ok": false
 },
 {
-"t": "Who owns the land",
+"t": "Who owns the land it stands on",
 "ok": false
 },
 {
@@ -288,15 +288,15 @@
 "ok": true
 },
 {
-"t": "At the largest house",
+"t": "In the south of the area, going in a zigzag",
 "ok": false
 },
 {
-"t": "At the house of the leader",
+"t": "At the house of the leader, as a sign of respect",
 "ok": false
 },
 {
-"t": "Wherever the team arrives first",
+"t": "Wherever the team happens to arrive first",
 "ok": false
 }
 ]
@@ -314,15 +314,15 @@
 "ok": true
 },
 {
-"t": "Paint the number when the family is out",
+"t": "Paint the number at a time when the family is out, because every house in the area has to carry one",
 "ok": false
 },
 {
-"t": "Leave the household out of the census",
+"t": "Leave the household off the map and out of the census, since the family has refused to take part",
 "ok": false
 },
 {
-"t": "Paint a larger number, so that the family gets used to it",
+"t": "Ask the leaders to tell the family that it must accept the number, then come back the next day and paint it",
 "ok": false
 }
 ]
@@ -340,15 +340,15 @@
 "ok": true
 },
 {
-"t": "The tablet cannot record a location in a city",
+"t": "The tablet cannot record a location anywhere in a crowded city area",
 "ok": false
 },
 {
-"t": "The description replaces the house number",
+"t": "The description replaces the house number, which the Register does not give",
 "ok": false
 },
 {
-"t": "The words are needed for the family's health insurance",
+"t": "The clinic needs the words to register the family for health insurance",
 "ok": false
 }
 ]
@@ -424,15 +424,15 @@
 "ok": true
 },
 {
-"t": "To let a worker find the household again",
+"t": "To let a worker find the household again, month after month",
 "ok": false
 },
 {
-"t": "To make sure no door is missed and none is counted twice",
+"t": "To make sure that no door is missed and that none is counted twice",
 "ok": false
 },
 {
-"t": "To link the map, the census record and the visit list",
+"t": "To link the house on the map, the census record and the worker's visit list",
 "ok": false
 }
 ]
@@ -468,11 +468,11 @@
 "ok": true
 },
 {
-"t": "14, 15 and 16",
+"t": "14, 15 and 16, each with its own record",
 "ok": false
 },
 {
-"t": "All three share one record under 14",
+"t": "All three share one record under number 14",
 "ok": false
 },
 {
@@ -494,15 +494,15 @@
 "ok": true
 },
 {
-"t": "Two households cost twice as much to visit",
+"t": "Each household must have a different house number, and two households may never share the number of one building",
 "ok": false
 },
 {
-"t": "The tablet cannot hold more than six people in a household",
+"t": "The tablet cannot hold more than six people in one household, so a large household has to be split into two records",
 "ok": false
 },
 {
-"t": "The clinic charges by the household",
+"t": "The clinic charges each household for its care, so two households recorded as one would pay too little",
 "ok": false
 }
 ]
@@ -520,15 +520,15 @@
 "ok": true
 },
 {
-"t": "As vacant",
+"t": "As vacant or not a home, because the door is locked",
 "ok": false
 },
 {
-"t": "As a refusal",
+"t": "As a refusal, because nobody opened the door",
 "ok": false
 },
 {
-"t": "It is not recorded",
+"t": "It is not recorded until the man has been seen",
 "ok": false
 }
 ]
@@ -546,15 +546,15 @@
 "ok": true
 },
 {
-"t": "By the color of its door, its rent or its landlord",
+"t": "By the number painted on its door, by its street, or by the name of its landlord",
 "ok": false
 },
 {
-"t": "Only by walking to it",
+"t": "By walking to it, by asking a neighbor, or by asking the Leader Neighbor",
 "ok": false
 },
 {
-"t": "Only by asking the Administrator",
+"t": "By asking the Administrator, the Promoter or the Survey supervisor",
 "ok": false
 }
 ]
@@ -576,11 +576,11 @@
 "ok": false
 },
 {
-"t": "Both",
+"t": "Both can change",
 "ok": false
 },
 {
-"t": "Neither",
+"t": "Neither can change",
 "ok": false
 }
 ]
@@ -598,15 +598,15 @@
 "ok": true
 },
 {
-"t": "Ask the neighbors' permission",
+"t": "Ask the neighbors' permission, since they will see the number",
 "ok": false
 },
 {
-"t": "Measure the family's blood pressure",
+"t": "Finish the census interview and measure the adults in the household",
 "ok": false
 },
 {
-"t": "Nothing. The leaders have already agreed",
+"t": "Nothing. The leaders have agreed for every house in the area",
 "ok": false
 }
 ]
@@ -624,15 +624,15 @@
 "ok": true
 },
 {
-"t": "The tablet refuses records entered out of order",
+"t": "The tablet refuses to save a record that is entered out of the order of the houses",
 "ok": false
 },
 {
-"t": "The order decides which households are visited monthly",
+"t": "The order of walking decides which households are visited monthly and which only for screening",
 "ok": false
 },
 {
-"t": "Leaders require houses to be visited from south to north",
+"t": "The leaders of the area require all houses to be visited from south to north",
 "ok": false
 }
 ]

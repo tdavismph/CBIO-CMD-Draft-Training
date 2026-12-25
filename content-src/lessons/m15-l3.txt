@@ -26,9 +26,9 @@ N: Try this first.
 A program wants to thank its volunteers. It has a small budget. Which choice is most likely to keep volunteers at work over three years?
 MCQ[15.6]: Which is most likely to keep volunteers at work over three years?
 + A Trainer who knows each volunteer by name, praises specific things she did, and shows the group its results
-- A cash payment to every volunteer, made once, at the end of her first year of work
-- An expensive gift each year for the one volunteer with the best results in the group
-- A rule that a volunteer who stops must return her materials and name her replacement
+- A cash payment to every volunteer, made once, at the end of her first year of work, with a letter of thanks
+- An expensive gift each year for the one volunteer with the best results in the group, given at a public ceremony
+- A rule that a volunteer who stops must return her materials and name her replacement before she is free to go
 ! Feeling known, valued and effective lasts. A payment that cannot be repeated disappoints, and a prize for one sets the others against her.
 
 == teach | The Leader Neighbor
@@ -112,15 +112,15 @@ Plans the program and arranges training => Coordinator
 ! Each level supports the one below it.
 MCQ[15.6]: A program asks its Leader Neighbors also to weigh every adult monthly, sell soap, and gather data for a survey. Their hours rise to twelve a week. What is likely to happen?
 + Leader Neighbors leave, or ask for more pay, because the work has grown beyond what was agreed
-- They become more motivated, because they are trusted with more
-- Nothing changes, because the tasks are spread through the month
-- Coverage of home visits rises, because they are at each home more often
+- They become more motivated, because being trusted with more tasks shows that they are valued
+- Nothing changes, because the new tasks are spread through the month and fit into the same visits
+- Coverage of home visits rises, because the new tasks bring them to each home more often
 ! Keep the role inside its limits. If the work grows, make it smaller again.
 MCQ[15.6]: Which praise is most likely to make a Leader Neighbor feel valued?
 + "You asked his son's wife to sit with us, and she agreed to try one cube. That was well done."
-- "Good work, everyone. You are all doing very well, and I am proud of this group."
+- "Good work, everyone. You are all doing very well, and I am proud of every one of you in this group."
 - "You are our best Leader Neighbor. The others should watch you and copy what you do."
-- "Here is your score for the quarter. It is higher than the group's average."
+- "Here is your score for the quarter. It is higher than the group's average, so keep it up."
 ! Specific praise for a real act. Comparing volunteers sets them against one another.
 
 == practice | Practice: a request for more pay
@@ -149,8 +149,8 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[15.6]: About how much time should a Leader Neighbor's work take in the Ghana plan?
 + Six hours a week or less
-- Twenty hours a week
-- One hour a month
+- About twenty hours a week
+- About one hour a month
 - Every morning of the week
 ! The manual's volunteers work three or four hours. Dr. Perry says that at eight hours or more it is right to pay.
 
@@ -163,9 +163,9 @@ MCQ[15.6]: Which of these is a Leader Neighbor's task?
 
 MCQ[15.6]: Who leads the Care Group meeting?
 + The Trainer, called the promoter in the manual
-- A Leader Neighbor, chosen by lot
-- The coordinator
-- A member of the health committee
+- A Leader Neighbor, chosen by lot at each meeting
+- The coordinator, who also plans the training
+- The Promoter, the nurse who supervises the Trainers
 ! She teaches the lesson, has the Leader Neighbors practise, and goes through the open referrals with them.
 
 BLANK[15.6]: Who teaches each new lesson to the Trainers?
@@ -178,58 +178,58 @@ BLANK[15.6]: Which three feelings keep volunteers at work, according to the manu
 
 MCQ[15.6]: Which of these is one of the manual's reasons for not paying Care Group volunteers?
 + Payment cannot be kept up after a project ends
-- Volunteers have not been trained
+- Volunteers have had too little training to earn pay
 - Paying a volunteer is against the law in most countries
-- Paid staff object to it
+- Paid staff object when volunteers are paid too
 ! The four reasons: the work is small, payment cannot be kept up, paying some divides neighbors, and what is given freely is trusted.
 
 MCQ[15.6]: Why does the Ghana project pay its Leader Neighbors a modest stipend?
 + Their work is heavier and more clinical than in other Care Group programs
-- Because the manual requires it
-- Because volunteers refused to work without it
-- To replace the Trainers
+- The Care Groups manual requires a stipend for volunteers who serve every household
+- The volunteers refused to begin the work until a stipend was agreed
+- The stipend lets Leader Neighbors do the Trainers' work, so fewer Trainers are needed
 ! They measure blood pressure, use a tablet and follow referrals, for up to six hours a week.
 
 MCQ[15.6]: A program pays its volunteers a stipend from a grant. Which of these should its coordinator watch?
 + Whether the hours stay within the limit, and what happens to the visits when the stipend stops
-- Whether the volunteers spend the stipend wisely
-- Whether the stipend can be raised each year
-- Nothing. A stipend removes the need to watch
+- Whether the volunteers spend the stipend wisely, and whether their families know the amount
+- Whether the stipend can be raised each year, so that it keeps up with the volunteers' wishes
+- Nothing more. A stipend takes the place of the checks that an unpaid program has to make
 ! Hours, expectations, how neighbors see the volunteer, and the end of the grant.
 
 MCQ[15.6]: Which form of recognition passes the manual's test?
 + A certificate given each year at a community celebration
-- A motorbike each year for the best volunteer
-- A cash prize each month for the best group
-- A trip abroad for one volunteer in each area
+- A motorbike each year for the best volunteer in the program
+- A cash prize each month for the best group in each area
+- A trip abroad each year for one volunteer in each area
 ! Free or very cheap, for the group, and able to go on for years.
 
 MCQ[15.6]: How does a program help Leader Neighbors feel effective?
 + It shows them their results: their own figures, their checklist scores and stories of people helped
-- It keeps the data from them, so that low figures do not discourage
-- It tells them at each meeting to work harder
-- It compares their results with those of the nurses each month
+- It keeps the data from them, so that low figures do not discourage those who are doing less well
+- It tells them at each meeting to work harder, and reminds them of the targets they have not yet met
+- It compares their results with those of the nurses each month, so that they see how far they have to go
 ! People keep doing what they can see is working.
 
 MCQ[15.6]: Why should a Leader Neighbor practise the behaviors herself and check her own blood pressure?
 + A person who has done it is convinced, and is believed by her neighbors
-- So that her own household can be counted twice
-- Because supervisors inspect her kitchen
-- It is not important
+- So that her own household can be counted twice in the coverage figures
+- Because supervisors inspect her kitchen before she may teach a lesson
+- It is not important. Her task is to teach others, not to change her own habits
 ! Example persuades more than instruction.
 
 MCQ[15.6]: A Leader Neighbor's hours have grown to ten a week. What should the program do?
 + Reduce her tasks to what was agreed
-- Thank her for the extra effort
+- Thank her in public for the extra effort
 - Add a supervisor to check her hours
-- Replace her
+- Replace her with someone who has more time
 ! The program has broken its side of the agreement. Make the work the agreed size again.
 
 MCQ[15.6]: Which is the better kind of recognition?
 + Of the whole Care Group
 - Of one "best" volunteer, with a prize
-- Of the Trainer only
-- None at all
+- Of the Trainer who leads it
+- None, to avoid jealousy
 ! Prizes for a few make the others ask why not them.
 
 == jobaid | Job aid

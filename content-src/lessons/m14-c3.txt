@@ -95,14 +95,14 @@ V: icon | question
 C: The wife was seen. The husband was out.
 N: Here are two questions.
 You visited a monthly home. You saw the wife. The husband was at work. What does your list show? Tap one answer.
-The first answer is: the card is gone. The second answer is: the card stays, with his name on it.
+The first answer is: the card is gone, as the home was seen. The second answer is: the card stays, with his name on it.
 MCQ[14.4]: You saw the wife. The husband was at work. What does your list show?
 + {person} The card stays, with his name on it
-- {cross} The card is gone
+- {cross} The card is gone, as the home was seen
 ! The card stays until every person who is due has been seen. Go back for him at an hour when he is home.
 MCQ[14.4]: The tablet says that an urgent referral has not been sent. What do you do?
 + {phone} Find a connection, or call your Trainer or Promoter now
-- {calendar} Wait for the meeting in two weeks
+- {calendar} Wait for the meeting, where the tablet connects by itself
 ! An urgent referral must reach the clinic. Do not wait.
 
 == whatif | What if?
@@ -126,26 +126,26 @@ MCQ[14.3]: Which tab shows whom to visit?
 
 MCQ[14.3]: What are the three numbers at the top of the Today list?
 + {check} Priority, monthly visits left, and screening visits due
-- {money} Money, hours and days
-- {group} Men, women and children
+- {money} Money spent, hours worked, and days left in the month
+- {group} The men, the women, and the children in your homes
 ! Priority comes first, then monthly visits, then screening visits.
 
 MCQ[14.3]: Which of these is a Priority card?
 + {clinic} A person sent to the clinic who has not yet been seen there
-- {houses} A home where everyone was normal last time
-- {book} Next month's lesson
+- {houses} A home where every adult had a normal reading the last time
+- {book} The card at the top for this month's group lesson
 ! An open referral is Priority. So is a high reading to check again within 7 days.
 
 MCQ[14.3]: A first reading was 164 over 102 in a person never told of high blood pressure. When is the next check?
 + {calendar} Within 7 days
 - {sun} In four months
-- {cross} Never
+- {cross} Next month
 ! A high first reading is checked again within 7 days, by you or your Promoter.
 
 MCQ[14.4]: Where do you start on your list?
 + {check} At the top
 - {cross} At the bottom
-- {houses} At the home nearest to you
+- {houses} At the nearest home
 ! The list is already in order. Priority is at the top.
 
 MCQ[14.4]: When is it best to make your monthly visits?
@@ -155,8 +155,8 @@ MCQ[14.4]: When is it best to make your monthly visits?
 
 MCQ[14.4]: The Promoter's answer about a medicine is on your list. What do you do?
 + {talk} Take the answer to the person
-- {cross} Keep it to yourself
-- {book} Wait for the group lesson
+- {cross} Keep it until they ask you
+- {book} Wait for the next group lesson
 ! The person is waiting to know when the medicine will come, or where to find it.
 
 MCQ[14.4]: Whose blood pressure do you also check?

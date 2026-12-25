@@ -26,9 +26,9 @@ A baseline shows that more than half of the adults with high blood pressure in a
 What should the program do with these two findings?
 MCQ[9.1]: The data show that most people with high blood pressure here have never been told. The community asks for free medicine. What should the program do?
 + Treat both as real: look for where they meet, and plan with the community
-- Follow the data. The community does not understand the problem
-- Follow the community. Give up the screening and buy medicine
-- Wait until the two lists agree
+- Follow the data alone. The community does not yet understand the problem
+- Follow the community alone. Give up the screening, and buy medicine for all
+- Wait, and hold more meetings until the two lists agree on one priority
 ! CBIO joins the two lists. Neither one is set aside. A request for free medicine and a low share of people on treatment may share a root: medicine that costs too much or is not in stock.
 
 == teach | What the team now knows
@@ -179,49 +179,49 @@ N: Answer five questions. You need four correct to pass.
 MCQ[9.1]: What are epidemiological priorities?
 + The most frequent, serious, readily preventable or treatable conditions in the community
 - The conditions that the project's funder has chosen to pay for in the community
-- The conditions that the staff know best and find the most interesting to work on
+- The problems that community members name most often at home visits and in group discussions
 - The conditions that the nearest hospital treats most often in its wards
 ! Frequent, serious, and something practical can be done. The baseline shows which conditions these are.
 MCQ[9.1]: According to Dr. Perry, what do communities most often ask for?
 + Better care for the sick: a doctor, an ambulance, a hospital
-- More surveys of what families know and do
-- Fewer home visits, and shorter ones
-- A census and a new map every month
+- More prevention: home visits, health lessons and screening
+- Help with daily life: roads, drains and work for the young
+- Action on alcohol, the care of old people, and violence at home
 ! Requests for curative care are the most common. Some communities name other problems, such as alcohol.
 MCQ[9.1]: How are program priorities reached in CBIO?
 + By combining the priorities from the data with the community's own, together with the community
-- By the manager alone, from the data, before the findings are shown to anyone
-- By a vote of the staff at the end of the baseline study
-- By copying the list of priorities in the national health plan
+- By the manager alone, working from the data, before the findings are shown to anyone outside
+- By a vote of the community alone, in which the data from the baseline play no part
+- By copying the list of priorities in the national health plan, which applies to every district
 ! They are a combination of the two lists. Dr. Perry says the process differs from program to program.
 MCQ[9.1]: Why choose only a small number of program priorities?
 + Because a program can only do so much with the people and means it has
-- Because most communities have only a few health problems
-- Because funders ask for short reports with few indicators
-- Because a census can record only a few conditions
+- Because most communities have only a few health problems that matter to them
+- Because funders ask for short reports with only a few indicators
+- Because a census can record only a few conditions at each door
 ! A few priorities done well for every family achieve more than many done thinly.
 MCQ[9.1]: In Montero, Bolivia, the data showed children dying in the second year of life almost as often as in the first, from diarrhea and malnutrition. What did the project do?
-+ Worked on community water systems and tested water treatment in the home
-- Built a small hospital for children with diarrhea
-- Stopped home visits to children over one year old
-- Changed the census form to record each child's weight
++ Worked with the local government on water systems for the community
+- Built a small hospital for children with diarrhea and malnutrition
+- Stopped its home visits to children who were over one year old
+- Changed the census form so that it recorded each child's weight every year
 ! The local pattern of deaths set the priority. Epidemiological priorities differ from place to place.
 MCQ[9.2]: Which is one of the three tests this course uses for a possible intervention?
 + Can we deliver it to every household that needs it, with the people and means we have?
-- Is it a new approach that has not been used in this district before?
-- Was it used with success by a program in at least one other country?
-- Can it be delivered without a vehicle, a tablet or any printed material?
+- Is it a new approach that has not been used in this district or this region before?
+- Has it been used with success by a program in at least one other country like this one?
+- Can it be delivered without a vehicle, a tablet or any printed material for the volunteers?
 ! The three tests: it acts on a main loss or cause, we can deliver it, and the community wants or accepts it.
 MCQ[9.2]: A project's conditions are fixed in advance: high blood pressure and diabetes. What is still chosen from the baseline and with the community?
 + What comes first within that purpose: finding people, reaching the clinic, staying on medicine, or changing habits
-- Nothing. The plan is already complete
-- Which other diseases to add in the first month
-- Whether to do a census
+- Nothing. Once the conditions are fixed, the plan is complete, and the baseline is kept only for the report to the funder
+- Which other diseases to add to the project's purpose in the first month, if the community names them at meetings
+- Whether to do a census at all, since the project already knows which two conditions it is going to work on
 ! The purpose says which conditions. The cascade and the community say where to begin.
 MCQ[9.2]: The community asks for clean water. The manual suggests that water systems may best be:
 + Managed by another agency, working together with the health program
 - Refused, because water is not a matter for a health program
-- Built by the health volunteers in their own communities
+- Built by the health volunteers themselves, in their own Neighbor Groups
 - Left until the project's health targets have been reached
 ! Water, latrines and literacy can be handled by partners, who gain from a health program that knows the community and measures results.
 MCQ[9.3]: Why give the baseline findings back to the community?
@@ -232,18 +232,18 @@ MCQ[9.3]: Why give the baseline findings back to the community?
 ! The manual calls this an important step for trust and for the community's part in solving shared problems.
 MCQ[9.3]: Which is the clearest way to tell a community meeting that 40 percent of adults aged 35 or older had a raised reading?
 + "Of every ten adults here aged 35 or older, four had a raised reading"
-- "The proportion with a raised reading is zero point four"
-- "Forty percent had a raised reading, with a margin of error"
-- Hand out the printed table of the census results
+- "The proportion of adults with a raised reading is zero point four"
+- "Forty percent of adults had a raised reading, with a margin of error"
+- Hand out the printed table of the census results, and let people read it
 ! The manual advises plain words, pictures and everyday objects.
 BLANK[9.3]: Which is the last of the six questions on the manual's planning chart?
 ? How will we ___ that we are doing it? = know
 ! The chart ends with how the action will be followed. This leads to indicators, the subject of the next lesson.
 MCQ[9.3]: Not everyone speaks in a large community meeting. What does the manual suggest?
 + Also meet smaller groups, such as leaders, women's groups, men's groups and youth groups
-- Cancel the large meeting, and send a written report to each household
-- Ask people who did not speak to write their views and hand them in
-- Accept the views of those who spoke as the views of the community
+- Cancel the large meeting, and send a written report of the findings to each household
+- Ask the people who did not speak to write down their views and hand them in afterward
+- Accept the views of those who spoke as the views of the whole community, and plan from them
 ! Smaller groups let more people speak, and existing gatherings can be used.
 
 == jobaid | Job aid

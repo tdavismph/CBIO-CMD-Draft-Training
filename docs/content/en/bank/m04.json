@@ -73,12 +73,12 @@
 "icon": "clipboard"
 },
 {
-"t": "She throws it away",
+"t": "She throws it away after the first meeting, and starts a new one",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "She looks at it once a year",
+"t": "She looks at it once a year, when the Promoter asks for it",
 "ok": false,
 "icon": "calendar"
 }
@@ -103,12 +103,12 @@
 "icon": "clinic"
 },
 {
-"t": "The Leader Neighbor",
+"t": "The Leader Neighbor, at a home visit",
 "ok": false,
 "icon": "volunteer"
 },
 {
-"t": "The Care Group",
+"t": "The Care Group, at its meeting",
 "ok": false,
 "icon": "group"
 }
@@ -133,12 +133,12 @@
 "icon": "phone"
 },
 {
-"t": "Stop all visits",
+"t": "Stop all visits. The tablet cannot work with no internet",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Throw the tablet away",
+"t": "Visit, but do not use the tablet. Tell the Trainer later",
 "ok": false,
 "icon": "warning"
 }
@@ -193,12 +193,12 @@
 "icon": "handshake"
 },
 {
-"t": "A shopkeeper",
+"t": "A shopkeeper near your home. He knows everyone",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Nobody",
+"t": "Nobody. You keep the problem to yourself",
 "ok": false,
 "icon": "cross"
 }
@@ -277,15 +277,15 @@
 "ok": true
 },
 {
-"t": "Tests the blood sugar of each Leader Neighbor",
+"t": "Tests the blood sugar of each Leader Neighbor with a finger-prick, before the lesson",
 "ok": false
 },
 {
-"t": "Pays the clinic for the patients it has seen",
+"t": "Pays each Leader Neighbor for the home visits she has recorded",
 "ok": false
 },
 {
-"t": "Elects a new Leader Neighbor for each Neighbor Group",
+"t": "Elects a new Leader Neighbor for each Neighbor Group in her area",
 "ok": false
 }
 ],
@@ -308,15 +308,15 @@
 "ok": true
 },
 {
-"t": "Tell a person that he has diabetes",
+"t": "Tell a person that he has diabetes, and explain what that means",
 "ok": false
 },
 {
-"t": "Advise a person to take two tablets instead of one",
+"t": "Advise a person to take two tablets a day instead of one",
 "ok": false
 },
 {
-"t": "Prick a finger for a blood sugar test",
+"t": "Prick a finger for a blood sugar test at the group lesson",
 "ok": false
 }
 ],
@@ -364,15 +364,15 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor marks it closed when she has given the referral slip",
+"t": "The Leader Neighbor marks it closed on her tablet when she has given the person the referral slip and explained why it matters",
 "ok": false
 },
 {
-"t": "It closes by itself after 14 days",
+"t": "It closes by itself in the Register after 14 days, whether or not the person has been seen at the clinic",
 "ok": false
 },
 {
-"t": "The person phones the coordinator",
+"t": "The person phones the coordinator to say that he has been to the clinic, and the coordinator closes it",
 "ok": false
 }
 ],
@@ -395,15 +395,15 @@
 "ok": true
 },
 {
-"t": "The clinic's doctors, between patients",
+"t": "The clinic's doctors and nurses, in the hours between seeing their patients",
 "ok": false
 },
 {
-"t": "The Leader Neighbors, before they have been elected",
+"t": "The Leader Neighbors, working in pairs, with their Trainers to check their work",
 "ok": false
 },
 {
-"t": "Nobody: the clinic's patient list is used instead",
+"t": "Nobody: the clinic's list of patients is used in place of a visit to every household",
 "ok": false
 }
 ],
@@ -430,7 +430,7 @@
 "ok": true
 },
 {
-"t": "One hour",
+"t": "One hour at most",
 "ok": false
 },
 {
@@ -438,7 +438,7 @@
 "ok": false
 },
 {
-"t": "Twenty hours",
+"t": "Twenty hours or more",
 "ok": false
 }
 ],
@@ -461,15 +461,15 @@
 "ok": true
 },
 {
-"t": "The Care Group manual requires every volunteer to be paid",
+"t": "The Care Group manual requires every volunteer to be paid, and the project follows the manual in all of its rules",
 "ok": false
 },
 {
-"t": "Volunteers are not allowed to measure blood pressure unless they are paid",
+"t": "Volunteers are not allowed to measure blood pressure unless they are paid, under the rules of the health service",
 "ok": false
 },
 {
-"t": "The stipend replaces supervision and recognition",
+"t": "The stipend replaces supervision and recognition, which the project then does not need to plan or to pay for",
 "ok": false
 }
 ],
@@ -579,7 +579,7 @@
 "ok": false
 },
 {
-"t": "8 full groups, and leave the remaining Leader Neighbors without a group",
+"t": "10",
 "ok": false
 }
 ],
@@ -661,11 +661,11 @@
 "ok": true
 },
 {
-"t": "From the amount of money that the funder has made available",
+"t": "From the amount of money that the funder has made available for staff",
 "ok": false
 },
 {
-"t": "From the number of staff the organization already employs",
+"t": "From the number of staff that the organization already employs",
 "ok": false
 }
 ],
@@ -688,15 +688,15 @@
 "ok": true
 },
 {
-"t": "Leader Neighbors in Ghana work full-time",
+"t": "Leader Neighbors in Ghana work full-time for a salary; the limit of 15 is meant for volunteers who work a few hours a week",
 "ok": false
 },
 {
-"t": "The limit of 15 does not apply to projects in cities",
+"t": "The limit of 15 does not apply to projects in cities; homes there are close together and each visit takes a few minutes",
 "ok": false
 },
 {
-"t": "Each household is visited only once a year",
+"t": "Each of the 26 households is visited only once a year; the Leader Neighbor spends the rest of her time on group lessons",
 "ok": false
 }
 ],
@@ -746,15 +746,15 @@
 "ok": true
 },
 {
-"t": "Trainers in Ghana need daily supervision",
+"t": "Trainers in Ghana are new to the work and need a visit from their Promoter every day for the whole of the project",
 "ok": false
 },
 {
-"t": "Promoters are not allowed to travel",
+"t": "Promoters are not allowed to travel outside the clinic, so the Trainers have to come to them one at a time",
 "ok": false
 },
 {
-"t": "The Care Group manual sets a limit of four",
+"t": "The Care Group manual sets a limit of four Trainers for each supervisor, and the Ghana plan keeps to that limit",
 "ok": false
 }
 ],

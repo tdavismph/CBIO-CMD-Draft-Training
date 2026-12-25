@@ -29,7 +29,7 @@ N: Try this first. Make your best guess.
 In 1980, researchers reviewed all the programs in the world that had measured whether they reduced deaths of children under five. These programs took basic health services to every household. Within three to five years, by about how much had they reduced under-five deaths?
 MCQ[2.2]: Programs that took basic services to every household reduced under-five deaths within three to five years by about how much?
 + By about a third to a half
-- By about one in a hundred
+- By about one in every hundred
 - By about one in twenty
 - By more than nine in ten
 ! The 1980 review found ten such programs. Its main conclusion, as Dr. Perry reports it, was that taking basic and essential services to every household can reduce under-five mortality by a third to a half in three to five years.
@@ -146,8 +146,8 @@ BLANK[2.2]: What did the 1980 review of ten programs conclude about taking basic
 
 MCQ[2.2]: In the Bolivia comparison of 1992 to 1993, how did under-five mortality in CBIO areas compare with neighboring communities?
 + It was about half: 98.5 against 205.5 per 1,000 live births
-- It was the same in both
-- It was higher in the CBIO areas
+- It was about the same: the difference could be due to chance
+- It was higher in the CBIO areas, where more deaths were registered
 - It was one hundredth of the rate in the neighboring communities
 ! 98.5 is a little less than half of 205.5. This fits the range of a third to a half found in the earlier review.
 
@@ -157,14 +157,14 @@ BLANK[2.1]: Which project reported, as of 2018, no maternal death in more than t
 
 MCQ[2.1]: What did the first Guatemala project (2002 to 2007) find that led to the building of birthing centers?
 + 89 percent of births were still taking place at home
-- Child malnutrition had risen
-- Care Group Volunteers had stopped visiting
-- The census had missed half the households
+- The share of young children who were malnourished had risen
+- Most Care Group Volunteers had stopped visiting homes
+- The census had missed half the households in the area
 ! Deaths of mothers had fallen, but most women still gave birth at home, far from skilled help. The casas maternas were the response.
 
 MCQ[2.1]: In Kisii County, Kenya, what happened to the maternal mortality ratio over the project's first three years?
 + It fell from 1,243 to 163 per 100,000 live births
-- It stayed the same
+- It stayed the same, at 1,243 per 100,000 live births
 - It rose from 163 to 1,243 per 100,000 live births
 - It could not be measured because deaths were not registered
 ! KIKOP registered births and deaths door to door, so it could measure the change. Infant mortality fell from 77 to 18 per 1,000 live births.
@@ -180,12 +180,12 @@ MCQ[2.3]: "Measles immunization rose from 45 percent to 97 percent." Which level
 + Coverage
 - Services counted
 - Impact, measured
-- Impact, estimated by a model
+- Impact, estimated
 ! Coverage is the share of all those in need who received the service.
 
 MCQ[2.3]: Why does CBIO+ measure deaths and not only coverage?
 + Coverage can rise while deaths do not fall, if services miss those most at risk or address the wrong causes
-- Coverage figures are always too high, because health workers report more services than they give
+- Coverage figures are always too high, because health workers report more services than they have really given
 - Donors and ministries of health do not accept coverage figures as a result that a program can report
 - Counting deaths is easier and takes less staff time than measuring the coverage of each service
 ! Coverage is necessary information, but only counting deaths shows whether fewer people are dying.
@@ -200,8 +200,8 @@ MCQ[2.3]: In Gaza, Mozambique, volunteers' registers showed a 62 percent fall in
 MCQ[2.3]: A result is described as "a 63 percent fall in under-five mortality, estimated with the Lives Saved Tool". What should a careful reader note?
 + It is an estimate from coverage data, not a count of deaths
 - It is the strongest kind of evidence that a program can give
-- It means that 63 percent of the children were reached
-- It means that the lives of 63 children were saved
+- It means that 63 percent of the children were reached by services
+- It means that the lives of exactly 63 children were saved
 ! A model converts coverage gains into deaths prevented. It is useful, and it is weaker than complete registration of deaths.
 
 == jobaid | Job aid

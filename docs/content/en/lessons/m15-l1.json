@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "Yes. It uses volunteers who are chosen locally, as a Care Group program does",
+"t": "Yes. It uses volunteers who are chosen locally and live in the neighborhood, as a Care Group program does",
 "ok": false
 },
 {
-"t": "Yes. The talks are held every month, which meets the rule on how often to meet",
+"t": "Yes. The talks are held every month, which meets the manual's rule on how often each household must be contacted",
 "ok": false
 },
 {
-"t": "Yes, as long as the talks use picture pages and each one ends with a commitment",
+"t": "Yes, as long as the talks use picture pages and people take part, because the teaching method is what makes a Care Group",
 "ok": false
 }
 ]
@@ -284,15 +284,15 @@
 "ok": true
 },
 {
-"t": "Staff teach the nurse, and each household comes to the health center to hear the lesson within about a month",
+"t": "Staff teach the nurse at the health center, and each household comes there to hear the lesson from her within about a month",
 "ok": false
 },
 {
-"t": "Staff record the lesson, a radio program repeats it each evening, and volunteers remind their households to listen",
+"t": "Staff record the lesson, a local radio program repeats it each evening, and volunteers remind their own households to listen to it",
 "ok": false
 },
 {
-"t": "Staff teach the paid workers, and each of them visits every household in her area herself within about two weeks",
+"t": "Staff teach the paid workers, and each of them then visits every household in her own area herself within about two weeks",
 "ok": false
 }
 ]
@@ -424,15 +424,15 @@
 "ok": true
 },
 {
-"t": "A group of about 10 to 15 patients who meet regularly at the clinic to collect medicine and to hear a health talk",
+"t": "A group of about 10 to 15 patients who meet regularly at the clinic with a nurse to collect their medicine and to hear a short health talk",
 "ok": false
 },
 {
-"t": "A committee of about 10 to 15 community members, chosen by the leaders, that meets to manage the health center",
+"t": "A committee of about 10 to 15 community members, chosen by the local leaders, that meets regularly to manage the health center",
 "ok": false
 },
 {
-"t": "All the households of a neighborhood, which meet once a month with a paid worker to hear a lesson together",
+"t": "All the households of one neighborhood, which meet once a month with a paid worker to hear a lesson and to discuss it together",
 "ok": false
 }
 ]
@@ -450,7 +450,7 @@
 "ok": true
 },
 {
-"t": "The Promoter, at a monthly meeting",
+"t": "The Promoter, at a monthly meeting of the whole area",
 "ok": false
 },
 {
@@ -458,7 +458,7 @@
 "ok": false
 },
 {
-"t": "The clinic nurse, when patients come to her",
+"t": "The clinic nurse, when patients come to see her",
 "ok": false
 }
 ]
@@ -476,15 +476,15 @@
 "ok": true
 },
 {
-"t": "A hospital to which patients are referred, and a census",
+"t": "A referral hospital for the sickest patients, and a census of all the households each year",
 "ok": false
 },
 {
-"t": "The payment of volunteers, and a list of all households",
+"t": "The payment of every volunteer each month, and a list of all the households",
 "ok": false
 },
 {
-"t": "Nothing. The two approaches have different aims",
+"t": "Nothing. The two approaches were made separately and have different aims",
 "ok": false
 }
 ]
@@ -564,15 +564,15 @@
 "ok": true
 },
 {
-"t": "A small number saves paper, and makes the registers quicker to fill in",
+"t": "A small number saves paper, and makes the registers quicker for the paid worker to fill in",
 "ok": false
 },
 {
-"t": "The registers have 15 lines to a page, one line for each household",
+"t": "The registers have 15 lines to a page, with one line for each household that the volunteer visits",
 "ok": false
 },
 {
-"t": "A larger number would bring volunteers together too often to meet",
+"t": "A larger number of households would need longer Care Group meetings, beyond two hours",
 "ok": false
 }
 ]
@@ -590,15 +590,15 @@
 "ok": true
 },
 {
-"t": "Yes. It meets them all",
+"t": "Yes. The size and the meetings are what count",
 "ok": false
 },
 {
-"t": "No. The groups are too large",
+"t": "No. Groups of 12 volunteers are too large",
 "ok": false
 },
 {
-"t": "No. It meets too often",
+"t": "No. Meeting every two weeks is too often to keep up",
 "ok": false
 }
 ]
@@ -642,15 +642,15 @@
 "ok": true
 },
 {
-"t": "Who the funder was, how much it gave, how long the project ran, and which organization carried it out",
+"t": "Who the funder was, how much money it gave, how many years the project ran, and which organization carried it out",
 "ok": false
 },
 {
-"t": "Whether the volunteers were paid, how much they were paid, and whether payment came on time each month",
+"t": "Whether the volunteers were paid, how much each one was paid, and whether the payment came on time every month",
 "ok": false
 },
 {
-"t": "Nothing. If Care Groups failed in a whole district, the approach does not suit that country",
+"t": "Nothing. If Care Groups failed across a whole district, that shows the approach does not suit that kind of country",
 "ok": false
 }
 ]
@@ -668,15 +668,15 @@
 "ok": true
 },
 {
-"t": "She visits all 26 every month, in shorter visits",
+"t": "She visits all 26 households every month, but the visits are kept short, so that the total time stays the same as for 15 households",
 "ok": false
 },
 {
-"t": "She visits only the 15 nearest",
+"t": "She visits only the 15 households nearest to her own home every month; the others are not visited at all until someone falls ill",
 "ok": false
 },
 {
-"t": "It does not. The limit is ignored",
+"t": "It does not keep inside the limit. The design sets the manual's limit aside, because the stipend is said to make up for the extra households",
 "ok": false
 }
 ]
@@ -694,15 +694,15 @@
 "ok": true
 },
 {
-"t": "Hide the differences, so that the name can be kept",
+"t": "Hide the differences in its reports, so that the name and the evidence for Care Groups can still be used",
 "ok": false
 },
 {
-"t": "Drop the name Care Group at once",
+"t": "Drop the name Care Group at once, since any difference from the criteria means the name no longer applies",
 "ok": false
 },
 {
-"t": "Nothing. Criteria do not matter",
+"t": "Nothing. The criteria are suggestions from the manual, and each program is free to set them aside",
 "ok": false
 }
 ]

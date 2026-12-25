@@ -299,7 +299,7 @@
 "ok": false
 },
 {
-"t": "During the Care Group meeting",
+"t": "At midday, when the Leader Neighbor is free",
 "ok": false
 }
 ]
@@ -325,7 +325,7 @@
 "ok": false
 },
 {
-"t": "Notes it, and raises it at the next Care Group meeting",
+"t": "Notes it on the tablet, and raises it with the Trainer at the next Care Group meeting",
 "ok": false
 }
 ]
@@ -475,15 +475,15 @@
 "ok": true
 },
 {
-"t": "Meetings cost a program more than visits to each home do",
+"t": "Meetings cost a program more than visits to each home do, so fewer are held",
 "ok": false
 },
 {
-"t": "Volunteers dislike leading meetings and prefer to visit homes",
+"t": "Volunteers dislike leading meetings, and prefer to visit homes one by one",
 "ok": false
 },
 {
-"t": "Most neighbors refuse to attend any meeting",
+"t": "Most neighbors refuse to attend any meeting held outside their own home",
 "ok": false
 }
 ]
@@ -501,15 +501,15 @@
 "ok": true
 },
 {
-"t": "A nurse makes the check, and the Leader Neighbor follows up the lesson",
+"t": "A nurse checks, and the Leader Neighbor follows up",
 "ok": false
 },
 {
-"t": "The Trainer makes the check, and the Leader Neighbor follows up the lesson",
+"t": "The Trainer checks, and the Leader Neighbor follows up",
 "ok": false
 },
 {
-"t": "The Leader Neighbor makes the check, and nobody follows up the lesson",
+"t": "The Leader Neighbor checks, and nobody follows up",
 "ok": false
 }
 ]
@@ -527,15 +527,15 @@
 "ok": true
 },
 {
-"t": "The follow-up of the lesson",
+"t": "The follow-up of the lesson, while it is still fresh",
 "ok": false
 },
 {
-"t": "Whichever the family prefers",
+"t": "Whichever the family prefers to begin with that day",
 "ok": false
 },
 {
-"t": "The commitment for next month",
+"t": "The commitment for next month, so that it is not forgotten",
 "ok": false
 }
 ]
@@ -587,7 +587,7 @@
 "ok": false
 },
 {
-"t": "Nothing. The visit is for the reading only",
+"t": "Nothing. The visit is for the reading and the referral only",
 "ok": false
 }
 ]
@@ -623,7 +623,7 @@
 "ok": true
 },
 {
-"t": "\"I will live a healthier life from now on.\"",
+"t": "\"I will live a healthier life from now on, in every way I can.\"",
 "ok": false
 },
 {
@@ -631,7 +631,7 @@
 "ok": false
 },
 {
-"t": "\"I will try to do better before I next see you.\"",
+"t": "\"I will try to do better with my food and my walking before I next see you.\"",
 "ok": false
 }
 ]
@@ -649,11 +649,11 @@
 "ok": true
 },
 {
-"t": "Scolds the person",
+"t": "Reminds the person firmly of what was promised",
 "ok": false
 },
 {
-"t": "Reports the person to the leaders",
+"t": "Reports the person to the community leaders",
 "ok": false
 },
 {
@@ -675,15 +675,15 @@
 "ok": true
 },
 {
-"t": "So that more people are counted as reached by the visit",
+"t": "So that more people are counted as reached by the visit in the Register",
 "ok": false
 },
 {
-"t": "Because a person in care may not speak with a visitor alone",
+"t": "Because a person in care may not speak with a visitor when alone at home",
 "ok": false
 },
 {
-"t": "It is not useful. The lesson is meant for the person in care only",
+"t": "It is not useful. The lesson is meant only for the person in care, not for the family",
 "ok": false
 }
 ]
@@ -709,7 +709,7 @@
 "ok": false
 },
 {
-"t": "She leaves it empty if the answer is not the right one",
+"t": "She leaves it empty if the answer is wrong",
 "ok": false
 }
 ]
@@ -727,7 +727,7 @@
 "ok": true
 },
 {
-"t": "Asks the person to commit to trying harder",
+"t": "Asks the person to commit to trying harder to get the medicine next time",
 "ok": false
 },
 {
@@ -735,7 +735,7 @@
 "ok": false
 },
 {
-"t": "Refers the person to the same clinic again that day",
+"t": "Refers the person to the same clinic again that day, as an emergency",
 "ok": false
 }
 ]
@@ -753,7 +753,7 @@
 "ok": true
 },
 {
-"t": "Every household is invited, and none receives a visit",
+"t": "Every household is invited to the lesson, and none of them receives a home visit",
 "ok": false
 },
 {
@@ -761,7 +761,7 @@
 "ok": false
 },
 {
-"t": "No household is invited. The lesson is for Leader Neighbors",
+"t": "No household is invited. The lesson is for the Leader Neighbors of the Care Group",
 "ok": false
 }
 ]
@@ -779,15 +779,15 @@
 "ok": true
 },
 {
-"t": "She makes the hardest visits for them, and tells each one afterward what was agreed",
+"t": "She makes the hardest visits for them, and tells each one afterward what was agreed with the family",
 "ok": false
 },
 {
-"t": "She tells them to hold meetings only, and to leave home visits to the nurses",
+"t": "She tells them to hold meetings only, and to leave the home visits to the nurses of the clinic",
 "ok": false
 },
 {
-"t": "She asks each one for a written report of every conversation",
+"t": "She asks each one for a written report of every conversation, and reads the reports at the meeting",
 "ok": false
 }
 ]

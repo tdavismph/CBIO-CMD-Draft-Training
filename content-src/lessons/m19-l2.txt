@@ -28,9 +28,9 @@ N: Try this first.
 The manager of a local factory asks a Leader Neighbor Trainer (Care Group Promoter) which of his workers have high blood pressure, so that he can "look after them". What should she do?
 MCQ[19.4]: An employer asks which of his workers have high blood pressure. What should the Trainer do?
 + Say that readings are private, and pass the request to the coordinator
-- Give him the names, since he means to help his workers
-- Read the names to him, so that nothing is written down
-- Refuse to speak with him, and report him to the chief
+- Give him the names in private, since he means to help his workers stay well
+- Read the names aloud to him, so that nothing is written down on paper
+- Refuse to speak with him at all, and report his request to the chief
 ! A person's condition is shared only as that person agreed, and only with those who treat them. The coordinator can offer the employer something useful, such as a day when every worker may choose to be measured.
 
 == teach | Why people's data need protecting
@@ -160,9 +160,9 @@ B: Pressing a man until he agrees to visits
 ! Consent is asked and respected. Each person sees what she needs. Records are kept safe. Figures are shared, and names hardly ever.
 MCQ[19.4]: A Leader Neighbor's tablet is stolen at the market. What must happen, and when?
 + She reports it the same day, and her sign-in is changed at once
-- She reports it at the next Care Group meeting
+- She reports it at the next Care Group meeting, to her Trainer
 - Nothing, since no one can open it without the secret number
-- She buys another tablet herself, and says nothing
+- She buys another tablet herself, and says nothing to the project
 ! The tablet holds her neighbors' health records. Speed matters, and so does a truly secret number.
 
 == practice | Practice: the final evaluation
@@ -208,23 +208,23 @@ MCQ[19.4]: What are the four rules for protecting people's data in this lesson?
 
 MCQ[19.4]: An adult answers "No" at the census. What is recorded?
 + Nothing but the name
-- Everything, in case of a change of mind
-- The blood pressure only
-- The reason, for the leaders to see
+- Everything, to be used later
+- The blood pressure
+- The reason for saying no
 ! "Census only" allows the questions and measurements now, with no contact afterward. "No" records nothing but the name.
 
 MCQ[19.4]: A man chooses "group meetings only" before his first home visit. What follows?
 + Home visits stop, and his Leader Neighbor no longer sees his health record
-- Home visits go on, as his wife agreed for the household
-- His record is passed to his congregation's leader
-- He is asked again every week until he agrees
+- Home visits go on as before, since his wife agreed for the whole household
+- His record is passed to his congregation's leader, who hosts the meetings
+- He is asked again every week by his Leader Neighbor, until he agrees
 ! Each adult answers for himself or herself. A warning sign is still acted on at once.
 
 MCQ[19.4]: Why may a person ask that messages to a phone stay general?
 + Others may read a shared phone
 - General messages cost less to send
-- The network requires it
-- The person cannot read
+- The phone network requires it
+- The person may not read well
 ! A message that mentions blood pressure can reveal a condition to whoever holds the phone.
 
 BLANK[19.4]: What does a Leader Neighbor see in the Register?
@@ -233,72 +233,72 @@ BLANK[19.4]: What does a Leader Neighbor see in the Register?
 
 MCQ[19.4]: Why does the Leader Neighbor's map not show by colour who has high blood pressure?
 + A neighbor may glance at the screen
-- Colours use too much battery
+- More colours use too much battery
 - The Leader Neighbor does not need to know
-- The clinic has forbidden maps
+- The clinic has forbidden such maps
 ! The map shows which households are on monthly visits and which are on screening visits, and nothing about conditions.
 
 MCQ[19.4]: Before records of real people are entered into any system, what must the coordinator know?
 + Where the data are stored, what the law requires, and whether security was reviewed
-- Which make of tablet is used, and what each one costs
-- What the funder prefers, and which system it used before
-- Nothing more than how to enter a record
+- Which make of tablet is used, what each one costs, and how long the battery lasts
+- What the funder prefers, which system it used before, and what its reports need
+- Nothing more than how to enter a record, correct it, and send it to the database
 ! The Register's own notes set these three conditions.
 
 MCQ[19.4]: Who receives the answers a person gave in the independent survey?
 + None of the field workers or clinic staff. Only results for the whole area are shared
-- The person's Leader Neighbor
-- The person's Trainer and the clinic
-- The leaders of the neighborhood
+- The person's Leader Neighbor only, since she already knows the household well
+- The person's Trainer and the clinic. They need the answers to improve that person's care
+- The leaders of the neighborhood, with the names, so that they can encourage people
 ! People must be able to answer freely about their care.
 
 MCQ[19.5]: Which lines of evidence does this lesson ask a small, short project to set side by side?
 + Services given, the care cascade, and the change in readings
-- The budget, the staff list and the calendar
-- Deaths, births and marriages
-- The census, the map and the tablets
+- The budget spent, the staff list, and the calendar of work
+- Deaths, strokes and heart attacks, before and after
+- The census, the map of households, and the tablets in use
 ! Deaths are too few to be a line of evidence at this size.
 
 MCQ[19.5]: Why must the endline survey use the same questions, ages and method as the baseline?
 + So that a difference reflects a change in people, not in the measuring
-- So that the same people are interviewed twice
-- So that the survey costs less
-- So that the results can be kept from the district
+- So that the very same people are interviewed a second time at the endline
+- So that the second survey costs less and takes fewer days to do
+- So that the results agree with the figures in the Register
 ! A changed method can produce a difference by itself.
 
 MCQ[19.5]: People enter care because a reading was high. What follows for the change in their readings?
 + Part of the fall would have happened anyway, since readings vary from day to day
-- The fall is entirely due to the medicine
-- Their readings cannot fall at all
-- The readings should be left out of the report
+- The whole of the fall is due to the medicine, since nothing else changed for these people
+- Their readings cannot fall at all, since a high reading stays high for life
+- The readings should be left out of the report, since they cannot be trusted
 ! A group chosen for high readings reads somewhat lower next time. The survey of a random sample is the fairer test.
 
 MCQ[19.5]: How should the Register's estimate of events averted appear in the final report?
 + As an estimate from a calculation, with its range and source
-- As the number of lives the project saved
-- As a count of strokes that did not happen
-- It should be left out
+- As the number of lives that the project saved in its area of work
+- As a count of the strokes that did not happen, year by year
+- It is left out of the report, since it is not a real count
 ! It rests on the fall in readings and on published trials, and inherits their limits.
 
 MCQ[19.5]: The 2005 manual discusses comparison groups. What does it say about leaving one group without services, in order to compare?
 + It is not acceptable
-- It is the best method, and should be used
-- It is required by most funders
-- It is acceptable for one year
+- It is the best way
+- Most funders require it
+- It is fine for one year
 ! It offers a similar area nearby, other projects, and national figures, each with limits.
 
 MCQ[19.5]: An indicator did not improve. What does the report do?
 + Reports it, with the likely reason
-- Leaves it out
+- Leaves it out of the final report
 - Changes the baseline figure
-- Reports it as a success
+- Reports it as a success anyway
 ! What did not work teaches as much as what did.
 
 MCQ[19.5]: Which sentence follows Dr. Perry's model for stating a result?
 + "The change is consistent with the program's work, and does not prove it was the cause"
-- "The program caused the whole of this change"
-- "Nothing can be said about this change"
-- "The change proves that every project should copy ours"
+- "The program caused the whole of this change, as the services we gave make clear"
+- "Nothing can be said about this change, because the project had no comparison area at all"
+- "The change proves that our method works, and that every project should copy it"
 ! Say what you measured, how, and what else could explain it.
 
 == jobaid | Job aid

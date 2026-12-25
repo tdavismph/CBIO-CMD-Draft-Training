@@ -64,7 +64,7 @@
 "ok": false
 },
 {
-"t": "There is no weakness. A picture from above is more exact than a sketch, and saves the team the work of walking the area",
+"t": "There is no weakness. A picture from above is more exact than a sketch drawn by hand, and it saves the team the work of walking the whole area",
 "ok": false
 }
 ]
@@ -415,11 +415,11 @@
 "ok": false
 },
 {
-"t": "To make the map look full",
+"t": "Because each one is counted as a household in the census",
 "ok": false
 },
 {
-"t": "They should not be drawn",
+"t": "They are not drawn. The map shows only homes where people live",
 "ok": false
 }
 ]
@@ -445,7 +445,7 @@
 "ok": false
 },
 {
-"t": "The district office, from the maps that it already holds",
+"t": "The district health office, from the maps and records that it already holds",
 "ok": false
 }
 ]
@@ -463,15 +463,15 @@
 "ok": true
 },
 {
-"t": "What the team remembers, what it guesses, and what it hopes",
+"t": "The census records, the house numbers and the lists of the volunteers",
 "ok": false
 },
 {
-"t": "The project's budget, its timeline and its list of staff",
+"t": "The project's budget, its timeline and the number of mapping teams",
 "ok": false
 },
 {
-"t": "Satellite pictures, printed at three different scales",
+"t": "Satellite pictures of the same area, printed at three different scales",
 "ok": false
 }
 ]
@@ -507,15 +507,15 @@
 "ok": true
 },
 {
-"t": "Nothing follows. The census teams will find it when they reach that part",
+"t": "Nothing follows. The census teams walk every path, so they will find it when they reach that part",
 "ok": false
 },
 {
-"t": "It is likely to be counted twice, once by each of two census teams",
+"t": "It is likely to be counted twice in the census, once by each of the two teams working nearby",
 "ok": false
 },
 {
-"t": "The family must come to the office to be added to the list",
+"t": "The family must come to the project office and ask to be added to the census and the visit list",
 "ok": false
 }
 ]
@@ -533,11 +533,11 @@
 "ok": true
 },
 {
-"t": "By whichever census team reaches the house first, on the day",
+"t": "By whichever census team reaches the house first, as it thinks best on the day",
 "ok": false
 },
 {
-"t": "By asking each family at the edge which side it would prefer",
+"t": "By asking each family at the edge of the area which side it would prefer to belong to",
 "ok": false
 },
 {
@@ -585,15 +585,15 @@
 "ok": true
 },
 {
-"t": "It is thrown away, since the census records now hold every house",
+"t": "It is thrown away, since the census records now hold every house and its location",
 "ok": false
 },
 {
-"t": "It is locked in the office as it stands, as a record of the first sketch",
+"t": "It is locked in the office just as it stands, so that nobody changes the first sketch",
 "ok": false
 },
 {
-"t": "It is sent to the funder with the report, and no copy is kept",
+"t": "It is sent to the funder with the census report, and the project keeps no copy",
 "ok": false
 }
 ]

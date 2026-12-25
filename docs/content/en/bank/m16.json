@@ -13,12 +13,12 @@
 "icon": "heart"
 },
 {
-"t": "They are lazy",
+"t": "They are lazy, and do not care about their health",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "The clinic is always closed",
+"t": "The clinic is always closed, so nobody can go there",
 "ok": false,
 "icon": "sun"
 }
@@ -73,7 +73,7 @@
 "icon": "calendar"
 },
 {
-"t": "You should go some time",
+"t": "You should go to the clinic some time soon",
 "ok": false,
 "icon": "talk"
 }
@@ -98,12 +98,12 @@
 "icon": "calendar"
 },
 {
-"t": "How much you earn, and what you ate today",
+"t": "How much you earn, what you eat, how you sleep, and your age",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Which medicine you want, and how much",
+"t": "Which medicine you want, how much, how often, and for how long",
 "ok": false,
 "icon": "book"
 }
@@ -128,12 +128,12 @@
 "icon": "warning"
 },
 {
-"t": "Plan a visit for next week",
+"t": "Plan a clinic visit together for next week",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Finish the teaching first",
+"t": "Finish the teaching first, then plan the visit",
 "ok": false,
 "icon": "book"
 }
@@ -158,7 +158,7 @@
 "icon": "clinic"
 },
 {
-"t": "When you have given the slip",
+"t": "When you have given the referral slip",
 "ok": false,
 "icon": "clipboard"
 },
@@ -213,12 +213,12 @@
 "icon": "group"
 },
 {
-"t": "So the person can be punished",
+"t": "So the Trainer knows which people did wrong and must be punished",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "So the person pays a fine",
+"t": "So the person can be made to pay a fine for not going to the clinic",
 "ok": false,
 "icon": "money"
 }
@@ -243,12 +243,12 @@
 "icon": "clinic"
 },
 {
-"t": "Yes, take half",
+"t": "Yes, take half each day",
 "ok": false,
 "icon": "check"
 },
 {
-"t": "Stop it for a week",
+"t": "Stop it for one week, then see",
 "ok": false,
 "icon": "cross"
 }
@@ -273,12 +273,12 @@
 "icon": "phone"
 },
 {
-"t": "At next month's meeting",
+"t": "At next month's Care Group meeting",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "When the rains end",
+"t": "Any day this week, when you see your Trainer",
 "ok": false,
 "icon": "sun"
 }
@@ -303,12 +303,12 @@
 "icon": "calendar"
 },
 {
-"t": "Ask for payment",
+"t": "Ask the person to pay you for the visit and the reading",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Tell the person which medicines to stop",
+"t": "Tell the person which medicines to stop and which to keep",
 "ok": false,
 "icon": "cross"
 }
@@ -388,15 +388,15 @@
 "ok": true
 },
 {
-"t": "Hearing loss and tooth decay only",
+"t": "Hearing loss and tooth decay, and nothing else",
 "ok": false
 },
 {
-"t": "None",
+"t": "None. The two conditions do the same harm",
 "ok": false
 },
 {
-"t": "Tuberculosis in every case",
+"t": "Tuberculosis and malaria in every case",
 "ok": false
 }
 ],
@@ -423,7 +423,7 @@
 "ok": false
 },
 {
-"t": "The conditions are rare",
+"t": "Both are rare",
 "ok": false
 },
 {
@@ -525,15 +525,15 @@
 "ok": true
 },
 {
-"t": "Feels well",
+"t": "Feels well, and so sees no need for a clinic",
 "ok": false
 },
 {
-"t": "A family member does not agree",
+"t": "A family member does not agree with the referral",
 "ok": false
 },
 {
-"t": "Fear of the result",
+"t": "Fear of what the tests at the clinic will show",
 "ok": false
 }
 ],
@@ -556,15 +556,15 @@
 "ok": true
 },
 {
-"t": "A problem of knowledge",
+"t": "A problem of knowledge, which a new lesson will solve",
 "ok": false
 },
 {
-"t": "A problem of attitude",
+"t": "A problem of attitude, which firm words will put right",
 "ok": false
 },
 {
-"t": "No problem",
+"t": "No problem, because two weeks without it does no harm",
 "ok": false
 }
 ],
@@ -587,15 +587,15 @@
 "ok": true
 },
 {
-"t": "Seen within 1 hour",
+"t": "Seen at the facility within 1 day",
 "ok": false
 },
 {
-"t": "Seen within 1 year",
+"t": "Seen at the facility within 7 days",
 "ok": false
 },
 {
-"t": "Seen at any time",
+"t": "Seen at the facility at any later date",
 "ok": false
 }
 ],
@@ -618,15 +618,15 @@
 "ok": true
 },
 {
-"t": "In the ambulance",
+"t": "On the road, in finding transport and reaching the facility",
 "ok": false
 },
 {
-"t": "At the pharmacy",
+"t": "At the facility, in waiting to receive care on arrival",
 "ok": false
 },
 {
-"t": "In the laboratory",
+"t": "At the pharmacy, in waiting for the medicine to be given",
 "ok": false
 }
 ],
@@ -649,15 +649,15 @@
 "ok": true
 },
 {
-"t": "A count of each person's heartbeats",
+"t": "A count of each person's heartbeats, taken at home visits for a few weeks",
 "ok": false
 },
 {
-"t": "A yearly census of all households",
+"t": "A census of all households, repeated each year with a few short questions",
 "ok": false
 },
 {
-"t": "A test of the Leader Neighbors' knowledge",
+"t": "A short test of what the Leader Neighbors know, given at a Care Group meeting",
 "ok": false
 }
 ],
@@ -680,15 +680,15 @@
 "ok": true
 },
 {
-"t": "Ignore them, since three is too few",
+"t": "Set them aside, since three is too few to show anything, and wait until there are enough to count",
 "ok": false
 },
 {
-"t": "Publish a local stroke rate from them",
+"t": "Work out a local stroke rate from the three, and report it to the district as the true size of the problem there",
 "ok": false
 },
 {
-"t": "Blame the three Leader Neighbors",
+"t": "Find out which Leader Neighbors visited the three households, and hold them to account for the strokes",
 "ok": false
 }
 ],
@@ -711,15 +711,15 @@
 "ok": true
 },
 {
-"t": "Never measured, and measured once",
+"t": "Never measured at all, and measured once but never confirmed",
 "ok": false
 },
 {
-"t": "Referred and never arrived",
+"t": "Referred but never arrived, and started on treatment but then stopped",
 "ok": false
 },
 {
-"t": "All six",
+"t": "All six, because only the clinic can diagnose and give treatment",
 "ok": false
 }
 ],
@@ -742,7 +742,7 @@
 "ok": true
 },
 {
-"t": "A small fee at each visit",
+"t": "A small fee paid at each clinic visit",
 "ok": false
 },
 {
@@ -773,15 +773,15 @@
 "ok": true
 },
 {
-"t": "People with long-term conditions are more easily offended than other people",
+"t": "People with long-term conditions are more easily offended than people with a single illness",
 "ok": false
 },
 {
-"t": "Long-term conditions are less serious, so comfort matters more than treatment",
+"t": "Long-term conditions are less serious than a single illness, so comfort matters more than treatment",
 "ok": false
 },
 {
-"t": "It does not matter more",
+"t": "It does not matter more. Respect is a courtesy added to good care, and it weighs the same in every illness",
 "ok": false
 }
 ],
@@ -804,15 +804,15 @@
 "ok": true
 },
 {
-"t": "The clinic's opening hours",
+"t": "A clinic's opening hours, staffing and budget",
 "ok": false
 },
 {
-"t": "The funder's indicators",
+"t": "The funder's indicators and targets",
 "ok": false
 },
 {
-"t": "The cheapest medicine",
+"t": "The cheapest medicines, tests and equipment",
 "ok": false
 }
 ],
@@ -835,15 +835,15 @@
 "ok": true
 },
 {
-"t": "To be measured without being asked",
+"t": "To receive any medicine that he or she asks for by name",
 "ok": false
 },
 {
-"t": "To be told a relative's diagnosis",
+"t": "To be told the diagnosis of a husband, a wife or a parent",
 "ok": false
 },
 {
-"t": "To be seen only if a family member agrees",
+"t": "To be seen first, if a community leader asks",
 "ok": false
 }
 ],
@@ -866,7 +866,7 @@
 "ok": true
 },
 {
-"t": "Returns every day until the person agrees",
+"t": "Returns every day and explains it again, until the person agrees",
 "ok": false
 },
 {
@@ -874,7 +874,7 @@
 "ok": false
 },
 {
-"t": "Removes the person from her list",
+"t": "Removes the person from her list, and stops the monthly visits",
 "ok": false
 }
 ],
@@ -905,7 +905,7 @@
 "ok": false
 },
 {
-"t": "Nothing. The family should hear everything",
+"t": "Nothing. All may hear",
 "ok": false
 }
 ],
@@ -932,11 +932,11 @@
 "ok": false
 },
 {
-"t": "Anyone with a tablet",
+"t": "Anyone with a tablet that has the Register on it",
 "ok": false
 },
 {
-"t": "The community leaders",
+"t": "The community leaders and the faith leaders",
 "ok": false
 }
 ],
@@ -963,11 +963,11 @@
 "ok": false
 },
 {
-"t": "The clerk, in front of the queue",
+"t": "The clerk at the desk, in front of the queue, since it takes least time",
 "ok": false
 },
 {
-"t": "No one. People will complain if they wish",
+"t": "No one. People will complain by themselves if they wish to",
 "ok": false
 }
 ],
@@ -990,15 +990,15 @@
 "ok": true
 },
 {
-"t": "The funder, in its guidelines",
+"t": "The funder, in the guidelines it gives to the project",
 "ok": false
 },
 {
-"t": "The health staff, by themselves",
+"t": "The health staff alone, since they have the training",
 "ok": false
 },
 {
-"t": "A textbook",
+"t": "A textbook of nursing, the same in every place",
 "ok": false
 }
 ],
@@ -1021,15 +1021,15 @@
 "ok": true
 },
 {
-"t": "Rudeness is a fault of character, and she should be dismissed",
+"t": "Rudeness is a fault of character, so a nurse who is short with people ought to be dismissed",
 "ok": false
 },
 {
-"t": "Rudeness does not matter in a nurse who is skilled",
+"t": "Rudeness does not matter in a nurse who is skilled, since people come for the medicine and no more",
 "ok": false
 },
 {
-"t": "People should stop coming on busy mornings",
+"t": "People who are referred ought to stay away on busy mornings, and come back when the clinic is quiet",
 "ok": false
 }
 ],
@@ -1052,15 +1052,15 @@
 "ok": true
 },
 {
-"t": "To ask them to pay for the tablets",
+"t": "The congregations have money, and the project asks their leaders to pay for the tablets of members who are poor",
 "ok": false
 },
 {
-"t": "So that they can diagnose high blood pressure",
+"t": "The leaders see many people each week, and can be trained to diagnose high blood pressure among them",
 "ok": false
 },
 {
-"t": "There is no reason beyond courtesy",
+"t": "It is a courtesy that custom requires of any visitor, and it has no effect on whether people come forward",
 "ok": false
 }
 ],
@@ -1083,15 +1083,15 @@
 "ok": true
 },
 {
-"t": "Everyone stops using herbs",
+"t": "People stop using herbs, and put their trust in the clinic's medicine",
 "ok": false
 },
 {
-"t": "More people come to the clinic",
+"t": "More people come to the clinic, because they now know that herbs do not work",
 "ok": false
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes, since what a project says has little effect on anyone",
 "ok": false
 }
 ],
@@ -1114,15 +1114,15 @@
 "ok": true
 },
 {
-"t": "She forbids it",
+"t": "She forbids it, and explains that anything not given by the clinic is a danger to health",
 "ok": false
 },
 {
-"t": "She recommends it in place of tablets",
+"t": "She recommends it in place of the tablets for anyone who feels unwell on the clinic's medicine",
 "ok": false
 },
 {
-"t": "She tells the person to halve the tablets while taking it",
+"t": "She tells the person to take half of the tablets for as long as the remedy is being used",
 "ok": false
 }
 ],
@@ -1145,15 +1145,15 @@
 "ok": true
 },
 {
-"t": "They decide who may be referred",
+"t": "The leaders decide which members may be referred",
 "ok": false
 },
 {
-"t": "They keep the person's readings",
+"t": "The congregation keeps a record of the person's readings",
 "ok": false
 },
 {
-"t": "They sell the medicine",
+"t": "The congregation sells the medicine at a lower price",
 "ok": false
 }
 ],
@@ -1239,15 +1239,15 @@
 "ok": true
 },
 {
-"t": "The funder asks for a report with photographs",
+"t": "The funder asks for a written report on each clinic, with photographs, before work begins",
 "ok": false
 },
 {
-"t": "So that the project can take over the clinic",
+"t": "The project needs to know the clinic well, so that it can take over the running of it",
 "ok": false
 },
 {
-"t": "To find fault with the nurses before work begins",
+"t": "Faults of the nurses can be written down early, in case people complain about them later",
 "ok": false
 }
 ],
@@ -1270,15 +1270,15 @@
 "ok": true
 },
 {
-"t": "An outside inspector, without warning the clinic",
+"t": "An outside inspector who comes without warning, so the clinic cannot prepare",
 "ok": false
 },
 {
-"t": "The Leader Neighbors, during their home visits",
+"t": "The Leader Neighbors, by asking each household about the clinic during home visits",
 "ok": false
 },
 {
-"t": "The funder's auditor, once the project has ended",
+"t": "The funder's auditor, in the final month, once the project's work has ended",
 "ok": false
 }
 ],
@@ -1301,15 +1301,15 @@
 "ok": true
 },
 {
-"t": "Assessment of the building's age",
+"t": "Assessment of the clinic by the community",
 "ok": false
 },
 {
-"t": "Attendance of staff at meetings",
+"t": "Attendance of clinic staff at monthly meetings",
 "ok": false
 },
 {
-"t": "Advertising of the clinic's services",
+"t": "Awareness of the conditions in the community",
 "ok": false
 }
 ],
@@ -1332,15 +1332,15 @@
 "ok": true
 },
 {
-"t": "Do you usually have the medicines that people need?",
+"t": "Do you usually have the medicines that people with these two conditions need each month?",
 "ok": false
 },
 {
-"t": "Would you say that supply is good here?",
+"t": "Would you say that the supply of medicine is good here, compared with other clinics nearby?",
 "ok": false
 },
 {
-"t": "Has the district promised to send more?",
+"t": "Has the district promised to send more, and when do you expect the next delivery to arrive?",
 "ok": false
 }
 ],
@@ -1363,15 +1363,15 @@
 "ok": true
 },
 {
-"t": "A large cuff is more comfortable to wear",
+"t": "A cuff that is too small reads too low on a large arm",
 "ok": false
 },
 {
-"t": "Small cuffs wear out more quickly",
+"t": "A larger cuff is more comfortable for most people to wear",
 "ok": false
 },
 {
-"t": "The colour of the cuff shows the reading",
+"t": "Small cuffs wear out quickly, so a spare one is needed",
 "ok": false
 }
 ],
@@ -1394,15 +1394,15 @@
 "ok": true
 },
 {
-"t": "Nothing remains. A covered medicine makes the visit free",
+"t": "Nothing remains. A medicine that is covered makes the whole visit free of cost",
 "ok": false
 },
 {
-"t": "Only the price of the tablets themselves",
+"t": "Only the price of the tablets themselves, which the family pays at the clinic",
 "ok": false
 },
 {
-"t": "Only the clinician's salary",
+"t": "A share of the clinician's salary, which each family pays at every visit",
 "ok": false
 }
 ],
@@ -1425,15 +1425,15 @@
 "ok": true
 },
 {
-"t": "It records each family's income",
+"t": "It records what each family earns and spends in a month",
 "ok": false
 },
 {
-"t": "It records how far each person can walk",
+"t": "It records how far each adult in the household is able to walk",
 "ok": false
 },
 {
-"t": "It does not help with this",
+"t": "It does not help with this, since it only counts people",
 "ok": false
 }
 ],
@@ -1456,15 +1456,15 @@
 "ok": true
 },
 {
-"t": "Routine referrals after two raised readings",
+"t": "Routine referrals of new people",
 "ok": false
 },
 {
-"t": "Referrals of people already seen in the last 30 days",
+"t": "Referrals of people already in care",
 "ok": false
 },
 {
-"t": "All referrals are paced in the same way",
+"t": "None. All are paced alike",
 "ok": false
 }
 ],
@@ -1487,15 +1487,15 @@
 "ok": true
 },
 {
-"t": "A long report sent to the funder",
+"t": "A long report to the funder, with a page of findings on each gap",
 "ok": false
 },
 {
-"t": "A complaint to the district about the clinic",
+"t": "A complaint to the district about the clinic, with a list of its faults",
 "ok": false
 },
 {
-"t": "A decision to stop the project",
+"t": "A decision to stop the project until the clinic has closed every gap",
 "ok": false
 }
 ],
@@ -1518,15 +1518,15 @@
 "ok": true
 },
 {
-"t": "Pay it, and say nothing about what happens later",
+"t": "Pay it for as long as the project lasts, and leave what happens afterwards for others to decide",
 "ok": false
 },
 {
-"t": "Never spend project money inside a clinic",
+"t": "Never spend project money inside a clinic, since everything there belongs to the health service",
 "ok": false
 },
 {
-"t": "Ask the families to pay the nurse",
+"t": "Ask the families in care to pay the nurse between them, since they are the ones who gain from her",
 "ok": false
 }
 ],
@@ -1549,15 +1549,15 @@
 "ok": true
 },
 {
-"t": "Screen anyway, and tell people to pray",
+"t": "Screening should go ahead as planned, and people with raised readings can be told to rest and pray",
 "ok": false
 },
 {
-"t": "Let Leader Neighbors start treatment at home",
+"t": "Leader Neighbors can be trained to start treatment at home, since no clinic within reach can do it",
 "ok": false
 },
 {
-"t": "Refer everyone to a private pharmacy",
+"t": "Everyone with a raised reading is sent to a private pharmacy, to buy medicine without being seen",
 "ok": false
 }
 ],
@@ -1649,7 +1649,7 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor's word that the person went",
+"t": "The Leader Neighbor's record that the person has gone",
 "ok": false
 },
 {
@@ -1657,7 +1657,7 @@
 "ok": false
 },
 {
-"t": "The person's signature on the slip",
+"t": "The person's signature on the referral slip",
 "ok": false
 }
 ],
@@ -1680,15 +1680,15 @@
 "ok": true
 },
 {
-"t": "The names of the other people in the queue",
+"t": "The names and readings of the other people in the queue that day",
 "ok": false
 },
 {
-"t": "The clinician's private notes on the family",
+"t": "The clinician's private notes on the person's family and home",
 "ok": false
 },
 {
-"t": "The price the insurance paid for the visit",
+"t": "The price that the insurance paid for the visit and the medicines",
 "ok": false
 }
 ],
@@ -1719,7 +1719,7 @@
 "ok": false
 },
 {
-"t": "A missed review date, with no warning sign",
+"t": "A missed review date in a person in care, with no warning sign",
 "ok": false
 }
 ],
@@ -1742,15 +1742,15 @@
 "ok": true
 },
 {
-"t": "Printing the slip on coloured paper",
+"t": "Giving the referral slip, with the place and the reason written on it",
 "ok": false
 },
 {
-"t": "Telling the person three times that it is serious",
+"t": "Telling the person three times, in a firm voice, that the reading is serious",
 "ok": false
 },
 {
-"t": "Recording the referral on the tablet",
+"t": "Recording the referral on the tablet before the visit ends, with its kind",
 "ok": false
 }
 ],
@@ -1773,15 +1773,15 @@
 "ok": true
 },
 {
-"t": "An emergency referral, the same day",
+"t": "An emergency referral, since any raised reading in a person in care is urgent",
 "ok": false
 },
 {
-"t": "A prompt referral, within seven days",
+"t": "A prompt referral, since the reading is raised while on treatment",
 "ok": false
 },
 {
-"t": "A routine referral, within fourteen days",
+"t": "A routine referral, since the reading is still raised after a visit",
 "ok": false
 }
 ],
@@ -1804,7 +1804,7 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor",
+"t": "The Leader Neighbor herself",
 "ok": false
 },
 {
@@ -1835,7 +1835,7 @@
 "ok": true
 },
 {
-"t": "Nothing, since the person declined",
+"t": "Nothing, as the person declined",
 "ok": false
 },
 {
@@ -1866,15 +1866,15 @@
 "ok": true
 },
 {
-"t": "The clinic waits two weeks before recording any visit",
+"t": "The clinic waits two weeks before it records any visit, in case the diagnosis changes",
 "ok": false
 },
 {
-"t": "Results are sent by post",
+"t": "Results are written on paper at the clinic, and carried to her by the Promoter",
 "ok": false
 },
 {
-"t": "The Promoter must approve each result first",
+"t": "The Promoter must read and approve each result before it is passed on to her",
 "ok": false
 }
 ],
@@ -1897,11 +1897,11 @@
 "ok": true
 },
 {
-"t": "Once a year, at the recognition event",
+"t": "Once a year, at the yearly recognition event",
 "ok": false
 },
 {
-"t": "Only when the funder asks",
+"t": "Only when the funder asks about referrals",
 "ok": false
 },
 {
@@ -1932,7 +1932,7 @@
 "ok": false
 },
 {
-"t": "The clinic is treating people who were not referred",
+"t": "The clinic is also treating people who were not referred",
 "ok": false
 },
 {
@@ -1959,15 +1959,15 @@
 "ok": true
 },
 {
-"t": "The home address of every clinician",
+"t": "The home address of each clinician, so that one can be fetched in the night",
 "ok": false
 },
 {
-"t": "The price of an ambulance in another city",
+"t": "The price of an ambulance journey from a hospital in another city",
 "ok": false
 },
 {
-"t": "Nothing. Emergencies cannot be planned for",
+"t": "Nothing. An emergency cannot be planned for, so each is met as it comes",
 "ok": false
 }
 ],
@@ -2063,15 +2063,15 @@
 "ok": true
 },
 {
-"t": "Only at the district hospital laboratory",
+"t": "At the clinic, where everyone is sent with a referral slip",
 "ok": false
 },
 {
-"t": "At the Promoter's own home",
+"t": "At home, during the Leader Neighbor's visit",
 "ok": false
 },
 {
-"t": "At the market, on any day",
+"t": "At the district hospital laboratory, on a fixed day",
 "ok": false
 }
 ],
@@ -2098,11 +2098,11 @@
 "ok": false
 },
 {
-"t": "An emergency referral, the same day",
+"t": "An emergency referral to the nearest facility, the same day",
 "ok": false
 },
 {
-"t": "Nothing, until next year's test",
+"t": "Nothing more, until the test in a later year",
 "ok": false
 }
 ],
@@ -2125,15 +2125,15 @@
 "ok": true
 },
 {
-"t": "A third and a fourth finger-prick test",
+"t": "A third and a fourth finger-prick test, at the next two weekly morning sessions",
 "ok": false
 },
 {
-"t": "Advice from the Leader Neighbor on which medicine to take",
+"t": "Advice from the Leader Neighbor on which medicine to take, and how much",
 "ok": false
 },
 {
-"t": "Removal from the list of people to test",
+"t": "A diagnosis of diabetes by the Promoter, who starts the medicine that day",
 "ok": false
 }
 ],
@@ -2156,15 +2156,15 @@
 "ok": true
 },
 {
-"t": "Repeats the test in a week",
+"t": "Repeats the test, fasting, at a morning session next week",
 "ok": false
 },
 {
-"t": "Tells the person to fast for longer",
+"t": "Tells the person to fast for longer next time",
 "ok": false
 },
 {
-"t": "Records it and continues with the next person",
+"t": "Records it, and continues the session with the next person",
 "ok": false
 }
 ],
@@ -2187,15 +2187,15 @@
 "ok": true
 },
 {
-"t": "It is wiped and kept for the next person",
+"t": "It is wiped clean, and kept in the testing kit for the next person",
 "ok": false
 },
 {
-"t": "It is wrapped in paper and left in the hall's bin",
+"t": "It is wrapped in paper, and left in the bin of the meeting hall",
 "ok": false
 },
 {
-"t": "It is given to the person to take home",
+"t": "It is given to the person who was tested, to take home and throw away",
 "ok": false
 }
 ],
@@ -2226,7 +2226,7 @@
 "ok": false
 },
 {
-"t": "An emergency referral",
+"t": "An emergency referral, the same day",
 "ok": false
 }
 ],
@@ -2276,15 +2276,15 @@
 "ok": true
 },
 {
-"t": "Suggests a similar medicine from a private pharmacy",
+"t": "Suggests a similar medicine that a private pharmacy nearby may have",
 "ok": false
 },
 {
-"t": "Tells the person to take half the usual dose",
+"t": "Tells the person to take half the usual dose of any tablets that are left",
 "ok": false
 },
 {
-"t": "Closes the report, since nothing can be done",
+"t": "Closes the report, since nothing more can be done until supplies come",
 "ok": false
 }
 ],
@@ -2330,15 +2330,15 @@
 "ok": true
 },
 {
-"t": "It shows which nurse is to blame for each gap",
+"t": "It shows which nurse or clerk is to blame for each gap, so that those in charge can act",
 "ok": false
 },
 {
-"t": "It replaces the clinic's own stock records",
+"t": "It replaces the clinic's own stock records, which take the staff many hours to keep up",
 "ok": false
 },
 {
-"t": "It lets the project order medicine in place of the clinic",
+"t": "It lets the project order medicine in place of the clinic, which is quicker",
 "ok": false
 }
 ],
@@ -2361,15 +2361,15 @@
 "ok": true
 },
 {
-"t": "The name and reading of every person measured",
+"t": "The name and reading of every person measured, so that the district can follow each one",
 "ok": false
 },
 {
-"t": "Each Leader Neighbor's checklist scores",
+"t": "Each Leader Neighbor's checklist scores, with her name and her Care Group",
 "ok": false
 },
 {
-"t": "Nothing at all",
+"t": "Nothing at all, since everything in the Register is private to the project",
 "ok": false
 }
 ],
@@ -2392,15 +2392,15 @@
 "ok": true
 },
 {
-"t": "A vote on which nurse worked hardest",
+"t": "A written list of all that was said, for the files",
 "ok": false
 },
 {
-"t": "A new target for the number of referrals",
+"t": "A new target for the number of referrals next month",
 "ok": false
 },
 {
-"t": "A promise to meet less often",
+"t": "A date for the next meeting, and nothing more",
 "ok": false
 }
 ],

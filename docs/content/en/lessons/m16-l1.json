@@ -374,7 +374,7 @@
 "ok": false
 },
 {
-"t": "No time was lost",
+"t": "None of them. No time was lost",
 "ok": false
 }
 ]
@@ -392,15 +392,15 @@
 "ok": true
 },
 {
-"t": "At home. She did not understand the referral",
+"t": "At home, because she did not understand the referral. Her Leader Neighbor can explain it",
 "ok": false
 },
 {
-"t": "On the way. She had no transport",
+"t": "On the way, because she had no transport. Her family and a companion can act",
 "ok": false
 },
 {
-"t": "Nowhere. She chose not to be treated",
+"t": "Nowhere, because she chose not to be treated. That is her right, and nobody needs to act",
 "ok": false
 }
 ]
@@ -418,15 +418,15 @@
 "ok": true
 },
 {
-"t": "He is right. Three months is a full course",
+"t": "He is right. Three months of tablets is a full course, and the pressure then stays down",
 "ok": false
 },
 {
-"t": "He should take them one month in every three",
+"t": "The medicine is needed only in some months. One month of tablets in every three is enough",
 "ok": false
 },
 {
-"t": "He should take them only when he has a headache",
+"t": "The medicine is needed only on days when he feels unwell, such as when he has a headache",
 "ok": false
 }
 ]
@@ -510,15 +510,15 @@
 "ok": true
 },
 {
-"t": "Hearing loss and tooth decay only",
+"t": "Hearing loss and tooth decay, and nothing else",
 "ok": false
 },
 {
-"t": "None",
+"t": "None. The two conditions do the same harm",
 "ok": false
 },
 {
-"t": "Tuberculosis in every case",
+"t": "Tuberculosis and malaria in every case",
 "ok": false
 }
 ]
@@ -540,7 +540,7 @@
 "ok": false
 },
 {
-"t": "The conditions are rare",
+"t": "Both are rare",
 "ok": false
 },
 {
@@ -622,15 +622,15 @@
 "ok": true
 },
 {
-"t": "Feels well",
+"t": "Feels well, and so sees no need for a clinic",
 "ok": false
 },
 {
-"t": "A family member does not agree",
+"t": "A family member does not agree with the referral",
 "ok": false
 },
 {
-"t": "Fear of the result",
+"t": "Fear of what the tests at the clinic will show",
 "ok": false
 }
 ]
@@ -648,15 +648,15 @@
 "ok": true
 },
 {
-"t": "A problem of knowledge",
+"t": "A problem of knowledge, which a new lesson will solve",
 "ok": false
 },
 {
-"t": "A problem of attitude",
+"t": "A problem of attitude, which firm words will put right",
 "ok": false
 },
 {
-"t": "No problem",
+"t": "No problem, because two weeks without it does no harm",
 "ok": false
 }
 ]
@@ -674,15 +674,15 @@
 "ok": true
 },
 {
-"t": "Seen within 1 hour",
+"t": "Seen at the facility within 1 day",
 "ok": false
 },
 {
-"t": "Seen within 1 year",
+"t": "Seen at the facility within 7 days",
 "ok": false
 },
 {
-"t": "Seen at any time",
+"t": "Seen at the facility at any later date",
 "ok": false
 }
 ]
@@ -700,15 +700,15 @@
 "ok": true
 },
 {
-"t": "In the ambulance",
+"t": "On the road, in finding transport and reaching the facility",
 "ok": false
 },
 {
-"t": "At the pharmacy",
+"t": "At the facility, in waiting to receive care on arrival",
 "ok": false
 },
 {
-"t": "In the laboratory",
+"t": "At the pharmacy, in waiting for the medicine to be given",
 "ok": false
 }
 ]
@@ -726,15 +726,15 @@
 "ok": true
 },
 {
-"t": "A count of each person's heartbeats",
+"t": "A count of each person's heartbeats, taken at home visits for a few weeks",
 "ok": false
 },
 {
-"t": "A yearly census of all households",
+"t": "A census of all households, repeated each year with a few short questions",
 "ok": false
 },
 {
-"t": "A test of the Leader Neighbors' knowledge",
+"t": "A short test of what the Leader Neighbors know, given at a Care Group meeting",
 "ok": false
 }
 ]
@@ -752,15 +752,15 @@
 "ok": true
 },
 {
-"t": "Ignore them, since three is too few",
+"t": "Set them aside, since three is too few to show anything, and wait until there are enough to count",
 "ok": false
 },
 {
-"t": "Publish a local stroke rate from them",
+"t": "Work out a local stroke rate from the three, and report it to the district as the true size of the problem there",
 "ok": false
 },
 {
-"t": "Blame the three Leader Neighbors",
+"t": "Find out which Leader Neighbors visited the three households, and hold them to account for the strokes",
 "ok": false
 }
 ]
@@ -778,15 +778,15 @@
 "ok": true
 },
 {
-"t": "Never measured, and measured once",
+"t": "Never measured at all, and measured once but never confirmed",
 "ok": false
 },
 {
-"t": "Referred and never arrived",
+"t": "Referred but never arrived, and started on treatment but then stopped",
 "ok": false
 },
 {
-"t": "All six",
+"t": "All six, because only the clinic can diagnose and give treatment",
 "ok": false
 }
 ]

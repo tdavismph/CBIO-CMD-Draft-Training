@@ -54,7 +54,7 @@
 "ok": false
 },
 {
-"t": "Better use of medicines in every household of the area",
+"t": "Better use of medicines in every household of the program area",
 "ok": false
 },
 {
@@ -278,15 +278,15 @@
 "ok": true
 },
 {
-"t": "Adults will understand the signs of a stroke and why they matter",
+"t": "Adults will understand the signs of a stroke and why they matter for the family",
 "ok": false
 },
 {
-"t": "Adults and their families will be more aware of the signs",
+"t": "Adults and their families will be more aware of the signs of a stroke than before",
 "ok": false
 },
 {
-"t": "The signs of a stroke are known by every adult in the area",
+"t": "The signs of a stroke are known by every adult in each Care Group area",
 "ok": false
 }
 ]
@@ -304,15 +304,15 @@
 "ok": true
 },
 {
-"t": "People who cook stop using too much salt",
+"t": "People who cook for a person with high blood pressure stop using too much salt in the main meal",
 "ok": false
 },
 {
-"t": "Families are discouraged from eating salty food",
+"t": "Families of a person with high blood pressure are discouraged from eating salty food at home",
 "ok": false
 },
 {
-"t": "People who cook do not want salt in the food",
+"t": "People who cook for a person with high blood pressure do not want salt or seasoning cubes in the food",
 "ok": false
 }
 ]
@@ -330,15 +330,15 @@
 "ok": true
 },
 {
-"t": "It is too short, and leaves out the details",
+"t": "It is too short, and leaves out the details of how, where and for how long",
 "ok": false
 },
 {
-"t": "It does not name the people who should do it",
+"t": "It does not name the Priority Group, the people who should do it",
 "ok": false
 },
 {
-"t": "It uses the present, where the future is the rule",
+"t": "It uses verbs in the present, where the guide's rule is the future",
 "ok": false
 }
 ]
@@ -356,7 +356,7 @@
 "ok": true
 },
 {
-"t": "A man who has never had his blood pressure measured",
+"t": "A man who has never had his blood pressure measured by anyone",
 "ok": false
 },
 {
@@ -364,7 +364,7 @@
 "ok": false
 },
 {
-"t": "A girl of fifteen with no condition",
+"t": "A young man with normal blood pressure who takes no medicine at all",
 "ok": false
 }
 ]
@@ -434,11 +434,11 @@
 "ok": false
 },
 {
-"t": "\"Why don't you take your medicine every day?\"",
+"t": "\"Why don't you take your medicine every day, as you were told?\"",
 "ok": false
 },
 {
-"t": "\"You know the advantages of your medicine, don't you?\"",
+"t": "\"You know the advantages of taking it every day, don't you?\"",
 "ok": false
 }
 ]
@@ -570,15 +570,15 @@
 "ok": true
 },
 {
-"t": "The people with high blood pressure, whoever cooks",
+"t": "The people in care",
 "ok": false
 },
 {
-"t": "The sellers of seasoning cubes",
+"t": "The people who sell cubes",
 "ok": false
 },
 {
-"t": "The clinic's nurses",
+"t": "The nurses at the clinic",
 "ok": false
 }
 ]
@@ -596,15 +596,15 @@
 "ok": true
 },
 {
-"t": "A person who meets at least one condition",
+"t": "A person who meets at least one condition of the statement",
 "ok": false
 },
 {
-"t": "A person who says that the behavior is good",
+"t": "A person who says that the behavior is good and worth doing",
 "ok": false
 },
 {
-"t": "Anyone the interviewer judges to be doing it",
+"t": "Anyone the interviewer judges to be doing the behavior well",
 "ok": false
 }
 ]
@@ -622,15 +622,15 @@
 "ok": true
 },
 {
-"t": "\"Do people here take their medicine every day?\"",
+"t": "\"Do people around here take their medicine every day of the week?\"",
 "ok": false
 },
 {
-"t": "\"You always take your tablets, don't you?\"",
+"t": "\"You have taken your tablets every day this week, haven't you?\"",
 "ok": false
 },
 {
-"t": "\"Why is it important to take medicine daily?\"",
+"t": "\"Why is it important for a person to take medicine every day?\"",
 "ok": false
 }
 ]
@@ -648,15 +648,15 @@
 "ok": true
 },
 {
-"t": "To promote an easier version of the behavior from now on",
+"t": "To promote an easier version of the behavior from now on, so that more people can manage to do it",
 "ok": false
 },
 {
-"t": "To count some Non-Doers as Doers, so the groups are equal",
+"t": "To count some of the Non-Doers as Doers after the interviews, so that the two groups are equal",
 "ok": false
 },
 {
-"t": "To drop the screening, and let each person choose a group",
+"t": "To drop the screening questions, and let each person choose which of the two groups to join",
 "ok": false
 }
 ]
@@ -692,15 +692,15 @@
 "ok": true
 },
 {
-"t": "A person's belief that the problem is serious",
+"t": "A person's belief that the problem is serious, and that he or she is likely to suffer from it",
 "ok": false
 },
 {
-"t": "A person's income, and what it can buy",
+"t": "A person's belief that the behavior works, and that it will prevent the problem",
 "ok": false
 },
 {
-"t": "The approval of a person's family and neighbors",
+"t": "The approval of a person's family and neighbors, and of others who matter to him or her",
 "ok": false
 }
 ]
@@ -722,11 +722,11 @@
 "ok": false
 },
 {
-"t": "Cues for action",
+"t": "Cues for action: whether the person remembers",
 "ok": false
 },
 {
-"t": "Policy",
+"t": "Severity: whether the problem would be serious",
 "ok": false
 }
 ]
@@ -744,15 +744,15 @@
 "ok": true
 },
 {
-"t": "All twelve of the determinants in the guide's list",
+"t": "All twelve of the determinants in the guide's list, since people must answer in their own words",
 "ok": false
 },
 {
-"t": "None of them",
+"t": "None of them: every question in the questionnaire has set answers to choose from",
 "ok": false
 },
 {
-"t": "Divine will and culture only",
+"t": "The eight that are added: access, cues for action, susceptibility and the rest",
 "ok": false
 }
 ]
@@ -788,15 +788,15 @@
 "ok": true
 },
 {
-"t": "Nobody. Testing wastes copies",
+"t": "Fifteen to twenty of the interviewers",
 "ok": false
 },
 {
-"t": "All ninety of the sample",
+"t": "All ninety people of the study sample",
 "ok": false
 },
 {
-"t": "Two members of the staff",
+"t": "Two or three members of the project staff",
 "ok": false
 }
 ]
@@ -814,15 +814,15 @@
 "ok": true
 },
 {
-"t": "Leader Neighbors cannot read a questionnaire",
+"t": "Leader Neighbors cannot read a questionnaire well enough to ask it",
 "ok": false
 },
 {
-"t": "The guide forbids volunteers from interviewing",
+"t": "The guide forbids all volunteers from taking part in interviews",
 "ok": false
 },
 {
-"t": "The Leader Neighbor would finish too quickly",
+"t": "The Leader Neighbor would hurry, since she already knows the person well",
 "ok": false
 }
 ]

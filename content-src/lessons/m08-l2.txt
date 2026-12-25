@@ -25,9 +25,9 @@ Two Care Group areas report on the people counted as having high blood pressure.
 Which area is doing better?
 MCQ[8.3]: Area one has 90 people taking medicine for high blood pressure. Area two has 60. Which is doing better?
 + You cannot tell without knowing how many people have high blood pressure in each area
-- Area one, because 90 is more than 60
-- Area two, because fewer people need medicine
-- They are doing equally well
+- Area one, because 90 people taking medicine is more than 60 people taking medicine
+- Area two, because fewer people there have high blood pressure and need medicine
+- They are doing equally well: in both areas there are people who take their medicine
 ! A count cannot be compared. If area one has 300 people with high blood pressure, 30 in every 100 take medicine. If area two has 120, 50 in every 100 do. The smaller count is the better result.
 
 == teach | Why a percentage, and not a count
@@ -151,8 +151,8 @@ CALC[8.3]: In the same area, how many people have high blood pressure and have n
 MCQ[8.6]: In this area the target is 70 percent aware. By how much does the baseline fall short?
 + 30 percentage points
 - 30 percent of 40
-- 70 percent
-- 110 points
+- 70 percentage points
+- 110 percentage points
 ! 70 less 40 is 30 points. Say "points" when you subtract one percentage from another.
 
 == practice | Practice: check a report
@@ -160,15 +160,15 @@ V: icon | question
 N: A colleague has drafted three lines for a report. Find what is wrong with each.
 MCQ[8.6]: The draft says: "Control of blood pressure is 3 percent (42 of 1,400 adults)." What is wrong?
 + The bottom number: control is taken out of people with high blood pressure, or out of those on medicine, not out of all adults listed
-- Nothing is wrong
-- The top number should be 1,400
-- Percentages should not be used for control
+- Nothing is wrong: 42 people are under control and 1,400 adults were listed, and 42 divided by 1,400 does give 3 percent
+- The top number: it has to be all the people taking medicine, whether or not their reading is under control, and not the 42
+- The percentage: control in an area of this size has to be given as a count, because the numbers are too small to be steady
 ! Dividing by all adults gives a figure that means nothing. Use 42 of 420, or 42 of 105, and say which.
 MCQ[8.6]: The draft says: "Neighbor Group 14 has the best control, at 50 percent. Neighbor Group 9 has the worst, at 0 percent." Group 14 has 2 of 4 under control. Group 9 has 0 of 3. What is the best advice?
 + Give counts for such small groups, and do not rank them: one person would change either figure completely
-- Praise the Leader Neighbor of group 14 in public and warn the Leader Neighbor of group 9
-- Report the two percentages as they are
-- Remove both groups from the project
+- Praise the Leader Neighbor of group 14 in public, and ask the Trainer to warn the Leader Neighbor of group 9
+- Report the two percentages as they are, since 50 percent and 0 percent are both worked out correctly
+- Add the two percentages and halve them, and report 25 percent as the control for the two groups together
 ! With three or four people, a percentage says almost nothing. Compare Care Group areas, where the numbers are steadier.
 CALC[8.6]: Two Care Group areas are to be combined. In the East, 45 of 150 people with high blood pressure take medicine. In the West, 15 of 100 do. What share take medicine in the two areas together?
 ? Share taking medicine, both areas = 24 ~ 0.6 | percent
@@ -186,9 +186,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[8.3]: Why is a percentage used to compare two areas, and not a count?
 + A count depends on the size of the area, and a percentage does not
-- Percentages are easier to write
-- Counts are always wrong
-- Funders ask for percentages
+- A percentage is easier to read and to write in a report than a count
+- A count is often copied wrongly, and a percentage is checked twice
+- Funders and district offices ask for percentages in every report
 ! A percentage says how many in every hundred, so areas of different size can be compared.
 
 BLANK[8.3]: Complete the name of the bottom number.
@@ -198,7 +198,7 @@ BLANK[8.3]: Complete the name of the bottom number.
 MCQ[8.3]: What is the bottom number for "the share counted as having high blood pressure"?
 + The adults who were measured
 - All adults listed, measured or not
-- All households
+- All households in the area
 - The people taking medicine
 ! Nothing is known about the readings of people who were not measured, so they cannot be in the bottom number.
 
@@ -218,36 +218,36 @@ CALC[8.3]: 360 people are counted as having high blood pressure, and 162 of them
 MCQ[8.6]: Awareness is 45 percent at the baseline and the target is 70 percent. How is the gap described?
 + 25 percentage points
 - 25 percent
-- 115 percent
-- 45 points
+- 115 percentage points
+- 45 percentage points
 ! Subtracting one percentage from another gives percentage points.
 
 MCQ[8.6]: Of every 100 people with high blood pressure in an area, 80 know, 30 take medicine and 25 are under control. Where is the largest loss?
 + Between knowing and taking medicine
 - Between having high blood pressure and knowing
 - Between taking medicine and control
-- There is no loss
+- There is no loss at any of the steps
 ! Fifty in every hundred know and take nothing. The first task here is to learn why, and to link people to care.
 
 MCQ[8.6]: A Neighbor Group has 8 people with high blood pressure, and 2 are under control. How should this be reported?
 + As a count: 2 of 8
-- As 25 percent, compared with other groups
-- As 2 percent
-- It should be left out of all records
+- As a percentage: 25
+- As a rank among groups
+- As nothing: leave it out
 ! For a small group, give the count. One person would change the percentage by more than 12 points.
 
 MCQ[8.6]: Two areas are combined. Area one: 40 of 80 know. Area two: 30 of 120 know. What is the share for both?
 + 35 percent: 70 of 200
-- 37.5 percent: the average of 50 and 25
-- 75 percent
-- 50 percent
+- 37.5 percent: the average
+- 75 percent: 50 plus 25
+- 50 percent: 40 of 80
 ! Add the counts: 70 of 200 is 35 percent. Never average percentages.
 
 MCQ[8.6]: At a census, 70 percent of men and 89 percent of women aged 35 or older were measured. What should the report say?
 + Both figures, with a note that the baseline describes men less fully
-- Only the figure for women
-- Only the average
-- Nothing about the difference
+- Only the figure for women, which is the more complete of the two
+- Only the average of the two, because one figure is easier to remember
+- The whole-area figure alone, since the difference will be gone after call-backs
 ! A whole-area figure can hide a difference. State it, and plan call-backs for the group that was missed.
 
 == jobaid | Job aid

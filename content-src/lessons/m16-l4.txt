@@ -24,9 +24,9 @@ N: Try this first.
 A man was referred three weeks ago. He tells his Leader Neighbor that he went to the clinic last week and was given tablets. The Register still shows his referral as open. What is the most likely explanation?
 MCQ[16.5]: A man says he went to the clinic last week. His referral still shows as open. What is the most likely explanation?
 + The clinic has not yet recorded his visit, or the tablets have not connected since
-- He is lying, and should be reported to his Trainer
-- The Register closes a referral only after a year
-- The Leader Neighbor forgot to close it herself
+- He is lying about the visit, and his Leader Neighbor ought to report him
+- The Register closes a referral only after a year, however soon the person is seen
+- The Leader Neighbor forgot to close the referral herself when he told her
 ! A referral closes when the clinic records the visit. A Leader Neighbor cannot close one. She records that he went, and the clinic is asked to check its records.
 
 == teach | Three kinds of referral
@@ -140,8 +140,8 @@ D: A man has no tablets because the clinic's dispensary had none
 MCQ[16.5]: A woman says she will not go to the clinic, and gives her reasons. Who may close her referral as declined?
 + Her Leader Neighbor's Trainer, or a Promoter
 - Her Leader Neighbor, at the same visit
-- The woman herself, on the tablet
-- Nobody. It must stay open for ever
+- The woman herself, by touching the tablet once
+- Nobody. A referral stays open until she goes
 ! It takes a second person to say that a referral is finished. A warning sign later still makes a new emergency referral.
 
 == practice | Practice: read the report
@@ -161,9 +161,9 @@ CALC[16.5]: What percentage of prompt referrals were seen in time?
 ! 5 / 10 = 50 percent within 7 days.
 MCQ[16.5]: Which line of this report should the Promoter act on first?
 + The one prompt referral still open: a very high reading that nobody has yet treated
-- The four emergencies, all of which were seen the same day
-- The 60 routine referrals that were seen
-- None. Three quarters of routine referrals were seen
+- The four emergencies, all of which were seen at the facility on the same day
+- The 60 routine referrals that were seen, since they are most of the people
+- None. Three quarters of the routine referrals were seen, and that is a good result
 ! Find that person today. Then ask why half the prompt referrals took more than seven days.
 
 == whatif | What if?
@@ -192,79 +192,79 @@ Routine => Within 14 days
 
 MCQ[16.5]: What closes a referral as seen at the facility?
 + The clinic's entry in the Register, when it is saved
-- The Leader Neighbor's word that the person went
+- The Leader Neighbor's record that the person has gone
 - The passing of thirty days since the referral
-- The person's signature on the slip
+- The person's signature on the referral slip
 ! Until then the referral stays open and someone is answerable for it.
 
 MCQ[16.5]: What does the clinic record that the Leader Neighbor needs at home?
 + The diagnosis, the medicines given and the date of the next review
-- The names of the other people in the queue
-- The clinician's private notes on the family
-- The price the insurance paid for the visit
+- The names and readings of the other people in the queue that day
+- The clinician's private notes on the person's family and home
+- The price that the insurance paid for the visit and the medicines
 ! With these she can ask about each medicine by name and remind the person of the review.
 
 MCQ[16.5]: Which case makes an emergency referral?
 + A drooping face this morning, with a blood pressure of 138 over 84
 - A blood pressure of 150 over 95 on one day, with no warning sign
 - A blood pressure of 150 over 95 in a person seen at the clinic last week
-- A missed review date, with no warning sign
+- A missed review date in a person in care, with no warning sign
 ! A warning sign makes an emergency whatever the reading.
 
 MCQ[16.5]: Which step most often decides whether a routine referral is used?
 + Arranging the visit before leaving the house: when, how, and with whom
-- Printing the slip on coloured paper
-- Telling the person three times that it is serious
-- Recording the referral on the tablet
+- Giving the referral slip, with the place and the reason written on it
+- Telling the person three times, in a firm voice, that the reading is serious
+- Recording the referral on the tablet before the visit ends, with its kind
 ! "Thursday morning, with your daughter" is used far more often than "you should go".
 
 MCQ[16.5]: A person seen at the clinic twelve days ago has a raised reading at a home visit, with no warning sign. What does the tablet show?
 + No new referral, since the person was seen in the last 30 days
-- An emergency referral, the same day
-- A prompt referral, within seven days
-- A routine referral, within fourteen days
+- An emergency referral, since any raised reading in a person in care is urgent
+- A prompt referral, since the reading is raised while on treatment
+- A routine referral, since the reading is still raised after a visit
 ! The clinic already has the matter in hand. A warning sign would still make an emergency.
 
 MCQ[16.5]: Who may close a referral as declined or as seen elsewhere?
 + A Trainer or a Promoter
-- The Leader Neighbor
+- The Leader Neighbor herself
 - The person's family
 - Anyone with a tablet
 ! A Leader Neighbor records follow-up. Closing takes a second person.
 
 MCQ[16.5]: A referral was closed as declined. Next month the person has chest pain. What happens?
 + A new emergency referral is made
-- Nothing, since the person declined
+- Nothing, as the person declined
 - A routine referral is made in a few weeks
 - The Leader Neighbor waits for the Trainer's permission
 ! Declining stops routine referrals for a time. It never stops an emergency.
 
 MCQ[16.5]: Why might a result take two weeks to reach the Leader Neighbor?
 + Her tablet receives it only when it connects, usually at a Care Group meeting
-- The clinic waits two weeks before recording any visit
-- Results are sent by post
-- The Promoter must approve each result first
+- The clinic waits two weeks before it records any visit, in case the diagnosis changes
+- Results are written on paper at the clinic, and carried to her by the Promoter
+- The Promoter must read and approve each result before it is passed on to her
 ! Urgent news goes by phone, through the Promoter.
 
 MCQ[16.5]: When are the open referrals of a Care Group gone through together?
 + At the second Care Group meeting of each month
-- Once a year, at the recognition event
-- Only when the funder asks
+- Once a year, at the yearly recognition event
+- Only when the funder asks about referrals
 - Never. Each Leader Neighbor keeps her own
 ! The Trainer opens the list, and each open referral gets a follow-up.
 
 MCQ[16.5]: In a report, 78 of 120 routine referrals were seen and 54 were seen in time. What does the difference show?
 + People are reaching the clinic, and many of them late
 - The Register has counted some people twice
-- The clinic is treating people who were not referred
+- The clinic is also treating people who were not referred
 - Nothing. The two figures always differ
 ! "Seen" and "seen in time" are different questions. Ask what delays people.
 
 MCQ[16.5]: What should a project know before the first home visit, for emergencies?
 + Which facility can receive a stroke or a heart attack, by day and by night
-- The home address of every clinician
-- The price of an ambulance in another city
-- Nothing. Emergencies cannot be planned for
+- The home address of each clinician, so that one can be fetched in the night
+- The price of an ambulance journey from a hospital in another city
+- Nothing. An emergency cannot be planned for, so each is met as it comes
 ! The nearest clinic may not be the right place. Each household in care should also have its own plan.
 
 == jobaid | Job aid

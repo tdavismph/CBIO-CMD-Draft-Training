@@ -64,10 +64,10 @@ V: icon | question
 C: Her words would not come. Then it passed.
 N: Here is a question.
 A woman says: on Thursday my words would not come out. After a short time it passed. I feel well. Today is Saturday. What do you do? Tap one answer.
-The first answer is: nothing, because it passed. The second answer is: touch the sign in the tablet, and help her go to the health facility today.
+The first answer is: nothing, because it passed two days ago and she feels well today. The second answer is: touch the sign in the tablet, and help her go to the health facility today.
 MCQ[14.5]: A woman's words would not come out on Thursday. It passed. Today is Saturday and she feels well. What do you do?
 + {clinic} Touch the sign in the tablet, and help her go to the health facility today
-- {cross} Nothing, because it passed
+- {cross} Nothing, because it passed two days ago and she feels well today
 ! A stroke sign that passed in the last seven days is an emergency. A full stroke may follow.
 
 == teach | What you do
@@ -105,14 +105,14 @@ V: icon | question
 C: He has not gone. No money for the fare.
 N: Here are two questions.
 A man was referred two weeks ago. He has not gone. He says he has no money for the fare. What do you do? Tap one answer.
-The first answer is: scold him. The second answer is: record the reason, and agree on a way for him to go.
+The first answer is: scold him, and say that he must find the money himself. The second answer is: record the reason, and agree on a way for him to go.
 MCQ[14.5]: A man was referred two weeks ago and has not gone. He has no money for the fare. What do you do?
 + {handshake} Record the reason, and agree on a way for him to go
-- {cross} Scold him
+- {cross} Scold him, and say that he must find the money himself
 ! Listen, record the reason, and agree on an action. Tell your Trainer. The project needs to know why people do not go.
 MCQ[14.5]: A pregnant woman has a raised reading. She feels well. What happens?
 + {clinic} She is referred to the clinic now
-- {calendar} You check again next month
+- {calendar} You check her again on another day
 ! In pregnancy, one raised reading is enough to refer.
 
 == whatif | What if?
@@ -136,41 +136,41 @@ MCQ[14.5]: Which of these is a warning sign?
 
 MCQ[14.5]: Which of these is a warning sign from the heart?
 + {heart} Chest pain
-- {talk} Feeling hungry
-- {house} A sore knee for many years
+- {talk} Hunger
+- {house} An old sore knee
 ! Chest pain and trouble breathing are signs from the heart.
 
 MCQ[14.5]: A person has a warning sign now. When do they go to the health facility?
 + {clinic} Today
 - {calendar} Next week
-- {cross} Only if it gets worse
+- {cross} If it gets worse
 ! A warning sign means today.
 
 MCQ[14.5]: A person has a warning sign, and the blood pressure reading is normal. What decides?
 + {warning} The warning sign
-- {check} The reading
+- {check} The normal reading
 ! The sign decides. The person goes today.
 
 MCQ[14.5]: What does the tablet do when you record a warning sign?
 + {warning} It shows a red card and hides the other questions
-- {book} It opens a lesson on salt
-- {cross} Nothing
+- {book} It opens a lesson on salt for you to share with them
+- {cross} Nothing new. You go on with the other questions
 ! Nothing must delay the person. There is no lesson today.
 
 MCQ[14.5]: A reading is 184 over 112. There is no warning sign. What follows?
 + {clinic} The clinic within days, and you tell your Promoter today
-- {calendar} A check again in four months
-- {cross} Nothing
+- {calendar} A check again on another day, as for any raised reading
+- {cross} Nothing today, because the person has no warning sign
 ! A very high reading is referred promptly.
 
 MCQ[14.5]: After you refer a person, when is your work finished?
 + {check} When the clinic has seen the person
-- {cross} When you save the visit
+- {cross} When you have saved the visit today
 ! Follow it to the end. The person stays on your Today list until the clinic has seen them.
 
 MCQ[14.5]: Do you ever tell a person to take an extra tablet?
 + {cross} No, never
-- {check} Yes, when the reading is high
+- {check} Yes, sometimes
 ! You do not treat. You check, you refer, and you encourage.
 
 == jobaid | Well done

@@ -399,15 +399,15 @@
 "ok": true
 },
 {
-"t": "Cancel the work there, and choose a community where women attend",
+"t": "Cancel the work there, and begin in another community where women attend the meetings",
 "ok": false
 },
 {
-"t": "Ask the men to tell the women, and to answer on their behalf",
+"t": "Ask the men to tell the women at home, and to give the women's answer on their behalf",
 "ok": false
 },
 {
-"t": "Go ahead, since the project is about adults in general",
+"t": "Go ahead with the census, since the men who came have agreed on behalf of the whole community",
 "ok": false
 }
 ]
@@ -425,15 +425,15 @@
 "ok": true
 },
 {
-"t": "The law forbids meetings in religious buildings",
+"t": "A health project is not allowed to use a religious building, so each meeting needs a different public place",
 "ok": false
 },
 {
-"t": "Halls are too small for any meeting",
+"t": "A single hall is too small for the whole community, so the same people have to be invited to several places",
 "ok": false
 },
 {
-"t": "People listen better outdoors",
+"t": "People of every faith listen better outdoors, so some meetings have to be moved out of the halls",
 "ok": false
 }
 ]
@@ -451,15 +451,15 @@
 "ok": true
 },
 {
-"t": "Say yes, to keep her support, and hope that a donor will provide",
+"t": "Say yes, to keep her support in the meeting, and hope that a donor will provide tablets later",
 "ok": false
 },
 {
-"t": "Say that the question will be answered later",
+"t": "Say that the question about medicine will be answered later, once the census has been done",
 "ok": false
 },
 {
-"t": "Change the subject to the census",
+"t": "Thank her, and move on to the census and the measurements without answering her question",
 "ok": false
 }
 ]
@@ -515,7 +515,7 @@
 "ok": false
 },
 {
-"t": "The names of the donors",
+"t": "The names of the project's donors",
 "ok": false
 }
 ]
@@ -533,15 +533,15 @@
 "ok": true
 },
 {
-"t": "The one furthest from the office",
+"t": "One far from the office and hard to reach, where no other project has worked and the need is therefore greatest",
 "ok": false
 },
 {
-"t": "The one whose leader asks for payment",
+"t": "One whose leader came forward first and decides for everyone, so that no further meetings with the community are needed",
 "ok": false
 },
 {
-"t": "The one with the fewest adults, so the work is lighter",
+"t": "One with few adults and few people at risk, so that the first volunteers have light work while they are learning",
 "ok": false
 }
 ]
@@ -559,15 +559,15 @@
 "ok": true
 },
 {
-"t": "Wrapping the cuff round the person's arm",
+"t": "The blood pressure check, with the cuff wrapped round the arm of the first adult",
 "ok": false
 },
 {
-"t": "Asking for the person's age",
+"t": "The age of each person in the household, and the names of those aged 35 or older",
 "ok": false
 },
 {
-"t": "Opening the tablet at the census page",
+"t": "The tablet, opened at the census page, and the first questions about the household",
 "ok": false
 }
 ]
@@ -585,15 +585,15 @@
 "ok": true
 },
 {
-"t": "Explain that listing and measuring cannot be separated",
+"t": "Explain that listing and measuring cannot be separated, and that she must accept both or neither",
 "ok": false
 },
 {
-"t": "Measure quickly before she can object",
+"t": "Measure her quickly while you ask the census questions, and tell her afterward what you did",
 "ok": false
 },
 {
-"t": "Remove the whole household from the census",
+"t": "Remove her whole household from the census, since one person has refused a part of it",
 "ok": false
 }
 ]
@@ -629,15 +629,15 @@
 "ok": true
 },
 {
-"t": "Explain again, more firmly, until they agree",
+"t": "Explain the project again, more firmly, until they agree",
 "ok": false
 },
 {
-"t": "Ask the neighbors to persuade them",
+"t": "Leave, and ask their neighbors to persuade them for you",
 "ok": false
 },
 {
-"t": "Write that nobody was at home",
+"t": "Leave, and write on the tablet that nobody was at home",
 "ok": false
 }
 ]

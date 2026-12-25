@@ -366,15 +366,15 @@
 "ok": true
 },
 {
-"t": "Report her to the Promoter as not working",
+"t": "Report her to the Promoter as not working. Two visits of 11 and no meetings is far below any guide",
 "ok": false
 },
 {
-"t": "Ask her Neighbor Group to choose another Leader Neighbor",
+"t": "Ask her Neighbor Group to choose another Leader Neighbor, since she has missed both meetings this month",
 "ok": false
 },
 {
-"t": "Nothing. The figure will correct itself",
+"t": "Nothing yet. The figure will correct itself when her tablet connects at the next Care Group meeting",
 "ok": false
 }
 ]
@@ -392,15 +392,15 @@
 "ok": true
 },
 {
-"t": "Her blood pressure readings, since they are probably wrong as well",
+"t": "Her blood pressure readings, since a poor lesson suggests that they are probably wrong as well",
 "ok": false
 },
 {
-"t": "Nothing. Home visits matter, and lessons do not",
+"t": "Nothing. Home visits are what matter for people in care, and the lesson adds little to them",
 "ok": false
 },
 {
-"t": "Whether the eight people who stayed away should be removed from her list",
+"t": "Whether the eight people who stayed away should be removed from her list of people in care",
 "ok": false
 }
 ]
@@ -512,15 +512,15 @@
 "ok": true
 },
 {
-"t": "The attendance at Care Group meetings, since that is always the cause",
+"t": "The attendance at Care Group meetings, month by month for the past year, since poor attendance is always the cause when visits fall behind in a group",
 "ok": false
 },
 {
-"t": "The number of deaths recorded in the Care Group this month",
+"t": "The number of referrals seen at the facility, since people who have been to the clinic no longer need a monthly visit from their Leader Neighbor",
 "ok": false
 },
 {
-"t": "The spelling of names in the list of households",
+"t": "The total for all her Care Groups together: if the total for the whole area is above the guide, one Care Group at 60 percent needs no closer look",
 "ok": false
 }
 ]
@@ -538,11 +538,11 @@
 "ok": true
 },
 {
-"t": "Praise her before the group as its best Leader Neighbor",
+"t": "Praise her before the group as its best Leader Neighbor, since every visit was done on time",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Complete records with steady readings show that her households are doing well",
 "ok": false
 },
 {
@@ -775,15 +775,15 @@
 "ok": true
 },
 {
-"t": "The total is 85 percent, above the guide, and nothing more need be done",
+"t": "The total is 85 percent, which is above the guide, so nothing more need be done this month",
 "ok": false
 },
 {
-"t": "The Register is wrong. No Leader Neighbor does so few",
+"t": "The Register has made a mistake in adding up, since no Leader Neighbor does so few visits",
 "ok": false
 },
 {
-"t": "Her households do not wish to take part, and should be taken off the list",
+"t": "Her households do not wish to take part, and should be taken off the list of monthly visits",
 "ok": false
 }
 ]
@@ -801,15 +801,15 @@
 "ok": true
 },
 {
-"t": "Whether she should be replaced",
+"t": "Whether she should be replaced by her Neighbor Group this month",
 "ok": false
 },
 {
-"t": "Whether the other Leader Neighbors are also low",
+"t": "Whether the other Leader Neighbors of the Care Group are also low",
 "ok": false
 },
 {
-"t": "Nothing. Low figures speak for themselves",
+"t": "Nothing. Low figures speak for themselves, and she must be told so",
 "ok": false
 }
 ]
@@ -831,7 +831,7 @@
 "ok": false
 },
 {
-"t": "From the monthly report",
+"t": "From the Promoter's monthly report",
 "ok": false
 },
 {
@@ -853,15 +853,15 @@
 "ok": true
 },
 {
-"t": "Tablets hold only a few records",
+"t": "Tablets can hold only a small number of records",
 "ok": false
 },
 {
-"t": "Volunteers dislike numbers",
+"t": "Volunteers dislike numbers and forms",
 "ok": false
 },
 {
-"t": "Supervisors have no time to read them",
+"t": "Supervisors have no time to read long reports",
 "ok": false
 }
 ]
@@ -879,7 +879,7 @@
 "ok": true
 },
 {
-"t": "Who is to blame",
+"t": "Who is to blame. The figure names the person at fault",
 "ok": false
 },
 {
@@ -887,7 +887,7 @@
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Figures in a report are seldom true",
 "ok": false
 }
 ]
@@ -905,15 +905,15 @@
 "ok": true
 },
 {
-"t": "Percentages are always wrong",
+"t": "Percentages in the Register are often added up wrongly",
 "ok": false
 },
 {
-"t": "The number is easier to say aloud",
+"t": "The number is easier to say aloud at a meeting",
 "ok": false
 },
 {
-"t": "The Register does not show percentages",
+"t": "The Register does not show percentages at all",
 "ok": false
 }
 ]
@@ -931,15 +931,15 @@
 "ok": true
 },
 {
-"t": "She can compare herself with others and win a prize",
+"t": "She can compare her figures with the others' and show that she is the best",
 "ok": false
 },
 {
-"t": "It saves the Trainer from visiting her",
+"t": "It saves the Trainer from going with her on home visits",
 "ok": false
 },
 {
-"t": "It does not help. Results are for supervisors",
+"t": "It does not help. Results are meant for supervisors to read",
 "ok": false
 }
 ]

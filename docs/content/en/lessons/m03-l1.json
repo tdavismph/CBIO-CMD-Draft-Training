@@ -203,15 +203,15 @@
 "ok": true
 },
 {
-"t": "No. People in cities already know their blood pressure.",
+"t": "No. People in cities live close to clinics, so most of them already know their blood pressure.",
 "ok": false
 },
 {
-"t": "No. A population that is this stable is already known, and needs no census.",
+"t": "No. A population that is this stable is already known to the clinic and the church, and needs no census or home visits.",
 "ok": false
 },
 {
-"t": "Yes, but only if a new hospital is built first.",
+"t": "Yes, but only if a new hospital is built first, because a mission clinic is too small to confirm and treat these conditions.",
 "ok": false
 }
 ]
@@ -233,11 +233,11 @@
 "ok": false
 },
 {
-"t": "Yes. A census and house numbers will persuade the families to stay where they are.",
+"t": "Yes. A census and house numbers will persuade the families to stay where they are for longer.",
 "ok": false
 },
 {
-"t": "No. Families who live in cities do not accept home visits.",
+"t": "No. Families who live in cities do not accept home visits from people they do not know.",
 "ok": false
 }
 ]
@@ -255,15 +255,15 @@
 "ok": true
 },
 {
-"t": "Yes. Screening always helps, even if nobody can be treated.",
+"t": "Yes. Screening always helps, even if nobody can be treated. People who know their reading will find medicine for themselves.",
 "ok": false
 },
 {
-"t": "Yes. Volunteers can advise people on which medicine to buy.",
+"t": "Yes. Volunteers can advise people on which medicine to buy from a shop, so the health center's supply does not matter.",
 "ok": false
 },
 {
-"t": "No. Rural people do not get high blood pressure.",
+"t": "No. Rural people work hard on the land and do not get high blood pressure, so screening every adult would find very few.",
 "ok": false
 }
 ]
@@ -281,15 +281,15 @@
 "ok": true
 },
 {
-"t": "Yes. Any funding that a donor offers should be used to begin CBIO+.",
+"t": "Yes. Any funding that a donor offers should be used to begin CBIO+, whatever the need.",
 "ok": false
 },
 {
-"t": "Yes. Where control is already high, a rise is easier to measure.",
+"t": "Yes. Where control is already high, a rise is easier to measure and to report.",
 "ok": false
 },
 {
-"t": "No. Towns cannot be mapped and numbered.",
+"t": "No. Towns cannot be mapped and numbered, so a census of every household is not possible.",
 "ok": false
 }
 ]
@@ -517,15 +517,15 @@
 "ok": true
 },
 {
-"t": "CBIO+ cannot be used in an area where clinics exist",
+"t": "CBIO+ cannot be used in an area where clinics are already at work",
 "ok": false
 },
 {
-"t": "The clinics are not wanted, and should be replaced by home visits",
+"t": "The clinics are not wanted, and should be replaced by a program of home visits",
 "ok": false
 },
 {
-"t": "The area has clinics, and so it has no need of any program",
+"t": "The area has clinics that treat, and so it has no need of any other program",
 "ok": false
 }
 ]

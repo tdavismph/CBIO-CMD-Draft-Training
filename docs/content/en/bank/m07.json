@@ -13,12 +13,12 @@
 "icon": "houses"
 },
 {
-"t": "A list of people at the clinic",
+"t": "A list of the sick people who go to the clinic",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "A list of people who pay",
+"t": "A list of homes that must pay tax or rent",
 "ok": false,
 "icon": "money"
 }
@@ -43,12 +43,12 @@
 "icon": "heart"
 },
 {
-"t": "To collect money",
+"t": "To collect a little money from every family for the health work",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "To find people who broke a rule",
+"t": "To find the people who broke a rule and tell the leaders",
 "ok": false,
 "icon": "warning"
 }
@@ -73,12 +73,12 @@
 "icon": "person"
 },
 {
-"t": "Every child",
+"t": "Every child in each household",
 "ok": false,
 "icon": "family"
 },
 {
-"t": "Nobody",
+"t": "Nobody. The team only made a list",
 "ok": false,
 "icon": "cross"
 }
@@ -103,12 +103,12 @@
 "icon": "houses"
 },
 {
-"t": "The staff of the clinic",
+"t": "The nurses and other staff who work together at the clinic",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "All the Trainers",
+"t": "All the Leader Neighbors who work together with the same Trainer",
 "ok": false,
 "icon": "group"
 }
@@ -163,12 +163,12 @@
 "icon": "talk"
 },
 {
-"t": "Leave it. It is not your work",
+"t": "Leave it. Only homes on the list are your work",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Wait for the next census",
+"t": "Wait until the next census. That team will add it",
 "ok": false,
 "icon": "calendar"
 }
@@ -193,12 +193,12 @@
 "icon": "handshake"
 },
 {
-"t": "You tell her",
+"t": "I will tell you, but tell nobody",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "You show her your tablet",
+"t": "Here is my tablet. You can look",
 "ok": false,
 "icon": "phone"
 }
@@ -223,12 +223,12 @@
 "icon": "calendar"
 },
 {
-"t": "Given medicine by you",
+"t": "Given medicine by you that same day",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "Taken off the list",
+"t": "Left alone until the next census",
 "ok": false,
 "icon": "cross"
 }
@@ -287,7 +287,7 @@
 "icon": "heart"
 },
 {
-"t": "An empty house",
+"t": "A household that has moved out of the group",
 "ok": false,
 "icon": "cross"
 }
@@ -311,12 +311,12 @@
 "icon": "handshake"
 },
 {
-"t": "Yes, in orange",
+"t": "Yes. An orange square means they have it",
 "ok": false,
 "icon": "heart"
 },
 {
-"t": "Yes, in red",
+"t": "Yes. Those homes have a red square",
 "ok": false,
 "icon": "warning"
 }
@@ -340,12 +340,12 @@
 "icon": "talk"
 },
 {
-"t": "The price of the house",
+"t": "The rent that the family pays",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Nothing",
+"t": "Nothing. You must ask around",
 "ok": false,
 "icon": "cross"
 }
@@ -427,12 +427,12 @@
 "icon": "cross"
 },
 {
-"t": "Yes, at once",
+"t": "Yes. Add them at once",
 "ok": false,
 "icon": "houses"
 },
 {
-"t": "Yes, after two days",
+"t": "Yes, but wait two days first",
 "ok": false,
 "icon": "calendar"
 }
@@ -485,12 +485,12 @@
 "icon": "houses"
 },
 {
-"t": "The clinic and its yard",
+"t": "The clinic, its yard and the homes that stand near it",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "Your own home",
+"t": "Your own home and the homes that stand closest to it",
 "ok": false,
 "icon": "house"
 }
@@ -514,12 +514,12 @@
 "icon": "houses"
 },
 {
-"t": "What each family earns",
+"t": "What each family in your area earns",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Who has high blood pressure",
+"t": "The homes of people with high blood pressure",
 "ok": false,
 "icon": "heart"
 }
@@ -543,12 +543,12 @@
 "icon": "group"
 },
 {
-"t": "At the clinic",
+"t": "At the clinic, on the paper list that your Promoter keeps for you",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "In a text message",
+"t": "In a text message that the Leader Neighbor sends to your phone",
 "ok": false,
 "icon": "phone"
 }
@@ -572,12 +572,12 @@
 "icon": "check"
 },
 {
-"t": "That the family can pay, and that it has a phone",
+"t": "That the family can pay, and that it has a phone you can call",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "That someone is sick, and that they take medicine",
+"t": "That someone in the home is sick, and that they take their medicine",
 "ok": false,
 "icon": "heart"
 }
@@ -606,7 +606,7 @@
 "icon": "talk"
 },
 {
-"t": "The family chooses",
+"t": "The family chooses the group it wants",
 "ok": false,
 "icon": "person"
 }
@@ -659,12 +659,12 @@
 "icon": "cross"
 },
 {
-"t": "Yes",
+"t": "Yes. They are not part of the project",
 "ok": false,
 "icon": "check"
 },
 {
-"t": "Yes, after one month",
+"t": "Yes, but wait one month first",
 "ok": false,
 "icon": "calendar"
 }
@@ -688,12 +688,12 @@
 "icon": "nurse"
 },
 {
-"t": "Remove some households from her list",
+"t": "Remove some households",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Nothing",
+"t": "Nothing for now",
 "ok": false,
 "icon": "sun"
 }
@@ -751,11 +751,11 @@
 "ok": false
 },
 {
-"t": "To make the map look full",
+"t": "Because each one is counted as a household in the census",
 "ok": false
 },
 {
-"t": "They should not be drawn",
+"t": "They are not drawn. The map shows only homes where people live",
 "ok": false
 }
 ],
@@ -786,7 +786,7 @@
 "ok": false
 },
 {
-"t": "The district office, from the maps that it already holds",
+"t": "The district health office, from the maps and records that it already holds",
 "ok": false
 }
 ],
@@ -809,15 +809,15 @@
 "ok": true
 },
 {
-"t": "What the team remembers, what it guesses, and what it hopes",
+"t": "The census records, the house numbers and the lists of the volunteers",
 "ok": false
 },
 {
-"t": "The project's budget, its timeline and its list of staff",
+"t": "The project's budget, its timeline and the number of mapping teams",
 "ok": false
 },
 {
-"t": "Satellite pictures, printed at three different scales",
+"t": "Satellite pictures of the same area, printed at three different scales",
 "ok": false
 }
 ],
@@ -863,15 +863,15 @@
 "ok": true
 },
 {
-"t": "Nothing follows. The census teams will find it when they reach that part",
+"t": "Nothing follows. The census teams walk every path, so they will find it when they reach that part",
 "ok": false
 },
 {
-"t": "It is likely to be counted twice, once by each of two census teams",
+"t": "It is likely to be counted twice in the census, once by each of the two teams working nearby",
 "ok": false
 },
 {
-"t": "The family must come to the office to be added to the list",
+"t": "The family must come to the project office and ask to be added to the census and the visit list",
 "ok": false
 }
 ],
@@ -894,11 +894,11 @@
 "ok": true
 },
 {
-"t": "By whichever census team reaches the house first, on the day",
+"t": "By whichever census team reaches the house first, as it thinks best on the day",
 "ok": false
 },
 {
-"t": "By asking each family at the edge which side it would prefer",
+"t": "By asking each family at the edge of the area which side it would prefer to belong to",
 "ok": false
 },
 {
@@ -956,15 +956,15 @@
 "ok": true
 },
 {
-"t": "It is thrown away, since the census records now hold every house",
+"t": "It is thrown away, since the census records now hold every house and its location",
 "ok": false
 },
 {
-"t": "It is locked in the office as it stands, as a record of the first sketch",
+"t": "It is locked in the office just as it stands, so that nobody changes the first sketch",
 "ok": false
 },
 {
-"t": "It is sent to the funder with the report, and no copy is kept",
+"t": "It is sent to the funder with the census report, and the project keeps no copy",
 "ok": false
 }
 ],
@@ -1033,15 +1033,15 @@
 "ok": true
 },
 {
-"t": "To let a worker find the household again",
+"t": "To let a worker find the household again, month after month",
 "ok": false
 },
 {
-"t": "To make sure no door is missed and none is counted twice",
+"t": "To make sure that no door is missed and that none is counted twice",
 "ok": false
 },
 {
-"t": "To link the map, the census record and the visit list",
+"t": "To link the house on the map, the census record and the worker's visit list",
 "ok": false
 }
 ],
@@ -1087,11 +1087,11 @@
 "ok": true
 },
 {
-"t": "14, 15 and 16",
+"t": "14, 15 and 16, each with its own record",
 "ok": false
 },
 {
-"t": "All three share one record under 14",
+"t": "All three share one record under number 14",
 "ok": false
 },
 {
@@ -1118,15 +1118,15 @@
 "ok": true
 },
 {
-"t": "Two households cost twice as much to visit",
+"t": "Each household must have a different house number, and two households may never share the number of one building",
 "ok": false
 },
 {
-"t": "The tablet cannot hold more than six people in a household",
+"t": "The tablet cannot hold more than six people in one household, so a large household has to be split into two records",
 "ok": false
 },
 {
-"t": "The clinic charges by the household",
+"t": "The clinic charges each household for its care, so two households recorded as one would pay too little",
 "ok": false
 }
 ],
@@ -1149,15 +1149,15 @@
 "ok": true
 },
 {
-"t": "As vacant",
+"t": "As vacant or not a home, because the door is locked",
 "ok": false
 },
 {
-"t": "As a refusal",
+"t": "As a refusal, because nobody opened the door",
 "ok": false
 },
 {
-"t": "It is not recorded",
+"t": "It is not recorded until the man has been seen",
 "ok": false
 }
 ],
@@ -1180,15 +1180,15 @@
 "ok": true
 },
 {
-"t": "By the color of its door, its rent or its landlord",
+"t": "By the number painted on its door, by its street, or by the name of its landlord",
 "ok": false
 },
 {
-"t": "Only by walking to it",
+"t": "By walking to it, by asking a neighbor, or by asking the Leader Neighbor",
 "ok": false
 },
 {
-"t": "Only by asking the Administrator",
+"t": "By asking the Administrator, the Promoter or the Survey supervisor",
 "ok": false
 }
 ],
@@ -1215,11 +1215,11 @@
 "ok": false
 },
 {
-"t": "Both",
+"t": "Both can change",
 "ok": false
 },
 {
-"t": "Neither",
+"t": "Neither can change",
 "ok": false
 }
 ],
@@ -1242,15 +1242,15 @@
 "ok": true
 },
 {
-"t": "Ask the neighbors' permission",
+"t": "Ask the neighbors' permission, since they will see the number",
 "ok": false
 },
 {
-"t": "Measure the family's blood pressure",
+"t": "Finish the census interview and measure the adults in the household",
 "ok": false
 },
 {
-"t": "Nothing. The leaders have already agreed",
+"t": "Nothing. The leaders have agreed for every house in the area",
 "ok": false
 }
 ],
@@ -1273,15 +1273,15 @@
 "ok": true
 },
 {
-"t": "The tablet refuses records entered out of order",
+"t": "The tablet refuses to save a record that is entered out of the order of the houses",
 "ok": false
 },
 {
-"t": "The order decides which households are visited monthly",
+"t": "The order of walking decides which households are visited monthly and which only for screening",
 "ok": false
 },
 {
-"t": "Leaders require houses to be visited from south to north",
+"t": "The leaders of the area require all houses to be visited from south to north",
 "ok": false
 }
 ],
@@ -1348,15 +1348,15 @@
 "ok": true
 },
 {
-"t": "Because the funder pays for each door",
+"t": "The funder pays the project for each door that is visited, so every door adds to what the project receives",
 "ok": false
 },
 {
-"t": "Because known cases are already cured",
+"t": "People who are known to have it are already in care at the clinic, so the project has nothing more to do for them",
 "ok": false
 },
 {
-"t": "Because the clinic's records are secret",
+"t": "The clinic's records are secret, so the project has no way to learn which homes have a person with high blood pressure",
 "ok": false
 }
 ],
@@ -1379,15 +1379,15 @@
 "ok": true
 },
 {
-"t": "Every person in the household, including children",
+"t": "Everyone in the household, children too",
 "ok": false
 },
 {
-"t": "Only adults who say they feel unwell",
+"t": "Adults who say they feel unwell",
 "ok": false
 },
 {
-"t": "Only adults already told that they have high blood pressure",
+"t": "Every adult aged 18 or older who agrees",
 "ok": false
 }
 ],
@@ -1410,15 +1410,15 @@
 "ok": true
 },
 {
-"t": "Two blood pressure readings",
+"t": "Two readings of blood pressure",
 "ok": false
 },
 {
-"t": "Height and waist",
+"t": "A measure of height and waist",
 "ok": false
 },
 {
-"t": "Questions about what a health worker has already told the person",
+"t": "Questions about what a health worker has said",
 "ok": false
 }
 ],
@@ -1441,15 +1441,15 @@
 "ok": true
 },
 {
-"t": "So that they can be fined for being absent",
+"t": "So that the person who answers can agree to the census on their behalf",
 "ok": false
 },
 {
-"t": "Because the tablet will not save a household with one adult",
+"t": "Because the tablet will not save a household that has only one adult",
 "ok": false
 },
 {
-"t": "They are not listed",
+"t": "They are not listed. The pair lists only the adults it can see and measure",
 "ok": false
 }
 ],
@@ -1472,15 +1472,15 @@
 "ok": true
 },
 {
-"t": "Standing, straight after walking to the door",
+"t": "Standing up straight with the arm hanging down at the side, as soon as the person has come to the door",
 "ok": false
 },
 {
-"t": "Lying down with the arm above the head",
+"t": "Lying down on a bed or a mat for five minutes, with the arm raised above the level of the head",
 "ok": false
 },
 {
-"t": "Any way that is comfortable, while answering the questions",
+"t": "Seated in any way that is comfortable, with legs crossed if the person likes, while answering the questions",
 "ok": false
 }
 ],
@@ -1503,7 +1503,7 @@
 "ok": true
 },
 {
-"t": "The oldest child at home",
+"t": "The oldest child, if no adult is at home",
 "ok": false
 },
 {
@@ -1511,7 +1511,7 @@
 "ok": false
 },
 {
-"t": "Any visitor who is present",
+"t": "Any adult who is present, even a visitor",
 "ok": false
 }
 ],
@@ -1538,11 +1538,11 @@
 "ok": false
 },
 {
-"t": "Tells her it is nothing to worry about",
+"t": "Tells her it is nothing to worry about, since she feels well",
 "ok": false
 },
 {
-"t": "Says nothing about the reading",
+"t": "Says nothing about the reading, and leaves it to the volunteer",
 "ok": false
 }
 ],
@@ -1569,11 +1569,11 @@
 "ok": false
 },
 {
-"t": "Yes, unless she is pregnant",
+"t": "Yes, unless she is pregnant, when the nurse measures her later",
 "ok": false
 },
 {
-"t": "No. Women are not measured at the census",
+"t": "No. Women are not measured at the census, only at the clinic",
 "ok": false
 }
 ],
@@ -1596,15 +1596,15 @@
 "ok": true
 },
 {
-"t": "The whole household is done again from the start",
+"t": "The household is not saved, and the interview is done again when he is home",
 "ok": false
 },
 {
-"t": "He is removed from the list",
+"t": "He is removed from the list, since only adults who are at home can be recorded",
 "ok": false
 },
 {
-"t": "His wife's reading is recorded for him",
+"t": "His wife answers the health questions for him, and her reading is recorded as his",
 "ok": false
 }
 ],
@@ -1650,15 +1650,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure is more accurate at night",
+"t": "A blood pressure reading is more accurate in the evening, after the person has rested from the day's work",
 "ok": false
 },
 {
-"t": "Enumerators are paid more in the evening",
+"t": "Enumerators are paid more for evening and weekend shifts, so these shifts are easier to fill with good pairs",
 "ok": false
 },
 {
-"t": "Families refuse less often after dark",
+"t": "Families refuse less often after dark, because the neighbors cannot see the census pair at their door",
 "ok": false
 }
 ],
@@ -1735,15 +1735,15 @@
 "ok": true
 },
 {
-"t": "The tablet refuses to save it",
+"t": "The tablet refuses to save it, and the pair must go on to the next door inside the line",
 "ok": false
 },
 {
-"t": "It is deleted at the end of the day",
+"t": "It is saved like any other household, and then deleted from the tablet at the end of the day",
 "ok": false
 },
 {
-"t": "It is given to the nearest Leader Neighbor",
+"t": "It is saved, and passed to the Leader Neighbor whose Neighbor Group lies nearest to it",
 "ok": false
 }
 ],
@@ -1766,15 +1766,15 @@
 "ok": true
 },
 {
-"t": "Only doors where an interview was completed",
+"t": "Doors where the interview was completed",
 "ok": false
 },
 {
-"t": "Only doors where someone has high blood pressure",
+"t": "Homes where someone has a raised reading",
 "ok": false
 },
 {
-"t": "Only doors where an adult aged 35 or older lives",
+"t": "Every door with an adult aged 35 or older",
 "ok": false
 }
 ],
@@ -1828,15 +1828,15 @@
 "ok": true
 },
 {
-"t": "Tablets are slower than paper",
+"t": "A census that measures is recorded on tablets, and tablets are slower than paper forms",
 "ok": false
 },
 {
-"t": "Measured households must be visited twice by rule",
+"t": "Each household where someone is measured must be visited a second time, by rule",
 "ok": false
 },
 {
-"t": "Enumerators who measure work shorter weeks",
+"t": "Enumerators who take measurements are allowed to work fewer shifts in each week",
 "ok": false
 }
 ],
@@ -1859,11 +1859,11 @@
 "ok": true
 },
 {
-"t": "Once, when the census is finished",
+"t": "At the end of the census",
 "ok": false
 },
 {
-"t": "Once a week",
+"t": "At the end of each week",
 "ok": false
 },
 {
@@ -1886,15 +1886,15 @@
 "ok": true
 },
 {
-"t": "The machines are of high quality",
+"t": "The pair's machine is of high quality and gives exact figures",
 "ok": false
 },
 {
-"t": "The people measured are healthier",
+"t": "The people this pair measured are healthier than the others",
 "ok": false
 },
 {
-"t": "The pair is working fast",
+"t": "The pair is working fast and finishing more households",
 "ok": false
 }
 ],
@@ -1917,15 +1917,15 @@
 "ok": true
 },
 {
-"t": "Which pair is slowest",
+"t": "Which pair has measured the fewest adults, so that this pair can be replaced",
 "ok": false
 },
 {
-"t": "Whether the tablets are charged",
+"t": "Whether every tablet was fully charged at the start of each of the shifts",
 "ok": false
 },
 {
-"t": "Nothing. Fifty-five in a hundred is enough",
+"t": "Nothing. Fifty-five in every hundred is enough to describe all the adults of the area",
 "ok": false
 }
 ],
@@ -1948,15 +1948,15 @@
 "ok": true
 },
 {
-"t": "By the number of buildings",
+"t": "By the number of households in each group",
 "ok": false
 },
 {
-"t": "By the size of the area in square metres",
+"t": "By the size of the area that each group covers",
 "ok": false
 },
 {
-"t": "By the number of children",
+"t": "By the number of children under 18 in each group",
 "ok": false
 }
 ],
@@ -2033,15 +2033,15 @@
 "ok": true
 },
 {
-"t": "The Survey supervisor, from the enumerators",
+"t": "The Survey supervisor, from the enumerators who did the census in that group",
 "ok": false
 },
 {
-"t": "The clinic, from its patients",
+"t": "The clinic, from its patients with high blood pressure who live in the group",
 "ok": false
 },
 {
-"t": "The Register, at random",
+"t": "The Administrator, from the adults aged 35 or older listed at the census",
 "ok": false
 }
 ],

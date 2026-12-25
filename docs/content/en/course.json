@@ -86,7 +86,7 @@
 "kind": "chw",
 "built": true,
 "slides": 13,
-"words": 1167,
+"words": 1192,
 "audio": [],
 "bankModule": 1
 }
@@ -238,7 +238,7 @@
 "kind": "chw",
 "built": true,
 "slides": 15,
-"words": 1160,
+"words": 1202,
 "audio": [],
 "bankModule": 4
 }
@@ -376,7 +376,7 @@
 "kind": "chw",
 "built": true,
 "slides": 14,
-"words": 1311,
+"words": 1344,
 "audio": [],
 "bankModule": 6
 }
@@ -462,7 +462,7 @@
 "kind": "chw",
 "built": true,
 "slides": 14,
-"words": 1050,
+"words": 1055,
 "audio": [],
 "bankModule": 7
 },
@@ -475,7 +475,7 @@
 "kind": "chw",
 "built": true,
 "slides": 13,
-"words": 993,
+"words": 1000,
 "audio": [],
 "bankModule": 7
 },
@@ -488,7 +488,7 @@
 "kind": "chw",
 "built": true,
 "slides": 14,
-"words": 1101,
+"words": 1120,
 "audio": [],
 "bankModule": 7
 }
@@ -829,7 +829,7 @@
 "kind": "chw",
 "built": true,
 "slides": 13,
-"words": 1025,
+"words": 1031,
 "audio": [],
 "bankModule": 13
 },
@@ -843,7 +843,7 @@
 "kind": "chw",
 "built": true,
 "slides": 14,
-"words": 1123,
+"words": 1145,
 "audio": [],
 "bankModule": 13
 }
@@ -901,7 +901,7 @@
 "kind": "chw",
 "built": true,
 "slides": 14,
-"words": 1027,
+"words": 1045,
 "audio": [],
 "bankModule": 14
 },
@@ -915,7 +915,7 @@
 "kind": "chw",
 "built": true,
 "slides": 13,
-"words": 1005,
+"words": 1022,
 "audio": [],
 "bankModule": 14
 },
@@ -928,7 +928,7 @@
 "kind": "chw",
 "built": true,
 "slides": 13,
-"words": 976,
+"words": 981,
 "audio": [],
 "bankModule": 14
 }
@@ -1083,7 +1083,7 @@
 "kind": "chw",
 "built": true,
 "slides": 14,
-"words": 1208,
+"words": 1224,
 "audio": [],
 "bankModule": 15
 },
@@ -1096,7 +1096,7 @@
 "kind": "chw",
 "built": true,
 "slides": 16,
-"words": 1461,
+"words": 1486,
 "audio": [],
 "bankModule": 15
 }
@@ -1196,7 +1196,7 @@
 "kind": "chw",
 "built": true,
 "slides": 13,
-"words": 1473,
+"words": 1489,
 "audio": [],
 "bankModule": 16
 }
@@ -1296,7 +1296,7 @@
 "kind": "chw",
 "built": true,
 "slides": 13,
-"words": 1115,
+"words": 1143,
 "audio": [],
 "bankModule": 18
 }
@@ -2752,5 +2752,5 @@
 ]
 }
 },
-"version": "6aa55b1bd2"
+"version": "2ac5669d49"
 }

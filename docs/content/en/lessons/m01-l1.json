@@ -56,15 +56,15 @@
 "ok": true
 },
 {
-"t": "A count of the blood pressure tablets it received from the district",
+"t": "A count of the blood pressure tablets it received from the district last year, and of the tablets it gave out",
 "ok": false
 },
 {
-"t": "The number of adults who came to the clinic for any reason",
+"t": "The number of adults who came to the clinic for any reason last year, with a blood pressure reading for each one",
 "ok": false
 },
 {
-"t": "The names of the 400 adults it treated",
+"t": "The names and addresses of the 400 adults it treated, with the dates of every visit each of them made",
 "ok": false
 }
 ]
@@ -384,7 +384,7 @@
 "ok": true
 },
 {
-"t": "It may not have a health facility in the community",
+"t": "It may not have a health facility of its own inside the community",
 "ok": false
 },
 {
@@ -392,7 +392,7 @@
 "ok": false
 },
 {
-"t": "It may use volunteers instead of paid workers",
+"t": "It may use unpaid volunteers instead of paid health workers",
 "ok": false
 }
 ]
@@ -436,11 +436,11 @@
 "ok": true
 },
 {
-"t": "National figures are usually wrong",
+"t": "National figures are usually wrong, so a program cannot trust them",
 "ok": false
 },
 {
-"t": "Donors do not accept national figures",
+"t": "Donors do not accept national figures in a project's reports",
 "ok": false
 },
 {
@@ -480,7 +480,7 @@
 "ok": true
 },
 {
-"t": "The program ends and the staff move to a new area",
+"t": "The program ends and the staff move on to work in a new area",
 "ok": false
 },
 {
@@ -488,7 +488,7 @@
 "ok": false
 },
 {
-"t": "The community takes over and data collection stops",
+"t": "The community takes over the program and data collection stops",
 "ok": false
 }
 ]
@@ -510,7 +510,7 @@
 "ok": false
 },
 {
-"t": "Surveys are not allowed to ask about deaths, so only home visitors can record them",
+"t": "Survey teams are not allowed to ask families about deaths, so only regular home visitors can find and record them",
 "ok": false
 },
 {
@@ -558,15 +558,15 @@
 "ok": true
 },
 {
-"t": "A list of the medicines a clinic gives for high blood pressure, in order of strength",
+"t": "A list of the medicines a clinic gives for high blood pressure, in order from the weakest to the strongest",
 "ok": false
 },
 {
-"t": "The order in which households are visited in a month, from first to last",
+"t": "The order in which a visitor goes to the households in one month, from the first to the last",
 "ok": false
 },
 {
-"t": "A chain of referrals from the home to the clinic and then to the hospital",
+"t": "A chain of referrals that takes a person from the home to the clinic and then to the hospital",
 "ok": false
 }
 ]

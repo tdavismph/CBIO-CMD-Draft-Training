@@ -29,8 +29,8 @@ A survey shows that eight of ten adults know that too much salt raises blood pre
 MCQ[11.1]: Eight of ten adults know that salt raises blood pressure. Four of ten cook with less. What should the project do first?
 + Find out what stops the people who know and do not do it
 - Teach the harm of salt again, more often and to more people
-- Give up on this behavior, and choose an easier one
-- Tell people that cooking with less salt is the rule
+- Give up on this behavior, and choose an easier one to promote
+- Tell people that cooking with less salt is the rule from now on
 ! Knowing is not the gap here. Something else stands in the way. Barrier Analysis is one way to find it.
 
 == teach | Knowing is not doing
@@ -124,7 +124,7 @@ C: Both groups say that the nurse at the clinic is kind
 MCQ[11.1]: Why does Barrier Analysis interview Doers as well as Non-Doers?
 + To see which answers differ between the two groups
 - To praise the Doers and encourage them to go on
-- To double the size of the survey sample
+- To double the number of people in the sample
 - Because Doers are easier to find and to ask
 ! Without Doers you cannot tell which of the Non-Doers' answers matter.
 
@@ -154,9 +154,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[11.1]: What is Barrier Analysis for?
 + Finding what stops people from doing a behavior, and what helps them
-- Counting how many people in an area do a behavior
-- Measuring the strokes that a behavior prevents
-- Testing what people know about a behavior
+- Counting how many people in an area do a behavior, and how often
+- Measuring the strokes and deaths that a behavior prevents in an area
+- Testing what people know about a behavior and about its benefits
 ! It asks why. The baseline survey counts how many.
 
 BLANK[11.1]: In Barrier Analysis, what name is given to the people in the group who already practise the behavior?
@@ -165,9 +165,9 @@ BLANK[11.1]: In Barrier Analysis, what name is given to the people in the group 
 
 MCQ[11.1]: Both Doers and Non-Doers say that the medicine prevents a stroke. What does this tell the team?
 + This knowledge does not explain why one group takes it and the other does not
-- The team should teach this more often, since both groups value it
-- The survey has failed, since the groups should always differ
-- The medicine does not prevent strokes in this area
+- The team should teach this more often, since both groups value it so highly
+- The survey has failed, since the two groups should differ on every question
+- This knowledge is what makes people take the medicine, since most Doers named it
 ! Look for answers that differ between the groups.
 
 BLANK[11.1]: About how many people does the guide recommend interviewing?
@@ -183,23 +183,23 @@ Negative consequences => What bad things happen if I do it?
 
 MCQ[11.1]: What does the guide say about lack of knowledge?
 + It is usually not the biggest barrier
-- It is always the main barrier
-- It cannot be studied by survey
-- It matters only for men
+- It is almost always the main barrier
+- It cannot be studied in a short survey
+- It is the first thing to put right
 ! Planners often put too much effort into teaching benefits.
 
 MCQ[11.1]: The Register already adds up the reasons people give for not taking medicine. What can it not show?
 + Which reasons set Non-Doers apart from Doers
-- How many people gave each reason
-- Which medicine was out of stock
-- Which Care Group the reasons came from
+- How many people in care gave each of the reasons
+- At which visits the reasons were recorded
+- Which Care Group area the reasons came from
 ! The Register's reasons come from Non-Doers only. People who do take their medicine may face the same difficulty and manage.
 
 MCQ[11.1]: Where does Barrier Analysis come in the order of a project's studies?
 + After the baseline, the choice of priorities and the survey of behaviors
-- Before anything else, in the first week
-- At the final evaluation only, to explain the results
-- In place of the census, where time is short
+- Before anything else, in the first week, so that lessons can be written
+- At the final evaluation only, to explain the results to the funder
+- In place of the census, where time is too short to visit every home
 ! You need to know which behavior you are studying, and that few people do it.
 
 ORDER[11.1]: Put these steps of a Barrier Analysis in order.
@@ -213,30 +213,30 @@ Use the results to plan activities
 
 MCQ[11.7]: Nine of ten adults have had their blood pressure measured in the last year. Should the project do a Barrier Analysis on this behavior?
 + No. Most people already do it, and Non-Doers would be hard to find
-- Yes. A figure as high as that shows the behavior matters
-- Yes. Every behavior that is promoted needs its own study
-- Yes, if a funder asks for one
+- Yes. A figure as high as that shows how much the behavior matters
+- Yes. Every behavior that the project promotes needs a study of its own
+- No. Barrier Analysis is only for behaviors that nobody does yet
 ! Study behaviors that few people do and that matter for the conditions you want to control.
 
 MCQ[11.7]: Few people collect their medicine, and the dispensary has had none for months. What should the team do?
 + Raise the supply with the person in charge. No survey is needed to find the reason
-- Do a Barrier Analysis, to find out why people do not come
-- Teach the benefits of the medicine again at every visit
-- Stop promoting the medicine
+- Do a Barrier Analysis first, to find out why people do not come to collect their medicine
+- Teach the benefits of the medicine again at every home visit and group lesson
+- Stop promoting the medicine, and promote less salt and more walking in its place
 ! When the reason is plain, act on it.
 
 MCQ[11.7]: A team has time for two studies this year. Which pair should it choose?
 + Two rare behaviors at the places where most people are lost
 - The two behaviors with the highest figures in the survey
-- The two that are easiest to ask about
+- The two that are easiest for interviewers to ask about
 - The two that its newest member of staff knows best
 ! Matters for the conditions, few do it, the reason is unknown, and the team can act.
 
 MCQ[11.7]: Almost no one in the area does a new behavior. What does the guide advise?
 + Another method, since Barrier Analysis needs Doers to compare
-- Interview Non-Doers only
-- Invent the Doers' answers
-- Call half of the Non-Doers "Doers"
+- Interview the Non-Doers only, and act on the reasons they give most
+- Wait until about half of the people do it, and study it only then
+- Let the team list the barriers that it already believes are there
 ! One other method asks a few households to try the practice and report back.
 
 == jobaid | Job aid

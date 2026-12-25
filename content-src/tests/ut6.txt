@@ -11,23 +11,23 @@ N: This test covers Module 15, on Care Groups. Each question is a short case fro
 N: Read each case and choose or work out the best answer.
 MCQ[15.3]: A program has groups of 14 volunteers. Each volunteer has 11 nearby households, was chosen by them, and visits them monthly. Groups meet every two weeks for 90 minutes with a paid worker, who uses a flipchart and has each volunteer practise. Attendance and events are recorded. Is this a Care Group program by the manual's criteria?
 + Yes. Size, selection, contact, records and method all meet the criteria
-- No. Groups must have exactly 10 volunteers
-- No. Volunteers must be appointed by the health service
-- No. Meetings must last at least three hours
+- No. A group of 14 volunteers is above the manual's ceiling for a Care Group
+- No. Volunteers must be appointed by the health service, not by their neighbors
+- No. A meeting of 90 minutes is too short for every volunteer to practise
 ! 6 to 16 volunteers, no more than 15 households each, chosen by those they serve, monthly contact, records, and lessons with practice.
 
 MCQ[15.3]: A project calls its work "Care Groups". Each volunteer was named by the project office, has 40 households to visit every month, and attends a lecture once a quarter. Results are poor. What should a reviewer conclude?
 + The criteria were not met, so the results say little about Care Groups
-- Care Groups do not work
-- The volunteers were lazy
-- The lectures were too short
+- The results show that Care Groups do not work in this setting
+- The volunteers lacked commitment, and new ones should be named in their place
+- The lectures were too few, and one every month would mend the results
 ! When a program keeps the name and drops the criteria, the results go too. Ask what was actually done.
 
 MCQ[15.3]: In the Ghana design a Leader Neighbor has about 26 households, above the manual's ceiling of 15. How does the design answer this?
 + No more than 15 households are on monthly visits. The others are visited about three times a year
-- It ignores the ceiling, since the manual is for mothers
-- Each Leader Neighbor has an assistant
-- The households are visited once a year only
+- It ignores the ceiling, since the manual was written for programs for mothers and children
+- Each Leader Neighbor has an assistant from her Neighbor Group, who visits half of the households
+- All 26 households are visited every second month, which keeps her hours within the weekly limit
 ! The number she keeps close contact with stays inside the limit. The difference from the criteria is stated, and watched.
 
 CALC[15.4]: A census finds 1,820 households. The plan is 26 households for each Leader Neighbor. How many Leader Neighbors are needed?
@@ -49,65 +49,65 @@ CALC[15.5]: After the census and the second readings, a project with 50 Leader N
 
 MCQ[15.5]: The Register proposes Neighbor Groups from the location of each household. Before the groups are fixed, what should the Administrator do?
 + Look at the proposal on the map with someone who knows the area, and correct what a stranger could not know
-- Fix the groups at once, since the tablet is exact
-- Ask each household which group it would like
-- Form the groups by the alphabet instead
+- Fix the groups at once, since the tablet places each household exactly and changes cause confusion
+- Ask each household which group it would like to join, and move it there before the groups are fixed
+- Set the proposal aside and form the groups from the census list, in the order of the house numbers
 ! A tablet does not know that a drain cannot be crossed in the rains, or that two compounds are one family.
 
 MCQ[15.5]: A Neighbor Group meets to choose its Leader Neighbor. The coordinator would prefer a retired teacher she knows. What should she do?
 + Explain the work and what to look for, and let the group choose
-- Appoint the teacher, since she is best qualified
-- Ask the clinic to choose
-- Choose by drawing lots among those present
+- Appoint the teacher, since she has the most schooling of all
+- Ask the clinic's nurse to choose from the names put forward
+- Have lots drawn among those present, so that no one is offended
 ! Volunteers chosen by the people they serve are more likely to be accepted and to stay.
 
 MCQ[15.6]: A Leader Neighbor's work was planned at six hours a week. After a researcher adds a monthly weighing of every adult, it takes ten. Two Leader Neighbors stop coming to meetings. What should the program do?
 + Take the added task back, so that the work returns to what was agreed
-- Thank them for the extra effort and continue
-- Replace the two who stopped
-- Lengthen the meetings to explain why the task matters
+- Thank them all for the extra effort, and go on with the weighing
+- Replace the two who stopped with people who have more free time
+- Lengthen the meetings, to explain to everyone why the added task matters so much
 ! If the work grows beyond what was agreed, the program has broken its side of the agreement. Make the work smaller again.
 
 MCQ[15.6]: A Promoter wants to thank her Care Groups at the end of the year with a small budget. Which choice best fits the manual's test for recognition?
 + A certificate for every Leader Neighbor, given at a celebration in front of the community
-- A costly prize for the one Leader Neighbor with the best results
-- A cash bonus this year that cannot be repeated next year
-- Nothing, since they receive a stipend
+- A costly prize for the one Leader Neighbor with the best results, given in front of the others
+- A cash bonus for everyone this year, though the budget cannot repeat it next year
+- Nothing at all, since they already receive a stipend each month for the work they do
 ! Free or cheap, for the whole group, and able to go on for years.
 
 MCQ[15.7]: A Trainer's Care Group meeting has a game, attendance, the story, the pictures and a long explanation. It ends with "any questions?" Which steps were left out?
 + The activity, the discussion of barriers, practice in pairs, and commitments
-- The game and the attendance
-- The story and the pictures
-- None. This is a complete lesson
+- The game to open the meeting, and the record of who attended and who was absent
+- The story about a family, and the pictures with their messages printed in bold
+- None. With a game, a story, pictures and time for questions, the lesson is complete
 ! Those four steps are where people do, find what is hard, practise and commit. Without them it is a talk.
 
 MCQ[15.7]: At a Neighbor Group lesson on salt, the Leader Neighbor measures the salt into the bowl herself while everyone watches. What should her Trainer suggest?
 + Let a participant measure it for her own pot, with her own seasoning
-- Skip the activity next time, to save time
-- Explain the measuring twice, more slowly
-- Show a picture of the bowl instead
+- Skip the activity next time, and give the time to the pictures
+- Do the measuring twice herself, more slowly, so that everyone at the back can see
+- Show a picture of the bowl and the spoons instead of real salt
 ! People learn a behavior by doing it.
 
 MCQ[15.8]: A Leader Neighbor has time for four visits this week. Which four come first?
 + A man with an open referral, a woman who has stopped her tablets, a man whose first reading was 164 over 102 four days ago, and a person in care who missed the lesson
-- The four households nearest to her home
-- Four screening households that fall due next month
-- The four people who spoke most at the lesson
+- The four households nearest to her home, whatever list they are on, so that she loses no time walking and can fit all four into one afternoon
+- Four screening households that fall due next month, so that she is ahead of her list before the monthly visits and the referrals take up her time
+- The four people in care who spoke most at the lesson and made a commitment there, since they are the most likely to have tried the new behavior and to welcome her visit
 ! Priority households first, then those who missed the lesson. Every monthly household is still seen within the month.
 
 MCQ[15.8]: At a home visit after the lesson on moving more, a man says he cannot walk: he drives for twelve hours and the road is not safe at night. What should the Leader Neighbor do?
 + Ask what would be possible, offer two or three ways, and let him choose one small step
-- Tell him that he must walk thirty minutes every day
-- Record that he refuses, and move on
-- Repeat the whole lesson, picture by picture
+- Tell him that he must walk thirty minutes every day, whatever his hours of work
+- Record that he refuses the advice, and move on to the next person in the household
+- Repeat the whole lesson for him, picture by picture, until he agrees that walking matters
 ! Find the obstacle, offer a few ways around it, and let the person choose. Then ask about it next time.
 
 MCQ[15.8]: A Leader Neighbor comes to follow up the lesson on salt. At step one the woman says her face felt numb on one side yesterday. What happens to the follow-up?
 + It waits. A warning sign makes the visit an emergency
-- It goes ahead first, since the family is gathered
-- It goes ahead if her blood pressure is normal
-- It is replaced by the lesson on emergencies
+- It goes ahead first, since the whole family has gathered for it
+- It goes ahead if her blood pressure today is normal
+- It is replaced by the flipchart lesson on emergencies
 ! The check comes before the talking. She goes to the health facility today, and the Promoter is called.
 
 CALC[15.9]: A Trainer observes a home visit with the checklist of 50 steps. She answers 34 yes, 11 no and 5 not applicable. What is the score, to the nearest whole number?
@@ -116,16 +116,16 @@ CALC[15.9]: A Trainer observes a home visit with the checklist of 50 steps. She 
 
 MCQ[15.9]: A Leader Neighbor scores 66 percent on the home visit checklist. The Register's target for her is 70. What follows?
 + Feedback now, beginning with what went well, and a repeat observation after four weeks
-- She is replaced
-- Nothing, until the next observation in six months
-- Her score is announced at the Care Group meeting
+- She stops visiting at once, and her Neighbor Group is asked to choose another adult
+- Nothing more than a note in the Register, until the next observation falls due in six months
+- Her score is announced at the Care Group meeting, so that the others can help her
 ! A score below target brings a repeat observation. One score is one day.
 
 MCQ[15.9]: In one Care Group, six of seven Leader Neighbors did not take the blood pressure properly at their observed visits. What should the Promoter do first?
 + Watch the Trainer take a blood pressure, and plan a practice session for the whole Care Group
-- Replace the six Leader Neighbors
-- Lower the target score
-- Nothing, since their total scores were above 70
+- Ask the six Neighbor Groups to choose new Leader Neighbors, since these readings cannot be trusted
+- Lower the target score for this Care Group until its Leader Neighbors have more experience
+- Nothing for now, since the total score of each of the six was still above the target of 70
 ! When nearly everyone misses the same step, the cause lies in how it was taught. The group's readings are also in doubt.
 
 CALC[15.10]: A Care Group of 7 Leader Neighbors held two meetings this month. Six came to the first and four to the second. What is the attendance for the month, to the nearest whole number?
@@ -138,35 +138,35 @@ CALC[15.10]: A Care Group has 84 monthly households. This month 63 are done. Wha
 
 MCQ[15.10]: A Trainer's table shows a group total of 70 of 82 monthly visits done. One Leader Neighbor shows 3 of 12, and her tablet last connected 26 days ago. What should the Trainer do?
 + Phone or visit her to learn whether the visits were not made or have not been sent, and why she has missed the meetings
-- Nothing, since the group total is 85 percent
-- Report to the Promoter that she has stopped working
-- Divide her households among the others at once
+- Nothing this month, since the group total is 85 percent and one low row does not change the figure for the Care Group
+- Report to the Promoter that she has stopped working, and ask for a new Leader Neighbor to be chosen for her Neighbor Group
+- Divide her twelve monthly households among the other Leader Neighbors at once, so that no person in care goes without a visit
 ! A fair total can hide one Neighbor Group. A low figure can mean work not done, or work not yet sent.
 
 MCQ[15.10]: A coordinator proposes adding twelve questions on diet to every home visit "because the data would be interesting". What should the team ask?
 + What decision each question would serve. If none, do not add it
-- Whether the tablet has room for them
-- Whether the questions can be made compulsory
-- Nothing. More data is always better
+- Whether the visit form on the tablet has room for twelve more
+- Whether the answers can be made compulsory, so that none are left blank
+- Nothing. More data on diet can only help the program later
 ! Extra questions lengthen the visit and invite guesses. Collect only what you will use.
 
 MCQ[15.11]: A project for high blood pressure has six months left. Which plan gives its Care Groups the best chance of continuing?
 + Agree now what the health service and the community will carry, move to that level, and watch what happens before the project ends
-- Hand everything to the clinic on the last day
-- Double the stipend for the last six months
-- Say nothing until the final week, so that nobody loses heart
+- Keep the full program running to the last day, and then hand everything to the clinic with a written list of what it should carry on
+- Double the stipend for the last six months, so that the Leader Neighbors feel valued and are more willing to go on afterward
+- Say nothing about the end until the final week, so that nobody loses heart and the visits stay at full strength to the last
 ! What partners already do during the project, they can go on doing. The ending is planned, not discovered.
 
 MCQ[15.11]: Studies in Mozambique found most Care Group volunteers still visiting years after projects ended. How far does this apply to a project on high blood pressure and diabetes?
 + With caution: those were unpaid volunteers in programs for mothers and children, with no equipment, and people with long-term conditions stay in care for life
-- Fully. Care Groups always last
-- Not at all. The evidence is worthless
-- Only if the project is also in Mozambique
+- Fully: the volunteers, the meetings and the method are the same, so Leader Neighbors can be expected to go on visiting for years after the project
+- Not at all: evidence from programs for mothers and children says nothing about adults, so there is no reason to hope that any Leader Neighbor will go on
+- Only in a country like Mozambique: what volunteers do after a project depends on the nation's customs, and not on how the work was designed
 ! No follow-up of Care Groups for long-term conditions was found. Readings, medicine and working machines must go on.
 
 MCQ[15.11]: Which condition for lasting applies to this work and has no parallel in a program that teaches with pictures alone?
 + Someone is named, with a budget, to replace machines and keep the tablets and the Register running
-- The community respects the volunteers
-- The work stays within a few hours a week
-- People were told from the start that the project would end
+- The community and its leaders know the volunteers, value their work and say so in public
+- The work stays light, within a few hours a week, so that the volunteers do not tire and stop
+- People were told the truth from the start: the project trains them, and then it will leave
 ! A Leader Neighbor with a broken machine can visit and cannot measure.

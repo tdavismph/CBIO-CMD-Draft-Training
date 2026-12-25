@@ -13,12 +13,12 @@
 "icon": "houses"
 },
 {
-"t": "Only homes near the clinic",
+"t": "Homes near the clinic",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "Only homes where someone is sick",
+"t": "Homes with a sick person",
 "ok": false,
 "icon": "warning"
 }
@@ -48,7 +48,7 @@
 "icon": "money"
 },
 {
-"t": "Fear",
+"t": "Worry",
 "ok": false,
 "icon": "warning"
 }
@@ -78,7 +78,7 @@
 "icon": "talk"
 },
 {
-"t": "The clinic keeps it secret",
+"t": "The clinic keeps it secret from the person",
 "ok": false,
 "icon": "clinic"
 }
@@ -133,12 +133,12 @@
 "icon": "heart"
 },
 {
-"t": "Every home in the city",
+"t": "Every home in her Neighbor Group, with sick people or with well people",
 "ok": false,
 "icon": "houses"
 },
 {
-"t": "Only her own home",
+"t": "Homes where a person feels sick and asks her to come and visit",
 "ok": false,
 "icon": "house"
 }
@@ -163,12 +163,12 @@
 "icon": "talk"
 },
 {
-"t": "\"You have high blood pressure. Take two tablets.\"",
+"t": "\"You have high blood pressure. Take two tablets each morning.\"",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "\"Nothing. I keep it secret.\"",
+"t": "\"I cannot tell you the reading. I keep it secret.\"",
 "ok": false,
 "icon": "warning"
 }
@@ -198,7 +198,7 @@
 "icon": "clinic"
 },
 {
-"t": "The chief",
+"t": "The chief of the whole community",
 "ok": false,
 "icon": "leader"
 }
@@ -282,7 +282,7 @@
 "ok": true
 },
 {
-"t": "It may not have a health facility in the community",
+"t": "It may not have a health facility of its own inside the community",
 "ok": false
 },
 {
@@ -290,7 +290,7 @@
 "ok": false
 },
 {
-"t": "It may use volunteers instead of paid workers",
+"t": "It may use unpaid volunteers instead of paid health workers",
 "ok": false
 }
 ],
@@ -344,11 +344,11 @@
 "ok": true
 },
 {
-"t": "National figures are usually wrong",
+"t": "National figures are usually wrong, so a program cannot trust them",
 "ok": false
 },
 {
-"t": "Donors do not accept national figures",
+"t": "Donors do not accept national figures in a project's reports",
 "ok": false
 },
 {
@@ -398,7 +398,7 @@
 "ok": true
 },
 {
-"t": "The program ends and the staff move to a new area",
+"t": "The program ends and the staff move on to work in a new area",
 "ok": false
 },
 {
@@ -406,7 +406,7 @@
 "ok": false
 },
 {
-"t": "The community takes over and data collection stops",
+"t": "The community takes over the program and data collection stops",
 "ok": false
 }
 ],
@@ -433,7 +433,7 @@
 "ok": false
 },
 {
-"t": "Surveys are not allowed to ask about deaths, so only home visitors can record them",
+"t": "Survey teams are not allowed to ask families about deaths, so only regular home visitors can find and record them",
 "ok": false
 },
 {
@@ -491,15 +491,15 @@
 "ok": true
 },
 {
-"t": "A list of the medicines a clinic gives for high blood pressure, in order of strength",
+"t": "A list of the medicines a clinic gives for high blood pressure, in order from the weakest to the strongest",
 "ok": false
 },
 {
-"t": "The order in which households are visited in a month, from first to last",
+"t": "The order in which a visitor goes to the households in one month, from the first to the last",
 "ok": false
 },
 {
-"t": "A chain of referrals from the home to the clinic and then to the hospital",
+"t": "A chain of referrals that takes a person from the home to the clinic and then to the hospital",
 "ok": false
 }
 ],
@@ -522,15 +522,15 @@
 "ok": true
 },
 {
-"t": "A second census and a national survey",
+"t": "A second census and a national survey of adults",
 "ok": false
 },
 {
-"t": "A hospital and an ambulance",
+"t": "A hospital of its own and an ambulance service",
 "ok": false
 },
 {
-"t": "Paid nurses in every household",
+"t": "Paid nurses to visit every household",
 "ok": false
 }
 ],
@@ -608,15 +608,15 @@
 "ok": true
 },
 {
-"t": "Every household in her Neighbor Group, whatever the readings were",
+"t": "Every household in her Neighbor Group, whatever the readings were at the last screening visit",
 "ok": false
 },
 {
-"t": "Only households where a person has had a stroke",
+"t": "Only households where a person has already had a stroke or has a warning sign",
 "ok": false
 },
 {
-"t": "Only households that ask for a visit",
+"t": "Households that ask for a visit because a person there feels unwell that month",
 "ok": false
 }
 ],
@@ -639,15 +639,15 @@
 "ok": true
 },
 {
-"t": "It is taken off the list until the next census",
+"t": "It is taken off the Leader Neighbor's list, and is measured again only at the next census",
 "ok": false
 },
 {
-"t": "It is visited every month like all the others",
+"t": "It is visited every month like all the others, but the visit is shorter and has no lesson",
 "ok": false
 },
 {
-"t": "It is asked to come to the clinic once a year",
+"t": "It is asked to come to the clinic once a year, where the adults have their blood pressure checked",
 "ok": false
 }
 ],
@@ -670,15 +670,15 @@
 "ok": true
 },
 {
-"t": "The tablet does not show the reading to the Leader Neighbor",
+"t": "The tablet does not show the reading to the Leader Neighbor; it sends it straight to the clinic",
 "ok": false
 },
 {
-"t": "Leader Neighbors are not allowed to speak about blood pressure",
+"t": "Leader Neighbors are not allowed to speak about blood pressure; they only teach the monthly lesson",
 "ok": false
 },
 {
-"t": "The person would have to pay the Leader Neighbor for a diagnosis",
+"t": "The person would have to pay the Leader Neighbor for a diagnosis; a referral to the clinic is free",
 "ok": false
 }
 ],
@@ -701,15 +701,15 @@
 "ok": true
 },
 {
-"t": "To send every person with a raised reading to the clinic on the same day",
+"t": "To send every person with a raised reading to the clinic on the same day, so that no one waits",
 "ok": false
 },
 {
-"t": "To refer only people who can pay for transport",
+"t": "To refer only the people who can pay for transport, and to visit the others at home instead",
 "ok": false
 },
 {
-"t": "To wait a year before referring anyone",
+"t": "To wait a year after the census before referring anyone, so that the clinic has time to prepare",
 "ok": false
 }
 ],
@@ -732,15 +732,15 @@
 "ok": true
 },
 {
-"t": "Ten hours a week is the usual load for a volunteer",
+"t": "Ten hours a week is the usual load for a volunteer, so nothing needs to change",
 "ok": false
 },
 {
-"t": "Volunteers should never be given a fixed number of hours",
+"t": "Volunteers should never be given a fixed number of hours, because they are not staff",
 "ok": false
 },
 {
-"t": "Hours do not matter if the volunteers agree",
+"t": "Hours do not matter if the volunteers agree to them when they are chosen",
 "ok": false
 }
 ],
@@ -807,11 +807,11 @@
 "ok": true
 },
 {
-"t": "When the person arrives at the clinic",
+"t": "When the person arrives at the door of the clinic",
 "ok": false
 },
 {
-"t": "When the person pays the registration fee",
+"t": "When the person pays the registration fee at the clinic",
 "ok": false
 },
 {
@@ -838,15 +838,15 @@
 "ok": true
 },
 {
-"t": "It treats people with high blood pressure who come to the clinic",
+"t": "It treats the people with high blood pressure who come to the clinic and ask for care",
 "ok": false
 },
 {
-"t": "It employs health workers who have been trained",
+"t": "It employs health workers who have been trained to measure blood pressure",
 "ok": false
 },
 {
-"t": "It reports its services to the health service",
+"t": "It reports the services it gives each month to the district health service",
 "ok": false
 }
 ],
@@ -966,7 +966,7 @@
 "ok": false
 },
 {
-"t": "Volunteers are paid by the clinic, and a clinic that does not work well cannot pay them on time",
+"t": "Volunteers are paid by the clinic, and a clinic that does not work well cannot pay them their stipend on time",
 "ok": false
 }
 ],
@@ -997,7 +997,7 @@
 "ok": false
 },
 {
-"t": "Volunteers record every clinic visit that people make, so the clinic no longer needs to keep its own records",
+"t": "Volunteers record every clinic visit that people make, so the clinic no longer needs to keep any records of its own",
 "ok": false
 }
 ],
@@ -1051,7 +1051,7 @@
 "ok": true
 },
 {
-"t": "It was first designed for the diseases of adults, and was only later adapted for other needs",
+"t": "It was first designed for the long-term diseases of adults, and was only later adapted for mothers and children",
 "ok": false
 },
 {
@@ -1082,15 +1082,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure can only be measured correctly in a person's own home",
+"t": "Blood pressure can only be measured correctly in a person's own home, so a reading taken at a clinic cannot be used",
 "ok": false
 },
 {
-"t": "Clinics are not allowed to treat high blood pressure",
+"t": "Clinics are not allowed to treat high blood pressure, so the whole of a person's care has to be given at home visits",
 "ok": false
 },
 {
-"t": "High blood pressure spreads from one household member to another",
+"t": "High blood pressure spreads from one household member to another, so a visitor has to check everyone who lives in the home",
 "ok": false
 }
 ],

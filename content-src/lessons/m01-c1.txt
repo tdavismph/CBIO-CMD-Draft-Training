@@ -58,11 +58,11 @@ V: icon | question
 C: Why do we visit homes?
 N: Here is a question about what you just heard.
 Why do we visit homes? Tap one answer.
-The first answer is: so that no one with high blood pressure is missed. The second answer is: because the clinic is closed. The third answer is: to count how much money each family has.
+The first answer is: so that no one with high blood pressure is missed. The second answer is: because the clinic is closed and no one can go there. The third answer is: to count how much money each family has at home.
 MCQ[1.5]: Why do we visit homes?
 + {houses} So that no one with high blood pressure is missed
-- {clinic} Because the clinic is closed
-- {money} To count how much money each family has
+- {clinic} Because the clinic is closed and no one can go there
+- {money} To count how much money each family has at home
 ! We visit homes so that no one is missed. Visits build trust, bring help, and tell us what has changed.
 
 == teach | The three parts of the work
@@ -100,19 +100,19 @@ V: icon | question
 C: What does a Leader Neighbor do?
 N: Here are two questions about the three parts.
 First question. What does a Leader Neighbor do? Tap one answer.
-The first answer is: she teaches and visits the families near her home. The second answer is: she gives out medicine. The third answer is: she works in the hospital.
+The first answer is: she teaches and visits the families near her home. The second answer is: she gives medicine to sick people in their homes. The third answer is: she works in the hospital with the doctors and nurses.
 MCQ[1.4]: What does a Leader Neighbor do?
 + {volunteer} She teaches and visits the families near her home
-- {cross} She gives out medicine
-- {clinic} She works in the hospital
+- {cross} She gives medicine to sick people in their homes
+- {clinic} She works in the hospital with the doctors and nurses
 ! A Leader Neighbor learns a lesson in her Care Group. Then she teaches it to her neighbors and visits them at home. She does not give medicine.
 
 N: Second question. Who says that a person has high blood pressure? Tap one answer.
-The first answer is: the health worker at the clinic. The second answer is: the Leader Neighbor. The third answer is: the neighbors.
+The first answer is: the health worker at the clinic. The second answer is: the Leader Neighbor who visits. The third answer is: the neighbors who live near the person.
 MCQ[1.4]: Who says that a person has high blood pressure?
 + {nurse} The health worker at the clinic
-- {volunteer} The Leader Neighbor
-- {group} The neighbors
+- {volunteer} The Leader Neighbor who visits
+- {group} The neighbors who live near the person
 ! The Leader Neighbor checks and refers. The health worker at the clinic checks again and says if the person has the condition.
 
 == whatif | What if?
@@ -131,20 +131,20 @@ C: Four questions. Listen and tap.
 N: Now a short check. You will hear four questions. Tap one answer for each. To pass, you need most answers right on the first try. If you do not pass, you can try again.
 MCQ[1.5]: In CBIO, which homes are counted?
 + {houses} Every home in our area
-- {clinic} Only homes near the clinic
-- {warning} Only homes where someone is sick
+- {clinic} Homes near the clinic
+- {warning} Homes with a sick person
 ! Census-based means every home is counted. No home is left out.
 
 MCQ[1.5]: What do home visits build between you and the family?
 + {handshake} Trust
 - {money} Debt
-- {warning} Fear
+- {warning} Worry
 ! Home visits build trust. The family gets to know you, and you get to know the family.
 
 MCQ[1.5]: Why can a person have high blood pressure and not know it?
 + {heart} It is quiet. The person feels well
 - {talk} The person does not want to know
-- {clinic} The clinic keeps it secret
+- {clinic} The clinic keeps it secret from the person
 ! High blood pressure usually has no signs. That is why we check every adult aged 35 or older.
 
 MCQ[1.4]: What are the three parts of the work?
@@ -155,20 +155,20 @@ MCQ[1.4]: What are the three parts of the work?
 
 MCQ[1.4]: In the Ghana project, which homes does a Leader Neighbor visit every month?
 + {heart} Homes with a person who has high blood pressure or diabetes, or who is at risk
-- {houses} Every home in the city
-- {house} Only her own home
+- {houses} Every home in her Neighbor Group, with sick people or with well people
+- {house} Homes where a person feels sick and asks her to come and visit
 ! Homes with a person in care or at risk get a visit every month. The other homes get a visit about three times a year.
 
 MCQ[1.4]: A neighbor's reading is high. What do you say?
 + {talk} "Your reading is high today. The clinic needs to check it."
-- {cross} "You have high blood pressure. Take two tablets."
-- {warning} "Nothing. I keep it secret."
+- {cross} "You have high blood pressure. Take two tablets each morning."
+- {warning} "I cannot tell you the reading. I keep it secret."
 ! You explain the reading in plain words and refer. You do not name a disease and you do not advise on medicine.
 
 MCQ[1.4]: Who leads a Care Group of Leader Neighbors?
 + {group} The Leader Neighbor Trainer
 - {clinic} The doctor at the hospital
-- {leader} The chief
+- {leader} The chief of the whole community
 ! Each Trainer leads one Care Group. In Ghana a Care Group has about seven Leader Neighbors.
 
 == jobaid | Well done

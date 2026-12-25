@@ -47,7 +47,7 @@
 "icon": "listen"
 },
 {
-"t": "I told you to go",
+"t": "I told you to go last time",
 "ok": false,
 "icon": "cross"
 }
@@ -65,7 +65,7 @@
 ]
 },
 "cap": "She has not gone. What do you say first?",
-"nar": "First, try a question. It is fine to get it wrong.\nThree weeks ago you told a woman to go to the clinic. Today she says she has not gone. What do you say first? Tap one answer.\nThe first answer is: what made it hard to go? The second answer is: I told you to go."
+"nar": "First, try a question. It is fine to get it wrong.\nThree weeks ago you told a woman to go to the clinic. Today she says she has not gone. What do you say first? Tap one answer.\nThe first answer is: what made it hard to go? The second answer is: I told you to go last time."
 },
 {
 "id": "s03",
@@ -125,7 +125,7 @@
 "icon": "calendar"
 },
 {
-"t": "Say goodbye and leave",
+"t": "Say goodbye and go to the next house",
 "ok": false,
 "icon": "house"
 },
@@ -173,7 +173,7 @@
 ]
 },
 "cap": "Two questions.",
-"nar": "Here are two questions.\nYour tablet shows a referral that is not urgent. You have explained it and given the slip. What do you do next? Tap one answer.\nThe first answer is: plan the day and the way together. The second answer is: say goodbye and leave. The third answer is: tell her which medicine to buy.\nThe second question. During a visit, a man's speech becomes unclear and one arm is weak. What do you do?\nThe first answer is: finish the lesson, then tell him to go tomorrow. The second answer is: stop, see that he goes now, and phone."
+"nar": "Here are two questions.\nYour tablet shows a referral that is not urgent. You have explained it and given the slip. What do you do next? Tap one answer.\nThe first answer is: plan the day and the way together. The second answer is: say goodbye and go to the next house. The third answer is: tell her which medicine to buy.\nThe second question. During a visit, a man's speech becomes unclear and one arm is weak. What do you do?\nThe first answer is: finish the lesson, then tell him to go tomorrow. The second answer is: stop, see that he goes now, and phone."
 },
 {
 "id": "s07",
@@ -238,7 +238,7 @@
 "icon": "cross"
 },
 {
-"t": "Tell her she should have tried harder",
+"t": "Tell her she must try harder to get her tablets next time",
 "ok": false,
 "icon": "warning"
 }
@@ -263,10 +263,14 @@
 "icon": "heart"
 },
 {
-"t": "Yes, stop if you feel well",
+"t": "Yes. You feel well now, so the sickness has gone. You can stop",
 "ok": false,
 "icon": "cross"
 }
+],
+"fixed": [
+0,
+1
 ]
 }
 ],
@@ -277,7 +281,7 @@
 ]
 },
 "cap": "Two more questions.",
-"nar": "Here are two more questions.\nA woman in care says she has taken no tablets this week, because the clinic had none. What do you do? Tap one answer.\nThe first answer is: record that reason, so the Promoter can ask at the clinic. The second answer is: tell her to take her husband's tablets. The third answer is: tell her she should have tried harder.\nThe second question. A man in care feels well. He says he will stop his medicine. What do you say?\nThe first answer is: the medicine is the reason your pressure is good, so please keep taking it. The second answer is: yes, stop if you feel well."
+"nar": "Here are two more questions.\nA woman in care says she has taken no tablets this week, because the clinic had none. What do you do? Tap one answer.\nThe first answer is: record that reason, so the Promoter can ask at the clinic. The second answer is: tell her to take her husband's tablets. The third answer is: tell her she must try harder to get her tablets next time.\nThe second question. A man in care feels well. He says he will stop his medicine. What do you say?\nThe first answer is: the medicine is why your pressure is good. Please keep taking it. The second answer is: yes. You feel well now, so the sickness has gone. You can stop."
 },
 {
 "id": "s11",
@@ -325,12 +329,12 @@
 "icon": "heart"
 },
 {
-"t": "They are lazy",
+"t": "They are lazy, and do not care about their health",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "The clinic is always closed",
+"t": "The clinic is always closed, so nobody can go there",
 "ok": false,
 "icon": "sun"
 }
@@ -375,7 +379,7 @@
 "icon": "calendar"
 },
 {
-"t": "You should go some time",
+"t": "You should go to the clinic some time soon",
 "ok": false,
 "icon": "talk"
 }
@@ -395,12 +399,12 @@
 "icon": "calendar"
 },
 {
-"t": "How much you earn, and what you ate today",
+"t": "How much you earn, what you eat, how you sleep, and your age",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Which medicine you want, and how much",
+"t": "Which medicine you want, how much, how often, and for how long",
 "ok": false,
 "icon": "book"
 }
@@ -420,12 +424,12 @@
 "icon": "warning"
 },
 {
-"t": "Plan a visit for next week",
+"t": "Plan a clinic visit together for next week",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Finish the teaching first",
+"t": "Finish the teaching first, then plan the visit",
 "ok": false,
 "icon": "book"
 }
@@ -445,7 +449,7 @@
 "icon": "clinic"
 },
 {
-"t": "When you have given the slip",
+"t": "When you have given the referral slip",
 "ok": false,
 "icon": "clipboard"
 },
@@ -490,12 +494,12 @@
 "icon": "group"
 },
 {
-"t": "So the person can be punished",
+"t": "So the Trainer knows which people did wrong and must be punished",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "So the person pays a fine",
+"t": "So the person can be made to pay a fine for not going to the clinic",
 "ok": false,
 "icon": "money"
 }
@@ -515,12 +519,12 @@
 "icon": "clinic"
 },
 {
-"t": "Yes, take half",
+"t": "Yes, take half each day",
 "ok": false,
 "icon": "check"
 },
 {
-"t": "Stop it for a week",
+"t": "Stop it for one week, then see",
 "ok": false,
 "icon": "cross"
 }
@@ -540,12 +544,12 @@
 "icon": "phone"
 },
 {
-"t": "At next month's meeting",
+"t": "At next month's Care Group meeting",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "When the rains end",
+"t": "Any day this week, when you see your Trainer",
 "ok": false,
 "icon": "sun"
 }
@@ -565,12 +569,12 @@
 "icon": "calendar"
 },
 {
-"t": "Ask for payment",
+"t": "Ask the person to pay you for the visit and the reading",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Tell the person which medicines to stop",
+"t": "Tell the person which medicines to stop and which to keep",
 "ok": false,
 "icon": "cross"
 }
@@ -628,5 +632,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1473
+"words": 1489
 }

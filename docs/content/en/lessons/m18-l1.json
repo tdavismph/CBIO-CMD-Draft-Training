@@ -57,15 +57,15 @@
 "ok": true
 },
 {
-"t": "At the census, since some adults may have been away that day",
+"t": "At the census, since some adults may have been away from home on the day",
 "ok": false
 },
 {
-"t": "At the clinic's choice of medicine and dose for each person",
+"t": "At the clinic's choice of medicine and dose for each of these people",
 "ok": false
 },
 {
-"t": "Nowhere yet, since fourteen events are too few to show anything",
+"t": "Nowhere yet, since fourteen events are too few to show any pattern",
 "ok": false
 }
 ]
@@ -286,15 +286,15 @@
 "ok": true
 },
 {
-"t": "Never measured, with 5",
+"t": "Never measured, with 5 of the events",
 "ok": false
 },
 {
-"t": "Referred, never arrived, with 2",
+"t": "Started treatment, then stopped, with 2",
 "ok": false
 },
 {
-"t": "All places were equal",
+"t": "No one place, as the numbers are nearly equal",
 "ok": false
 }
 ]
@@ -312,15 +312,15 @@
 "ok": true
 },
 {
-"t": "Most people were lost at the clinic, after starting treatment",
+"t": "Most people were lost at the clinic: after starting treatment, or not controlled",
 "ok": false
 },
 {
-"t": "Heart attacks are the main problem, and strokes are rare",
+"t": "Heart attacks are the main problem: they outnumber strokes in most rows",
 "ok": false
 },
 {
-"t": "Nothing can be said from sixteen events",
+"t": "Nothing can be said from sixteen events: the numbers are too small to read",
 "ok": false
 }
 ]
@@ -508,15 +508,15 @@
 "ok": true
 },
 {
-"t": "Report it. A fall of a third is large, and every event was recorded",
+"t": "Report it. A fall of a third is large, and since every home was visited there is no error at all",
 "ok": false
 },
 {
-"t": "Report that events fell by exactly 33.3 percent in one year",
+"t": "The numbers are exact. Report that events fell by 33.3 percent in one year, with no range",
 "ok": false
 },
 {
-"t": "Report this year's figure only, and leave last year's out",
+"t": "The fall may not last. Report this year's figure only, and leave last year's count out",
 "ok": false
 }
 ]
@@ -534,15 +534,15 @@
 "ok": true
 },
 {
-"t": "The project's work is causing strokes",
+"t": "The project's work is causing more strokes",
 "ok": false
 },
 {
-"t": "The census counted too few adults",
+"t": "The census counted too few adults at the start",
 "ok": false
 },
 {
-"t": "The medicines have stopped working",
+"t": "The medicines from the clinic no longer work",
 "ok": false
 }
 ]
@@ -608,7 +608,7 @@
 "ok": false
 },
 {
-"t": "To prepare the figures on deaths for the funder's yearly report",
+"t": "To prepare the figures on deaths and strokes for the funder's yearly report",
 "ok": false
 }
 ]
@@ -626,15 +626,15 @@
 "ok": true
 },
 {
-"t": "The coordinator alone, so that the accounts stay private",
+"t": "The coordinator alone, so that each family's account stays private",
 "ok": false
 },
 {
-"t": "Only doctors, since the causes are a medical matter",
+"t": "Doctors from the clinic, since the causes are a medical matter",
 "ok": false
 },
 {
-"t": "Only the families concerned and their Leader Neighbor",
+"t": "The families concerned, with their Leader Neighbor to support them",
 "ok": false
 }
 ]
@@ -652,15 +652,15 @@
 "ok": true
 },
 {
-"t": "Every week, whatever the number of events",
+"t": "Every week, whatever the number of events in that week",
 "ok": false
 },
 {
-"t": "Once only, at the end of the project",
+"t": "Once only, at the end of the project, when all events are known",
 "ok": false
 },
 {
-"t": "Only after a death, and never after a stroke",
+"t": "After each death only, and never after a stroke or heart attack",
 "ok": false
 }
 ]
@@ -722,15 +722,15 @@
 "ok": true
 },
 {
-"t": "Read the smallest number first",
+"t": "Find the smallest number first, and ask why that row is so low",
 "ok": false
 },
 {
-"t": "Work out a rate for each cell",
+"t": "Work out a rate for each cell, so that the rows can be compared",
 "ok": false
 },
 {
-"t": "Compare it at once with another country",
+"t": "Compare it at once with the table of another country",
 "ok": false
 }
 ]
@@ -748,7 +748,7 @@
 "ok": true
 },
 {
-"t": "At least fifteen",
+"t": "At least fifteen, so nothing is missed",
 "ok": false
 },
 {
@@ -774,15 +774,15 @@
 "ok": true
 },
 {
-"t": "The treatment does not work",
+"t": "The treatment does not work, as it did not stop a stroke",
 "ok": false
 },
 {
-"t": "The Leader Neighbor recorded false readings",
+"t": "The Leader Neighbor recorded readings that were false",
 "ok": false
 },
 {
-"t": "The clinic gave the wrong medicine",
+"t": "The clinic gave this person the wrong medicine or dose",
 "ok": false
 }
 ]
@@ -800,15 +800,15 @@
 "ok": true
 },
 {
-"t": "Teach people again why the medicine matters",
+"t": "Teach each person again why the medicine matters, at the next monthly home visit",
 "ok": false
 },
 {
-"t": "Put up a poster about the signs of a stroke",
+"t": "Put up a poster at the clinic about the signs of a stroke, and how to act",
 "ok": false
 },
 {
-"t": "Tell families to go to the clinic earlier in the day",
+"t": "Tell families to go to the clinic earlier in the day, before the tablets run out",
 "ok": false
 }
 ]
@@ -826,15 +826,15 @@
 "ok": true
 },
 {
-"t": "Tells families to travel faster next time",
+"t": "Tells families to set out sooner and to travel faster next time",
 "ok": false
 },
 {
-"t": "Leaves it, since the hospital is not part of the project",
+"t": "Leaves it out of the plan, since the hospital is not part of the project",
 "ok": false
 },
 {
-"t": "Asks the Leader Neighbors to treat such cases at home",
+"t": "Asks the Leader Neighbors to treat such cases at home in future",
 "ok": false
 }
 ]
@@ -878,15 +878,15 @@
 "ok": true
 },
 {
-"t": "It is taking a sample of homes",
+"t": "It is in effect taking a sample of the homes",
 "ok": false
 },
 {
-"t": "Families never report a stroke",
+"t": "Families never report a stroke to a Leader Neighbor",
 "ok": false
 },
 {
-"t": "Leader Neighbors cannot count",
+"t": "Leader Neighbors often miscount the events they record",
 "ok": false
 }
 ]
@@ -922,15 +922,15 @@
 "ok": true
 },
 {
-"t": "A proven fall in deaths from stroke",
+"t": "A proven fall in deaths from stroke, since every home is visited and counted",
 "ok": false
 },
 {
-"t": "Nothing at all",
+"t": "Nothing at all, because every number it has is too small to trust",
 "ok": false
 },
 {
-"t": "A fall in the national death rate",
+"t": "A fall in the national death rate for stroke and heart attack",
 "ok": false
 }
 ]
@@ -948,15 +948,15 @@
 "ok": true
 },
 {
-"t": "As the number of strokes counted this year",
+"t": "As a count of the strokes that did not happen in the area this year",
 "ok": false
 },
 {
-"t": "As proof that the project saved those lives",
+"t": "As proof that the project's work saved that number of lives",
 "ok": false
 },
 {
-"t": "It should never be reported",
+"t": "Not at all, since a figure that is not a count should stay unreported",
 "ok": false
 }
 ]

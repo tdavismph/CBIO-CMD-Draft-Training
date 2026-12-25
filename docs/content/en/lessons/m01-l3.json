@@ -58,15 +58,15 @@
 "ok": true
 },
 {
-"t": "Program A, because seeing many patients always means fewer strokes",
+"t": "Program A, because a clinic that sees so many patients is sure to be preventing more strokes than Program B",
 "ok": false
 },
 {
-"t": "Program A, because giving out medicine is the same thing as blood pressure under control",
+"t": "Program A, because giving out medicine at every visit is the same thing as having blood pressure under control",
 "ok": false
 },
 {
-"t": "Neither, because control can only be measured by a national survey",
+"t": "Neither, because blood pressure control in a population can only be measured by a large national survey",
 "ok": false
 }
 ]
@@ -438,11 +438,11 @@
 "ok": true
 },
 {
-"t": "When the person arrives at the clinic",
+"t": "When the person arrives at the door of the clinic",
 "ok": false
 },
 {
-"t": "When the person pays the registration fee",
+"t": "When the person pays the registration fee at the clinic",
 "ok": false
 },
 {
@@ -464,15 +464,15 @@
 "ok": true
 },
 {
-"t": "It treats people with high blood pressure who come to the clinic",
+"t": "It treats the people with high blood pressure who come to the clinic and ask for care",
 "ok": false
 },
 {
-"t": "It employs health workers who have been trained",
+"t": "It employs health workers who have been trained to measure blood pressure",
 "ok": false
 },
 {
-"t": "It reports its services to the health service",
+"t": "It reports the services it gives each month to the district health service",
 "ok": false
 }
 ]
@@ -572,7 +572,7 @@
 "ok": false
 },
 {
-"t": "Volunteers are paid by the clinic, and a clinic that does not work well cannot pay them on time",
+"t": "Volunteers are paid by the clinic, and a clinic that does not work well cannot pay them their stipend on time",
 "ok": false
 }
 ]
@@ -598,7 +598,7 @@
 "ok": false
 },
 {
-"t": "Volunteers record every clinic visit that people make, so the clinic no longer needs to keep its own records",
+"t": "Volunteers record every clinic visit that people make, so the clinic no longer needs to keep any records of its own",
 "ok": false
 }
 ]
@@ -642,7 +642,7 @@
 "ok": true
 },
 {
-"t": "It was first designed for the diseases of adults, and was only later adapted for other needs",
+"t": "It was first designed for the long-term diseases of adults, and was only later adapted for mothers and children",
 "ok": false
 },
 {
@@ -668,15 +668,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure can only be measured correctly in a person's own home",
+"t": "Blood pressure can only be measured correctly in a person's own home, so a reading taken at a clinic cannot be used",
 "ok": false
 },
 {
-"t": "Clinics are not allowed to treat high blood pressure",
+"t": "Clinics are not allowed to treat high blood pressure, so the whole of a person's care has to be given at home visits",
 "ok": false
 },
 {
-"t": "High blood pressure spreads from one household member to another",
+"t": "High blood pressure spreads from one household member to another, so a visitor has to check everyone who lives in the home",
 "ok": false
 }
 ]

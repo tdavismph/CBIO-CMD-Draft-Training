@@ -34,15 +34,15 @@
 "ok": true
 },
 {
-"t": "All the volunteers had stopped within the first year",
+"t": "Almost all the volunteers had stopped their visits within the first year",
 "ok": false
 },
 {
-"t": "Most volunteers were being paid by the government",
+"t": "Most volunteers were being paid by the government to go on visiting",
 "ok": false
 },
 {
-"t": "The projects had restarted with new outside funds",
+"t": "The projects had started again with new funds from outside",
 "ok": false
 }
 ],
@@ -64,15 +64,15 @@
 "ok": true
 },
 {
-"t": "More households for each volunteer every year",
+"t": "More households for each volunteer every year, to build her skill",
 "ok": false
 },
 {
-"t": "A promise of payment that nobody has agreed to keep",
+"t": "A promise of payment that nobody has yet agreed to keep",
 "ok": false
 },
 {
-"t": "Independence from the health service and its staff",
+"t": "Full independence from the health service and its nurses",
 "ok": false
 }
 ],
@@ -116,15 +116,15 @@
 "ok": true
 },
 {
-"t": "High blood pressure is rare, so few people need care",
+"t": "High blood pressure is rare, so few people need care for long",
 "ok": false
 },
 {
-"t": "Mothers never stop needing monthly visits",
+"t": "Mothers never leave their groups, while people with high blood pressure do",
 "ok": false
 },
 {
-"t": "Volunteers cannot learn to measure blood pressure",
+"t": "Volunteers cannot learn to measure blood pressure correctly",
 "ok": false
 }
 ],
@@ -146,15 +146,15 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbors' stipend",
+"t": "The stipend of the Leader Neighbors and the Trainers",
 "ok": false
 },
 {
-"t": "The census enumerators",
+"t": "The enumerators who visit every household for the census",
 "ok": false
 },
 {
-"t": "The project's tablets",
+"t": "The project's tablets and blood pressure machines",
 "ok": false
 }
 ],
@@ -206,11 +206,11 @@
 "ok": true
 },
 {
-"t": "It trained staff, and put the method in place everywhere within a year",
+"t": "It trained staff, and put the method in place in every district within a year",
 "ok": false
 },
 {
-"t": "It studied the model, and rejected it as poor in quality",
+"t": "It studied the model for some years, and rejected it as poor in quality",
 "ok": false
 },
 {
@@ -236,15 +236,15 @@
 "ok": true
 },
 {
-"t": "A new hospital in each district that has Care Groups",
+"t": "A new hospital in each district that has Care Groups, with staff of its own",
 "ok": false
 },
 {
-"t": "A motorbike for each volunteer",
+"t": "A motorbike for each volunteer, with fuel, so that every home can be reached",
 "ok": false
 },
 {
-"t": "Nothing more. Care Groups run by themselves once trained",
+"t": "Nothing more. Care Groups run by themselves once the volunteers are trained",
 "ok": false
 }
 ],
@@ -266,15 +266,15 @@
 "ok": true
 },
 {
-"t": "A task that needs a new kind of worker, recruited and paid",
+"t": "A task that needs a new kind of worker, recruited and paid by the district",
 "ok": false
 },
 {
-"t": "A task that needs transport the district does not have",
+"t": "A task that needs transport or supplies the district does not have yet",
 "ok": false
 },
 {
-"t": "A task no one there has seen done, handed over with a guide",
+"t": "A task no one there has seen done, handed over on the last day with a written guide",
 "ok": false
 }
 ],
@@ -296,15 +296,15 @@
 "ok": true
 },
 {
-"t": "Hand it over as it is, and let the health service adapt it",
+"t": "Hand it over as it is, and let the health service adapt it in its own time",
 "ok": false
 },
 {
-"t": "Leave it out of the plan that the health service is shown",
+"t": "Leave it out of the plan that the health service is shown and signs",
 "ok": false
 },
 {
-"t": "End the whole program, since one part cannot last",
+"t": "End the whole program early, since a part of it cannot last",
 "ok": false
 }
 ],
@@ -326,15 +326,15 @@
 "ok": true
 },
 {
-"t": "The holiday list of the project's staff",
+"t": "The holiday list of the project's staff for the year",
 "ok": false
 },
 {
-"t": "The price paid for each tablet",
+"t": "The price the project paid for each tablet",
 "ok": false
 },
 {
-"t": "The readings of every person in care",
+"t": "The latest readings of every person in care",
 "ok": false
 }
 ],
@@ -433,15 +433,15 @@
 "ok": true
 },
 {
-"t": "Everything, in case of a change of mind",
+"t": "Everything, to be used later",
 "ok": false
 },
 {
-"t": "The blood pressure only",
+"t": "The blood pressure",
 "ok": false
 },
 {
-"t": "The reason, for the leaders to see",
+"t": "The reason for saying no",
 "ok": false
 }
 ],
@@ -463,15 +463,15 @@
 "ok": true
 },
 {
-"t": "Home visits go on, as his wife agreed for the household",
+"t": "Home visits go on as before, since his wife agreed for the whole household",
 "ok": false
 },
 {
-"t": "His record is passed to his congregation's leader",
+"t": "His record is passed to his congregation's leader, who hosts the meetings",
 "ok": false
 },
 {
-"t": "He is asked again every week until he agrees",
+"t": "He is asked again every week by his Leader Neighbor, until he agrees",
 "ok": false
 }
 ],
@@ -497,11 +497,11 @@
 "ok": false
 },
 {
-"t": "The network requires it",
+"t": "The phone network requires it",
 "ok": false
 },
 {
-"t": "The person cannot read",
+"t": "The person may not read well",
 "ok": false
 }
 ],
@@ -545,7 +545,7 @@
 "ok": true
 },
 {
-"t": "Colours use too much battery",
+"t": "More colours use too much battery",
 "ok": false
 },
 {
@@ -553,7 +553,7 @@
 "ok": false
 },
 {
-"t": "The clinic has forbidden maps",
+"t": "The clinic has forbidden such maps",
 "ok": false
 }
 ],
@@ -575,15 +575,15 @@
 "ok": true
 },
 {
-"t": "Which make of tablet is used, and what each one costs",
+"t": "Which make of tablet is used, what each one costs, and how long the battery lasts",
 "ok": false
 },
 {
-"t": "What the funder prefers, and which system it used before",
+"t": "What the funder prefers, which system it used before, and what its reports need",
 "ok": false
 },
 {
-"t": "Nothing more than how to enter a record",
+"t": "Nothing more than how to enter a record, correct it, and send it to the database",
 "ok": false
 }
 ],
@@ -605,15 +605,15 @@
 "ok": true
 },
 {
-"t": "The person's Leader Neighbor",
+"t": "The person's Leader Neighbor only, since she already knows the household well",
 "ok": false
 },
 {
-"t": "The person's Trainer and the clinic",
+"t": "The person's Trainer and the clinic. They need the answers to improve that person's care",
 "ok": false
 },
 {
-"t": "The leaders of the neighborhood",
+"t": "The leaders of the neighborhood, with the names, so that they can encourage people",
 "ok": false
 }
 ],
@@ -635,15 +635,15 @@
 "ok": true
 },
 {
-"t": "The budget, the staff list and the calendar",
+"t": "The budget spent, the staff list, and the calendar of work",
 "ok": false
 },
 {
-"t": "Deaths, births and marriages",
+"t": "Deaths, strokes and heart attacks, before and after",
 "ok": false
 },
 {
-"t": "The census, the map and the tablets",
+"t": "The census, the map of households, and the tablets in use",
 "ok": false
 }
 ],
@@ -665,15 +665,15 @@
 "ok": true
 },
 {
-"t": "So that the same people are interviewed twice",
+"t": "So that the very same people are interviewed a second time at the endline",
 "ok": false
 },
 {
-"t": "So that the survey costs less",
+"t": "So that the second survey costs less and takes fewer days to do",
 "ok": false
 },
 {
-"t": "So that the results can be kept from the district",
+"t": "So that the results agree with the figures in the Register",
 "ok": false
 }
 ],
@@ -695,15 +695,15 @@
 "ok": true
 },
 {
-"t": "The fall is entirely due to the medicine",
+"t": "The whole of the fall is due to the medicine, since nothing else changed for these people",
 "ok": false
 },
 {
-"t": "Their readings cannot fall at all",
+"t": "Their readings cannot fall at all, since a high reading stays high for life",
 "ok": false
 },
 {
-"t": "The readings should be left out of the report",
+"t": "The readings should be left out of the report, since they cannot be trusted",
 "ok": false
 }
 ],
@@ -725,15 +725,15 @@
 "ok": true
 },
 {
-"t": "As the number of lives the project saved",
+"t": "As the number of lives that the project saved in its area of work",
 "ok": false
 },
 {
-"t": "As a count of strokes that did not happen",
+"t": "As a count of the strokes that did not happen, year by year",
 "ok": false
 },
 {
-"t": "It should be left out",
+"t": "It is left out of the report, since it is not a real count",
 "ok": false
 }
 ],
@@ -755,15 +755,15 @@
 "ok": true
 },
 {
-"t": "It is the best method, and should be used",
+"t": "It is the best way",
 "ok": false
 },
 {
-"t": "It is required by most funders",
+"t": "Most funders require it",
 "ok": false
 },
 {
-"t": "It is acceptable for one year",
+"t": "It is fine for one year",
 "ok": false
 }
 ],
@@ -785,7 +785,7 @@
 "ok": true
 },
 {
-"t": "Leaves it out",
+"t": "Leaves it out of the final report",
 "ok": false
 },
 {
@@ -793,7 +793,7 @@
 "ok": false
 },
 {
-"t": "Reports it as a success",
+"t": "Reports it as a success anyway",
 "ok": false
 }
 ],
@@ -815,15 +815,15 @@
 "ok": true
 },
 {
-"t": "\"The program caused the whole of this change\"",
+"t": "\"The program caused the whole of this change, as the services we gave make clear\"",
 "ok": false
 },
 {
-"t": "\"Nothing can be said about this change\"",
+"t": "\"Nothing can be said about this change, because the project had no comparison area at all\"",
 "ok": false
 },
 {
-"t": "\"The change proves that every project should copy ours\"",
+"t": "\"The change proves that our method works, and that every project should copy it\"",
 "ok": false
 }
 ],

@@ -26,9 +26,9 @@ N: Try this first.
 A project's report shows that seventy-two percent of people on treatment say they take their medicine every day. The target is seventy percent. Is there anything more to look at?
 MCQ[18.4]: People taking their medicine every day stand at 72 percent, above the target of 70. Is there more to look at?
 + Yes. The figure for each Care Group, and the direction since last quarter
-- No. The target is met, so the team can move on
-- Only the budget line for medicines this year
-- Only whether next year's target should be raised
+- No. The target is met, so the team can move on to the other indicators
+- Only the budget line for medicines, since more people now take them
+- Just one thing: whether to raise next year's target, as this one is met
 ! A figure for the whole project can hide a Care Group in trouble, and a figure above target can still be falling.
 
 == teach | What the reports show
@@ -166,18 +166,18 @@ MCQ[18.4]: Which Care Group needs action first?
 ! South is far below target on adults measured and on daily medicine. The other two are at or above target on every line.
 MCQ[18.4]: South is weak on adults measured and on daily medicine, and at target on linkage and referrals. What does this pattern suggest?
 + Home visits in South are falling behind: look at the Trainer, the visits done, and the tablets
-- The clinic that South uses is turning people away: take it to the district
-- Families in South refuse the clinic: ask the leaders to speak at an assembly
-- The census in South is wrong: count the households again first
+- The clinic that South uses is turning people away: take the cases to the district health office
+- Families in South refuse the clinic: ask the community leaders to speak at an assembly
+- The census in South is wrong: count the households again before reading any other figure
 ! Both weak indicators depend on homes being visited. People who are referred do reach the clinic.
 CALC[18.4]: In South, 33 of 60 people on treatment say they take their medicine every day. What is the percentage?
 ? Taking medicine every day, South = 55 ~ 0.5 | percent
 ! 33 / 60 = 0.55. Times 100 = 55 percent. Twenty-seven people are not taking it every day, and each has a reason on record.
 MCQ[18.4]: "Taking medicine every day" comes from what people tell their Leader Neighbor. How should the team treat the figure?
 + As useful and possibly too kind. Set it beside the survey and the clinic's readings
-- As exact, since Leader Neighbors ask every month
-- As worthless, since people never tell the truth
-- As the clinic's figure, which the project cannot question
+- As exact. Leader Neighbors ask every month, and they know each household well
+- As worthless. People never tell a visitor the truth, so leave it out of reports
+- As the clinic's own figure. The project records it and has no right to question it
 ! People are kind to their visitors. Where the sources disagree widely, find out why.
 
 == practice | Practice: sharing results
@@ -187,19 +187,19 @@ MCQ[18.6]: Which is the best way to tell a community meeting that 64 percent of 
 + "Of every ten people we found, six are now on medicine. Four are not yet. We want to reach them."
 - "Linkage to care was 64 percent this quarter, against a target of 70 percent, a gap of 6 points."
 - "We did not reach the target. The figure was 64. We will work harder to reach 70 next time."
-- Hand out the printed table by Care Group, and ask the leaders to explain it afterward.
+- Hand out the printed table by Care Group, and ask the community leaders to explain it to people afterward.
 ! Plain words, the whole picture, and what comes next.
 MCQ[18.6]: At a community meeting, a leader asks which households in his neighborhood have high blood pressure, so that he can encourage them. What does the team answer?
 + That conditions are private. It gives totals for the area, and asks how leaders can encourage everyone
-- It gives him the list, since he means well
-- It gives the figures for his Neighbor Group only
-- It tells him to ask the Leader Neighbor in private
+- That he means well. It gives him the list, and asks him to keep the names to himself
+- That names are private. It gives him the figures for his own Neighbor Group only, since they name no one
+- That the team cannot say. It tells him to ask the Leader Neighbor of that area in private
 ! Never show a figure or a name that could identify a person. A leader can still encourage every adult to be measured and to keep going to the clinic.
 MCQ[18.6]: The district health officer doubts the project's figures. What is the best response?
 + Give the numerators, denominators and method, and invite district staff to check in the field
-- Insist that the figures are correct, since every household is visited
-- Stop sharing figures with the district until the doubt has passed
-- Change the project's figures to match the district's own records
+- Insist that the figures are correct, since every household is visited and nothing is sampled
+- Stop sharing figures with the district for now, and wait until the doubt has passed by itself
+- Change the project's figures to match the district's own records, so the two reports agree
 ! Data that others can verify for themselves win trust.
 FLIP[18.1]: Recall Module 18. Say each answer aloud before you turn the card.
 What is the purpose of the review meeting? => To find what contributes to deaths and serious events, and to decide on actions => It ends with a work plan for corrective action.
@@ -228,37 +228,37 @@ BLANK[18.4]: Which four questions does this lesson ask of every indicator?
 
 MCQ[18.4]: An indicator stands at 74 percent, above its target of 70. Last quarter it was 85. What should the team do?
 + Find out why it is falling, before it drops below target
-- Nothing. It is still above the target
-- Raise the target to 85, the best figure
-- Stop measuring it, since it is met
+- Nothing for now. It is still above the target, which is what counts
+- Raise the target to 85, the best figure reached so far
+- Stop measuring it, since the target has been met twice
 ! Direction matters as well as level.
 
 MCQ[18.4]: A Leader Neighbor's figure for control moves from 50 to 58 percent in a month. She has twelve people in care. What does this mean?
 + One person changed. The difference is too small to mean anything
-- A large improvement in a single month
-- A recording error. Control cannot move so fast
-- She has gained two new households this month
+- A large improvement. Her home visits have worked well this month
+- A recording error. Control cannot move so fast in one month
+- Two new households. Her group has grown during this month
 ! With about twelve people, one person changes the percentage by about eight points.
 
 MCQ[18.4]: A Care Group is weak on one indicator only, people found who are now on treatment, and strong on all others. Where is the cause most likely to lie?
 + In a particular obstacle, such as the clinic it uses or the way there
-- In the effort of its Leader Neighbors
-- In the census, which counted too many adults
-- In the season, which affects every indicator alike
+- In the effort of its Leader Neighbors, who need closer supervision
+- In the census, which counted too many adults in that one area
+- In the season of the year, which affects every indicator alike
 ! A weak column is a Care Group in trouble. One weak cell in a strong column is a particular obstacle.
 
 MCQ[18.4]: A Care Group is weak on adults measured, on daily medicine and on control. What should be looked at first?
 + Whether its home visits are being made: section 8, and the tablets
-- Whether the clinic has changed its opening hours
-- Whether the district has changed its report form
-- Whether the targets were set too high for everyone
+- Whether the clinic it uses has changed its opening hours or its staff
+- Whether the district has changed the form for its monthly report
+- Whether the targets were set too high for every Care Group
 ! Indicators that depend on visits fall together when visits fall behind.
 
 MCQ[18.4]: What does each row of the Register's reports give?
 + A number, what it is out of, the percentage and the target
-- A percentage only
-- The names of the people concerned
-- The amount spent on that activity
+- A percentage and the target, with no numbers behind them
+- The names of the people concerned, and their last readings
+- The amount spent on that activity, and the budget for it
 ! Reading the number and what it is out of guards against being misled by a percentage of a small group.
 
 ORDER[18.4]: Put the five steps from a figure to an action in order.
@@ -271,37 +271,37 @@ Look again next period
 
 MCQ[18.4]: Why does the project set an independent survey beside the Register's figures?
 + The Register's figures are recorded by the workers themselves, and may be too kind
-- The survey is cheaper than the Register
-- The Register cannot count percentages
-- The district requires two reports
+- The survey is cheaper and faster than the Register, and will replace it in time
+- The Register cannot work out percentages, so the survey has to supply them
+- The district health office requires two reports from every project, one of them from a survey
 ! Where the two disagree widely, find out why before trusting either.
 
 MCQ[18.6]: How should results be told at a community meeting?
 + In plain words, a few at a time, with problems as well as successes
-- As the full table, with every percentage
-- Successes only, to keep people encouraged
-- By reading out each household's result
+- As the full table, with every percentage and how it was counted
+- With successes only, so that people stay encouraged and keep coming
+- By reading out the result of each household, so that all can learn
 ! "Of every ten people we found, six are now on medicine."
 
 MCQ[18.6]: What does the health service need that a community meeting does not?
 + The full table, with numerators, denominators and the method
-- Only pictures, with no numbers
-- The names of people who refused the clinic
-- Nothing. It has its own figures
+- Simple pictures and plain words, with no numbers at all
+- The names of the people who refused to go to the clinic
+- Nothing from the project, since it already has its own figures
 ! Health officers will ask how each figure was counted.
 
 MCQ[18.6]: What goes to the district from the project's records each month, in the Ghana plan?
 + Totals that the district has agreed, never individual records
-- Every person's readings, with names
-- Each Leader Neighbor's checklist scores
-- Nothing, until the project ends
+- Every person's readings, with names, so the clinic can follow up
+- Each Leader Neighbor's checklist scores and visits done
+- Nothing at all, until the project ends and hands over
 ! Adults screened, raised readings, referrals made and completed.
 
 MCQ[18.6]: A clinic often has no medicine. How is this best raised with the district?
 + With respect and with cases: how many people went without, and for how long
-- As a complaint about the clinic's staff
-- Not at all, since supply is not the project's business
-- At a community meeting, with the district present, by surprise
+- As a formal complaint about the clinic's staff, signed by the coordinator
+- Not at all: supply is the health service's business and not the project's
+- By surprise, at a community meeting with the district officer present
 ! "Four people went a month without tablets" is harder to dismiss than "supplies are poor".
 
 MATCH[18.6]: Match each meeting to how often it is held in this lesson's rhythm.

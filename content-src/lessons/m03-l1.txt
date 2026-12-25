@@ -109,30 +109,30 @@ N: "It cannot be done at scale." The panel thought it was not practical to expan
 N: Now practise. Here are four settings. For each one, decide whether CBIO+ for cardiometabolic disease is a good fit, and read the reason.
 MCQ[3.2]: Setting 1. A settled, poor part of a city. Most families have lived there for many years. A survey suggests that four adults in ten have high blood pressure and most do not know it. A mission clinic nearby treats high blood pressure, and the national insurance covers the medicines. A church organization has worked there for decades and plans to stay. Is CBIO+ a good fit?
 + Yes. The population is stable and in need, a clinic can treat, and the organization is committed for the long term.
-- No. People in cities already know their blood pressure.
-- No. A population that is this stable is already known, and needs no census.
-- Yes, but only if a new hospital is built first.
+- No. People in cities live close to clinics, so most of them already know their blood pressure.
+- No. A population that is this stable is already known to the clinic and the church, and needs no census or home visits.
+- Yes, but only if a new hospital is built first, because a mission clinic is too small to confirm and treat these conditions.
 ! A stable population, a common untreated condition, a working clinic and a committed partner are the conditions the approach needs.
 
 MCQ[3.2]: Setting 2. A city neighborhood of temporary shelters. Most families stay less than six months, and the land may be cleared next year. Is CBIO+ a good fit?
 + No. The population changes too fast to keep a census and a register that can be trusted.
 - Yes. The shelters are close together, so home visits are quick and cost little.
-- Yes. A census and house numbers will persuade the families to stay where they are.
-- No. Families who live in cities do not accept home visits.
+- Yes. A census and house numbers will persuade the families to stay where they are for longer.
+- No. Families who live in cities do not accept home visits from people they do not know.
 ! The trainer's guide warns against trying to follow a population that moves like a river. Dense housing does help visiting, but the method needs a population that can be known over years.
 
 MCQ[3.2]: Setting 3. A rural district where one health center serves 30 villages. It has had no blood pressure medicine for six months, and the nearest hospital is three hours away. A donor offers funds to screen every adult. Is CBIO+ a good fit now?
 + Not yet. People who are found would have nowhere to be treated. The supply of medicine has to be solved first, or with the project.
-- Yes. Screening always helps, even if nobody can be treated.
-- Yes. Volunteers can advise people on which medicine to buy.
-- No. Rural people do not get high blood pressure.
+- Yes. Screening always helps, even if nobody can be treated. People who know their reading will find medicine for themselves.
+- Yes. Volunteers can advise people on which medicine to buy from a shop, so the health center's supply does not matter.
+- No. Rural people work hard on the land and do not get high blood pressure, so screening every adult would find very few.
 ! A project that finds people must be able to link them to treatment. Assess the clinic before the census. Module 16 shows how.
 
 MCQ[3.2]: Setting 4. A town where a recent survey shows that nine adults in ten with high blood pressure are already on treatment and most are controlled. A donor offers funds for two years of "community mobilization". Is CBIO+ a good fit?
 + No. Need is low and the time is short. A lighter activity suits this grant better.
-- Yes. Any funding that a donor offers should be used to begin CBIO+.
-- Yes. Where control is already high, a rise is easier to measure.
-- No. Towns cannot be mapped and numbered.
+- Yes. Any funding that a donor offers should be used to begin CBIO+, whatever the need.
+- Yes. Where control is already high, a rise is easier to measure and to report.
+- No. Towns cannot be mapped and numbered, so a census of every household is not possible.
 ! Where services already reach nearly everyone, the extra effort buys little, and two years is too short for the full method.
 
 == practice | Practice: the devil's advocate
@@ -186,9 +186,9 @@ BLANK[3.2]: According to the trainer's guide, which setting is a poor fit for a 
 
 MCQ[3.2]: An area has clinics that treat high blood pressure, but most adults have never been measured and half of those given medicine have stopped. What does this tell you about fit?
 + CBIO+ may fit well, because people are being missed and the need is real
-- CBIO+ cannot be used in an area where clinics exist
-- The clinics are not wanted, and should be replaced by home visits
-- The area has clinics, and so it has no need of any program
+- CBIO+ cannot be used in an area where clinics are already at work
+- The clinics are not wanted, and should be replaced by a program of home visits
+- The area has clinics that treat, and so it has no need of any other program
 ! The test is whether people are missed and preventable harm continues, not whether clinics are present. A working clinic is in fact a condition for this kind of project.
 
 MCQ[3.3]: The 1993 expert panel found the CBIO approach promising. Which of these was one of its doubts?

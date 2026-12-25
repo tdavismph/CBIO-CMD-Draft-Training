@@ -1,10 +1,10 @@
 # Whole-course checks (Step 8)
 
-Run on 2026-12-25 at commit 01b8548. Script: `qa/check_all.sh`.
+Run on 2026-12-25 at commit 7afbe00. Script: `qa/check_all.sh`.
 
 | Check | Result |
 |---|---|
-| Build | built 79 lessons, 7 tests, 47 print pages; course version 6aa55b1bd2 |
+| Build | built 79 lessons, 7 tests, 47 print pages; course version 2ac5669d49 |
 | Lessons completed start to finish in headless Chrome (each in its own role path) | 79 pass, 0 fail |
 | The same run as a Promoter (nurse supervisor) where a lesson allows it, and the short lessons as a Leader Neighbor | 60 pass, 0 fail |
 | Unit tests and final assessment, right answers | 18 pass, 0 fail |
@@ -13,7 +13,7 @@ Run on 2026-12-25 at commit 01b8548. Script: `qa/check_all.sh`.
 | Keyed answer and competency on every item; every competency has an item (`qa/item-check.md`) | 1474 items; 0 problems; 142 of 142 competencies covered; uncovered in built modules: none |
 | Files and internal links (`qa/link-check.md`) | 317 references checked; 0 missing |
 | No question wording repeated among the items one role can be given in the final assessment (`qa/check_dupes.py`) | 0 repeated question texts |
-| Fill-in-the-blank items: accepted answers, answers given away, answers accepted by mistake (`qa/blank-check.md`) | 87 blanks; 0 problems (one item whose answer appeared in its own question was reworded after this run, and the blank check was run again) |
+| Fill-in-the-blank items: accepted answers, answers given away, answers accepted by mistake (`qa/blank-check.md`) | 87 blanks; 0 problems |
 | Recorded narration, pictures and site-visit clips | None in this draft. The device's own voice reads each slide |
 
 ## Length of the correct answer (`qa/check_keys.py`)
@@ -22,10 +22,10 @@ A learner should not be able to find the correct answer by its length. This tabl
 
 | Where | Multiple-choice items | Correct answer is the longest option | Longest by a quarter or more |
 |---|---|---|---|
-| unit tests and final cases | 136 | 124 (91%) | 110 (81%) |
-| CHW lessons | 118 | 84 (71%) | 75 (64%) |
-| manager and nurse lessons | 743 | 601 (81%) | 380 (51%) |
-| All | 997 | 809 (81%) | 565 (57%) |
+| unit tests and final cases | 136 | 31 (23%) | 0 (0%) |
+| CHW lessons | 118 | 20 (17%) | 0 (0%) |
+| manager and nurse lessons | 743 | 144 (19%) | 0 (0%) |
+| All | 997 | 195 (20%) | 0 (0%) |
 
 ## Failures
 
@@ -136,22 +136,22 @@ PASS final role M (20 items, score 100%)
 PASS final role N (20 items, score 100%) 
 PASS final role T (10 items, score 100%) 
 PASS final role L (10 items, score 100%) 
-PASS ut1 role M (10 items, score 53%, wrong answers given) 
+PASS ut1 role M (10 items, score 18%, wrong answers given) 
 PASS ut1 role N (9 items, score 65%, wrong answers given) 
 PASS ut2 role M (10 items, score 38%, wrong answers given) 
 PASS ut2 role N (10 items, score 0%, wrong answers given) 
-PASS ut3 role M (10 items, score 46%, wrong answers given) 
+PASS ut3 role M (10 items, score 53%, wrong answers given) 
 PASS ut3 role N (10 items, score 43%, wrong answers given) 
-PASS ut4 role M (10 items, score 23%, wrong answers given) 
-PASS ut4 role N (10 items, score 20%, wrong answers given) 
+PASS ut4 role M (10 items, score 10%, wrong answers given) 
+PASS ut4 role N (10 items, score 35%, wrong answers given) 
 PASS ut5 role M (10 items, score 20%, wrong answers given) 
 PASS ut5 role N (10 items, score 30%, wrong answers given) 
-PASS ut6 role M (10 items, score 30%, wrong answers given) 
-PASS ut6 role N (10 items, score 20%, wrong answers given) 
-PASS ut7 role M (10 items, score 50%, wrong answers given) 
+PASS ut6 role M (10 items, score 20%, wrong answers given) 
+PASS ut6 role N (10 items, score 45%, wrong answers given) 
+PASS ut7 role M (10 items, score 10%, wrong answers given) 
 PASS ut7 role N (10 items, score 43%, wrong answers given) 
-PASS final role M (20 items, score 19%, wrong answers given) 
-PASS final role N (20 items, score 33%, wrong answers given) 
+PASS final role M (20 items, score 18%, wrong answers given) 
+PASS final role N (20 items, score 16%, wrong answers given) 
 PASS final role T (10 items, score 0%, wrong answers given) 
 PASS final role L (10 items, score 0%, wrong answers given) 
 ```

@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "These people care less about their health than about their work",
+"t": "These people care less about their own health than about their work and their earnings",
 "ok": false
 },
 {
-"t": "Fifteen minutes is too far for a person who feels well",
+"t": "Fifteen minutes on foot is too far for a person who feels well and sees no reason to go",
 "ok": false
 },
 {
-"t": "Treatment at home with herbs is safer than treatment at a clinic",
+"t": "People have found that treatment at home with herbs is safer than care at a clinic",
 "ok": false
 }
 ]
@@ -292,15 +292,15 @@
 "ok": true
 },
 {
-"t": "It does not. Rude staff are unpleasant, and have no effect on health",
+"t": "It does not. Rude staff are unpleasant, and that has no effect on anyone's health in the end",
 "ok": false
 },
 {
-"t": "Scolding raises blood pressure for life",
+"t": "The anger a person feels after a scolding raises the blood pressure for the rest of life",
 "ok": false
 },
 {
-"t": "It makes medicines stop working",
+"t": "Worry about the next visit makes the medicines stop working, even when they are taken daily",
 "ok": false
 }
 ]
@@ -318,15 +318,15 @@
 "ok": true
 },
 {
-"t": "Tells him to stop the herbal drink at once",
+"t": "Tells him to stop the herbal drink at once, and says that herbs are for the ignorant",
 "ok": false
 },
 {
-"t": "Tells him the herbal drink is good, and that he may take fewer tablets",
+"t": "Tells him the herbal drink is good, and that he may now take fewer of his tablets",
 "ok": false
 },
 {
-"t": "Reports him to his pastor",
+"t": "Reports him to his pastor, so that the pastor can tell him to give up the drink",
 "ok": false
 }
 ]
@@ -458,7 +458,7 @@
 "ok": true
 },
 {
-"t": "A small fee at each visit",
+"t": "A small fee paid at each clinic visit",
 "ok": false
 },
 {
@@ -484,15 +484,15 @@
 "ok": true
 },
 {
-"t": "People with long-term conditions are more easily offended than other people",
+"t": "People with long-term conditions are more easily offended than people with a single illness",
 "ok": false
 },
 {
-"t": "Long-term conditions are less serious, so comfort matters more than treatment",
+"t": "Long-term conditions are less serious than a single illness, so comfort matters more than treatment",
 "ok": false
 },
 {
-"t": "It does not matter more",
+"t": "It does not matter more. Respect is a courtesy added to good care, and it weighs the same in every illness",
 "ok": false
 }
 ]
@@ -510,15 +510,15 @@
 "ok": true
 },
 {
-"t": "The clinic's opening hours",
+"t": "A clinic's opening hours, staffing and budget",
 "ok": false
 },
 {
-"t": "The funder's indicators",
+"t": "The funder's indicators and targets",
 "ok": false
 },
 {
-"t": "The cheapest medicine",
+"t": "The cheapest medicines, tests and equipment",
 "ok": false
 }
 ]
@@ -536,15 +536,15 @@
 "ok": true
 },
 {
-"t": "To be measured without being asked",
+"t": "To receive any medicine that he or she asks for by name",
 "ok": false
 },
 {
-"t": "To be told a relative's diagnosis",
+"t": "To be told the diagnosis of a husband, a wife or a parent",
 "ok": false
 },
 {
-"t": "To be seen only if a family member agrees",
+"t": "To be seen first, if a community leader asks",
 "ok": false
 }
 ]
@@ -562,7 +562,7 @@
 "ok": true
 },
 {
-"t": "Returns every day until the person agrees",
+"t": "Returns every day and explains it again, until the person agrees",
 "ok": false
 },
 {
@@ -570,7 +570,7 @@
 "ok": false
 },
 {
-"t": "Removes the person from her list",
+"t": "Removes the person from her list, and stops the monthly visits",
 "ok": false
 }
 ]
@@ -596,7 +596,7 @@
 "ok": false
 },
 {
-"t": "Nothing. The family should hear everything",
+"t": "Nothing. All may hear",
 "ok": false
 }
 ]
@@ -618,11 +618,11 @@
 "ok": false
 },
 {
-"t": "Anyone with a tablet",
+"t": "Anyone with a tablet that has the Register on it",
 "ok": false
 },
 {
-"t": "The community leaders",
+"t": "The community leaders and the faith leaders",
 "ok": false
 }
 ]
@@ -644,11 +644,11 @@
 "ok": false
 },
 {
-"t": "The clerk, in front of the queue",
+"t": "The clerk at the desk, in front of the queue, since it takes least time",
 "ok": false
 },
 {
-"t": "No one. People will complain if they wish",
+"t": "No one. People will complain by themselves if they wish to",
 "ok": false
 }
 ]
@@ -666,15 +666,15 @@
 "ok": true
 },
 {
-"t": "The funder, in its guidelines",
+"t": "The funder, in the guidelines it gives to the project",
 "ok": false
 },
 {
-"t": "The health staff, by themselves",
+"t": "The health staff alone, since they have the training",
 "ok": false
 },
 {
-"t": "A textbook",
+"t": "A textbook of nursing, the same in every place",
 "ok": false
 }
 ]
@@ -692,15 +692,15 @@
 "ok": true
 },
 {
-"t": "Rudeness is a fault of character, and she should be dismissed",
+"t": "Rudeness is a fault of character, so a nurse who is short with people ought to be dismissed",
 "ok": false
 },
 {
-"t": "Rudeness does not matter in a nurse who is skilled",
+"t": "Rudeness does not matter in a nurse who is skilled, since people come for the medicine and no more",
 "ok": false
 },
 {
-"t": "People should stop coming on busy mornings",
+"t": "People who are referred ought to stay away on busy mornings, and come back when the clinic is quiet",
 "ok": false
 }
 ]
@@ -718,15 +718,15 @@
 "ok": true
 },
 {
-"t": "To ask them to pay for the tablets",
+"t": "The congregations have money, and the project asks their leaders to pay for the tablets of members who are poor",
 "ok": false
 },
 {
-"t": "So that they can diagnose high blood pressure",
+"t": "The leaders see many people each week, and can be trained to diagnose high blood pressure among them",
 "ok": false
 },
 {
-"t": "There is no reason beyond courtesy",
+"t": "It is a courtesy that custom requires of any visitor, and it has no effect on whether people come forward",
 "ok": false
 }
 ]
@@ -744,15 +744,15 @@
 "ok": true
 },
 {
-"t": "Everyone stops using herbs",
+"t": "People stop using herbs, and put their trust in the clinic's medicine",
 "ok": false
 },
 {
-"t": "More people come to the clinic",
+"t": "More people come to the clinic, because they now know that herbs do not work",
 "ok": false
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes, since what a project says has little effect on anyone",
 "ok": false
 }
 ]
@@ -770,15 +770,15 @@
 "ok": true
 },
 {
-"t": "She forbids it",
+"t": "She forbids it, and explains that anything not given by the clinic is a danger to health",
 "ok": false
 },
 {
-"t": "She recommends it in place of tablets",
+"t": "She recommends it in place of the tablets for anyone who feels unwell on the clinic's medicine",
 "ok": false
 },
 {
-"t": "She tells the person to halve the tablets while taking it",
+"t": "She tells the person to take half of the tablets for as long as the remedy is being used",
 "ok": false
 }
 ]
@@ -796,15 +796,15 @@
 "ok": true
 },
 {
-"t": "They decide who may be referred",
+"t": "The leaders decide which members may be referred",
 "ok": false
 },
 {
-"t": "They keep the person's readings",
+"t": "The congregation keeps a record of the person's readings",
 "ok": false
 },
 {
-"t": "They sell the medicine",
+"t": "The congregation sells the medicine at a lower price",
 "ok": false
 }
 ]

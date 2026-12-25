@@ -58,15 +58,15 @@
 "ok": true
 },
 {
-"t": "How many households there are in the program area today",
+"t": "How many households there are in each Care Group area of the program today",
 "ok": false
 },
 {
-"t": "How many home visits the Leader Neighbors made last month",
+"t": "How many home visits each Leader Neighbor made and recorded in the past month",
 "ok": false
 },
 {
-"t": "How many adults aged 35 or older are on the register today",
+"t": "How many adults aged 35 or older are listed on the register today",
 "ok": false
 }
 ]
@@ -279,15 +279,15 @@
 "ok": true
 },
 {
-"t": "Its staff were trained for the census, so they can now be trusted to choose people",
+"t": "Its staff were trained for the census, so they can be trusted to choose people",
 "ok": false
 },
 {
-"t": "Its area has now been measured, and a larger area allows a simpler kind of sample",
+"t": "Its area has now been measured, and a large area allows a simpler sample",
 "ok": false
 },
 {
-"t": "The Ministry of Health requires a simple random sample once a census is complete",
+"t": "The Ministry of Health requires a simple random sample after a census",
 "ok": false
 }
 ]
@@ -305,11 +305,11 @@
 "ok": true
 },
 {
-"t": "Interviews in a cluster are shorter, so more of them are needed for the same result",
+"t": "Interviews in a cluster are shorter than usual, so more of them are needed to reach the same result",
 "ok": false
 },
 {
-"t": "Clusters are chosen by the community, so extra interviews are added to correct for it",
+"t": "Clusters are chosen by the community, so extra interviews are added to correct for that choice",
 "ok": false
 },
 {
@@ -390,11 +390,11 @@
 "ok": true
 },
 {
-"t": "Percentage of adults who can name two signs of a stroke",
+"t": "Percentage of adults who can name at least two signs of a stroke when asked",
 "ok": false
 },
 {
-"t": "Number of households with an adult aged 35 or older in the census",
+"t": "Number of households with an adult aged 35 or older counted in the census",
 "ok": false
 },
 {
@@ -416,15 +416,15 @@
 "ok": true
 },
 {
-"t": "People refuse to answer questions about illness",
+"t": "Most families refuse to answer an interviewer's questions about illness or death",
 "ok": false
 },
 {
-"t": "The rules for KPC surveys do not allow such questions",
+"t": "The rules for KPC surveys do not allow questions on such events",
 "ok": false
 },
 {
-"t": "A survey gives percentages, and events are counted as rates",
+"t": "A survey gives percentages, and such events can only be counted as rates",
 "ok": false
 }
 ]
@@ -464,15 +464,15 @@
 "ok": true
 },
 {
-"t": "To save the cost of printing and translating a new questionnaire",
+"t": "So that the project saves the cost of printing and translating a new questionnaire each time",
 "ok": false
 },
 {
-"t": "Because a question cannot be translated a second time without errors",
+"t": "Because a question cannot be translated a second time without adding new errors",
 "ok": false
 },
 {
-"t": "So that the interviewers can learn the questions by heart over time",
+"t": "So that the interviewers can learn the questions by heart and ask them more quickly each round",
 "ok": false
 }
 ]
@@ -494,11 +494,11 @@
 "ok": false
 },
 {
-"t": "The head of the household always answers",
+"t": "The head of the household always answers for everyone",
 "ok": false
 },
 {
-"t": "The oldest person is chosen",
+"t": "The oldest adult at home on the day is the one chosen",
 "ok": false
 }
 ]
@@ -542,15 +542,15 @@
 "ok": true
 },
 {
-"t": "The percentage who do",
+"t": "What share do",
 "ok": false
 },
 {
-"t": "How many adults were asked",
+"t": "How many were asked",
 "ok": false
 },
 {
-"t": "Which indicator was measured",
+"t": "What was measured",
 "ok": false
 }
 ]
@@ -586,7 +586,7 @@
 "ok": true
 },
 {
-"t": "A larger budget for the survey",
+"t": "A larger survey budget",
 "ok": false
 },
 {
@@ -616,7 +616,7 @@
 "ok": false
 },
 {
-"t": "Enumerators are paid less, so the survey costs the project less",
+"t": "Enumerators are paid less, so the survey costs the project less money",
 "ok": false
 },
 {
@@ -638,15 +638,15 @@
 "ok": true
 },
 {
-"t": "Judging whether the project met its targets",
+"t": "Judging at the end of the project whether it met the targets it set for itself",
 "ok": false
 },
 {
-"t": "Replacing the endline KPC survey",
+"t": "Replacing the endline KPC survey when there is too little time left to interview a full sample",
 "ok": false
 },
 {
-"t": "Measuring strokes in the whole population",
+"t": "Measuring how common strokes and deaths are among all adults in the program area",
 "ok": false
 }
 ]

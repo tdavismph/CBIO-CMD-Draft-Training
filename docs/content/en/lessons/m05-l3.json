@@ -58,15 +58,15 @@
 "ok": true
 },
 {
-"t": "Type 40 over the number of units in the row for Leader Neighbor kits, and leave the other rows as they are",
+"t": "Type 40 over the number of units in the row for Leader Neighbor kits, and leave the other rows alone, since they will follow that row",
 "ok": false
 },
 {
-"t": "Delete the row for Leader Neighbor kits, and insert a new row with 40 units and the same unit cost",
+"t": "Delete the row for Leader Neighbor kits, and insert a new row with 40 units and the same unit cost, below the last line of the category",
 "ok": false
 },
 {
-"t": "Leave 60 in the row, and lower the price of a kit until the total is what 40 would cost",
+"t": "Leave 60 in the row for Leader Neighbor kits, and lower the price of a kit until the total of the row is what 40 kits would cost",
 "ok": false
 }
 ]
@@ -254,15 +254,15 @@
 "ok": true
 },
 {
-"t": "Per diems are free",
+"t": "The total is updated only when the file is saved with a new date",
 "ok": false
 },
 {
-"t": "The reserve has absorbed the cost",
+"t": "The reserve has absorbed the cost of the new line",
 "ok": false
 },
 {
-"t": "The spreadsheet rounds small costs to zero",
+"t": "The spreadsheet rounds a small cost down to zero",
 "ok": false
 }
 ]
@@ -497,15 +497,15 @@
 "ok": true
 },
 {
-"t": "Below the grand total, at the foot of the sheet",
+"t": "Below the grand total, at the very foot of the Budget sheet",
 "ok": false
 },
 {
-"t": "On the Settings sheet, under the last setting",
+"t": "On the Settings sheet, under the last setting in the list",
 "ok": false
 },
 {
-"t": "Above the heading of the first category",
+"t": "Above the heading of the first category of the budget",
 "ok": false
 }
 ]
@@ -523,15 +523,15 @@
 "ok": true
 },
 {
-"t": "Type zero over the line's total, and over the grand total at the bottom",
+"t": "Type zero over the line's total, and then over the grand total at the bottom of the sheet",
 "ok": false
 },
 {
-"t": "Delete the Settings sheet, so that the item is no longer listed in the file",
+"t": "Delete the Settings sheet, so that the item is no longer listed anywhere in the file",
 "ok": false
 },
 {
-"t": "Change the name of the line to \"not needed\", and leave its cost in the total",
+"t": "Change the name of the line to \"not needed\", and leave its cost in the total as it is",
 "ok": false
 }
 ]
@@ -579,11 +579,11 @@
 "ok": false
 },
 {
-"t": "Salaries for the clinic's doctors",
+"t": "Clinic staff salaries",
 "ok": false
 },
 {
-"t": "A new census every month",
+"t": "A monthly census",
 "ok": false
 }
 ]
@@ -601,15 +601,15 @@
 "ok": true
 },
 {
-"t": "Only the price of the tablets",
+"t": "Only the price of the tablets that the enumerators carry from house to house",
 "ok": false
 },
 {
-"t": "The salaries of the clinic's staff",
+"t": "The salaries of the clinic's staff during the weeks in which the census is done",
 "ok": false
 },
 {
-"t": "Nothing. The census has no cost",
+"t": "Nothing. The census has no lines of its own, and its cost is paid out of the reserve",
 "ok": false
 }
 ]

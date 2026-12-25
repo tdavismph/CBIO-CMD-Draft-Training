@@ -42,15 +42,15 @@
 "ok": true
 },
 {
-"t": "Staff are not important in this kind of project",
+"t": "The stipends in the example are set too low and would be doubled in a real project",
 "ok": false
 },
 {
-"t": "The calculator contains an error",
+"t": "The calculator counts the Leader Neighbors but leaves out the Trainers by mistake",
 "ok": false
 },
 {
-"t": "Volunteers buy their own tablets",
+"t": "The volunteers buy their own tablets and blood pressure machines with their stipends",
 "ok": false
 }
 ],
@@ -72,15 +72,15 @@
 "ok": true
 },
 {
-"t": "The same",
+"t": "About the same, because stipends and running costs are paid in every month",
 "ok": false
 },
 {
-"t": "Much more, because stipends double each year",
+"t": "Much more, because stipends double and the tablets are replaced each year",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Almost nothing, because the health service takes over all costs after one year",
 "ok": false
 }
 ],
@@ -211,15 +211,15 @@
 "ok": true
 },
 {
-"t": "The colour of the chart",
+"t": "The chart of cost categories, to see that stipends and staff are the largest group, as in the example for Ghana",
 "ok": false
 },
 {
-"t": "The date on your computer",
+"t": "The reserve, to see that the percentage is high enough to cover every cost that the budget may have left out",
 "ok": false
 },
 {
-"t": "Nothing. The total is all that matters",
+"t": "Nothing. The total is what the funder reads, so the numbers of staff and equipment behind it can be checked later",
 "ok": false
 }
 ],
@@ -241,15 +241,15 @@
 "ok": true
 },
 {
-"t": "Leave it out, since the calculator does not have it",
+"t": "Leave it out, since a cost that the calculator does not list is not needed",
 "ok": false
 },
 {
-"t": "Take the money from the reserve",
+"t": "Pay it from the reserve, which is there for anything the budget did not list",
 "ok": false
 },
 {
-"t": "Cancel the training",
+"t": "Drop the per diems, and ask the staff to meet their own costs on the days of the training",
 "ok": false
 }
 ],
@@ -271,15 +271,15 @@
 "ok": true
 },
 {
-"t": "Nothing. People can stay unconfirmed",
+"t": "Nothing. A raised result from the Promoter's meter is enough to diagnose diabetes",
 "ok": false
 },
 {
-"t": "Remove blood sugar testing from the clinic",
+"t": "Switch off blood sugar testing, since a test that insurance does not pay cannot be used",
 "ok": false
 },
 {
-"t": "Ask volunteers to confirm diabetes at home",
+"t": "Ask the Leader Neighbors to confirm diabetes at home with a second test from the meter",
 "ok": false
 }
 ],
@@ -301,15 +301,15 @@
 "ok": true
 },
 {
-"t": "Stipends paid to Trainers by the project",
+"t": "The stipends and transport allowance the project pays to Trainers",
 "ok": false
 },
 {
-"t": "Tablets bought by the project",
+"t": "The tablets the project buys for the Leader Neighbors",
 "ok": false
 },
 {
-"t": "Enumerators hired for the census",
+"t": "The enumerators the project hires and trains for the census",
 "ok": false
 }
 ],
@@ -414,15 +414,15 @@
 "ok": true
 },
 {
-"t": "About half",
+"t": "A little over one half",
 "ok": false
 },
 {
-"t": "About one third",
+"t": "A little under one third",
 "ok": false
 },
 {
-"t": "All of it",
+"t": "All of it, with nothing in year 2",
 "ok": false
 }
 ],
@@ -484,15 +484,15 @@
 "ok": true
 },
 {
-"t": "A Care Group of 10 Leader Neighbors, with the Trainer's hours checked",
+"t": "A Care Group of 10 Leader Neighbors, once the Trainer's hours have been checked and still fit",
 "ok": false
 },
 {
-"t": "An area that is somewhat smaller and fully served",
+"t": "An area that is somewhat smaller, in which every household is still fully served",
 "ok": false
 },
 {
-"t": "A local price for tablets that is lower than the example",
+"t": "A local quotation for tablets that is lower than the placeholder price in the example",
 "ok": false
 }
 ],
@@ -514,15 +514,15 @@
 "ok": true
 },
 {
-"t": "Smaller areas have higher prices",
+"t": "Prices are higher in a smaller area: for tablets, stipends, training and local transport",
 "ok": false
 },
 {
-"t": "The calculator adds a penalty for small projects",
+"t": "The reserve grows as the area shrinks: the calculator adds a larger percentage to small projects",
 "ok": false
 },
 {
-"t": "Leader Neighbors in small areas are paid more",
+"t": "Stipends rise in a smaller area: each Leader Neighbor is paid more for visiting fewer households",
 "ok": false
 }
 ],
@@ -544,7 +544,7 @@
 "ok": true
 },
 {
-"t": "It doubles",
+"t": "It roughly doubles",
 "ok": false
 },
 {
@@ -574,15 +574,15 @@
 "ok": true
 },
 {
-"t": "As the first cut to make, without discussion",
+"t": "As the first cut to make, which the coordinator can decide alone to save 7 percent",
 "ok": false
 },
 {
-"t": "As a false saving, because it breaks the limit of 15",
+"t": "As a false saving like the others, because it breaks the limit of 15 households on a monthly list",
 "ok": false
 },
 {
-"t": "As impossible, because the calculator does not allow it",
+"t": "As impossible, because the calculator has no switch that turns blood sugar testing off",
 "ok": false
 }
 ],
@@ -604,15 +604,15 @@
 "ok": true
 },
 {
-"t": "The placeholder prices",
+"t": "The study visit for staff, which cannot be replaced by advice given at a distance",
 "ok": false
 },
 {
-"t": "The number of scenarios tested",
+"t": "The size of the area, which has to stay as it was first planned whatever the funding",
 "ok": false
 },
 {
-"t": "The colour of the T-shirts",
+"t": "The placeholder prices in the calculator, which no local quotation is allowed to replace",
 "ok": false
 }
 ],
@@ -746,15 +746,15 @@
 "ok": true
 },
 {
-"t": "Below the grand total, at the foot of the sheet",
+"t": "Below the grand total, at the very foot of the Budget sheet",
 "ok": false
 },
 {
-"t": "On the Settings sheet, under the last setting",
+"t": "On the Settings sheet, under the last setting in the list",
 "ok": false
 },
 {
-"t": "Above the heading of the first category",
+"t": "Above the heading of the first category of the budget",
 "ok": false
 }
 ],
@@ -776,15 +776,15 @@
 "ok": true
 },
 {
-"t": "Type zero over the line's total, and over the grand total at the bottom",
+"t": "Type zero over the line's total, and then over the grand total at the bottom of the sheet",
 "ok": false
 },
 {
-"t": "Delete the Settings sheet, so that the item is no longer listed in the file",
+"t": "Delete the Settings sheet, so that the item is no longer listed anywhere in the file",
 "ok": false
 },
 {
-"t": "Change the name of the line to \"not needed\", and leave its cost in the total",
+"t": "Change the name of the line to \"not needed\", and leave its cost in the total as it is",
 "ok": false
 }
 ],
@@ -840,11 +840,11 @@
 "ok": false
 },
 {
-"t": "Salaries for the clinic's doctors",
+"t": "Clinic staff salaries",
 "ok": false
 },
 {
-"t": "A new census every month",
+"t": "A monthly census",
 "ok": false
 }
 ],
@@ -866,15 +866,15 @@
 "ok": true
 },
 {
-"t": "Only the price of the tablets",
+"t": "Only the price of the tablets that the enumerators carry from house to house",
 "ok": false
 },
 {
-"t": "The salaries of the clinic's staff",
+"t": "The salaries of the clinic's staff during the weeks in which the census is done",
 "ok": false
 },
 {
-"t": "Nothing. The census has no cost",
+"t": "Nothing. The census has no lines of its own, and its cost is paid out of the reserve",
 "ok": false
 }
 ],

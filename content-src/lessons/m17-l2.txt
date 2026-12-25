@@ -142,9 +142,9 @@ CALC[17.3]: Three checklists. First: 40 yes, 10 no. Second: 28 yes, 14 no, 8 tha
 ! First: 40 / 50 = 80 percent. Second: 28 / 42 = 67 percent. The eight steps that did not apply are left out. Third: 34 / 40 = 85 percent.
 MCQ[17.3]: A checklist has 27 yes, 9 no and 14 that did not apply. A new Trainer writes 54 percent. What did she do wrong?
 + She divided by all 50 steps. The score is 27 / 36, which is 75 percent
-- Nothing. The score is 54 percent
-- She should have counted the steps that did not apply as yes
-- She should have divided 27 by 9
+- Nothing. The score is 27 / 50, which is 54 percent, as she wrote
+- She left out 14 steps. Those that did not apply are counted as yes
+- She used the wrong sum. The score is 27 divided by the 9 no answers
 ! Steps that do not apply are left out of the sum.
 
 == practice | Practice: give the feedback
@@ -179,9 +179,9 @@ MCQ[17.5]: Which finding calls for teaching the whole Care Group again?
 ! A gap shared by most workers is a gap in training. A gap in one worker calls for coaching.
 MCQ[17.5]: What should the Trainer do about Leader Neighbor 6?
 + Coach her, pair her with 1 or 2, and observe her again in four weeks
-- Ask her neighbors to choose someone else in her place
-- Leave her alone, since she gives her time freely
-- Wait and see whether her score is better in six months
+- Ask her neighbors to choose someone else to visit in her place
+- Leave her alone, since she is a volunteer and gives her time freely
+- Wait and see whether her score is any better at the check in six months
 ! Below target, a worker is observed again after four weeks. Pairing with a stronger worker helps.
 CALC[17.5]: How many of the six checklists reached 70 percent or more, as a percentage of all six?
 ? Checklists at target = 50 ~ 0.5 | percent
@@ -221,16 +221,16 @@ BLANK[17.3]: What score should each worker reach on each checklist, according to
 
 MCQ[17.3]: Why are steps that did not apply left out of the score?
 + A worker cannot be marked down for something that did not arise
-- To make the arithmetic shorter for the supervisor
-- So that every worker can reach 100 percent
-- Because the checklist counts each of them as a "no"
+- To make the arithmetic shorter and quicker for the supervisor
+- So that every worker is able to reach a score of 100 percent
+- Because the checklist already counts each of them as a "no" answer
 ! Only steps that could be answered yes or no are counted.
 
 MCQ[17.3]: A Leader Neighbor scores 88 percent, and did not ask about warning signs. What should her Trainer conclude?
 + The score is good and the visit was unsafe. That step is coached at once
-- The score is above target, so nothing needs to be said
-- The checklist is wrong and should not be used
-- She should be replaced before her next visit
+- The score is above target, so nothing needs to be said about that one step
+- The checklist is wrong to give such a score, and it should not be used again
+- She is careless, and must be replaced before she makes another visit
 ! The steps do not all weigh the same. Read the steps, not only the total.
 
 BLANK[17.4]: Where and when is feedback given?
@@ -239,8 +239,8 @@ BLANK[17.4]: Where and when is feedback given?
 
 MCQ[17.4]: How does the feedback conversation begin?
 + With what the worker did well, point by point
-- With the score, as a percentage
-- With the most serious mistake
+- With the score, and how far it is from the target
+- With the most serious mistake, so that it is not forgotten
 - With a warning about the next observation
 ! Then ask her how she thinks it went. Most workers name their own weak points.
 
@@ -257,37 +257,37 @@ MCQ[17.4]: Which is the most useful praise?
 
 MCQ[17.4]: How does the feedback conversation end?
 + She says what she will work on, and names again what she did well
-- The supervisor reads the list of faults once more
-- She signs the checklist, and a warning if below target
+- The supervisor reads the list of faults once more, so that none is forgotten
+- She signs the checklist, and also a warning if she is below target
 - The supervisor says when the stipend will be reviewed
 ! It ends with a commitment and on a strong point.
 
 MCQ[17.5]: Five of six workers miss the same step on the checklist. What does this suggest?
 + A gap in training or in the system, to be addressed for the whole group
-- Five careless workers, who each need a warning
-- A fault in the one worker who did not miss it
-- Nothing that a supervisor can act on
+- Five careless workers, who each need a warning from their Trainer
+- Five separate weaknesses, to be coached one worker at a time
+- A chance result, which will most likely right itself next quarter
 ! Shared gaps need training. Individual gaps need coaching.
 
 MCQ[17.6]: What does the observer do during the visit?
 + Sits to one side, stays silent, and answers each step
-- Corrects each mistake at once, as it happens
-- Takes over the visit if the worker falters
-- Talks with the neighbors about the worker
+- Corrects each mistake at once, while the family is there
+- Takes over the visit herself if the worker falters
+- Talks quietly with the neighbors about the worker
 ! The observer does not interrupt or comment. She steps in only if someone could be harmed.
 
 MCQ[17.6]: When does the observer step in during a visit?
 + When a warning sign is being missed, or harmful advice is about to be given
-- Whenever a step is done in the wrong order
-- When the visit is taking longer than planned
-- Never, whatever happens in the house
+- Whenever a step of the checklist is left out or done in the wrong order
+- When the visit is taking much longer than planned, and other visits are waiting
+- Never, whatever happens in the house, since the manual forbids any interruption
 ! The person's safety comes before the observation. She steps in quietly, and they talk afterward.
 
 MCQ[17.6]: Before the visit begins, what does the observer do?
 + Tells the worker what she will do, and asks the family whether she may stay
 - Waits outside the door, so the family does not know she is there
-- Tells the family that the worker is being tested today
-- Opens the person's record and reads out the last readings
+- Tells the family that the worker is being tested today, and may make mistakes
+- Opens the person's record, and reads out the last readings to the family
 ! The worker and the family both know why the observer is there. Readings are private.
 
 == jobaid | Job aid

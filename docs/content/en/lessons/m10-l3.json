@@ -544,11 +544,11 @@
 "ok": true
 },
 {
-"t": "Nothing changes, since the sample is the same size",
+"t": "Nothing changes in the plan, since the sample is the same size",
 "ok": false
 },
 {
-"t": "Fewer interviewers are needed, since each walks further",
+"t": "Fewer interviewers are needed, since each one walks further in a day",
 "ok": false
 },
 {
@@ -570,15 +570,15 @@
 "ok": true
 },
 {
-"t": "The interviews are longer in a random sample",
+"t": "The interviews take longer when the sample is random",
 "ok": false
 },
 {
-"t": "The interviewers walk more slowly on their own",
+"t": "The interviewers walk more slowly when they work alone",
 "ok": false
 },
 {
-"t": "It needs more places than the area has",
+"t": "A random sample needs more interviews than a cluster sample",
 "ok": false
 }
 ]
@@ -596,15 +596,15 @@
 "ok": true
 },
 {
-"t": "The manager's estimate, from experience",
+"t": "The manager's estimate, from her experience of other surveys",
 "ok": false
 },
 {
-"t": "The report of another country's survey",
+"t": "The published report of a survey in another country",
 "ok": false
 },
 {
-"t": "The figures in the funder's template",
+"t": "The figures printed in the funder's planning template",
 "ok": false
 }
 ]
@@ -664,7 +664,7 @@
 "ok": true
 },
 {
-"t": "The color of the forms",
+"t": "The number of questions in the survey",
 "ok": false
 },
 {
@@ -672,7 +672,7 @@
 "ok": false
 },
 {
-"t": "The names of the donors",
+"t": "The names of the people to interview",
 "ok": false
 }
 ]

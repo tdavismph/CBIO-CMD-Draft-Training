@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "Stop reporting the figures, to avoid a conflict with the district that could end the project",
+"t": "Stop reporting the figures to the district for the first year, to avoid a conflict with the officer that could end the whole project before it has begun",
 "ok": false
 },
 {
-"t": "Send the figures to a newspaper, so that the district is forced to accept them",
+"t": "Send the figures to a newspaper and to the funder, so that the district is forced to accept them and to act on what they show",
 "ok": false
 },
 {
-"t": "Lower the figures until they match the clinics' records",
+"t": "Lower the figures until they are close to the clinics' records, and report the lower figures to the district and to the community",
 "ok": false
 }
 ]
@@ -294,15 +294,15 @@
 "ok": true
 },
 {
-"t": "To send it a copy of the final report",
+"t": "To send it a copy of each report, and a copy of the final report with all the figures when the project ends",
 "ok": false
 },
 {
-"t": "To ask it for vehicles and nothing else",
+"t": "To ask it for nurses, vehicles and medicines as they are needed, and to thank it in public for each one",
 "ok": false
 },
 {
-"t": "To inform it once the census is finished",
+"t": "To inform it once the census is finished, present the figures to its officers and ask them to accept the plan",
 "ok": false
 }
 ]
@@ -495,15 +495,15 @@
 "ok": true
 },
 {
-"t": "It will then pay every cost of the project",
+"t": "It will then pay every cost of the project, from stipends and equipment to the census and the surveys",
 "ok": false
 },
 {
-"t": "It will carry out the census for the project",
+"t": "It will carry out the census and the home visits with its own nurses, so that the project needs no volunteers of its own",
 "ok": false
 },
 {
-"t": "It is the only body allowed to visit households",
+"t": "It is the only body that is allowed to visit households, measure blood pressure or keep a list of people",
 "ok": false
 }
 ]
@@ -521,15 +521,15 @@
 "ok": true
 },
 {
-"t": "The menu for the training lunch",
+"t": "The design of the certificate for volunteers, and the date on which the certificates will be handed out to them",
 "ok": false
 },
 {
-"t": "The brand of tablet the project will buy",
+"t": "The brand of tablet the project will buy, and the shop from which the tablets will be ordered",
 "ok": false
 },
 {
-"t": "The names of the funder's staff",
+"t": "The date of the celebration at the end of the project, and who from the district will be invited",
 "ok": false
 }
 ]
@@ -547,15 +547,15 @@
 "ok": true
 },
 {
-"t": "The enumerators",
+"t": "The enumerators, who take the first readings at the census",
 "ok": false
 },
 {
-"t": "The Leader Neighbors",
+"t": "The Leader Neighbors, since they apply the rules on every home visit",
 "ok": false
 },
 {
-"t": "Nobody. The app's rules need no review",
+"t": "Nobody, because the rules built into the app are already correct",
 "ok": false
 }
 ]
@@ -573,15 +573,15 @@
 "ok": true
 },
 {
-"t": "The name and reading of every person",
+"t": "The name, address and latest reading of every adult measured, so that clinics can find them",
 "ok": false
 },
 {
-"t": "Nothing at all",
+"t": "Nothing at all, since the law on personal data forbids a project to share any figure with others",
 "ok": false
 },
 {
-"t": "Photographs of each household",
+"t": "A full copy of the Register every month, with each household, each visit and each referral in it",
 "ok": false
 }
 ]
@@ -599,15 +599,15 @@
 "ok": true
 },
 {
-"t": "It stopped counting until the health service agreed",
+"t": "It stopped its count of deaths until the health service agreed that the method could be trusted",
 "ok": false
 },
 {
-"t": "It published the figures without the health service",
+"t": "It published its figures in the newspapers, so that the health service was pressed to accept them",
 "ok": false
 },
 {
-"t": "It lowered its figures to match the clinic records",
+"t": "It lowered its figures to match the district's records, and reported the gap only to its funder",
 "ok": false
 }
 ]
@@ -649,15 +649,15 @@
 "ok": true
 },
 {
-"t": "Accept it, because the fee is small",
+"t": "Accept it, because the fee is small and the clinic has a real need that the project cannot meet",
 "ok": false
 },
 {
-"t": "Accept it, but charge only people from other areas",
+"t": "Accept it, but ask the clinic to charge the fee only to patients who come from outside the project area",
 "ok": false
 },
 {
-"t": "Accept it for the first year",
+"t": "Accept it for the first year, and ask the district to pay for the clerk from the second year on",
 "ok": false
 }
 ]
@@ -678,15 +678,15 @@
 "ok": true
 },
 {
-"t": "\"The district will support the project\"",
+"t": "\"The district will support the project with staff whenever it can\"",
 "ok": false
 },
 {
-"t": "\"The district is happy about the project\"",
+"t": "\"The district is happy with the project and will say so in public\"",
 "ok": false
 },
 {
-"t": "\"The district may help if it can\"",
+"t": "\"The district may lend some nurses if its clinics are not too busy\"",
 "ok": false
 }
 ]
@@ -711,11 +711,11 @@
 "ok": false
 },
 {
-"t": "Because funders forbid yearly costs",
+"t": "Because funders forbid a grant to pay any yearly cost",
 "ok": false
 },
 {
-"t": "Because yearly budgets are always larger",
+"t": "Because a yearly budget is always larger than a grant",
 "ok": false
 }
 ]
@@ -736,15 +736,15 @@
 "ok": true
 },
 {
-"t": "The halls may be too large",
+"t": "The halls of the congregations may be too small for the Care Group meetings",
 "ok": false
 },
 {
-"t": "The volunteers may measure too many people",
+"t": "The equipment depends on the project and its funders, who pay for it only once",
 "ok": false
 },
 {
-"t": "The census may finish early",
+"t": "The census depends on enumerators, who may finish their work sooner than planned",
 "ok": false
 }
 ]

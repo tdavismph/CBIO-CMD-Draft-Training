@@ -22,10 +22,10 @@ V: icon | question
 C: She missed two meetings.
 N: First, try a question. It is fine to get it wrong.
 One of your Leader Neighbors has missed two meetings. What do you do? Tap one answer.
-The first answer is: visit her at home and ask how she is. The second answer is: take her name off the list.
+The first answer is: visit her at home and ask how she is. The second answer is: take her name off the list of the group.
 MCQ[15.13]: One of your Leader Neighbors has missed two meetings. What do you do?
 + {houses} Visit her at home and ask how she is
-- {cross} Take her name off the list
+- {cross} Take her name off the list of the group
 ! Visit her. She may be sick, or her tablet may have failed. And her neighbors may have had no visits and no lesson.
 
 == teach | The first meeting: the lesson
@@ -61,11 +61,11 @@ V: icon | question
 C: A low number.
 N: Here is a question.
 Your page shows that one Leader Neighbor has done only two visits this month. Her tablet last connected thirty days ago. What do you do first? Tap one answer.
-The first answer is: tell the nurse that she is not working. The second answer is: phone her or go to see her. The third answer is: nothing.
+The first answer is: tell the nurse that she is not working. The second answer is: phone her or go to see her. The third answer is: wait for the next meeting.
 MCQ[15.13]: A Leader Neighbor shows two visits this month, and her tablet last connected thirty days ago. What do you do first?
 + {phone} Phone her or go to see her
 - {nurse} Tell the nurse that she is not working
-- {cross} Nothing
+- {cross} Wait for the next meeting
 ! Find out first. She may have made her visits, and her tablet has not sent them. Or something may be wrong.
 
 == teach | When a Leader Neighbor is absent
@@ -103,11 +103,11 @@ V: icon | question
 C: After you watch a visit.
 N: Here is a question.
 You watched a home visit. The Leader Neighbor took the blood pressure while the man was talking. When do you tell her? Tap one answer.
-The first answer is: at once, in front of the family. The second answer is: afterward, alone, after you say what went well. The third answer is: never.
+The first answer is: at once, in front of the man and all his family. The second answer is: afterward, alone, after you say what went well. The third answer is: never. She will learn it by herself.
 MCQ[15.13]: A Leader Neighbor took the blood pressure while the man was talking. When do you tell her?
 + {handshake} Afterward, alone, after you say what went well
-- {warning} At once, in front of the family
-- {cross} Never
+- {warning} At once, in front of the man and all his family
+- {cross} Never. She will learn it by herself
 ! Afterward and alone, after praise. Then practise it together. The family must keep its respect for her.
 
 == teach | An honest report
@@ -134,15 +134,15 @@ V: icon | question
 C: Three homes not reached.
 N: Here are two questions.
 A Leader Neighbor tells you she did not reach three of her homes this month. What do you say? Tap one answer.
-The first answer is: you have failed. The second answer is: record that you reached them all. The third answer is: thank you for telling me. Which three, and why?
+The first answer is: you have failed. You must work harder. The second answer is: record that you reached them all. No one will know. The third answer is: thank you for telling me. Which three, and why?
 MCQ[15.13]: A Leader Neighbor tells you she did not reach three of her homes. What do you say?
 + {listen} Thank you for telling me. Which three, and why?
-- {warning} You have failed
-- {register} Record that you reached them all
+- {warning} You have failed. You must work harder
+- {register} Record that you reached them all. No one will know
 ! Thank her, and ask which and why. Now you can help her reach them.
 MCQ[15.12]: At the first meeting of the month, what must every Leader Neighbor do before she leaves?
 + {group} Practise teaching the lesson once
-- {sun} Sign a paper
+- {sun} Listen to the whole lesson again
 ! Within two weeks she will teach it alone.
 
 == whatif | What if?
@@ -160,32 +160,32 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[15.12]: What is the first meeting of the month for?
 + {flipchart} Teaching the new lesson
-- {money} Counting money
+- {money} Paying out the stipend
 ! You teach it with the same eight steps, and every Leader Neighbor practises teaching it.
 
 MCQ[15.12]: What is the second meeting of the month for?
 + {clinic} Going through every open referral, and the problems of the month
-- {sun} Resting
+- {sun} Teaching the same lesson again, for those who missed it the first time
 ! No referral should be forgotten.
 
 MCQ[15.12]: What do you do on your tablet after each meeting?
 + {register} Record who came, and check that every tablet has connected
-- {cross} Nothing
+- {cross} Nothing. The tablets send the records by themselves at home
 ! The records reach you and the nurse only when the tablets connect.
 
 MCQ[15.13]: A Leader Neighbor misses one meeting. What do you do?
 + {phone} Phone her, and teach her the lesson soon
-- {cross} Nothing
+- {cross} Wait, and see if she comes to the next one
 ! Her group should not miss the lesson.
 
 MCQ[15.13]: Why do you visit a Leader Neighbor who has missed two meetings?
 + {listen} To ask how she is and what is making it hard
-- {warning} To scold her
+- {warning} To scold her, so that she comes next time
 ! Go to ask, not to scold. Then look for a way together.
 
 MCQ[15.13]: How many Leader Neighbors do you go with between meetings?
 + {houses} Two to four
-- {cross} None
+- {cross} None at all
 ! Two to four each time. In the first month, every one of them on her first visits.
 
 MCQ[15.13]: What do you say first after you watch a Leader Neighbor?
@@ -205,7 +205,7 @@ MCQ[15.13]: While you watch a visit, the Leader Neighbor is about to tell a man 
 
 MCQ[15.13]: What helps Leader Neighbors stay in the work?
 + {heart} They feel part of a group, valued, and see that their work helps
-- {warning} They are afraid of you
+- {warning} They are afraid of you, and of losing their place in the group
 ! Friendly meetings, real thanks, and good news about their work.
 
 == jobaid | Well done

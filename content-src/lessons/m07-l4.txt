@@ -173,9 +173,9 @@ CALC[7.8|M]: A project has 1,920 households and 16 enumerators working in 8 pair
 ! 1,920 / 10 = 192 shifts. 192 x 1.1 = 211.2, rounded up to 212. 212 / 8 pairs = 26.5, rounded up to 27 shifts each. Eight pairs at one supervisor for every two is 4.
 MCQ[7.8|M]: After a week, the Register's table shows that one pair's blood pressure readings end in 0 four times in ten. The other pairs are near one in ten. What should the supervisor do first?
 + Go out with that pair, watch them take readings, and see whether numbers are being rounded or written without reading the screen
-- Praise the pair for neat figures
-- Delete all of the pair's households
-- Wait until the end of the census and compare again
+- Praise the pair in front of the others, because figures that end in 0 show that they take care to record neat and tidy readings
+- Delete all of that pair's households from the Register at once, and send another pair to do every one of them again from the start
+- Wait until the end of the census, compare the pairs again, and act only if that pair's readings still end in 0 more often than the others
 ! Readings that end in 0 far more often than one in ten mean that someone is rounding. Watch the pair the same week, correct the method, and decide with the coordinator whether some adults need to be measured again.
 FLIP[7.1]: Recall Module 7. Say each answer aloud before you turn the card.
 A house is missing from the map. What follows? => It is likely to be missing from the census, the visit lists and every result the project reports => So the map is checked against the census records and corrected.
@@ -211,16 +211,16 @@ BLANK[7.7]: Where do houses that need another visit appear in the Register?
 
 MCQ[7.7]: What happens in the Register when a household is recorded outside the red line?
 + It is labelled "Outside the project area: ask the supervisor", and it can still be recorded
-- The tablet refuses to save it
-- It is deleted at the end of the day
-- It is given to the nearest Leader Neighbor
+- The tablet refuses to save it, and the pair must go on to the next door inside the line
+- It is saved like any other household, and then deleted from the tablet at the end of the day
+- It is saved, and passed to the Leader Neighbor whose Neighbor Group lies nearest to it
 ! The Register warns. The supervisor decides.
 
 MCQ[7.7]: Which doors does a pair record?
 + Every door visited, with what was found
-- Only doors where an interview was completed
-- Only doors where someone has high blood pressure
-- Only doors where an adult aged 35 or older lives
+- Doors where the interview was completed
+- Homes where someone has a raised reading
+- Every door with an adult aged 35 or older
 ! Nobody home, a refusal and a vacant building are all recorded, so that no door is counted as missed.
 
 CALC[7.8|M]: A project has 960 households and 5 pairs of enumerators. A pair completes about 10 households in a 3-hour shift. Add one tenth more shifts for return visits, and round up.
@@ -230,37 +230,37 @@ CALC[7.8|M]: A project has 960 households and 5 pairs of enumerators. A pair com
 
 MCQ[7.8|M]: Why does a census that measures need more shifts than a census that only lists?
 + Each adult measured must rest, have two readings, and have height and waist taken
-- Tablets are slower than paper
-- Measured households must be visited twice by rule
-- Enumerators who measure work shorter weeks
+- A census that measures is recorded on tablets, and tablets are slower than paper forms
+- Each household where someone is measured must be visited a second time, by rule
+- Enumerators who take measurements are allowed to work fewer shifts in each week
 ! A household with two adults aged 35 or older can take half an hour. The plan uses an average of 18 minutes a household. Test the pace before fixing the dates.
 
 MCQ[7.8|M]: When should the supervisor review the census records?
 + By the end of each day
-- Once, when the census is finished
-- Once a week
+- At the end of the census
+- At the end of each week
 - Only when a pair asks
 ! Mistakes are cheapest to correct on the day they are made, while the pair is still nearby.
 
 MCQ[7.8]: In the Register's table for each pair, what do many readings ending in 0 suggest?
 + Numbers are being rounded, or written without reading the screen
-- The machines are of high quality
-- The people measured are healthier
-- The pair is working fast
+- The pair's machine is of high quality and gives exact figures
+- The people this pair measured are healthier than the others
+- The pair is working fast and finishing more households
 ! Readings ending in 0 should be about one in ten.
 
 MCQ[7.8]: The Register shows that only 55 of every 100 adults aged 35 or older listed so far have been measured. What does the coordinator need to find out first?
 + Whether the others were out or refused, because the answer decides what to change
-- Which pair is slowest
-- Whether the tablets are charged
-- Nothing. Fifty-five in a hundred is enough
+- Which pair has measured the fewest adults, so that this pair can be replaced
+- Whether every tablet was fully charged at the start of each of the shifts
+- Nothing. Fifty-five in every hundred is enough to describe all the adults of the area
 ! If adults are out, change the hours and make the call-backs. If they refuse, ask the leaders to explain the project again.
 
 MCQ[7.9]: By what are the Neighbor Groups balanced when the Register proposes them?
 + By the number of adults aged 35 or older in each group
-- By the number of buildings
-- By the size of the area in square metres
-- By the number of children
+- By the number of households in each group
+- By the size of the area that each group covers
+- By the number of children under 18 in each group
 ! Adults aged 35 or older are the people the Leader Neighbor will follow, so the work is shared most evenly this way.
 
 MCQ[7.9]: A Leader Neighbor adds a new household in the Register. What happens next?
@@ -276,9 +276,9 @@ BLANK[7.9]: Complete the sentence.
 
 MCQ[7.9]: Who chooses the Leader Neighbor of a Neighbor Group in the Ghana project?
 + The members of the group, from the adults aged 35 or older who live in it
-- The Survey supervisor, from the enumerators
-- The clinic, from its patients
-- The Register, at random
+- The Survey supervisor, from the enumerators who did the census in that group
+- The clinic, from its patients with high blood pressure who live in the group
+- The Administrator, from the adults aged 35 or older listed at the census
 ! The group chooses. The Administrator records the choice.
 
 == jobaid | Job aid

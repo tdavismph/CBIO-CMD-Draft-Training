@@ -60,11 +60,11 @@
 "ok": false
 },
 {
-"t": "A larger meeting, with more leaders present",
+"t": "A larger meeting, with more leaders and clinic staff present",
 "ok": false
 },
 {
-"t": "A second census, to find the people again",
+"t": "A second census, to find the people with raised readings",
 "ok": false
 }
 ]
@@ -324,15 +324,15 @@
 "ok": true
 },
 {
-"t": "\"Improve the health of adults in all parts of the project area by the end of the year\"",
+"t": "\"Improve the health of adults aged 35 or older in all parts of the project area by the end of the first year\"",
 "ok": false
 },
 {
-"t": "\"Care for high blood pressure will be strengthened in all Neighbor Groups during the first twelve months\"",
+"t": "\"Care for high blood pressure will be strengthened in all Neighbor Groups during the first twelve months of visits\"",
 "ok": false
 },
 {
-"t": "\"Leader Neighbors should try to measure as many adults as they can, as soon as they can\"",
+"t": "\"Leader Neighbors should try to measure as many adults aged 35 or older as they can, as soon as they are able\"",
 "ok": false
 }
 ]
@@ -521,7 +521,7 @@
 "ok": false
 },
 {
-"t": "The map legend",
+"t": "The list of landmarks on the map",
 "ok": false
 }
 ]
@@ -539,15 +539,15 @@
 "ok": true
 },
 {
-"t": "As a single word or a short title, so that it is easy to remember",
+"t": "As a single word or a short title, so that staff and volunteers can easily remember it",
 "ok": false
 },
 {
-"t": "As a question that the team will try to answer by the end of the year",
+"t": "As a question that the team will try to answer with the community by the end of the year",
 "ok": false
 },
 {
-"t": "As a sentence without numbers or dates, so that the plan stays flexible",
+"t": "As a sentence without numbers or dates, so that the plan can stay flexible",
 "ok": false
 }
 ]
@@ -628,15 +628,15 @@
 "ok": true
 },
 {
-"t": "The tablets are delivered only in March",
+"t": "The tablets for the census are delivered only in March, and they have to be returned to the supplier at Easter",
 "ok": false
 },
 {
-"t": "Blood pressure is lower in March",
+"t": "Blood pressure is lower in March than in other months, so readings taken then are the most accurate of the year",
 "ok": false
 },
 {
-"t": "The clinic is closed in February",
+"t": "The clinic is closed in February and again at Easter, so no referrals from the census could be seen at those times",
 "ok": false
 }
 ]
@@ -654,15 +654,15 @@
 "ok": true
 },
 {
-"t": "Funds only: what the funder and the organization give",
+"t": "Funds only: what the funder and the organization are able to give",
 "ok": false
 },
 {
-"t": "Vehicles, tablets and other equipment the project owns",
+"t": "Vehicles, tablets and the other equipment that the project already owns",
 "ok": false
 },
 {
-"t": "Only those items that appear in the funder's budget",
+"t": "Whatever appears as a line in the budget agreed with the funder",
 "ok": false
 }
 ]
@@ -680,11 +680,11 @@
 "ok": true
 },
 {
-"t": "A longer title, and a full sentence",
+"t": "A longer title, written as a full sentence",
 "ok": false
 },
 {
-"t": "The name of the funder and partner",
+"t": "The names of the funder and of the main partners",
 "ok": false
 },
 {

@@ -406,22 +406,22 @@
 "8.7"
 ],
 "q": "At the census, 30 of 300 people counted as having high blood pressure were under control. Two years later the records show 140 of 380. Which sentence should the report use?",
-"why": "The first gives the number, the \"out of\" and the percentage for both dates, and states the limit. The rise is 27 points, not 27 percent, and a before and after cannot prove the cause.",
+"why": "The best sentence gives the number, the \"out of\" and the percentage for both dates, and states the limit. The rise is 27 points, not 27 percent, and a before and after cannot prove the cause.",
 "opts": [
 {
 "t": "\"Control among adults counted as having high blood pressure rose from 30 of 300 (10 percent) at the census to 140 of 380 (37 percent) two years later. We cannot say how much of this change is due to the project.\"",
 "ok": true
 },
 {
-"t": "\"The project raised control by 27 percent.\"",
+"t": "\"The project raised control among adults counted as having high blood pressure by 27 percent in two years, from 10 percent at the census to 37 percent now. This rise is the result of the home visits.\"",
 "ok": false
 },
 {
-"t": "\"The project controlled the blood pressure of 140 people and prevented their strokes.\"",
+"t": "\"The project brought the blood pressure of 140 people under control in two years, up from 30 at the census. By doing so it prevented the strokes that these 140 people would otherwise have had.\"",
 "ok": false
 },
 {
-"t": "\"Control is now 37 percent, the best in the district.\"",
+"t": "\"Control among adults counted as having high blood pressure is now 37 percent, two years after the census. This is the best figure in the district, and other areas would reach it in the same way.\"",
 "ok": false
 }
 ]
@@ -439,15 +439,15 @@
 "ok": true
 },
 {
-"t": "The fall is too small to matter",
+"t": "The fall in the upper number is too small to matter for a person's health, so it is not worth reporting at all",
 "ok": false
 },
 {
-"t": "Counselling is not part of the project",
+"t": "Counselling is the work of the clinic and not of the project, so the fall has to be credited to the clinic's staff",
 "ok": false
 },
 {
-"t": "The upper number should not be averaged",
+"t": "The upper number of many people cannot be averaged, so the draft has to give each person's two readings one by one",
 "ok": false
 }
 ]
@@ -465,15 +465,15 @@
 "ok": true
 },
 {
-"t": "As six strokes that the project counted and prevented",
+"t": "As six strokes, heart attacks or cases of heart failure that the project counted in its records and prevented in this area over the two years",
 "ok": false
 },
 {
-"t": "As proof that deaths fell in the area",
+"t": "As proof that deaths and strokes fell in the area during the project, shown as a single figure with the range left out",
 "ok": false
 },
 {
-"t": "It should be hidden from the community",
+"t": "As a figure for the funder and the district only, kept out of what is shown to the community, who may misread a model",
 "ok": false
 }
 ]
@@ -531,15 +531,15 @@
 "ok": true
 },
 {
-"t": "Percentages are not allowed in reports",
+"t": "Percentages are not accepted in reports to the district or the funder",
 "ok": false
 },
 {
-"t": "Counts are easier to compare between areas",
+"t": "Counts are easier than percentages to compare between areas and years",
 "ok": false
 },
 {
-"t": "Funders do not understand percentages",
+"t": "A percentage is less exact than a count, and is often worked out wrongly by hand",
 "ok": false
 }
 ]
@@ -589,15 +589,15 @@
 "ok": true
 },
 {
-"t": "In the order of house numbers",
+"t": "In the order of house numbers, so that every Neighbor Group has the same wait",
 "ok": false
 },
 {
-"t": "Youngest first",
+"t": "Urgent referrals at once; then the newly confirmed; then people already diagnosed",
 "ok": false
 },
 {
-"t": "Those who ask most often first",
+"t": "People who ask most often first; then the oldest; then everyone else by age",
 "ok": false
 }
 ]
@@ -631,15 +631,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The average is under the limit",
+"t": "Nothing needs to change: the average list is under the limit of 15, and other Leader Neighbors have fewer households",
 "ok": false
 },
 {
-"t": "She should visit only the first 15 and ignore the rest",
+"t": "Tell her to visit the first 15 households every month, and to see the others only at the screening visits",
 "ok": false
 },
 {
-"t": "She should be replaced",
+"t": "Wait and see: if she falls behind after some months, replace her with a neighbor who has more free time",
 "ok": false
 }
 ]
@@ -673,15 +673,15 @@
 "ok": true
 },
 {
-"t": "That the project caused all of the change",
+"t": "That the project, and nothing else, caused all of the change that is seen",
 "ok": false
 },
 {
-"t": "That strokes and deaths fell",
+"t": "That strokes and deaths were counted and fell during the project",
 "ok": false
 },
 {
-"t": "That any other area would change in the same way",
+"t": "That any other area would change in the same way with the same work",
 "ok": false
 }
 ]
@@ -699,15 +699,15 @@
 "ok": true
 },
 {
-"t": "The first reading is always wrong",
+"t": "The first reading is taken by an enumerator and is always wrong, whoever is measured",
 "ok": false
 },
 {
-"t": "The second reading is always higher",
+"t": "The second reading is always higher than the first, which makes the project look more modest",
 "ok": false
 },
 {
-"t": "The Register cannot store first readings",
+"t": "The Register stores only the latest reading of a person, so the first one is lost after a month",
 "ok": false
 }
 ]
@@ -725,15 +725,15 @@
 "ok": true
 },
 {
-"t": "Because volunteers cannot measure blood pressure",
+"t": "Because Leader Neighbors are not allowed to measure blood pressure after the first year of visits",
 "ok": false
 },
 {
-"t": "Because the census must be done every year",
+"t": "Because the census of every household has to be done again each year, with new house numbers",
 "ok": false
 },
 {
-"t": "To give the enumerators more work",
+"t": "So that the enumerators stay employed until the end and can replace volunteers who stop",
 "ok": false
 }
 ]
@@ -751,15 +751,15 @@
 "ok": true
 },
 {
-"t": "\"No other factor could explain this change.\"",
+"t": "\"No factor other than the project could explain this change.\"",
 "ok": false
 },
 {
-"t": "\"The limits of this study are not worth listing.\"",
+"t": "\"The limits of this comparison are too small to be worth listing.\"",
 "ok": false
 },
 {
-"t": "\"Control rose in every household.\"",
+"t": "\"Control rose in every household that a Leader Neighbor visited.\"",
 "ok": false
 }
 ]

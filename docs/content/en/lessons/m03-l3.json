@@ -52,15 +52,15 @@
 "ok": true
 },
 {
-"t": "The ability to teach, since lessons can only be chosen after a census and a baseline",
+"t": "The ability to teach, since the lessons for Care Groups can only be chosen after a census and a baseline have been done",
 "ok": false
 },
 {
-"t": "Any contact with community leaders, since Care Groups are formed without asking them",
+"t": "Any contact with community leaders, since Care Groups are formed by the staff without asking the leaders of the community",
 "ok": false
 },
 {
-"t": "The chance to measure blood pressure at all, since volunteers cannot be trained to do it",
+"t": "The chance to measure blood pressure at all, since volunteers cannot be trained to use the machine until a census is done",
 "ok": false
 }
 ]
@@ -197,15 +197,15 @@
 "ok": true
 },
 {
-"t": "Care Groups first, with the census added in year four",
+"t": "Care Groups first, with the census and the baseline added in year four",
 "ok": false
 },
 {
-"t": "All parts together, in the first three months",
+"t": "All parts together, in every part of the town, in the first three months",
 "ok": false
 },
 {
-"t": "Screening days first, and the census after one year",
+"t": "Screening days at markets first, and the census of households after one year",
 "ok": false
 }
 ]
@@ -223,15 +223,15 @@
 "ok": true
 },
 {
-"t": "The CBIO foundation first, with a full census and community diagnosis, and no home visits until year two",
+"t": "The CBIO foundation first, with a full census and a community diagnosis in the first year, and no home visits until the second year",
 "ok": false
 },
 {
-"t": "A new clinic building first, since a building is the quickest result to show a donor",
+"t": "A new clinic building first, since a building is the quickest result to show a donor, and Care Groups when the funding is extended",
 "ok": false
 },
 {
-"t": "No project at all, because two years is too short for any sequence, even for an organization with experience",
+"t": "No project at all, because two years is too short for any sequence, even for an organization with long experience of Care Groups",
 "ok": false
 }
 ]
@@ -253,11 +253,11 @@
 "ok": false
 },
 {
-"t": "The CBIO foundation only for the first three years, with Care Groups after that",
+"t": "The CBIO foundation only for the first three years, with Care Groups added after that",
 "ok": false
 },
 {
-"t": "The CBIO foundation first, with the clinic left until the last year",
+"t": "The CBIO foundation first, with the clinic pathway left until the last year",
 "ok": false
 }
 ]
@@ -347,15 +347,15 @@
 "ok": true
 },
 {
-"t": "Census first, survey first, or hospital first",
+"t": "The census first, the survey first, or the hospital first",
 "ok": false
 },
 {
-"t": "Year one, year two, or year three",
+"t": "One block first, one town first, or the whole district at once",
 "ok": false
 },
 {
-"t": "Managers first, nurses first, or volunteers first",
+"t": "Managers trained first, nurses first, or volunteers first",
 "ok": false
 }
 ]
@@ -413,15 +413,15 @@
 "ok": true
 },
 {
-"t": "The program will have no list of households, and so it cannot tell who is missed",
+"t": "The program will have no list of households for a year or more, and so it cannot tell who is being missed",
 "ok": false
 },
 {
-"t": "Volunteers will be overworked in the first month, when all of them begin teaching at once",
+"t": "Volunteers will be overworked in the first month, when all of them begin teaching and measuring at once",
 "ok": false
 },
 {
-"t": "The health service will be left out until the census and the baseline are finished",
+"t": "The health service will be left out of the work until the census and the baseline are finished",
 "ok": false
 }
 ]
@@ -439,15 +439,15 @@
 "ok": true
 },
 {
-"t": "Any way to teach, since lessons need a census first",
+"t": "Any way to teach the households, since lessons can be chosen only after a census",
 "ok": false
 },
 {
-"t": "Any way to measure blood pressure in the households in groups",
+"t": "Any way to measure blood pressure in the households that are in the groups",
 "ok": false
 },
 {
-"t": "Any regular contact with the households that are in the groups",
+"t": "Any regular contact with the households that the volunteers have listed",
 "ok": false
 }
 ]
@@ -465,15 +465,15 @@
 "ok": true
 },
 {
-"t": "Care Groups first, with the census in the second year",
+"t": "Care Groups first: groups formed and volunteers trained in the first months, then lessons and visits, with the census in the second year",
 "ok": false
 },
 {
-"t": "The foundation first, with Care Groups after three years",
+"t": "The foundation first: census, baseline and community diagnosis in the first year, with Care Groups and home visits after three years",
 "ok": false
 },
 {
-"t": "No fixed order: each Leader Neighbor decides",
+"t": "No fixed order: each Leader Neighbor decides when to list her households, when to begin her lessons and when to start home visits",
 "ok": false
 }
 ]
@@ -491,15 +491,15 @@
 "ok": true
 },
 {
-"t": "After the first year, when the number of patients is known",
+"t": "After the first year, when the census is complete and the number of new patients is known",
 "ok": false
 },
 {
-"t": "Only at the end, when the project hands over",
+"t": "Only at the end, when the project hands over its patients and its records to the district health service",
 "ok": false
 },
 {
-"t": "It is not needed if volunteers are well trained",
+"t": "It is not needed at any stage if the volunteers are well trained to measure and to counsel",
 "ok": false
 }
 ]
@@ -517,15 +517,15 @@
 "ok": true
 },
 {
-"t": "Send all 400 to the clinic in the first week, so that nobody waits",
+"t": "Send all 400 to the clinic in the first week, so that nobody waits, and ask the clinic to open on extra days until every one of them has been seen",
 "ok": false
 },
 {
-"t": "Refer nobody until the clinic has hired more staff",
+"t": "Refer nobody until the clinic has hired more staff and can see every person with a raised reading within one month",
 "ok": false
 },
 {
-"t": "Ask the volunteers to start people on medicine while they wait",
+"t": "Ask the volunteers to start people on medicine while they wait, and send them to the clinic when a place becomes free in a later month",
 "ok": false
 }
 ]
@@ -551,7 +551,7 @@
 "ok": false
 },
 {
-"t": "Nothing, since a sequence cannot be changed once it has been chosen",
+"t": "Nothing, since a sequence cannot be changed once it has been chosen and begun",
 "ok": false
 }
 ]

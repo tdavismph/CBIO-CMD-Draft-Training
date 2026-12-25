@@ -29,9 +29,9 @@ N: Try this first.
 A nurse reports with pride that 250 adults in her area had their blood pressure checked last year. Is that a good result?
 MCQ[9.4]: A nurse reports that 250 adults had their blood pressure checked last year. Is that a good result?
 + It is impossible to say without knowing how many adults there are
-- Yes. 250 adults is a large number for one nurse in a year
+- Yes. 250 adults is a large number for one nurse to check in a year
 - No. 250 adults in a whole year is too few for any area
-- Yes, as long as it is more than in the year before
+- Yes, as long as it is more than she checked in the year before
 ! The manual asks of every count: out of what? If there are 250 adults aged 35 or older, it is every one. If there are 1,000, it is one adult in four.
 
 == teach | A number needs a whole to stand against
@@ -120,9 +120,9 @@ C: Strokes among adults in the area in a year
 ! Counts of work done are services provided. A share of those in need who were reached is coverage. A change in health itself is a health result.
 MCQ[9.5]: A team made 2,000 home visits this quarter, more than planned. Of the households on monthly lists, 55 percent were visited as planned. What does this show?
 + The work is being done, but it is not reaching all the households that need it
-- The program is a success, since more visits were made than planned
-- The census counted too many households
-- Coverage matters less when the number of visits is above the plan
+- The program is doing well, since more home visits were made than had been planned
+- The census counted too many households, so the plan was set too high
+- Coverage matters less in a quarter when the number of visits is above the plan
 ! Services provided and coverage answer different questions. Some households are being visited often and others not at all.
 
 == practice | Practice: fix the indicator
@@ -130,9 +130,9 @@ V: icon | clipboard
 N: Each of these indicators has a fault. Choose the best repair.
 MCQ[9.4]: "Number of people who attended a lesson on salt: 320." What is the best repair?
 + "Percentage of adults aged 35 or older who attended at least one group lesson on salt in the past six months"
-- "Number of people who attended a lesson on salt in the past six months: 320, which is a good result"
-- "Many adults attended one or more lessons on salt in the past six months"
-- "Lessons on salt were popular with adults in all Neighbor Groups this half-year"
+- "Number of people who attended a lesson on salt in the past six months: 320, which is a good result for the area"
+- "Many adults aged 35 or older attended one or more group lessons on salt in the past six months"
+- "Lessons on salt were popular with adults aged 35 or older in all Neighbor Groups in the past six months"
 ! The repair adds a denominator (adults aged 35 or older), an exact count (at least one lesson) and a period.
 MCQ[9.4]: "Percentage of patients who receive good follow-up." What is the main fault?
 + "Good" is vague. Two people would count it differently
@@ -142,9 +142,9 @@ MCQ[9.4]: "Percentage of patients who receive good follow-up." What is the main 
 ! Replace the vague word with something that can be counted, such as a home visit in each of the past three months.
 MCQ[9.4]: An indicator divides "people of any age with a blood pressure reading" by "adults aged 35 or older". The result is 108 percent. What went wrong?
 + The numerator and the denominator describe different groups
-- Many adults were measured twice
-- The census counted too many adults
-- Nothing. Coverage can pass 100 percent in a good year
+- Many of the adults were measured twice in the same year
+- The census counted too many adults aged 35 or older
+- Nothing is wrong. Coverage can pass 100 percent in a good year
 ! The people on top must be drawn from the same group as the people beneath. Younger adults who were measured do not belong in this numerator.
 CALC[9.4]: A register lists 1,400 adults aged 35 or older. The records show that 1,190 had a blood pressure reading in the past 12 months. What is the coverage?
 ? Coverage = 85 ~ 0.5 | percent
@@ -174,9 +174,9 @@ BLANK[9.4]: In a CBIO program, where does the denominator for most coverage indi
 ! The census counts everyone, so the program knows the whole group and not only those who came.
 MCQ[9.4]: The manual writes each indicator in three columns. What are they?
 + The indicator, the formula, and the source of the information
-- The name of the indicator, its cost, and the date
-- The Neighbor Group, the health worker, and the month
-- The target, the result, and the reason for a gap
+- The name of the indicator, its cost, and the date it was set
+- The Neighbor Group, the health worker, and the month of the report
+- The target, the result, and the reason for any gap between them
 ! Each indicator has a statement, a numerator over a denominator, and a named source for each number.
 CALC[9.4]: 225 of 300 people who needed a service received it. What is the coverage?
 ? Coverage = 75 ~ 0.5 | percent
@@ -195,7 +195,7 @@ MCQ[9.4]: Besides a percentage, what else do coverage records give a CBIO team?
 ! The manual notes that the same analysis shows who is missing, so that visits can be planned.
 MCQ[9.4]: What is a target?
 + The level the program aims to reach by a set date
-- The number of staff
+- The number of staff needed to do the work
 - The level measured before the program began
 - All the people who should receive a service
 ! An objective carries an indicator and a target, for example from 45 percent aware to 70 percent in eighteen months.
@@ -206,9 +206,9 @@ Percentage of people with high blood pressure who have it under control => Healt
 ! Services provided show whether the work is being done. Coverage shows whether it reaches everyone who needs it. Health results show whether health itself has changed.
 MCQ[9.5]: Why should a program document services provided and coverage as well as health results?
 + A rise in control is more believable when the services and the rise in coverage are shown beside it
-- Because health results cannot be measured at all, so services and coverage take their place
-- Because funders judge a report by its length, and services and coverage add tables to it
-- Because funders and ministries ignore health results, and ask only about services and coverage
+- Health results cannot be measured at all in any project, so services and coverage have to take their place
+- Funders judge a report by its length, and services and coverage add more tables to it
+- Funders and ministries ignore health results, and ask only about services and coverage
 ! Dr. Perry says plausibility is strengthened by measuring outputs and changes in coverage.
 MCQ[9.5]: The manual warns that data collection must not become "the tail that wags the dog". What does it mean?
 + Health workers should spend most of their time giving services, not reporting on them

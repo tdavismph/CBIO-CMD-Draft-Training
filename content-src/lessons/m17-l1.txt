@@ -27,9 +27,9 @@ N: Try this first.
 A Trainer goes with a Leader Neighbor on a home visit. She sees her take a blood pressure while the man sits with his legs crossed and goes on talking. The reading is high. What should the Trainer do first, once they have left the house?
 MCQ[17.1]: A Trainer saw a blood pressure taken with the man's legs crossed while he talked. What does she do first, after the visit?
 + Asks her to show how she takes a reading, and finds out what she was taught
-- Tells her that the Promoter will hear of this mistake
-- Corrects the reading on the tablet and says nothing
-- Marks the step "no" on her checklist and goes home
+- Tells her that the Promoter will hear of this mistake at their next meeting
+- Corrects the reading on the tablet herself, and says nothing more about it to her
+- Marks the step "no" on her checklist, and goes home without speaking of the visit
 ! The purpose of supervision is to help the worker do the work well. First find the cause. It may be a step she was never shown properly. The reading itself should be taken again.
 
 == teach | What supportive supervision is
@@ -137,9 +137,9 @@ B: Speaks of the worker's mistakes in front of the family
 ! Supportive supervision is planned, continuous, and aimed at helping the worker improve. It still checks the records.
 MCQ[17.1]: A Leader Neighbor is afraid of her Trainer. What is the most likely result?
 + She hides her problems, and they go unsolved
-- She works harder and better than before
-- She reports each mistake that she makes
-- Her readings become more accurate
+- She works harder and better than she did before
+- She reports each mistake as soon as she makes it
+- Her readings become more accurate with time
 ! Fear closes the conversation that supervision depends on. It can also tempt a volunteer to record what was not done.
 
 == practice | Practice: plan the month
@@ -154,14 +154,14 @@ CALC[17.2]: Seven Leader Neighbors: five accompanied once and two accompanied tw
 MCQ[17.2]: The next month, four of her seven Leader Neighbors are below target, and two new ones replace two who moved away. What should the Trainer tell her Promoter?
 + That the plan no longer fits her hours, and that she needs help with some visits
 - Nothing. She will accompany those who live near her, when time allows
-- That the new Leader Neighbors can wait until next quarter
-- That she will skip one Care Group meeting to free the hours
+- That the two new Leader Neighbors can wait for a visit until next quarter
+- That she will skip one Care Group meeting this month to free the hours
 ! Six workers needing extra support cannot fit into the hours left. An honest plan shows this before the month begins. The Promoter can accompany some herself, or pair each weaker one with a stronger neighbor.
 MCQ[17.2]: Which Leader Neighbors should be seen most often?
 + New ones, those with low scores, those far away, and those falling behind
-- The nearest ones, the oldest, and the friendliest
-- Those who ask, those who complain, and the leaders
-- Those with the best scores, as a reward
+- Those nearest her home, those she knows best, and those free in the mornings
+- Those who ask for a visit, those who complain, and those whom leaders name
+- Those with the best scores, as a reward, and those who never miss a meeting
 ! Supervision goes first where the need is greatest.
 
 == whatif | What if?
@@ -190,8 +190,8 @@ MCQ[17.1]: Which is a result of good supportive supervision?
 
 MCQ[17.1]: What are the two questions of supervision in the 2005 manual?
 + Are we doing the right things, and are we doing them right?
-- Who is to blame for it, and what is the penalty?
-- How much has been spent, and who has spent it?
+- Who is to blame for each fault, and what is the penalty for it?
+- How much has been spent this month, and who has spent it?
 - Who came late, and who was absent this month?
 ! The first is about the plan. The second is about quality.
 
@@ -201,9 +201,9 @@ BLANK[17.1]: What does the Care Groups manual say about surprise visits?
 
 MCQ[17.1]: Besides the records, what should a supervisor always try to see?
 + The worker at work, at a home visit or a group lesson
-- The worker's own home and family
-- The market, where families meet
-- The district office's figures
+- The worker's own home and family, to see how she lives
+- The market, where most of the families meet each week
+- The district office's figures for the same month
 ! Watching the work itself is the heart of supervision.
 
 MCQ[17.1]: Does supportive supervision mean that records are no longer checked?
@@ -215,9 +215,9 @@ MCQ[17.1]: Does supportive supervision mean that records are no longer checked?
 
 MCQ[17.1]: In the Ghana design, who is the first supervisor of a Leader Neighbor?
 + Her Leader Neighbor Trainer
-- The field coordinator
+- The project's field coordinator
 - The clinic's in-charge
-- The district director
+- The Promoter, who is a nurse
 ! The Trainer leads her Care Group, meets it twice a month, and goes with Leader Neighbors on home visits.
 
 MATCH[17.2]: Match each worker to how often she is observed with a scored checklist in the Ghana design.
@@ -235,9 +235,9 @@ MCQ[17.1]: A Leader Neighbor's tablet last connected nineteen days ago. What doe
 
 MCQ[17.1]: Why does the supervisor watch how a blood pressure is taken, even with a Leader Neighbor who scores well?
 + A small drift in technique changes many readings, and each referral rests on one
-- Leader Neighbors are not to be trusted with machines
-- The clinic takes every reading again in any case
-- It fills the time when no checklist is due
+- Leader Neighbors are volunteers, and cannot be trusted with a machine for long
+- A good score often means that a worker has learned to hide her mistakes
+- It fills the time at a visit in the months when no scored checklist is due
 ! The reading is the base of the visit. Strong workers can drift too.
 
 CALC[17.2]: A Trainer accompanies six Leader Neighbors once and one twice, at 1.5 hours each. Her two meetings take 3 hours each. How many hours does the month need?
@@ -246,15 +246,15 @@ CALC[17.2]: A Trainer accompanies six Leader Neighbors once and one twice, at 1.
 
 MCQ[17.2]: A Trainer's plan needs 30 hours in a month in which she gives 20. What does this show?
 + The plan asks too much of her, and her Promoter must act
-- She should work evenings and every weekend
+- She should work in the evenings and at every weekend
 - She should shorten each accompanied visit to ten minutes
-- Plans never fit, so it does not matter
+- Plans never fit the month, so it does not matter
 ! A plan that cannot be kept will not be kept. Say so before the month begins.
 
 MCQ[17.2]: Why place the hardest visits in the plan first?
 + They take the most time and are the first to be dropped
 - They matter least, and can be done quickly
-- The far workers are the best, and set the standard
+- The far workers are the best ones, and they set the standard
 - So that the month's walking is over in its first week
 ! Distance must not decide who is supervised.
 

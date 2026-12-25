@@ -16,11 +16,11 @@
 "ok": true
 },
 {
-"t": "Never measured at all",
+"t": "Never measured by anyone",
 "ok": false
 },
 {
-"t": "Referred, and never arrived at the clinic",
+"t": "Referred, and never arrived",
 "ok": false
 },
 {
@@ -46,7 +46,7 @@
 "ok": false
 },
 {
-"t": "Her family, by reminding her more often",
+"t": "Her family, with more reminders",
 "ok": false
 },
 {
@@ -102,15 +102,15 @@
 "ok": true
 },
 {
-"t": "A lack of knowledge, to be met with more teaching at home",
+"t": "A lack of knowledge of the danger, to be met with more teaching at home",
 "ok": false
 },
 {
-"t": "Laziness among the people referred",
+"t": "A lack of will among the people referred, which firmer words can mend",
 "ok": false
 },
 {
-"t": "An error in the Register's list of reasons",
+"t": "An error in how the Leader Neighbors recorded the reasons at home visits",
 "ok": false
 }
 ]
@@ -128,15 +128,15 @@
 "ok": true
 },
 {
-"t": "On the road, in reaching the facility",
+"t": "On the road, in finding transport and reaching the facility",
 "ok": false
 },
 {
-"t": "At the hospital, in receiving care",
+"t": "At the hospital, in waiting to be seen and treated",
 "ok": false
 },
 {
-"t": "At the clinic, in writing the referral",
+"t": "At the clinic, in writing and sending the referral",
 "ok": false
 }
 ]
@@ -154,15 +154,15 @@
 "ok": true
 },
 {
-"t": "I feel well",
+"t": "I feel well, or my reading was normal",
 "ok": false
 },
 {
-"t": "I use herbs instead",
+"t": "I use herbs or prayer instead",
 "ok": false
 },
 {
-"t": "I forget",
+"t": "I forget it on some days",
 "ok": false
 }
 ]
@@ -206,15 +206,15 @@
 "ok": true
 },
 {
-"t": "The clinic's monthly report of attendance",
+"t": "The clinic's monthly report of how many referred people attended",
 "ok": false
 },
 {
-"t": "The number of tablets issued",
+"t": "The number of tablets the dispensary issued to people in care",
 "ok": false
 },
 {
-"t": "The opinion of the project coordinator",
+"t": "The opinion of the project coordinator and of the clinic's nurse in charge",
 "ok": false
 }
 ]
@@ -232,15 +232,15 @@
 "ok": true
 },
 {
-"t": "He is measured anyway, for his own good",
+"t": "He is measured anyway, for his own good, since his name is on her list",
 "ok": false
 },
 {
-"t": "His household is removed from the Register",
+"t": "His household is removed from the Register and from the visit lists",
 "ok": false
 },
 {
-"t": "His family is asked to persuade him",
+"t": "His family is asked to persuade him before her next monthly visit",
 "ok": false
 }
 ]
@@ -258,15 +258,15 @@
 "ok": true
 },
 {
-"t": "Record \"all medicines available\"",
+"t": "Record \"all medicines available\", as the in-charge knows her own stock",
 "ok": false
 },
 {
-"t": "Ask the district office instead",
+"t": "Ask the district office for its supply records, and use those instead",
 "ok": false
 },
 {
-"t": "Leave medicines out of the assessment",
+"t": "Leave medicines out of the assessment, as supply is the clinic's affair",
 "ok": false
 }
 ]
@@ -284,15 +284,15 @@
 "ok": true
 },
 {
-"t": "A standard cuff reads too low on every arm",
+"t": "A cuff of standard size reads too low on every arm",
 "ok": false
 },
 {
-"t": "Cuff size matters only for children",
+"t": "Cuff size matters only when children are measured",
 "ok": false
 },
 {
-"t": "It does not matter if the machine is new",
+"t": "It does not matter, so long as the machine is new and works",
 "ok": false
 }
 ]
@@ -358,15 +358,15 @@
 "ok": true
 },
 {
-"t": "The project, by buying the medicines for as long as it lasts",
+"t": "The project, by buying the medicines itself for as long as the grant lasts",
 "ok": false
 },
 {
-"t": "The Leader Neighbors, by sharing tablets between households",
+"t": "The Leader Neighbors, by moving tablets between the households they visit",
 "ok": false
 },
 {
-"t": "The families, by going to a private pharmacy",
+"t": "The families, by buying from a private pharmacy whenever the shelf is empty",
 "ok": false
 }
 ]
@@ -438,15 +438,15 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor closes the referral herself",
+"t": "The Leader Neighbor closes the referral herself, as she knows the woman went",
 "ok": false
 },
 {
-"t": "The woman is referred a second time",
+"t": "The woman is referred a second time, so that the clinic records the visit",
 "ok": false
 },
 {
-"t": "The referral is left open until it expires",
+"t": "The referral is left open until the Register removes it by itself in time",
 "ok": false
 }
 ]
@@ -464,15 +464,15 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor. Nothing more is done for him",
+"t": "The Leader Neighbor who referred him. After that, no referral is made for him again",
 "ok": false
 },
 {
-"t": "The clinic. He is taken off the visit list",
+"t": "The clinic's nurse in charge. After that, he is taken off the monthly visit list",
 "ok": false
 },
 {
-"t": "Nobody. It stays open for good",
+"t": "Nobody. A referral stays open until the clinic records that he was seen",
 "ok": false
 }
 ]
@@ -490,15 +490,15 @@
 "ok": true
 },
 {
-"t": "Repeating three times that the reading is dangerous",
+"t": "Repeating three times that the reading is dangerous, and what it can lead to in time",
 "ok": false
 },
 {
-"t": "Telling the person that the Promoter will be angry",
+"t": "Telling the person that the Promoter will be angry if the slip is not used",
 "ok": false
 },
 {
-"t": "Leaving a second slip with a neighbor",
+"t": "Leaving a second slip with a neighbor, who can remind the person to go",
 "ok": false
 }
 ]
@@ -516,15 +516,15 @@
 "ok": true
 },
 {
-"t": "A payment to cover her lost income",
+"t": "A payment from the project to cover the income she loses",
 "ok": false
 },
 {
-"t": "A home visit by the clinic's doctor",
+"t": "A home visit by the clinic's doctor, so she need not travel",
 "ok": false
 },
 {
-"t": "A delay until a relative returns",
+"t": "A delay of the referral until a relative returns to go with her",
 "ok": false
 }
 ]
@@ -542,15 +542,15 @@
 "ok": true
 },
 {
-"t": "A same-day referral to the hospital",
+"t": "A same-day hospital referral, as for any raised result",
 "ok": false
 },
 {
-"t": "A diagnosis of diabetes, told to the group",
+"t": "A diagnosis of diabetes, told to her in front of the group",
 "ok": false
 },
 {
-"t": "No action until next year",
+"t": "No action until she is tested again in some later year",
 "ok": false
 }
 ]
@@ -568,7 +568,7 @@
 "ok": true
 },
 {
-"t": "He returns for a fasting test next week",
+"t": "He comes back fasting next week",
 "ok": false
 },
 {
@@ -576,7 +576,7 @@
 "ok": false
 },
 {
-"t": "He is told to eat less and come back in a month",
+"t": "He is told to eat less for a month",
 "ok": false
 }
 ]
@@ -594,15 +594,15 @@
 "ok": true
 },
 {
-"t": "Only nurses may ever test, whatever the rules say",
+"t": "Only nurses may ever do the test, whatever the country's own rules allow",
 "ok": false
 },
 {
-"t": "Testing is done only at the district hospital",
+"t": "Testing is done only at the district hospital, where the laboratory is",
 "ok": false
 },
 {
-"t": "Testing is left out of the project",
+"t": "Testing is left out of the project, since a volunteer cannot be asked to handle blood",
 "ok": false
 }
 ]
@@ -660,7 +660,7 @@
 "ok": false
 },
 {
-"t": "The next monthly meeting",
+"t": "The monthly meeting",
 "ok": false
 }
 ]
@@ -678,15 +678,15 @@
 "ok": true
 },
 {
-"t": "Raises all three medicines with the district director",
+"t": "Raises all three medicines at once with the director of the district health office",
 "ok": false
 },
 {
-"t": "Waits for a second month of figures",
+"t": "Waits for a second month of figures before raising it with anyone",
 "ok": false
 },
 {
-"t": "Advises the five people to switch medicine",
+"t": "Advises the five people to switch to one of the other two medicines",
 "ok": false
 }
 ]
@@ -704,15 +704,15 @@
 "ok": true
 },
 {
-"t": "Each Leader Neighbor's checklist scores and stipend record",
+"t": "Each Leader Neighbor's checklist scores, visits done, and stipend record so far",
 "ok": false
 },
 {
-"t": "The full list of every household in the census",
+"t": "The full list of every household in the census, with each person's last reading",
 "ok": false
 },
 {
-"t": "The project's budget and its spending to date",
+"t": "The project's budget, its spending to date, the work plan and the staff list",
 "ok": false
 }
 ]
@@ -730,15 +730,15 @@
 "ok": true
 },
 {
-"t": "The Register's full records, with names and readings",
+"t": "The Register's full records, with names and readings, so that the district can check them",
 "ok": false
 },
 {
-"t": "Nothing, since the data belong to the project",
+"t": "Nothing, since the data belong to the project and people did not agree to share them",
 "ok": false
 },
 {
-"t": "Only the figures that look good",
+"t": "Only the figures that have reached their targets, so that the district keeps its trust",
 "ok": false
 }
 ]

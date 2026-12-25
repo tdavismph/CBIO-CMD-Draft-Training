@@ -152,15 +152,15 @@ MCQ[16.8]: Which line should the Promoter have asked about on the very day it wa
 ! The same day for insulin. Within two days for a person who has had a stroke or heart attack, and three days for others.
 MCQ[16.8]: Which medicines should be raised with the person in charge of the facility after the May figures?
 + Medicine A and Medicine C, each with three or more reports in the month
-- Medicine B only, since it is the least reported
-- None, since supply is the district's business
-- All four, whatever the number of reports
+- Medicine A only, the one with the most reports in the month
+- None of them, since the supply of medicine is the district's business
+- All four, whatever the number of reports in the month
 ! Three or more reports for one medicine in a month. Medicine A has also risen for three months, which points to a growing gap between people on treatment and supply.
 MCQ[16.8]: A man's medicine has been out of stock for two weeks and the dispensary cannot say when it will come. He asks the Promoter whether he should take his wife's tablets meanwhile. What does she do?
 + Tells him not to, and takes the question to the clinician that day
 - Agrees, since any tablet for blood pressure is better than none
 - Suggests half a dose of his wife's tablets, to make them last
-- Tells him to wait, and raises it at next month's meeting
+- Tells him to wait, and raises it at next month's meeting with the clinic
 ! She never suggests another medicine or a change of dose. The clinician decides what he should do meanwhile.
 
 == whatif | What if?
@@ -190,44 +190,44 @@ MCQ[16.7]: In the Ghana design, who does the finger-prick tests?
 
 MCQ[16.7]: Where are people tested?
 + At the monthly meeting of their own Neighbor Group
-- Only at the district hospital laboratory
-- At the Promoter's own home
-- At the market, on any day
+- At the clinic, where everyone is sent with a referral slip
+- At home, during the Leader Neighbor's visit
+- At the district hospital laboratory, on a fixed day
 ! The nurse goes to the people. Nobody has far to walk, and the Leader Neighbor invites each person.
 
 MCQ[16.7]: A woman's first finger-prick result, fasting, is 7.6. She feels well. What follows?
 + A second test, fasting, at a weekly morning session
 - A diagnosis of diabetes, and medicine the same day
-- An emergency referral, the same day
-- Nothing, until next year's test
+- An emergency referral to the nearest facility, the same day
+- Nothing more, until the test in a later year
 ! One raised result is not a diagnosis. Many people are normal the second time.
 
 MCQ[16.7]: A second fasting result is also raised. What follows?
 + Referral for a laboratory test, which confirms before a clinician diagnoses
-- A third and a fourth finger-prick test
-- Advice from the Leader Neighbor on which medicine to take
-- Removal from the list of people to test
+- A third and a fourth finger-prick test, at the next two weekly morning sessions
+- Advice from the Leader Neighbor on which medicine to take, and how much
+- A diagnosis of diabetes by the Promoter, who starts the medicine that day
 ! The laboratory confirms. In Ghana the project pays for this test, since insurance does not cover it at that level.
 
 MCQ[16.7]: A result is 2.7. What does the Promoter do?
 + Gives sugar at once, and refers the person the same day
-- Repeats the test in a week
-- Tells the person to fast for longer
-- Records it and continues with the next person
+- Repeats the test, fasting, at a morning session next week
+- Tells the person to fast for longer next time
+- Records it, and continues the session with the next person
 ! Below 3.9 is low, and sugar is given now. Below 3.0 the person is also referred the same day.
 
 MCQ[16.7]: What happens to a used lancet?
 + It goes straight into a sharps container, and is never used again
-- It is wiped and kept for the next person
-- It is wrapped in paper and left in the hall's bin
-- It is given to the person to take home
+- It is wiped clean, and kept in the testing kit for the next person
+- It is wrapped in paper, and left in the bin of the meeting hall
+- It is given to the person who was tested, to take home and throw away
 ! A new lancet for each person. Full containers go back to the clinic.
 
 MCQ[16.8]: A person has no medicine because the clinic had none. What does the Register make of this?
 + A report to the Promoter, and no referral
 - A routine referral back to the clinic
 - A note that the person is not following treatment
-- An emergency referral
+- An emergency referral, the same day
 ! The person did everything right. The supply is the health service's to put right.
 
 MATCH[16.8]: Match each person to how soon the Promoter must ask at the dispensary.
@@ -238,9 +238,9 @@ Anyone else on medicine => Within 3 days
 
 MCQ[16.8]: The dispensary has none of a medicine and cannot say when more will come. What does the Promoter do?
 + Tells the clinician, who decides what the person should do meanwhile
-- Suggests a similar medicine from a private pharmacy
-- Tells the person to take half the usual dose
-- Closes the report, since nothing can be done
+- Suggests a similar medicine that a private pharmacy nearby may have
+- Tells the person to take half the usual dose of any tablets that are left
+- Closes the report, since nothing more can be done until supplies come
 ! She never suggests another medicine or a change of dose.
 
 BLANK[16.8]: How many reports for one medicine in a month are a matter to raise with the person in charge of the facility?
@@ -249,23 +249,23 @@ BLANK[16.8]: How many reports for one medicine in a month are a matter to raise 
 
 MCQ[16.8]: Why is the out of stock table useful to the clinic itself?
 + A dispensary knows what is on its shelf, and does not know how many people went home without
-- It shows which nurse is to blame for each gap
-- It replaces the clinic's own stock records
-- It lets the project order medicine in place of the clinic
+- It shows which nurse or clerk is to blame for each gap, so that those in charge can act
+- It replaces the clinic's own stock records, which take the staff many hours to keep up
+- It lets the project order medicine in place of the clinic, which is quicker
 ! Bring it to the monthly meeting, with the number of people now on each medicine.
 
 MCQ[16.8]: What goes to the district each month from the project's records?
 + Totals only, such as adults measured, raised readings and referrals completed
-- The name and reading of every person measured
-- Each Leader Neighbor's checklist scores
-- Nothing at all
+- The name and reading of every person measured, so that the district can follow each one
+- Each Leader Neighbor's checklist scores, with her name and her Care Group
+- Nothing at all, since everything in the Register is private to the project
 ! Individual records stay in the Register. The agreement with the district says which totals it wants.
 
 MCQ[16.8]: What should each monthly meeting with the clinic end with?
 + Two or three actions, with a name beside each
-- A vote on which nurse worked hardest
-- A new target for the number of referrals
-- A promise to meet less often
+- A written list of all that was said, for the files
+- A new target for the number of referrals next month
+- A date for the next meeting, and nothing more
 ! Begin the next meeting by asking what happened.
 
 == jobaid | Job aid

@@ -116,9 +116,9 @@ CALC[15.4]: In the same area, the baseline suggests that 1,120 households will b
 ! 1,120 / 80 = 14. That is under the limit of 15, with little room. Some groups will be over it. Check each one.
 MCQ[15.4]: A plan gives 90 Leader Neighbors and 5 Care Groups. What is wrong?
 + 90 divided by 5 is 18 in a group, which is above 16. At least 6 groups are needed
-- Nothing is wrong. Eighteen in a group is within the limit
-- There are too many groups. Ninety should form 3 groups of 30
-- The division is the wrong one
+- Nothing is wrong. 90 divided by 5 is 18 in a group, which is inside the manual's range
+- There are too many groups. Ninety Leader Neighbors should form 3 groups of 30 each
+- The division is the wrong one. Divide the households by 5, not the Leader Neighbors
 ! Check every result against the criteria: 6 to 16 volunteers in a group.
 
 == practice | Practice: forming and changing groups
@@ -126,27 +126,27 @@ V: icon | clipboard
 N: Four questions on forming groups and keeping them up to date.
 MCQ[15.5]: By what does the Register balance the Neighbor Groups when it proposes them?
 + By the number of adults aged 35 or older
-- By the number of buildings
+- By the number of buildings on the map
 - By the size of each household's rent
-- By the number of children
+- By the number of people of every age
 ! Adults aged 35 or older are the people a Leader Neighbor will follow, so the work is shared most evenly this way.
 MCQ[15.5]: The Register's proposal puts three households of one compound in a different group from the other five. What should the Administrator do before fixing the groups?
 + Look at the map with someone who knows the area, and move households so that the compound stays whole where possible
-- Fix the groups as proposed, since the tablet is exact
-- Ask each household which Leader Neighbor it prefers
-- Remove the compound from the project
+- Fix the groups as proposed, since the tablet uses the exact location of each household and balances the groups
+- Ask each household of the compound which Leader Neighbor it prefers, and place each one in the group it asks for
+- Leave the compound out of the groups for now, and decide where it belongs after the Leader Neighbors are chosen
 ! A tablet does not know what a neighbor knows. Correct the proposal before it is fixed.
 MCQ[15.5]: Who chooses the Leader Neighbor of a Neighbor Group?
 + The adults of that group, from among themselves
-- The Trainer
-- The clinic
-- The Administrator, from the census list
+- The Trainer, from the people she knows best
+- The clinic, from among its own patients
+- The Administrator, from the census list in the Register
 ! The group chooses. The program may suggest what to look for.
 MCQ[15.5]: A report shows that one Leader Neighbor visited only half of her monthly households. How does the Promoter find out who supports her?
 + The Neighbor Group belongs to one Care Group, and that Care Group has one Trainer
-- She asks every Trainer in turn
-- She cannot find out
-- She asks the clinic
+- She asks every Trainer in turn at the next meeting, until one of them knows the name
+- She cannot find out from the Register, so she waits for the Leader Neighbor to come to her
+- She asks the clinic, which keeps the list of the Leader Neighbors and their supervisors
 ! Any report must be traceable to a person. The groups and the map do this in the Register, as the four-part number does on paper.
 
 == whatif | What if?
@@ -177,58 +177,58 @@ CALC[15.4]: 540 households are expected on monthly visits. There are 30 Leader N
 
 MCQ[15.4]: Why is each result rounded up?
 + Part of a volunteer or part of a group does not exist, and rounding down would leave households without one
-- A larger number makes the budget larger
-- The manual prefers even numbers
-- It should not be. Results are rounded down
+- A larger number makes the budget larger, and a larger budget leaves room for costs that were forgotten
+- The manual prefers even numbers, because groups are easier to divide into pairs for practice
+- It should not be. Results are rounded down, because a plan must never count more people than the census found
 ! Rounding down breaks a ceiling for someone.
 
 MCQ[15.4]: Why must a program on high blood pressure give every household to a volunteer, when many Care Group programs serve only some households?
 + The condition can be in any home, and most people who have it do not look ill
-- The funder requires it
-- Volunteers prefer larger groups
-- There is no reason. It is a mistake
+- The funder of the project requires it, and the manual's criteria allow no exceptions
+- Leader Neighbors prefer to have more households, so that each has the same amount of work
+- There is no reason. It is a habit taken over from the programs for mothers and children
 ! This is also why there are two kinds of contact: monthly visits where the risk is, and screening visits for everyone else.
 
 MCQ[15.4]: After the census, the check shows 18 monthly households for each Leader Neighbor. What should the plan do?
 + Form more Neighbor Groups, so that each is smaller
-- Keep the plan and hope
-- Tell Leader Neighbors to visit only 15
-- Stop the screening visits
+- Keep the plan, and wait to see whether the lists shrink
+- Tell each Leader Neighbor to visit only 15 of them
+- Stop the screening visits, to make time for the rest
 ! Fifteen is a ceiling. With 20 households in a group in place of 26, the same area gives about 14 monthly households each.
 
 MCQ[15.5]: In the manual's number 6.2.H.4, what is "H"?
 + The volunteer's letter within her Care Group
-- The house number
-- The health center
-- The month
+- The number of the house where the neighbor lives
+- The health center that the group belongs to
+- The month in which the report was written
 ! Paid worker 6, her second group, volunteer H, neighbor 4. Programs that work on paper use this number on every report.
 
 MCQ[15.5]: In the CMD Register, what tells you who is responsible for a household?
 + Its Neighbor Group, which has one Leader Neighbor, and its Care Group, which has one Trainer
-- Its house number alone
-- The date of the census
-- The color of its door
+- Its house number alone, since each Leader Neighbor is given a fixed run of house numbers
+- The date of the census visit, since each Leader Neighbor is given the households counted on one day
+- The clinic's patient list, which names a Leader Neighbor and a Trainer for each person in care
 ! The house number says where the household is. The groups say who visits it and who supports her.
 
 MCQ[15.5]: A Leader Neighbor leaves. What happens to her households?
 + Her group chooses another Leader Neighbor, who takes over the households and their records
-- They are removed from the project
-- They are shared among all the other Leader Neighbors by the tablet
-- They wait for the next census
+- They are removed from the monthly list until the project can find and train a new volunteer
+- They are shared by the Register among the Leader Neighbors of the groups next door, for good
+- They wait for the next census, when the Neighbor Groups are formed again from the start
 ! Until the group has chosen, her Trainer sees the Priority households.
 
 MCQ[15.5]: Why should fixed groups be changed rarely?
 + Each change moves households away from a neighbor they have come to trust
-- The tablet cannot change them
-- Changes are against the law
-- Leader Neighbors are paid for each change
+- The tablet cannot change groups once the Administrator has fixed them
+- Each change means that the census of the whole area must be done again
+- The stipend of a Leader Neighbor is set by her households, so each change alters it
 ! The Register asks for the PIN again, shows which households would move, and records who changed what.
 
 MCQ[15.5]: A group chooses a man as its Leader Neighbor. What does the Register check?
 + Whether a neighboring group has a woman Leader Neighbor who can measure women's waists
-- Whether he is over 60
-- Whether he owns a phone
-- Nothing
+- Whether he is over 60, since an older man may not manage the walking between households
+- Whether he owns a phone on which the Trainer can reach him between the two monthly meetings
+- Nothing. The Register records the group's choice and makes no check on who was chosen
 ! A woman's waist should be measured by a woman. Encourage a balance of women and men.
 
 == jobaid | Job aid

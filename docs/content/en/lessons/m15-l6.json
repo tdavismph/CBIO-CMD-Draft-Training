@@ -59,7 +59,7 @@
 "ok": true
 },
 {
-"t": "At once, in front of the family",
+"t": "At once, in front of the family, so that the visit is put right",
 "ok": false
 },
 {
@@ -67,7 +67,7 @@
 "ok": false
 },
 {
-"t": "Never",
+"t": "Never. Correcting a volunteer only discourages her",
 "ok": false
 }
 ]
@@ -343,11 +343,11 @@
 "ok": false
 },
 {
-"t": "All three, every week",
+"t": "All three, every week for a month",
 "ok": false
 },
 {
-"t": "None of them",
+"t": "The first, at 87 percent",
 "ok": false
 }
 ]
@@ -561,15 +561,15 @@
 "ok": true
 },
 {
-"t": "The neighbors",
+"t": "The neighbors whom they visit each month",
 "ok": false
 },
 {
-"t": "The funder's own officer",
+"t": "The funder's own officer, once a year",
 "ok": false
 },
 {
-"t": "No one. They are volunteers",
+"t": "No one, because they are volunteers",
 "ok": false
 }
 ]
@@ -595,7 +595,7 @@
 "ok": false
 },
 {
-"t": "The clinic's pharmacist",
+"t": "The coordinator",
 "ok": false
 }
 ]
@@ -613,15 +613,15 @@
 "ok": true
 },
 {
-"t": "Corrects each mistake kindly, as soon as it happens",
+"t": "Corrects each mistake kindly, as soon as it happens, so that the family is not given a wrong message",
 "ok": false
 },
 {
-"t": "Takes over the visit if the Leader Neighbor loses her place",
+"t": "Takes over the visit if the Leader Neighbor loses her place, and hands it back to her near the end",
 "ok": false
 },
 {
-"t": "Talks quietly with the family about the Leader Neighbor",
+"t": "Talks quietly with the family about the Leader Neighbor, and asks whether they are content with her",
 "ok": false
 }
 ]
@@ -661,11 +661,11 @@
 "ok": false
 },
 {
-"t": "The neighbors",
+"t": "The people they visit, and whether those people keep still for the reading",
 "ok": false
 },
 {
-"t": "Nothing. One step does not matter if the total score is high",
+"t": "Nothing. One missed step does not matter if the total scores are at the target",
 "ok": false
 }
 ]
@@ -709,15 +709,15 @@
 "ok": true
 },
 {
-"t": "Nothing needs to change, since she is well above the target",
+"t": "Nothing needs to change, since she is well above the target for a Leader Neighbor",
 "ok": false
 },
 {
-"t": "The checklist is wrong to count that step",
+"t": "The checklist is wrong to count that step, since no warning sign was present",
 "ok": false
 },
 {
-"t": "She should be observed again in six months, as usual",
+"t": "She should be observed again in six months, as usual, and praised for the score",
 "ok": false
 }
 ]
@@ -735,11 +735,11 @@
 "ok": true
 },
 {
-"t": "That her neighbors should choose another",
+"t": "That her neighbors should choose another in her place",
 "ok": false
 },
 {
-"t": "That she is not able to make a visit",
+"t": "That she is not able to make a visit alone",
 "ok": false
 },
 {
@@ -761,15 +761,15 @@
 "ok": true
 },
 {
-"t": "How to make the Leader Neighbor feel the weight of each mistake, so that she will not repeat any of them",
+"t": "How to make the Leader Neighbor feel the weight of each mistake, so that she will not repeat any of them at the next home visit",
 "ok": false
 },
 {
-"t": "Whether to tell the neighbors and the leaders the score",
+"t": "Whether to tell the neighbors and the leaders her score, and how to present it so that they still respect her",
 "ok": false
 },
 {
-"t": "Nothing. She reads the form aloud from top to bottom and gives the score at the end",
+"t": "Nothing. She reads the form aloud from top to bottom, step by step, and gives the score and the target at the end",
 "ok": false
 }
 ]
@@ -787,11 +787,11 @@
 "ok": true
 },
 {
-"t": "Yes, to be kind",
+"t": "Yes, since nothing was done wrongly there",
 "ok": false
 },
 {
-"t": "No, since it was not done",
+"t": "No, since the step was not done at this visit",
 "ok": false
 },
 {

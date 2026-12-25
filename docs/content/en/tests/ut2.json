@@ -75,15 +75,15 @@
 "ok": true
 },
 {
-"t": "The calculator cannot handle a project that is not a whole number of years",
+"t": "The calculator cannot handle a project that is not a whole number of years, so it places nearly all of the cash in year 1",
 "ok": false
 },
 {
-"t": "Stipends are paid only in the first year of a project",
+"t": "Stipends for Leader Neighbors and Trainers are paid only in the first year, so year 2 has almost no running costs",
 "ok": false
 },
 {
-"t": "Prices are assumed to fall sharply in the second year",
+"t": "Prices are assumed to fall sharply in the second year, so the same months of work need far less cash than in year 1",
 "ok": false
 }
 ]
@@ -104,15 +104,15 @@
 "ok": true
 },
 {
-"t": "40 households for each Leader Neighbor, so that fewer volunteers are needed",
+"t": "40 households for each Leader Neighbor, so that fewer volunteers, tablets and machines are needed",
 "ok": false
 },
 {
-"t": "Four people sharing each blood pressure machine, and no survey at the end",
+"t": "Four people sharing each blood pressure machine, and no survey at the end of the project",
 "ok": false
 },
 {
-"t": "A project of 12 months in place of 18, with the same targets",
+"t": "A project of 12 months in place of 18, with the same area and the same targets for control",
 "ok": false
 }
 ]
@@ -133,15 +133,15 @@
 "ok": true
 },
 {
-"t": "It is a real saving, because supervision does not affect the results",
+"t": "This is a real saving: supervision does not change the results, and a Trainer who lives nearby can reach every one of her Leader Neighbors on foot at no cost",
 "ok": false
 },
 {
-"t": "It is a real saving, provided the Leader Neighbors are told to work harder",
+"t": "This is a real saving, on one condition: the Leader Neighbors are told to work harder, and to come to the Trainer when they need help",
 "ok": false
 },
 {
-"t": "It is acceptable if the Promoters stop their field work as well",
+"t": "This is acceptable if it is fair to all: the Promoters stop their field work as well, so that no one role loses more than another",
 "ok": false
 }
 ]
@@ -159,15 +159,15 @@
 "ok": true
 },
 {
-"t": "\"Yes, medicine will come later,\" so that the meeting ends well",
+"t": "\"Yes. Medicine will come later, when the project has grown. For now we check blood pressure at home, and we teach families.\"",
 "ok": false
 },
 {
-"t": "\"That will be decided,\" and move to the next question",
+"t": "\"That will be decided later by the funder. I cannot say more about it today, so let us go on to the next question.\"",
 "ok": false
 },
 {
-"t": "Nothing. Ask the leader to take another question",
+"t": "\"I cannot answer that here. Let us ask the leader to take another question, and I will come back to medicine another day.\"",
 "ok": false
 }
 ]
@@ -185,15 +185,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The project should lead, since it has the funds",
+"t": "Nothing. The project leads its own meeting, since it has the funds and the plan, and the leaders are honored there as its guests",
 "ok": false
 },
 {
-"t": "The leaders should be told after the meeting, so that they do not influence it",
+"t": "The leaders are told after the meeting and not before: that way people speak freely, and no leader can influence the result",
 "ok": false
 },
 {
-"t": "The meeting should be held at the clinic, without the leaders",
+"t": "The meeting moves to the clinic and the nurses call it: health is their field, and the leaders need not be invited at all",
 "ok": false
 }
 ]
@@ -211,15 +211,15 @@
 "ok": true
 },
 {
-"t": "Tell the family which of their neighbors have high blood pressure",
+"t": "Tell the family which of their neighbors have high blood pressure, so that they see why the visit matters",
 "ok": false
 },
 {
-"t": "Ask to see the family's rent receipt",
+"t": "Ask who owns the house and what rent is paid, and record it, as proof that the family really lives there",
 "ok": false
 },
 {
-"t": "Explain that the visit is required by the health service",
+"t": "Explain that the visit is required by the health service, so that the family knows it cannot be refused",
 "ok": false
 }
 ]
@@ -240,15 +240,15 @@
 "ok": true
 },
 {
-"t": "It keeps people from care",
+"t": "The contribution keeps the poorest people from care, as a fee at the door does",
 "ok": false
 },
 {
-"t": "It is not recognized",
+"t": "The contribution is not recognized, since nobody has thanked the committee in public",
 "ok": false
 },
 {
-"t": "It fails no test. Any offer should be accepted",
+"t": "The offer fails no test: a partner that offers this much is always to be accepted",
 "ok": false
 }
 ]
@@ -269,15 +269,15 @@
 "ok": true
 },
 {
-"t": "The district should not contribute at all",
+"t": "The district should not contribute at all, since the project is meant to pay for every cost itself",
 "ok": false
 },
 {
-"t": "Laboratory tests are not needed",
+"t": "Laboratory tests are not needed for people whom a Leader Neighbor has already measured at home",
 "ok": false
 },
 {
-"t": "The fee is too low to matter",
+"t": "The fee is too low to cover the cost of the tests, so the district will soon ask people for more",
 "ok": false
 }
 ]
@@ -295,15 +295,15 @@
 "ok": true
 },
 {
-"t": "One household, because there is one gate",
+"t": "One household, because the compound has one gate and one owner",
 "ok": false
 },
 {
-"t": "Five households, because there are five doors",
+"t": "Five households, because each of the five doors is recorded",
 "ok": false
 },
 {
-"t": "Two households: the owner's family and \"the tenants\"",
+"t": "Two households: the family, and the two tenants counted together",
 "ok": false
 }
 ]
@@ -321,15 +321,15 @@
 "ok": true
 },
 {
-"t": "Paint it anyway, since the leaders agreed",
+"t": "Explain that the community's leaders agreed to a number for every home; then paint it anyway, since one family cannot hold back the work of the whole census",
 "ok": false
 },
 {
-"t": "Leave the household out of the census",
+"t": "Respect his answer in full: leave the wall unmarked, take the household out of the census, and make no further visits there unless the family asks",
 "ok": false
 },
 {
-"t": "Paint numbers only on the homes of people with high blood pressure, so that he can see the difference",
+"t": "Change the rule for the whole area: paint numbers only on the homes of people with high blood pressure, so that homes like his are left unmarked",
 "ok": false
 }
 ]
@@ -347,15 +347,15 @@
 "ok": true
 },
 {
-"t": "The color of the square on the map",
+"t": "The color of the square on the map, which shows whether a household is on monthly or screening visits",
 "ok": false
 },
 {
-"t": "The age of the head of the household",
+"t": "The age and sex of the head of the household, such as \"a man of about sixty\", as listed at the census",
 "ok": false
 },
 {
-"t": "Nothing. One location is enough",
+"t": "Nothing more. One location is enough, since the tablet leads the worker to the exact spot where it was saved",
 "ok": false
 }
 ]
@@ -373,15 +373,15 @@
 "ok": true
 },
 {
-"t": "Have the untrained volunteers measure at the census, to get figures sooner",
+"t": "List every household and adult now, and have the volunteers measure at the same time as they learn, so that the baseline figures come two months sooner",
 "ok": false
 },
 {
-"t": "Skip the census and invite people to be measured at the clinic",
+"t": "Skip the census, and invite every adult to be measured at the clinic by its nurses, whose readings can be trusted from the first day",
 "ok": false
 },
 {
-"t": "Visit only the households where someone is known to have high blood pressure",
+"t": "Visit only the households where someone is known to have high blood pressure, and add the others when the volunteers are ready",
 "ok": false
 }
 ]
@@ -399,15 +399,15 @@
 "ok": true
 },
 {
-"t": "Blood sugar is tested by the enumerators, since it takes one minute",
+"t": "Blood pressure and blood sugar are both measured by the enumerators, since a finger-prick takes one minute; anyone with a high result is then sent to the nurses to be tested again",
 "ok": false
 },
 {
-"t": "Nothing is measured, because measuring takes too long",
+"t": "Nothing is measured, because measuring takes too long; households and adults are listed, and the questions and all readings are left to the first round of home visits by the nurses",
 "ok": false
 },
 {
-"t": "Only people who say they are ill are measured",
+"t": "Blood pressure and blood sugar are measured only in adults who say they feel ill, so that supplies are not wasted; adults who feel well are listed and asked the questions",
 "ok": false
 }
 ]
@@ -425,15 +425,15 @@
 "ok": true
 },
 {
-"t": "Ask her the census questions, since she knows the family",
+"t": "Ask her the questions on who lives there, since she knows the family, and leave the health questions for a call-back",
 "ok": false
 },
 {
-"t": "Go inside and wait for the parents",
+"t": "Go inside with her, sit down, and wait for the parents to return from the market, so that no call-back is needed",
 "ok": false
 },
 {
-"t": "Record the house as vacant",
+"t": "Record the house as vacant for now, since no adult is at home, and move on to the next door in the compound",
 "ok": false
 }
 ]
@@ -451,15 +451,15 @@
 "ok": true
 },
 {
-"t": "It is left unfinished until he is home",
+"t": "It is left unfinished and nothing is saved, and the pair starts again on a day when both are at home",
 "ok": false
 },
 {
-"t": "His wife answers the health questions for him and her reading is used for both",
+"t": "It is saved in full: his wife answers the health questions for him, and her reading is used for both",
 "ok": false
 },
 {
-"t": "He is removed from the list",
+"t": "It is saved without him: he is removed from the list of adults, since he was away on the day of the census",
 "ok": false
 }
 ]
@@ -477,15 +477,15 @@
 "ok": true
 },
 {
-"t": "Tells him that he has high blood pressure and should start medicine",
+"t": "Tells him that he has high blood pressure, that it is serious at his age, and that he should start medicine at the clinic this week",
 "ok": false
 },
 {
-"t": "Tells him not to worry, because he feels well",
+"t": "Tells him not to worry, because he feels well and one reading means little, and moves on to the next person in the household",
 "ok": false
 },
 {
-"t": "Does not tell him the reading",
+"t": "Does not tell him the reading or anything else, since she is not a nurse, and goes on to the next question as if he had not asked",
 "ok": false
 }
 ]
@@ -531,15 +531,15 @@
 "ok": true
 },
 {
-"t": "Nothing. Fifty-eight in a hundred is a good share",
+"t": "Nothing: fifty-eight in a hundred is a good share, and ninety-two households in a hundred are complete",
 "ok": false
 },
 {
-"t": "The age: measure only adults aged 50 or older",
+"t": "The age: measure only adults aged 50 or older, who are more often at home in the day",
 "ok": false
 },
 {
-"t": "The scope: stop listing adults who are out",
+"t": "The scope: stop listing adults who are out, so that the share measured is a fair one",
 "ok": false
 }
 ]
@@ -557,15 +557,15 @@
 "ok": true
 },
 {
-"t": "The pair's machine is more accurate; give it to the other pairs",
+"t": "The pair's machine is more accurate than the others, since it gives round figures; give the same model to the other pairs",
 "ok": false
 },
 {
-"t": "The people in that area are healthier; no step is needed",
+"t": "The people in that area are healthier, so their readings are more even; no step is needed beyond a note in the report",
 "ok": false
 },
 {
-"t": "The tablet is faulty; replace it",
+"t": "The pair's tablet is faulty and changes the last digit as it saves; replace the tablet, and keep the readings as they are",
 "ok": false
 }
 ]

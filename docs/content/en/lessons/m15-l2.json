@@ -262,15 +262,15 @@
 "ok": true
 },
 {
-"t": "Nothing is wrong. Eighteen in a group is within the limit",
+"t": "Nothing is wrong. 90 divided by 5 is 18 in a group, which is inside the manual's range",
 "ok": false
 },
 {
-"t": "There are too many groups. Ninety should form 3 groups of 30",
+"t": "There are too many groups. Ninety Leader Neighbors should form 3 groups of 30 each",
 "ok": false
 },
 {
-"t": "The division is the wrong one",
+"t": "The division is the wrong one. Divide the households by 5, not the Leader Neighbors",
 "ok": false
 }
 ]
@@ -302,7 +302,7 @@
 "ok": true
 },
 {
-"t": "By the number of buildings",
+"t": "By the number of buildings on the map",
 "ok": false
 },
 {
@@ -310,7 +310,7 @@
 "ok": false
 },
 {
-"t": "By the number of children",
+"t": "By the number of people of every age",
 "ok": false
 }
 ]
@@ -328,15 +328,15 @@
 "ok": true
 },
 {
-"t": "Fix the groups as proposed, since the tablet is exact",
+"t": "Fix the groups as proposed, since the tablet uses the exact location of each household and balances the groups",
 "ok": false
 },
 {
-"t": "Ask each household which Leader Neighbor it prefers",
+"t": "Ask each household of the compound which Leader Neighbor it prefers, and place each one in the group it asks for",
 "ok": false
 },
 {
-"t": "Remove the compound from the project",
+"t": "Leave the compound out of the groups for now, and decide where it belongs after the Leader Neighbors are chosen",
 "ok": false
 }
 ]
@@ -354,15 +354,15 @@
 "ok": true
 },
 {
-"t": "The Trainer",
+"t": "The Trainer, from the people she knows best",
 "ok": false
 },
 {
-"t": "The clinic",
+"t": "The clinic, from among its own patients",
 "ok": false
 },
 {
-"t": "The Administrator, from the census list",
+"t": "The Administrator, from the census list in the Register",
 "ok": false
 }
 ]
@@ -380,15 +380,15 @@
 "ok": true
 },
 {
-"t": "She asks every Trainer in turn",
+"t": "She asks every Trainer in turn at the next meeting, until one of them knows the name",
 "ok": false
 },
 {
-"t": "She cannot find out",
+"t": "She cannot find out from the Register, so she waits for the Leader Neighbor to come to her",
 "ok": false
 },
 {
-"t": "She asks the clinic",
+"t": "She asks the clinic, which keeps the list of the Leader Neighbors and their supervisors",
 "ok": false
 }
 ]
@@ -510,15 +510,15 @@
 "ok": true
 },
 {
-"t": "A larger number makes the budget larger",
+"t": "A larger number makes the budget larger, and a larger budget leaves room for costs that were forgotten",
 "ok": false
 },
 {
-"t": "The manual prefers even numbers",
+"t": "The manual prefers even numbers, because groups are easier to divide into pairs for practice",
 "ok": false
 },
 {
-"t": "It should not be. Results are rounded down",
+"t": "It should not be. Results are rounded down, because a plan must never count more people than the census found",
 "ok": false
 }
 ]
@@ -536,15 +536,15 @@
 "ok": true
 },
 {
-"t": "The funder requires it",
+"t": "The funder of the project requires it, and the manual's criteria allow no exceptions",
 "ok": false
 },
 {
-"t": "Volunteers prefer larger groups",
+"t": "Leader Neighbors prefer to have more households, so that each has the same amount of work",
 "ok": false
 },
 {
-"t": "There is no reason. It is a mistake",
+"t": "There is no reason. It is a habit taken over from the programs for mothers and children",
 "ok": false
 }
 ]
@@ -562,15 +562,15 @@
 "ok": true
 },
 {
-"t": "Keep the plan and hope",
+"t": "Keep the plan, and wait to see whether the lists shrink",
 "ok": false
 },
 {
-"t": "Tell Leader Neighbors to visit only 15",
+"t": "Tell each Leader Neighbor to visit only 15 of them",
 "ok": false
 },
 {
-"t": "Stop the screening visits",
+"t": "Stop the screening visits, to make time for the rest",
 "ok": false
 }
 ]
@@ -588,15 +588,15 @@
 "ok": true
 },
 {
-"t": "The house number",
+"t": "The number of the house where the neighbor lives",
 "ok": false
 },
 {
-"t": "The health center",
+"t": "The health center that the group belongs to",
 "ok": false
 },
 {
-"t": "The month",
+"t": "The month in which the report was written",
 "ok": false
 }
 ]
@@ -614,15 +614,15 @@
 "ok": true
 },
 {
-"t": "Its house number alone",
+"t": "Its house number alone, since each Leader Neighbor is given a fixed run of house numbers",
 "ok": false
 },
 {
-"t": "The date of the census",
+"t": "The date of the census visit, since each Leader Neighbor is given the households counted on one day",
 "ok": false
 },
 {
-"t": "The color of its door",
+"t": "The clinic's patient list, which names a Leader Neighbor and a Trainer for each person in care",
 "ok": false
 }
 ]
@@ -640,15 +640,15 @@
 "ok": true
 },
 {
-"t": "They are removed from the project",
+"t": "They are removed from the monthly list until the project can find and train a new volunteer",
 "ok": false
 },
 {
-"t": "They are shared among all the other Leader Neighbors by the tablet",
+"t": "They are shared by the Register among the Leader Neighbors of the groups next door, for good",
 "ok": false
 },
 {
-"t": "They wait for the next census",
+"t": "They wait for the next census, when the Neighbor Groups are formed again from the start",
 "ok": false
 }
 ]
@@ -666,15 +666,15 @@
 "ok": true
 },
 {
-"t": "The tablet cannot change them",
+"t": "The tablet cannot change groups once the Administrator has fixed them",
 "ok": false
 },
 {
-"t": "Changes are against the law",
+"t": "Each change means that the census of the whole area must be done again",
 "ok": false
 },
 {
-"t": "Leader Neighbors are paid for each change",
+"t": "The stipend of a Leader Neighbor is set by her households, so each change alters it",
 "ok": false
 }
 ]
@@ -692,15 +692,15 @@
 "ok": true
 },
 {
-"t": "Whether he is over 60",
+"t": "Whether he is over 60, since an older man may not manage the walking between households",
 "ok": false
 },
 {
-"t": "Whether he owns a phone",
+"t": "Whether he owns a phone on which the Trainer can reach him between the two monthly meetings",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. The Register records the group's choice and makes no check on who was chosen",
 "ok": false
 }
 ]

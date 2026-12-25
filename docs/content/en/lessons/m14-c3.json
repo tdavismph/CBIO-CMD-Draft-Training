@@ -205,7 +205,7 @@
 "icon": "person"
 },
 {
-"t": "The card is gone",
+"t": "The card is gone, as the home was seen",
 "ok": false,
 "icon": "cross"
 }
@@ -229,7 +229,7 @@
 "icon": "phone"
 },
 {
-"t": "Wait for the meeting in two weeks",
+"t": "Wait for the meeting, where the tablet connects by itself",
 "ok": false,
 "icon": "calendar"
 }
@@ -243,7 +243,7 @@
 ]
 },
 "cap": "The wife was seen. The husband was out.",
-"nar": "Here are two questions.\nYou visited a monthly home. You saw the wife. The husband was at work. What does your list show? Tap one answer.\nThe first answer is: the card is gone. The second answer is: the card stays, with his name on it."
+"nar": "Here are two questions.\nYou visited a monthly home. You saw the wife. The husband was at work. What does your list show? Tap one answer.\nThe first answer is: the card is gone, as the home was seen. The second answer is: the card stays, with his name on it."
 },
 {
 "id": "s11",
@@ -316,12 +316,12 @@
 "icon": "check"
 },
 {
-"t": "Money, hours and days",
+"t": "Money spent, hours worked, and days left in the month",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Men, women and children",
+"t": "The men, the women, and the children in your homes",
 "ok": false,
 "icon": "group"
 }
@@ -341,12 +341,12 @@
 "icon": "clinic"
 },
 {
-"t": "A home where everyone was normal last time",
+"t": "A home where every adult had a normal reading the last time",
 "ok": false,
 "icon": "houses"
 },
 {
-"t": "Next month's lesson",
+"t": "The card at the top for this month's group lesson",
 "ok": false,
 "icon": "book"
 }
@@ -371,7 +371,7 @@
 "icon": "sun"
 },
 {
-"t": "Never",
+"t": "Next month",
 "ok": false,
 "icon": "cross"
 }
@@ -396,7 +396,7 @@
 "icon": "cross"
 },
 {
-"t": "At the home nearest to you",
+"t": "At the nearest home",
 "ok": false,
 "icon": "houses"
 }
@@ -436,12 +436,12 @@
 "icon": "talk"
 },
 {
-"t": "Keep it to yourself",
+"t": "Keep it until they ask you",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Wait for the group lesson",
+"t": "Wait for the next group lesson",
 "ok": false,
 "icon": "book"
 }
@@ -498,5 +498,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 976
+"words": 981
 }

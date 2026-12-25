@@ -38,15 +38,15 @@
 "ok": true
 },
 {
-"t": "Advice from outside is always wrong for a community",
+"t": "Advice from outside is always wrong for a community, whatever the adviser knows",
 "ok": false
 },
 {
-"t": "An inquiry inside the community costs nothing at all",
+"t": "An inquiry inside the community costs nothing at all, and needs no training of the team",
 "ok": false
 },
 {
-"t": "The guide does not allow outside experts to take part",
+"t": "The guide does not allow outside experts or project staff to take part in the visits",
 "ok": false
 }
 ],
@@ -68,7 +68,7 @@
 "ok": true
 },
 {
-"t": "High blood pressure in adults",
+"t": "High blood pressure",
 "ok": false
 },
 {
@@ -76,7 +76,7 @@
 "ok": false
 },
 {
-"t": "Road injuries",
+"t": "Unsafe drinking water",
 "ok": false
 }
 ],
@@ -98,15 +98,15 @@
 "ok": true
 },
 {
-"t": "Households never tell the truth about medicine",
+"t": "Households never tell the truth about their medicine to a visiting team",
 "ok": false
 },
 {
-"t": "Clinics are not allowed to read reports",
+"t": "The households visited are too few, and a larger inquiry could guide treatment",
 "ok": false
 },
 {
-"t": "The guide forbids contact with clinics",
+"t": "The guide forbids a team to share any of its findings with a clinic",
 "ok": false
 }
 ],
@@ -128,15 +128,15 @@
 "ok": true
 },
 {
-"t": "First-born children are rarely well nourished",
+"t": "First-born children are rarely well nourished, so the team would find too few of them to visit",
 "ok": false
 },
 {
-"t": "The method is meant for large families only",
+"t": "The method is meant for large families only, as they have most mouths to feed",
 "ok": false
 },
 {
-"t": "An only child is not weighed",
+"t": "An only child is not weighed with the others, so nobody knows how well it is growing",
 "ok": false
 }
 ],
@@ -162,11 +162,11 @@
 "ok": false
 },
 {
-"t": "Yes, if the daughter agrees to take part",
+"t": "Yes, as long as the daughter agrees to be at the visit",
 "ok": false
 },
 {
-"t": "Yes, but only in months when she is away",
+"t": "No. Only a poor household can be one, and this household is ordinary",
 "ok": false
 }
 ],
@@ -188,15 +188,15 @@
 "ok": true
 },
 {
-"t": "The funder",
+"t": "The funder, with one rule for every project",
 "ok": false
 },
 {
-"t": "A national poverty line only",
+"t": "The Ministry, with a national poverty line",
 "ok": false
 },
 {
-"t": "The interviewer, by looking at the house",
+"t": "The visiting team, by looking at each house",
 "ok": false
 }
 ],
@@ -218,15 +218,15 @@
 "ok": true
 },
 {
-"t": "The household's name is announced at a community meeting",
+"t": "The household's name is announced at a community meeting, so that everyone knows of the visit",
 "ok": false
 },
 {
-"t": "The household's readings are shown to its neighbors",
+"t": "The household's readings are shown to its neighbors, so that they can see it has succeeded",
 "ok": false
 },
 {
-"t": "Nothing. The Register gives the team the right to visit",
+"t": "Nothing. The Register gives the team the right to visit any household that is listed in it",
 "ok": false
 }
 ],
@@ -268,15 +268,15 @@
 "ok": true
 },
 {
-"t": "So that the team can share the meal",
+"t": "So that the team can share the meal, and the family feels at ease",
 "ok": false
 },
 {
-"t": "Because people are away at other times",
+"t": "Because the whole household is away at work at other times of the day",
 "ok": false
 },
 {
-"t": "So that the visit is short",
+"t": "So that the team can teach a better way to cook while the meal is made",
 "ok": false
 }
 ],
@@ -298,15 +298,15 @@
 "ok": true
 },
 {
-"t": "A rate of control for the community, to compare with others",
+"t": "A rate of control for the whole community, which the project can then compare with the rates of other communities",
 "ok": false
 },
 {
-"t": "A list of households to blame for poor results",
+"t": "A list of the households that have succeeded and of those that have not, for the leaders to announce",
 "ok": false
 },
 {
-"t": "A diet plan drawn up by experts for every community alike",
+"t": "A diet plan and a daily routine drawn up by experts, to be followed by every community in the same way",
 "ok": false
 }
 ],
@@ -328,15 +328,15 @@
 "ok": true
 },
 {
-"t": "Is it the practice the staff expected?",
+"t": "Is it the practice that the staff expected to find?",
 "ok": false
 },
 {
-"t": "Is it used in the capital?",
+"t": "Has another project used it before this one?",
 "ok": false
 },
 {
-"t": "Is it the most expensive?",
+"t": "Did the household with the best readings do it?",
 "ok": false
 }
 ],
@@ -358,15 +358,15 @@
 "ok": true
 },
 {
-"t": "Yes. The shortage will show who copes best",
+"t": "Yes. The shortage will show which households cope best without it",
 "ok": false
 },
 {
-"t": "Yes, if only better-off households are visited",
+"t": "Yes, if the team visits only better-off households, which can buy it",
 "ok": false
 },
 {
-"t": "Yes, since inquiries need no medicine",
+"t": "No. The inquiry must wait for another season, when other foods are to be had",
 "ok": false
 }
 ],
@@ -388,15 +388,15 @@
 "ok": true
 },
 {
-"t": "The Register cannot list households in its first year",
+"t": "The Register cannot list households in its first year of use",
 "ok": false
 },
 {
-"t": "The guide forbids inquiries in new projects",
+"t": "The guide forbids inquiries in the first year of a new project",
 "ok": false
 },
 {
-"t": "Leaders are never ready in the first month",
+"t": "The community's leaders are never committed in the first month",
 "ok": false
 }
 ],
@@ -418,15 +418,15 @@
 "ok": true
 },
 {
-"t": "It has more vehicles and staff than other projects",
+"t": "It has more vehicles and staff than other projects, so the home visits take less time",
 "ok": false
 },
 {
-"t": "It does not need the community's leaders again",
+"t": "It has the leaders' agreement from the census, so it need not ask them or the households again",
 "ok": false
 },
 {
-"t": "Its Register already describes each home, so no visits are needed",
+"t": "Its Register already describes each home and its habits, so no visits are needed at all",
 "ok": false
 }
 ],
@@ -448,15 +448,15 @@
 "ok": true
 },
 {
-"t": "They prove what works for everyone",
+"t": "They prove what works for every household",
 "ok": false
 },
 {
-"t": "They replace the survey",
+"t": "They can replace the next KPC survey",
 "ok": false
 },
 {
-"t": "They show nothing at all",
+"t": "They show nothing a team could ever use",
 "ok": false
 }
 ],

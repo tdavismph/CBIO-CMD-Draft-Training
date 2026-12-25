@@ -270,7 +270,7 @@
 "ok": true
 },
 {
-"t": "Volunteers who are willing to go on with the visits",
+"t": "Volunteers who are willing to go on with the visits unpaid",
 "ok": false
 },
 {
@@ -278,7 +278,7 @@
 "ok": false
 },
 {
-"t": "Pictures for the remaining lessons",
+"t": "Pictures and flipcharts for the lessons that remain to be taught",
 "ok": false
 }
 ]
@@ -296,7 +296,7 @@
 "ok": true
 },
 {
-"t": "Nothing differs. The same plan serves for both",
+"t": "Nothing differs. A plan for ending that serves mothers' groups serves these as well",
 "ok": false
 },
 {
@@ -304,7 +304,7 @@
 "ok": false
 },
 {
-"t": "Volunteers for long-term conditions never stop",
+"t": "Volunteers for long-term conditions are paid, so they go on when the project has left",
 "ok": false
 }
 ]
@@ -524,7 +524,7 @@
 "ok": true
 },
 {
-"t": "It all comes from one country",
+"t": "It all comes from one country, where conditions were unusual",
 "ok": false
 },
 {
@@ -532,7 +532,7 @@
 "ok": false
 },
 {
-"t": "There is no limit. It applies fully",
+"t": "There is no limit. It applies fully to this work as well",
 "ok": false
 }
 ]
@@ -550,15 +550,15 @@
 "ok": true
 },
 {
-"t": "Twenty-five monthly households for each volunteer",
+"t": "Twenty-five monthly visits each",
 "ok": false
 },
 {
-"t": "A stipend that ends without warning",
+"t": "A stipend that ends suddenly",
 "ok": false
 },
 {
-"t": "No contact with the clinic",
+"t": "No link with the clinic",
 "ok": false
 }
 ]
@@ -580,11 +580,11 @@
 "ok": false
 },
 {
-"t": "That the best of them will be hired later",
+"t": "That the best of them will be hired by the clinic later",
 "ok": false
 },
 {
-"t": "Nothing about what happens when it ends",
+"t": "Nothing yet about what happens when it ends",
 "ok": false
 }
 ]
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "A new hospital in each district",
+"t": "A new hospital in each district of the project",
 "ok": false
 },
 {
-"t": "A motorbike for each volunteer",
+"t": "A motorbike for each Trainer and each volunteer",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Once trained, the groups need no support from it",
 "ok": false
 }
 ]
@@ -628,15 +628,15 @@
 "ok": true
 },
 {
-"t": "Raise the stipend in the last months, as thanks",
+"t": "Raise the stipend in the last months, as thanks, so that the Leader Neighbors leave the project with goodwill toward it",
 "ok": false
 },
 {
-"t": "Say nothing until the last day",
+"t": "Say nothing about the stipend until the last day, so that no Leader Neighbor stops visiting before the end",
 "ok": false
 },
 {
-"t": "Ask the households to pay for each visit",
+"t": "Ask the households to pay the Leader Neighbor for each visit, in place of the stipend that the grant has paid",
 "ok": false
 }
 ]
@@ -654,15 +654,15 @@
 "ok": true
 },
 {
-"t": "The community values the volunteers",
+"t": "The community values the volunteers, and its leaders know who they are and what they do",
 "ok": false
 },
 {
-"t": "The work stays light",
+"t": "The work stays light, within the hours and the number of households that were agreed",
 "ok": false
 },
 {
-"t": "People were told the truth from the start",
+"t": "People were told the truth from the start, that the project would train them and leave",
 "ok": false
 }
 ]
@@ -680,15 +680,15 @@
 "ok": true
 },
 {
-"t": "Long-term conditions are less serious",
+"t": "The volunteers for long-term conditions are older, and fewer of them can go on with visits",
 "ok": false
 },
 {
-"t": "Volunteers for long-term conditions are older",
+"t": "People with long-term conditions forget the lessons sooner than mothers of young children do",
 "ok": false
 },
 {
-"t": "It is not harder",
+"t": "It is not harder. In both, people keep what they learned when the lessons come to an end",
 "ok": false
 }
 ]
@@ -706,15 +706,15 @@
 "ok": true
 },
 {
-"t": "It takes the place of the clinic",
+"t": "It takes the place of the clinic for routine checks, so that members need to travel there less often",
 "ok": false
 },
 {
-"t": "It decides each member's medicine",
+"t": "It agrees each member's medicine and dose, drawing on what the members have learned from one another",
 "ok": false
 },
 {
-"t": "It cannot help. Only staff can support people in care",
+"t": "It cannot help. Only trained staff can support people in care once a project has come to its end",
 "ok": false
 }
 ]
@@ -732,15 +732,15 @@
 "ok": true
 },
 {
-"t": "Nothing",
+"t": "Nothing in public. The visits simply stop, so that nobody is troubled or saddened by a formal ending",
 "ok": false
 },
 {
-"t": "The tablets are collected without a word",
+"t": "The tablets and machines are collected from the Leader Neighbors, and the reason is explained later",
 "ok": false
 },
 {
-"t": "The Leader Neighbors are thanked and told that their work has ended",
+"t": "The Leader Neighbors are thanked in private, and told that their work has ended with the project",
 "ok": false
 }
 ]
@@ -758,15 +758,15 @@
 "ok": true
 },
 {
-"t": "Insist on the full program. Nothing should be changed for a handover",
+"t": "Insist on the full program. Nothing should be changed for a handover, or the results will be lost",
 "ok": false
 },
 {
-"t": "Give up on the handover",
+"t": "Give up on the handover. A service that offers so little cannot keep Care Groups going at all",
 "ok": false
 },
 {
-"t": "Pay the nurses a top-up from the project's last funds",
+"t": "Pay the nurses a top-up from the project's last funds, so that they agree to do more for a time",
 "ok": false
 }
 ]

@@ -47,7 +47,7 @@
 "icon": "houses"
 },
 {
-"t": "Nothing, because they are not on the list",
+"t": "Nothing. The census is done, and they are not on the list",
 "ok": false,
 "icon": "cross"
 }
@@ -65,7 +65,7 @@
 ]
 },
 "cap": "A new family moves in.",
-"nar": "First, try a question. It is fine to get it wrong.\nA new family has come to live in a room in your Neighbor Group. They were not here at the census. What do you do? Tap one answer.\nThe first answer is: nothing, because they are not on the list. The second answer is: add them in the tablet, so that they are counted too."
+"nar": "First, try a question. It is fine to get it wrong.\nA new family has come to live in a room in your Neighbor Group. They were not here at the census. What do you do? Tap one answer.\nThe first answer is: nothing. The census is done, and they are not on the list. The second answer is: add them in the tablet, so that they are counted too."
 },
 {
 "id": "s03",
@@ -112,12 +112,12 @@
 "icon": "calendar"
 },
 {
-"t": "Someone there is very sick",
+"t": "Someone in that household is very sick",
 "ok": false,
 "icon": "warning"
 },
 {
-"t": "The family said no",
+"t": "That family said no at the census",
 "ok": false,
 "icon": "cross"
 }
@@ -136,7 +136,7 @@
 ]
 },
 "cap": "What does orange mean?",
-"nar": "Here is a question.\nOn your map, one square is orange. What does that mean? Tap one answer.\nThe first answer is: you visit that household every month. The second answer is: someone there is very sick. The third answer is: the family said no."
+"nar": "Here is a question.\nOn your map, one square is orange. What does that mean? Tap one answer.\nThe first answer is: you visit that household every month. The second answer is: someone in that household is very sick. The third answer is: that family said no at the census."
 },
 {
 "id": "s06",
@@ -209,7 +209,7 @@
 "icon": "house"
 },
 {
-"t": "At your own home, later in the evening",
+"t": "At your own home, that evening",
 "ok": false,
 "icon": "sun"
 }
@@ -233,7 +233,7 @@
 "icon": "group"
 },
 {
-"t": "It is removed after one day",
+"t": "It joins your list. Nobody checks it",
 "ok": false,
 "icon": "cross"
 }
@@ -247,7 +247,7 @@
 ]
 },
 "cap": "Where do you stand?",
-"nar": "Here are two questions.\nYou are adding a new household. Where do you stand when you record the location? Tap one answer.\nThe first answer is: at the door of the home. The second answer is: at your own home, later in the evening."
+"nar": "Here are two questions.\nYou are adding a new household. Where do you stand when you record the location? Tap one answer.\nThe first answer is: at the door of the home. The second answer is: at your own home, that evening."
 },
 {
 "id": "s11",
@@ -325,7 +325,7 @@
 "icon": "heart"
 },
 {
-"t": "An empty house",
+"t": "A household that has moved out of the group",
 "ok": false,
 "icon": "cross"
 }
@@ -345,12 +345,12 @@
 "icon": "handshake"
 },
 {
-"t": "Yes, in orange",
+"t": "Yes. An orange square means they have it",
 "ok": false,
 "icon": "heart"
 },
 {
-"t": "Yes, in red",
+"t": "Yes. Those homes have a red square",
 "ok": false,
 "icon": "warning"
 }
@@ -370,12 +370,12 @@
 "icon": "talk"
 },
 {
-"t": "The price of the house",
+"t": "The rent that the family pays",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "Nothing",
+"t": "Nothing. You must ask around",
 "ok": false,
 "icon": "cross"
 }
@@ -445,12 +445,12 @@
 "icon": "cross"
 },
 {
-"t": "Yes, at once",
+"t": "Yes. Add them at once",
 "ok": false,
 "icon": "houses"
 },
 {
-"t": "Yes, after two days",
+"t": "Yes, but wait two days first",
 "ok": false,
 "icon": "calendar"
 }
@@ -512,5 +512,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 993
+"words": 1000
 }

@@ -28,9 +28,9 @@ A man on a Leader Neighbor's monthly list dies of a stroke. At the next Care Gro
 What has the project learned?
 MCQ[13.5]: A man on the monthly list dies of a stroke. A worker says: "He stopped his tablets. It was his own fault." What has the project learned?
 + Nothing yet. It does not know why he stopped, or what happened on the day, so the next person will be lost in the same way
-- Everything it needs. The cause is known
-- That the Leader Neighbor should be replaced
-- That home visits do not work
+- Everything it needs. The cause was a stroke, the reason was the tablets, and both can go into the report as they stand
+- That the Leader Neighbor should be replaced, because she visited him every month and still did not keep him on his tablets from June
+- That home visits do not work for people like him, so the project can save its visits for those who follow advice
 ! Blame ends the inquiry. The questions that matter are why he stopped, whether anyone knew, and how many hours passed before he reached a hospital.
 
 == teach | What the review is for
@@ -157,15 +157,15 @@ CALC[13.7]: Work out the delays on the last day, in hours.
 ! Sunday 7 in the evening to Monday noon is 17 hours. Noon to 2 is 2 hours. 2 to 4 is 2 hours. Most of the 21 hours were lost at home.
 MCQ[13.7]: Where on the long road was Yaw lost?
 + He was found, confirmed and started on treatment, and then was not kept on it: his tablets ran out, and the referral back stayed open for two months
-- He was never found
-- He was never referred
-- He was under control
+- He was never found: the census took his reading, but nobody told him that it was raised, and he went on for months without knowing
+- He was found at the census and then never referred: no one checked the reading again on another day, and so he did not reach a clinic before the last day
+- He was found, treated and under control until the last weekend, so the long road held, and he was lost only on the short road
 ! The census found him and the clinic treated him once. The loss came after: medicine that ran out, a belief that feeling well meant being well, and a referral that nobody followed to its end.
 MCQ[13.7]: Which action answers the largest delay of the last day?
 + Teaching every household the signs of a stroke and going through its emergency plan: where to go, how, and who pays, at any hour
-- Asking the hospital to treat faster
-- Buying an ambulance
-- Removing people who stop their tablets from the list
+- Asking the hospital to begin treatment as soon as a person with signs of a stroke arrives, without the two hours of waiting
+- Buying an ambulance for the project area, so that a family who has decided to go can reach the hospital in less than two hours
+- Removing people who stop their tablets from the monthly list, so that visits go to those who can still be kept under control
 ! Seventeen of the twenty-one hours passed before the family decided to go. Eleven of them were the night in which nobody knew what the signs meant.
 SORT[13.6]: Is each finding from the long road or the short road?
 @ Long road: the months before | Short road: the last day
@@ -203,16 +203,16 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[13.5]: What is a verbal autopsy?
 + An interview with the family after a death, to learn the likely cause and what happened on the way to care
-- A medical examination of the body
-- A court hearing
-- A form filled in by the hospital
+- A medical examination of the body by a doctor, to establish the cause of death and to write the certificate
+- A hearing before the local authorities, at which the family and the health workers each give an account
+- A form filled in by the hospital where the person died, and sent to the project with the discharge paper
 ! It involves no examination. It is a conversation.
 
 MCQ[13.5]: What does this course call the two parts of what a review looks for?
 + The long road, in the months before, and the short road, on the day
-- The high road and the low road
-- The census and the survey
-- The numerator and the denominator
+- The high road, through the clinic, and the low road, through the home
+- The census, at the beginning, and the survey, at the end of the project
+- The numerator, the events found, and the denominator, the people
 ! The long road is the care cascade for one person. The short road is the four delays.
 
 MCQ[13.5]: What is a review never for?
@@ -224,44 +224,44 @@ MCQ[13.5]: What is a review never for?
 
 MCQ[13.5]: Is the review interview in this lesson a tool of the Ghana project?
 + No. It is this course's proposal, for each project to decide on with clinical advice
-- Yes. It is in the Register
-- Yes. It is required by law
-- Yes. It is done at the census
+- Yes. It is in the CMD Register, on the page that opens when a death or a stroke is recorded
+- Yes. It is required by law after every death, and the project only carries it out
+- Yes. It is done at the census, as one of the questions asked of every household
 ! The lesson says so at the start. It adapts the manual's verbal autopsy to this work.
 
 MCQ[13.6]: Why review every such event and not a selection?
 + A selection gives a false picture, the numbers are small, and every family is treated alike
-- To fill the nurses' time
-- Because the funder counts them
-- There is no reason
+- The manual requires it for every project, the Register asks for it, and the funder counts the reviews
+- Each review finds who was at fault, so leaving one out would let a mistake go without correction
+- There is no strong reason. A few well-chosen reviews would teach as much as all
 ! The hardest stories often have the most to teach.
 
 MCQ[13.6]: What should the nurse do before visiting the family?
 + Read the person's record from the beginning and write down the dates
-- Ask the neighbors what they think
-- Decide who was at fault
-- Nothing
+- Ask the neighbors what they saw and what they think happened
+- Decide who was at fault, so that the questions can be kept short
+- Nothing. Going with an open mind means not reading the record beforehand
 ! A census-based project already knows much of the long road. Go to learn what the record cannot show.
 
 MCQ[13.6]: When does the manual say the interview after a death should be held?
 + Between one week and one month after the death
-- On the day of the death
-- After one year
-- At the funeral
+- On the day of the death, while memories are fresh
+- After one year, when the mourning is over
+- At the funeral, when the whole family is present
 ! Not in the first days of mourning, and not so late that details are lost. Local custom decides the day.
 
 MCQ[13.6]: Why does this course suggest that the family's own Leader Neighbor should not ask the questions alone?
 + The story nearly always touches her own visits, and a family may hold back with someone it sees every month
-- She cannot write
-- She is too busy
-- The family does not know her
+- She is a volunteer, and the project's rules allow only paid staff to enter a home after a death
+- She already has many households to visit each month, and the interview would take too much of her time
+- The family does not know her well enough to trust her, and will say more to a nurse it has met at the clinic
 ! The manual recommends a trained person without ongoing contact with the family.
 
 MCQ[13.6]: How should the conversation begin, after the family agrees?
 + With one open question, and then listening without interrupting
-- With the list of dates, read aloud
-- With advice about salt
-- With the question "why did you wait?"
+- With the list of dates from the record, read aloud to be confirmed
+- With advice about salt and medicine for the rest of the household
+- With the question "why did you wait so long before you went?"
 ! Let the family tell it in their own way first. Write their words.
 
 ORDER[13.7]: Put the four delays in order.
@@ -273,23 +273,23 @@ ORDER[13.7]: Put the four delays in order.
 
 MCQ[13.7]: A family says: "The same weakness came last week and went away after an hour." Why does this matter?
 + Signs of a stroke that pass are a warning, and that day was the first chance to seek care
-- It does not matter, because it passed
-- It shows that the family is careless
-- It shows that it was not a stroke
+- It does not matter for the review, because the weakness passed and did no harm that day
+- It shows that the family was careless, and the summary should say that they were warned
+- It shows that the later illness was not a stroke, because the signs of a stroke do not pass
 ! Write the day. A full stroke often follows such signs within days.
 
 MCQ[13.7]: In three of five reviews, the person had stopped medicine when it ran out. What should the review meeting do?
 + Agree one or two actions on supply, cost and the follow-up of referrals, each with a person and a date
-- Conclude that people are careless
-- Hold five more reviews before acting
-- Stop referring people
+- Conclude that people are careless with their medicine, and ask the Leader Neighbors to warn them more firmly
+- Hold five more reviews before acting, because three stories out of five are too few to show a pattern
+- Stop referring people back to the clinic, because the referrals did not bring them back onto medicine
 ! One story shows a gap. Several show a pattern. A pattern calls for an action.
 
 MCQ[13.7]: Who should sit at the quarterly review meeting besides the project's own staff?
 + Someone from the clinic
-- The families concerned
-- The funder only
-- Nobody
+- The families who took part
+- Someone from the funder
+- Nobody from outside
 ! Part of every story takes place at the clinic. Bring findings, not accusations.
 
 == jobaid | Job aid

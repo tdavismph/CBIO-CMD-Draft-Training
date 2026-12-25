@@ -15,16 +15,16 @@ CALC[17.2]: A Trainer accompanies four Leader Neighbors once this month and thre
 
 MCQ[17.2]: That Trainer gives about 20 hours a month, and the plan needs 21 before anything unplanned. What should she do?
 + Tell her Promoter before the month begins, and agree who helps or what waits
-- Shorten each accompanied visit to a few minutes
-- Drop the Leader Neighbor who lives farthest away
-- Record the visits as made, and catch up later
+- Shorten each accompanied visit to a few minutes, so that all ten still fit
+- Drop the Leader Neighbor who lives farthest away, to save the walk
+- Record all the visits as made, and catch up next month if she has time
 ! A plan that cannot be kept will not be kept. The Promoter can accompany one or two herself, or pair a weaker Leader Neighbor with a stronger one.
 
 MCQ[17.2]: A Promoter has time to observe one more Leader Neighbor this month. Which one should she choose?
 + One who scored 58 percent last month and whose tablet has not connected for three weeks
-- One who scored 94 percent and lives beside the clinic
-- One who asked to be observed because she enjoys it
-- One chosen by lot, to be fair to all
+- One who scored 94 percent, lives beside the clinic and can be reached within minutes
+- One who asked to be observed again, because she enjoys showing how well she works
+- One chosen by lot from the whole list, so that support is shared out equally among all of them
 ! Support goes first where the need is greatest: low scores, and signs that the work is falling behind.
 
 CALC[17.3]: A home visit checklist has 30 steps answered yes, 10 answered no and 10 that did not apply. What is the score?
@@ -37,23 +37,23 @@ CALC[17.3]: A group lesson checklist has 42 steps. 29 are answered yes, 7 no and
 
 MCQ[17.3]: A Leader Neighbor scores 90 percent. Among her four steps answered "no" is "asked about each warning sign". What does her Trainer do?
 + Coaches that step the same day, since it protects people, and observes her again soon
-- Nothing, since 90 percent is far above the target
-- Lowers the score by hand to below the target
-- Reports her to the coordinator for removal
+- Nothing more than praise, since a score of 90 percent is far above the target
+- Lowers the score by hand to below the target, so that the Register lists her again
+- Reports her to the coordinator for removal, since a worker who misses warning signs is unsafe
 ! A high score can hide one serious miss. Read the steps, not only the total.
 
 MCQ[17.4]: A Trainer has observed a visit that scored 64 percent. Which opening to the feedback follows the lesson?
 + In private: "You asked his wife to join us, and you waited the full five minutes"
-- At the door: "You scored 64. That is below target"
-- In private: "Let me read you the twelve steps you missed"
-- At the next Care Group meeting: "Let us all learn from her mistakes"
+- At the door: "You scored 64. That is below the target, so I will watch you again"
+- In private: "Let me read you the twelve steps you missed, starting from the top"
+- At the next Care Group meeting: "Let us all learn from the mistakes she made at this visit"
 ! In private, the same day, beginning with what she did well, point by point. When the score is below target, speak of the steps.
 
 MCQ[17.5]: In one Care Group, six of seven Leader Neighbors did not ask about the last commitment. In another, one of seven did not. What follows?
 + The first group needs the step taught again. In the second, one person needs coaching
-- Both groups need new Leader Neighbors
-- The step should be removed from the checklist
-- Nothing, since it is not a safety step
+- Both groups need the same thing: each of the seven who missed the step is coached alone
+- The step is plainly too hard for volunteers and should be taken off the checklist
+- Nothing in either group, since this step is not one of those that protect people
 ! A gap shared by most workers is a gap in training. A gap in one worker calls for coaching.
 
 CALC[17.5]: A Trainer's seven Leader Neighbors score 91, 84, 77, 72, 70, 66 and 52 percent. The target is 70. What percentage of the checklists reached the target? Give a whole number.
@@ -62,44 +62,44 @@ CALC[17.5]: A Trainer's seven Leader Neighbors score 91, 84, 77, 72, 70, 66 and 
 
 MCQ[18.2]: A project reviews 12 strokes. Seven were in people who had a raised reading at the census that was never checked again. What is the clearest finding?
 + Most were lost before referral, at the second reading
-- Most were lost at the clinic, after treatment began
-- The medicines in use are not working
-- Twelve events are too few for any finding
+- Most were lost at the clinic, after treatment had begun
+- The medicines in use are not working as they should
+- Twelve events are too few to give any finding
 ! Read the largest number and say it in plain words. The action will be about second readings.
 
 MCQ[18.2]: In a table of 15 events, one is in a person on treatment whose blood pressure was under control. How should the team read it?
 + Treatment lowers the chance of a stroke and does not remove it
-- The Leader Neighbor must have recorded false readings
-- The clinic's medicine is of poor quality
-- The review should be stopped
+- The Leader Neighbor must have recorded false readings for this person
+- The clinic's medicine must be of poor quality or too weak
+- It shows that the program is failing the people in its care
 ! One such event is not a failure of the program.
 
 MCQ[18.3]: A review finds that in five of eight strokes the family saw the signs in the evening and set out the next morning. Which action fits?
 + Teach the signs to whole households, and agree each household's emergency plan
-- Ask the clinic to change the medicine it gives
-- Put a notice at the hospital gate
-- Tell the Leader Neighbors to visit more quickly
+- Ask the clinic to review and change the medicine it gives to people in care
+- Put up a notice about the signs of a stroke at the hospital gate
+- Tell the Leader Neighbors to make their monthly visits earlier in the month
 ! The road was blocked at home, in recognising and deciding. The action must fit the blockage.
 
 MCQ[18.3]: A review meeting ends with four recommendations and no names or dates. What is missing?
 + A plan: who will do each thing, by when, and how it will be checked
-- A longer list of recommendations
-- The names of the families concerned
-- A vote on who was at fault
+- A longer list of recommendations, so that no finding is left out
+- The names of the families concerned, so that each case can be traced
+- A vote on who was at fault in each case, so that it is on record
 ! Recommendations that no one is named to carry out are wishes.
 
 MCQ[18.4]: A Care Group is at target on adults measured and on daily medicine. On "found by the project, now on treatment" it is at 45 percent, against 72 percent for the others. Where should the team look?
 + At the clinic that Care Group uses, and the way to it
-- At the effort of its Leader Neighbors
-- At the census of its area
-- At the targets, which must be too high
+- At the effort its Leader Neighbors put into home visits
+- At the census of its area, which may have missed people
+- At the target, which must be too high for this Care Group
 ! One weak cell in an otherwise strong column is a particular obstacle.
 
 MCQ[18.4]: Control stands at 57 percent, above its target of 55. Last quarter it was 66. What does the team do?
 + Finds out why it is falling
 - Celebrates, since the target is met
 - Raises the target to 66
-- Stops reporting it
+- Asks every Care Group to work harder
 ! Direction matters as well as level.
 
 CALC[18.4]: In one Care Group, 27 of 45 people on treatment for three months or more have a reading below 140 over 90. What is the percentage under control?
@@ -108,9 +108,9 @@ CALC[18.4]: In one Care Group, 27 of 45 people on treatment for three months or 
 
 MCQ[18.4]: One Leader Neighbor has 5 of 10 people under control, and another has 6 of 10. What can be said?
 + Nothing much. One person makes the difference
-- The second is clearly the better worker
-- The first should be observed every week
-- The second should train the first
+- The second is clearly the better worker of the two
+- The first should be observed again within a week
+- The second should show the first how it is done
 ! With about ten people, one person changes the percentage by ten points.
 
 CALC[18.5|M]: A project has 800 people with high blood pressure. The planning assumption is 1.5 strokes and heart attacks a year for every 100 such people. How many events would be expected in a year?
@@ -119,72 +119,72 @@ CALC[18.5|M]: A project has 800 people with high blood pressure. The planning as
 
 MCQ[18.5|M]: A project recorded 11 strokes in its first year and 8 in its second. What may it report?
 + The counts, with the note that the numbers are too small to show a change
-- A fall of 27 percent in strokes
-- Proof that the project prevents strokes
-- Only the second year's figure
+- A fall of 27 percent in strokes between the first year and the second
+- The counts, as proof that the project has begun to prevent strokes
+- Only the second year's figure, since first-year records are less complete
 ! Three events fewer can be chance. Show the cascade and a modelled estimate alongside.
 
 MCQ[18.5|M]: Recorded strokes rise from 3 in the first half-year to 7 in the second. Leader Neighbors began asking about events at every visit in month five. What is the most likely explanation?
 + More events are being found as recording improves
-- The home visits are causing harm
-- The medicines have lost their strength
-- The census missed half the adults
+- The home visits are causing worry and doing harm
+- The medicines at the clinic have lost their strength
+- The census missed about half the adults in the area
 ! A rise at the start may be good news about recording.
 
 MCQ[19.3|M]: A district's nurses have supervised the project's Trainers from the first month. The district has no budget for blood pressure machines. Which part can it most easily take over?
 + The nurses' monthly meeting with the Trainers
 - Buying a new machine for every Leader Neighbor each year
-- A yearly census by hired enumerators
-- A new cadre of paid home visitors
+- A yearly census of the area by hired enumerators
+- A new cadre of paid home visitors for the district
 ! A task that fits existing duties, and that the staff already do with the project.
 
 MCQ[19.3|M]: Monthly home visits to all 400 people in care are more than anyone can keep up after the project. What does the lesson advise?
 + A lighter schedule agreed with a clinician, with more contact for those not yet controlled
-- Stopping all visits on the last day
-- Keeping the full schedule on paper, though no one will carry it out
-- Asking the people in care to pay the Leader Neighbors
+- Stopping all home visits on the last day, and leaving the people in care to the clinic
+- Keeping the full schedule in the handover plan, though no one will be able to carry it out
+- Asking the people in care to pay their Leader Neighbors a small fee for each visit
 ! A lighter program that lasts is better than a full one that stops.
 
 MCQ[19.3|M]: With three months left, a coordinator visits the district for the first time to ask it to take over the program. What went wrong?
 + Handover should have begun in the first months, in the first agreement
-- The request should have been made by letter
-- The district should have come to the project
-- Nothing. Three months is the usual time
+- The request should have been made by formal letter, and not in person
+- The district should have come to the project and asked to take over
+- Nothing. The last three months are the usual time for such a request
 ! What is done together goes on. What is handed over on the last day does not.
 
 MCQ[19.4|M]: A pastor who hosts the project's support group asks for a list of members of his congregation with diabetes, so that he can pray for them. What does the coordinator answer?
 + That conditions are private. He may invite all who wish to come forward themselves
-- She gives him the list, since he is a partner
-- She gives him the list for his own congregation only
-- She tells him to ask the Leader Neighbors
+- She gives him the list, since he is a partner and hosts the support group
+- She gives him the list for his own congregation only, to be kept private
+- She tells him to ask the Leader Neighbors, who know which members are in care
 ! Partners help generously and are still not told who has which condition.
 
 MCQ[19.4|M]: A funder asks for a story with a photograph of a woman whose blood pressure is now controlled. What is needed first?
 + Her clear agreement, freely given, knowing where it will appear
-- Nothing, since the story is a happy one
-- The agreement of her Leader Neighbor
-- The agreement of the clinic
+- Nothing, since the story is a happy one and does her credit
+- The agreement of her Leader Neighbor, who visits her every month
+- The agreement of the clinic that treats her and holds her record
 ! Anything that names or could identify a person needs that person's agreement, and she may say no.
 
 MCQ[19.5|M]: In the Register, the average reading of people on treatment fell by 12 points in a year. What caution belongs beside this figure?
 + People chosen for a high reading tend to read lower next time, whatever is done
-- Readings cannot fall by that much
-- The figure should be doubled, since some people were missed
-- No caution is needed
+- Readings cannot fall by that much in a year, so the machines must be at fault
+- The figure should be doubled, since the people who were missed are not in it
+- No caution is needed, since the Register worked it out from every reading on record
 ! Part of the fall is real evidence and part is this drift. The survey of a random sample is the fairer test.
 
 MCQ[19.5|M]: The endline survey used a shorter questionnaire and a different age range from the baseline. What follows?
 + Differences between the two may come from the measuring, and must be reported with that limit
-- The comparison is stronger, since the endline was quicker
-- The baseline figures should be changed to match
-- Nothing. Surveys are always comparable
+- The comparison is stronger, since a shorter questionnaire gets more careful answers from people
+- The baseline figures should be raised or lowered in the report until they fit the endline
+- Nothing. Two surveys of the same area by the same project are always comparable
 ! Same questions, same ages, same method.
 
 MCQ[19.5|M]: Control rose from 10 to 26 percent in the survey, with ranges that do not overlap. There was no comparison area. Which statement is honest?
 + "The rise is very likely real and consistent with the program's work. It does not prove cause"
-- "The program caused a rise of 16 points in control"
-- "Nothing can be concluded without a comparison area"
-- "Control would have risen anyway"
+- "The program caused a rise of 16 points in control, as the ranges that do not overlap show"
+- "Nothing at all can be concluded from these figures without a comparison area"
+- "Control would have risen anyway, so the rise tells us nothing about the program"
 ! Say what you measured, how, and what else could explain it.
 
 MCQ[19.5|M]: The share of people who add salt at the table did not change. The board wants it left out of the report. What does the coordinator do?

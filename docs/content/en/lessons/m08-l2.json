@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "Area one, because 90 is more than 60",
+"t": "Area one, because 90 people taking medicine is more than 60 people taking medicine",
 "ok": false
 },
 {
-"t": "Area two, because fewer people need medicine",
+"t": "Area two, because fewer people there have high blood pressure and need medicine",
 "ok": false
 },
 {
-"t": "They are doing equally well",
+"t": "They are doing equally well: in both areas there are people who take their medicine",
 "ok": false
 }
 ]
@@ -356,11 +356,11 @@
 "ok": false
 },
 {
-"t": "70 percent",
+"t": "70 percentage points",
 "ok": false
 },
 {
-"t": "110 points",
+"t": "110 percentage points",
 "ok": false
 }
 ]
@@ -422,15 +422,15 @@
 "ok": true
 },
 {
-"t": "Nothing is wrong",
+"t": "Nothing is wrong: 42 people are under control and 1,400 adults were listed, and 42 divided by 1,400 does give 3 percent",
 "ok": false
 },
 {
-"t": "The top number should be 1,400",
+"t": "The top number: it has to be all the people taking medicine, whether or not their reading is under control, and not the 42",
 "ok": false
 },
 {
-"t": "Percentages should not be used for control",
+"t": "The percentage: control in an area of this size has to be given as a count, because the numbers are too small to be steady",
 "ok": false
 }
 ]
@@ -448,15 +448,15 @@
 "ok": true
 },
 {
-"t": "Praise the Leader Neighbor of group 14 in public and warn the Leader Neighbor of group 9",
+"t": "Praise the Leader Neighbor of group 14 in public, and ask the Trainer to warn the Leader Neighbor of group 9",
 "ok": false
 },
 {
-"t": "Report the two percentages as they are",
+"t": "Report the two percentages as they are, since 50 percent and 0 percent are both worked out correctly",
 "ok": false
 },
 {
-"t": "Remove both groups from the project",
+"t": "Add the two percentages and halve them, and report 25 percent as the control for the two groups together",
 "ok": false
 }
 ]
@@ -530,15 +530,15 @@
 "ok": true
 },
 {
-"t": "Percentages are easier to write",
+"t": "A percentage is easier to read and to write in a report than a count",
 "ok": false
 },
 {
-"t": "Counts are always wrong",
+"t": "A count is often copied wrongly, and a percentage is checked twice",
 "ok": false
 },
 {
-"t": "Funders ask for percentages",
+"t": "Funders and district offices ask for percentages in every report",
 "ok": false
 }
 ]
@@ -578,7 +578,7 @@
 "ok": false
 },
 {
-"t": "All households",
+"t": "All households in the area",
 "ok": false
 },
 {
@@ -658,11 +658,11 @@
 "ok": false
 },
 {
-"t": "115 percent",
+"t": "115 percentage points",
 "ok": false
 },
 {
-"t": "45 points",
+"t": "45 percentage points",
 "ok": false
 }
 ]
@@ -688,7 +688,7 @@
 "ok": false
 },
 {
-"t": "There is no loss",
+"t": "There is no loss at any of the steps",
 "ok": false
 }
 ]
@@ -706,15 +706,15 @@
 "ok": true
 },
 {
-"t": "As 25 percent, compared with other groups",
+"t": "As a percentage: 25",
 "ok": false
 },
 {
-"t": "As 2 percent",
+"t": "As a rank among groups",
 "ok": false
 },
 {
-"t": "It should be left out of all records",
+"t": "As nothing: leave it out",
 "ok": false
 }
 ]
@@ -732,15 +732,15 @@
 "ok": true
 },
 {
-"t": "37.5 percent: the average of 50 and 25",
+"t": "37.5 percent: the average",
 "ok": false
 },
 {
-"t": "75 percent",
+"t": "75 percent: 50 plus 25",
 "ok": false
 },
 {
-"t": "50 percent",
+"t": "50 percent: 40 of 80",
 "ok": false
 }
 ]
@@ -758,15 +758,15 @@
 "ok": true
 },
 {
-"t": "Only the figure for women",
+"t": "Only the figure for women, which is the more complete of the two",
 "ok": false
 },
 {
-"t": "Only the average",
+"t": "Only the average of the two, because one figure is easier to remember",
 "ok": false
 },
 {
-"t": "Nothing about the difference",
+"t": "The whole-area figure alone, since the difference will be gone after call-backs",
 "ok": false
 }
 ]

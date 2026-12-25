@@ -57,15 +57,15 @@
 "ok": true
 },
 {
-"t": "He is lying, and should be reported to his Trainer",
+"t": "He is lying about the visit, and his Leader Neighbor ought to report him",
 "ok": false
 },
 {
-"t": "The Register closes a referral only after a year",
+"t": "The Register closes a referral only after a year, however soon the person is seen",
 "ok": false
 },
 {
-"t": "The Leader Neighbor forgot to close it herself",
+"t": "The Leader Neighbor forgot to close the referral herself when he told her",
 "ok": false
 }
 ]
@@ -353,11 +353,11 @@
 "ok": false
 },
 {
-"t": "The woman herself, on the tablet",
+"t": "The woman herself, by touching the tablet once",
 "ok": false
 },
 {
-"t": "Nobody. It must stay open for ever",
+"t": "Nobody. A referral stays open until she goes",
 "ok": false
 }
 ]
@@ -427,15 +427,15 @@
 "ok": true
 },
 {
-"t": "The four emergencies, all of which were seen the same day",
+"t": "The four emergencies, all of which were seen at the facility on the same day",
 "ok": false
 },
 {
-"t": "The 60 routine referrals that were seen",
+"t": "The 60 routine referrals that were seen, since they are most of the people",
 "ok": false
 },
 {
-"t": "None. Three quarters of routine referrals were seen",
+"t": "None. Three quarters of the routine referrals were seen, and that is a good result",
 "ok": false
 }
 ]
@@ -579,7 +579,7 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor's word that the person went",
+"t": "The Leader Neighbor's record that the person has gone",
 "ok": false
 },
 {
@@ -587,7 +587,7 @@
 "ok": false
 },
 {
-"t": "The person's signature on the slip",
+"t": "The person's signature on the referral slip",
 "ok": false
 }
 ]
@@ -605,15 +605,15 @@
 "ok": true
 },
 {
-"t": "The names of the other people in the queue",
+"t": "The names and readings of the other people in the queue that day",
 "ok": false
 },
 {
-"t": "The clinician's private notes on the family",
+"t": "The clinician's private notes on the person's family and home",
 "ok": false
 },
 {
-"t": "The price the insurance paid for the visit",
+"t": "The price that the insurance paid for the visit and the medicines",
 "ok": false
 }
 ]
@@ -639,7 +639,7 @@
 "ok": false
 },
 {
-"t": "A missed review date, with no warning sign",
+"t": "A missed review date in a person in care, with no warning sign",
 "ok": false
 }
 ]
@@ -657,15 +657,15 @@
 "ok": true
 },
 {
-"t": "Printing the slip on coloured paper",
+"t": "Giving the referral slip, with the place and the reason written on it",
 "ok": false
 },
 {
-"t": "Telling the person three times that it is serious",
+"t": "Telling the person three times, in a firm voice, that the reading is serious",
 "ok": false
 },
 {
-"t": "Recording the referral on the tablet",
+"t": "Recording the referral on the tablet before the visit ends, with its kind",
 "ok": false
 }
 ]
@@ -683,15 +683,15 @@
 "ok": true
 },
 {
-"t": "An emergency referral, the same day",
+"t": "An emergency referral, since any raised reading in a person in care is urgent",
 "ok": false
 },
 {
-"t": "A prompt referral, within seven days",
+"t": "A prompt referral, since the reading is raised while on treatment",
 "ok": false
 },
 {
-"t": "A routine referral, within fourteen days",
+"t": "A routine referral, since the reading is still raised after a visit",
 "ok": false
 }
 ]
@@ -709,7 +709,7 @@
 "ok": true
 },
 {
-"t": "The Leader Neighbor",
+"t": "The Leader Neighbor herself",
 "ok": false
 },
 {
@@ -735,7 +735,7 @@
 "ok": true
 },
 {
-"t": "Nothing, since the person declined",
+"t": "Nothing, as the person declined",
 "ok": false
 },
 {
@@ -761,15 +761,15 @@
 "ok": true
 },
 {
-"t": "The clinic waits two weeks before recording any visit",
+"t": "The clinic waits two weeks before it records any visit, in case the diagnosis changes",
 "ok": false
 },
 {
-"t": "Results are sent by post",
+"t": "Results are written on paper at the clinic, and carried to her by the Promoter",
 "ok": false
 },
 {
-"t": "The Promoter must approve each result first",
+"t": "The Promoter must read and approve each result before it is passed on to her",
 "ok": false
 }
 ]
@@ -787,11 +787,11 @@
 "ok": true
 },
 {
-"t": "Once a year, at the recognition event",
+"t": "Once a year, at the yearly recognition event",
 "ok": false
 },
 {
-"t": "Only when the funder asks",
+"t": "Only when the funder asks about referrals",
 "ok": false
 },
 {
@@ -817,7 +817,7 @@
 "ok": false
 },
 {
-"t": "The clinic is treating people who were not referred",
+"t": "The clinic is also treating people who were not referred",
 "ok": false
 },
 {
@@ -839,15 +839,15 @@
 "ok": true
 },
 {
-"t": "The home address of every clinician",
+"t": "The home address of each clinician, so that one can be fetched in the night",
 "ok": false
 },
 {
-"t": "The price of an ambulance in another city",
+"t": "The price of an ambulance journey from a hospital in another city",
 "ok": false
 },
 {
-"t": "Nothing. Emergencies cannot be planned for",
+"t": "Nothing. An emergency cannot be planned for, so each is met as it comes",
 "ok": false
 }
 ]

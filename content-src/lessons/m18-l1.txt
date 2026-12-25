@@ -29,9 +29,9 @@ N: Try this first.
 In one year, a project reviews fourteen strokes and heart attacks. In eight of them, the person had been referred and never reached the clinic, or had started medicine and stopped. Where should the team look first?
 MCQ[18.2]: Of 14 strokes and heart attacks, 8 were in people who never reached the clinic after referral, or who started medicine and stopped. Where should the team look first?
 + At the path from referral to staying on treatment: follow-up, cost, supply
-- At the census, since some adults may have been away that day
-- At the clinic's choice of medicine and dose for each person
-- Nowhere yet, since fourteen events are too few to show anything
+- At the census, since some adults may have been away from home on the day
+- At the clinic's choice of medicine and dose for each of these people
+- Nowhere yet, since fourteen events are too few to show any pattern
 ! More than half the events fall at two neighboring places on the road. The pattern points to what happens after a referral is made.
 
 == teach | The review meeting
@@ -158,15 +158,15 @@ V: icon | chart
 N: Here is a different project's table for one year, with invented figures. Read it and answer.
 MCQ[18.2]: At which place were the most people lost?
 + Raised reading, never confirmed, with 6
-- Never measured, with 5
-- Referred, never arrived, with 2
-- All places were equal
+- Never measured, with 5 of the events
+- Started treatment, then stopped, with 2
+- No one place, as the numbers are nearly equal
 ! Read the last column. The largest number is 6.
 MCQ[18.2]: Which finding best sums up this table?
 + Most people were lost before any referral: never measured, or never confirmed
-- Most people were lost at the clinic, after starting treatment
-- Heart attacks are the main problem, and strokes are rare
-- Nothing can be said from sixteen events
+- Most people were lost at the clinic: after starting treatment, or not controlled
+- Heart attacks are the main problem: they outnumber strokes in most rows
+- Nothing can be said from sixteen events: the numbers are too small to read
 ! Eleven of the sixteen fall in the first two rows. This project's pattern differs from the one in the lesson, and so will its priorities: coverage of the census, and second readings.
 CALC[18.2]: What percentage of the 16 events were in people never measured or never confirmed? Give a whole number.
 ? Lost before referral = 69 ~ 0.5 | percent
@@ -194,15 +194,15 @@ CALC[18.5]: A project has 600 people with high blood pressure. The planning assu
 ! 600 / 100 x 1.5 = 9 events a year.
 MCQ[18.5]: That project recorded 9 strokes and heart attacks last year and 6 this year. The coordinator wants to report that events fell by a third. What is the best advice?
 + The numbers are too small. Report the counts, the cascade, and a modelled estimate with its range
-- Report it. A fall of a third is large, and every event was recorded
-- Report that events fell by exactly 33.3 percent in one year
-- Report this year's figure only, and leave last year's out
+- Report it. A fall of a third is large, and since every home was visited there is no error at all
+- The numbers are exact. Report that events fell by 33.3 percent in one year, with no range
+- The fall may not last. Report this year's figure only, and leave last year's count out
 ! Three events fewer can be chance. Dr. Perry's rule of thumb is not to work out a rate from fewer than 30 deaths.
 MCQ[18.5]: In its first six months of home visits a project records 2 strokes. In the next six months it records 5. Leader Neighbors began asking about events at every visit only in month four. What is the most likely explanation?
 + More events are being found as recording improves
-- The project's work is causing strokes
-- The census counted too few adults
-- The medicines have stopped working
+- The project's work is causing more strokes
+- The census counted too few adults at the start
+- The medicines from the clinic no longer work
 ! A rise at the start may be good news about recording.
 
 == whatif | What if?
@@ -219,21 +219,21 @@ MCQ[18.1]: What is the purpose of the review meeting?
 + To find what contributes to these events, and to decide on actions
 - To decide who is to blame for each one, and what should follow
 - To fill in the Register for the months since the last meeting
-- To prepare the figures on deaths for the funder's yearly report
+- To prepare the figures on deaths and strokes for the funder's yearly report
 ! The manual's purpose is to determine the factors that contribute to deaths and to identify actions that may prevent others.
 
 MCQ[18.1]: Who should attend?
 + The coordinator, Promoters, Trainers, and someone from the clinic
-- The coordinator alone, so that the accounts stay private
-- Only doctors, since the causes are a medical matter
-- Only the families concerned and their Leader Neighbor
+- The coordinator alone, so that each family's account stays private
+- Doctors from the clinic, since the causes are a medical matter
+- The families concerned, with their Leader Neighbor to support them
 ! Those who can act on the findings need to be in the room. Community leaders are encouraged to come when findings are shared.
 
 MCQ[18.1]: How often is the meeting held?
 + Each quarter, or as often as the number of events requires
-- Every week, whatever the number of events
-- Once only, at the end of the project
-- Only after a death, and never after a stroke
+- Every week, whatever the number of events in that week
+- Once only, at the end of the project, when all events are known
+- After each death only, and never after a stroke or heart attack
 ! Often enough to review every event with care.
 
 BLANK[18.1]: Which is the last of the manual's five steps?
@@ -249,37 +249,37 @@ MCQ[18.1]: What does each summary brought to the meeting leave out?
 
 MCQ[18.2]: How do you begin to read a table of events?
 + Read the totals first, along the bottom and down the side
-- Read the smallest number first
-- Work out a rate for each cell
-- Compare it at once with another country
+- Find the smallest number first, and ask why that row is so low
+- Work out a rate for each cell, so that the rows can be compared
+- Compare it at once with the table of another country
 ! Totals first. Then the largest numbers. Then say two findings in plain words.
 
 MCQ[18.2]: How many findings should a team take from one table?
 + About two, stated in plain words
-- At least fifteen
+- At least fifteen, so nothing is missed
 - None, until three years have passed
 - One for each cell of the table
 ! A team with two clear findings will act.
 
 MCQ[18.2]: One of fourteen strokes was in a person on treatment whose blood pressure was under control. What does this show?
 + Treatment lowers the chance of a stroke and does not remove it
-- The treatment does not work
-- The Leader Neighbor recorded false readings
-- The clinic gave the wrong medicine
+- The treatment does not work, as it did not stop a stroke
+- The Leader Neighbor recorded readings that were false
+- The clinic gave this person the wrong medicine or dose
 ! One such event is not a failure of the program.
 
 MCQ[18.3]: People stopped their medicine because the clinic had none. Which action fits?
 + Take the out of stock figures to the person in charge, and follow each report
-- Teach people again why the medicine matters
-- Put up a poster about the signs of a stroke
-- Tell families to go to the clinic earlier in the day
+- Teach each person again why the medicine matters, at the next monthly home visit
+- Put up a poster at the clinic about the signs of a stroke, and how to act
+- Tell families to go to the clinic earlier in the day, before the tablets run out
 ! The action must fit the blockage. These people already knew why the medicine matters.
 
 MCQ[18.3]: A hospital sent two families on to another facility during an emergency. What does the team do?
 + Takes the finding, with the cases, to the district health office
-- Tells families to travel faster next time
-- Leaves it, since the hospital is not part of the project
-- Asks the Leader Neighbors to treat such cases at home
+- Tells families to set out sooner and to travel faster next time
+- Leaves it out of the plan, since the hospital is not part of the project
+- Asks the Leader Neighbors to treat such cases at home in future
 ! A blockage in the health system is taken to those who can remove it.
 
 MATCH[18.3]: Match each part of an action to its question.
@@ -291,9 +291,9 @@ Check => How will we know it was done?
 
 MCQ[18.5]: A program visits every home. Why are its yearly counts of strokes still uncertain?
 + Small numbers move by chance from year to year
-- It is taking a sample of homes
-- Families never report a stroke
-- Leader Neighbors cannot count
+- It is in effect taking a sample of the homes
+- Families never report a stroke to a Leader Neighbor
+- Leader Neighbors often miscount the events they record
 ! There is no sampling error, but small numbers are unstable.
 
 BLANK[18.5]: Below about how many deaths does Dr. Perry advise against working out a rate?
@@ -302,16 +302,16 @@ BLANK[18.5]: Below about how many deaths does Dr. Perry advise against working o
 
 MCQ[18.5]: What can a project of a few thousand people show within a year or two?
 + Change in the care cascade, with a modelled estimate of events averted
-- A proven fall in deaths from stroke
-- Nothing at all
-- A fall in the national death rate
+- A proven fall in deaths from stroke, since every home is visited and counted
+- Nothing at all, because every number it has is too small to trust
+- A fall in the national death rate for stroke and heart attack
 ! The cascade is counted in hundreds and moves within months. The estimate is a calculation, reported with its range.
 
 MCQ[18.5]: How should the Register's figure for events averted be reported?
 + As an estimate from a calculation, with its range and its source
-- As the number of strokes counted this year
-- As proof that the project saved those lives
-- It should never be reported
+- As a count of the strokes that did not happen in the area this year
+- As proof that the project's work saved that number of lives
+- Not at all, since a figure that is not a count should stay unreported
 ! It is worked out from the fall in blood pressure and published trials. It is not a count.
 
 == jobaid | Job aid

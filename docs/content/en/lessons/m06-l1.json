@@ -57,15 +57,15 @@
 "ok": true
 },
 {
-"t": "Households answer fully and truthfully, because the questions are about their own health",
+"t": "Households answer fully and truthfully, because the questions are about their own health, and leaders hear of it later and approve",
 "ok": false
 },
 {
-"t": "Leaders are pleased that the project did not take up their time",
+"t": "Leaders are pleased that the project did not take up their time with meetings, and they tell every household to welcome the enumerators",
 "ok": false
 },
 {
-"t": "Nothing changes, since a census does not depend on leaders",
+"t": "Nothing changes for the census, since counting and measuring people in their homes depends on each household and not on its leaders",
 "ok": false
 }
 ]
@@ -446,15 +446,15 @@
 "ok": true
 },
 {
-"t": "The census is not allowed by law until trust is certified",
+"t": "The law does not allow a census until trust has been certified by an official",
 "ok": false
 },
 {
-"t": "Tablets cannot be used where leaders have not agreed",
+"t": "Enumerators cannot use their tablets in an area where leaders have not agreed",
 "ok": false
 },
 {
-"t": "Trust makes the census cheaper to print",
+"t": "Funders release the money for a census only when leaders have shown trust",
 "ok": false
 }
 ]
@@ -540,7 +540,7 @@
 "ok": false
 },
 {
-"t": "Explain that the project only does prevention",
+"t": "Explain to the family that the project only does prevention",
 "ok": false
 },
 {
@@ -562,15 +562,15 @@
 "ok": true
 },
 {
-"t": "Visit each community for a week once a year, and sleep in a family's home",
+"t": "Visit each community for a week once a year, and sleep in a family's home each time",
 "ok": false
 },
 {
-"t": "Hire nurses from elsewhere, and require them to move in",
+"t": "Hire trained nurses from elsewhere, and require them to live in the community for years",
 "ok": false
 },
 {
-"t": "Hold all meetings by telephone",
+"t": "Stay in the office, and keep in touch with each community by telephone and messages",
 "ok": false
 }
 ]
@@ -588,15 +588,15 @@
 "ok": true
 },
 {
-"t": "Listening before proposing",
+"t": "Listening to the leaders before proposing any plan",
 "ok": false
 },
 {
-"t": "Bringing the results back to the community",
+"t": "Bringing the census results back to the community",
 "ok": false
 },
 {
-"t": "Joining the community's own meetings",
+"t": "Joining the meetings that the community already holds",
 "ok": false
 }
 ]
@@ -614,15 +614,15 @@
 "ok": true
 },
 {
-"t": "A census can only be done in certain months of the year",
+"t": "A census gives true numbers only in certain months of the year, whatever the place",
 "ok": false
 },
 {
-"t": "Muslim households are left out of the census",
+"t": "Muslim households are counted later than the others, in a separate census of their own",
 "ok": false
 },
 {
-"t": "Enumerators do not work in the first quarter of the year",
+"t": "The grant's timetable decides when the census starts, and the community fits in with it",
 "ok": false
 }
 ]
@@ -640,15 +640,15 @@
 "ok": true
 },
 {
-"t": "The project's own enumerators",
+"t": "The project's own enumerators, who will go from door to door for the census",
 "ok": false
 },
 {
-"t": "The funder's accountant",
+"t": "The funder's accountant, who checks how the money for the census is spent",
 "ok": false
 },
 {
-"t": "Children under five",
+"t": "The children under five, who are the main concern of a project on child health",
 "ok": false
 }
 ]
@@ -666,15 +666,15 @@
 "ok": true
 },
 {
-"t": "Their age, the size of their house, and their blood pressure",
+"t": "Their name, their age, the size of their house, and their blood pressure",
 "ok": false
 },
 {
-"t": "Their name, their salary and their telephone number",
+"t": "Who they are, what they earn, where they live, and their telephone number",
 "ok": false
 },
 {
-"t": "Only their name",
+"t": "Who they are, and nothing else, so that the list stays short and easy to read",
 "ok": false
 }
 ]
@@ -692,15 +692,15 @@
 "ok": true
 },
 {
-"t": "Households first, then leaders if a problem arises",
+"t": "Households first, to show quick progress, then community leaders and the district health office if a problem arises",
 "ok": false
 },
 {
-"t": "The funder first, then nobody else",
+"t": "The community as a whole first, in a meeting the project calls, then its leaders in private, then households",
 "ok": false
 },
 {
-"t": "Any order, since everyone will hear in the end",
+"t": "Any order that fits the staff's travel plans, since every leader and household will hear of the project in the end",
 "ok": false
 }
 ]
@@ -718,15 +718,15 @@
 "ok": true
 },
 {
-"t": "Muslim leaders asked to be paid",
+"t": "The project planned a separate service for Muslim households, run from the mosque by its own volunteers",
 "ok": false
 },
 {
-"t": "The clinic is owned by a mosque",
+"t": "The clinic that receives the referrals is owned by a mosque, so its leaders have to approve the project first",
 "ok": false
 },
 {
-"t": "The law requires it for every project",
+"t": "The law requires every project of any kind to hold meetings with the leaders of each faith in its area",
 "ok": false
 }
 ]

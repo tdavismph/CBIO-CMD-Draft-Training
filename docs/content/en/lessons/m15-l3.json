@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "A cash payment to every volunteer, made once, at the end of her first year of work",
+"t": "A cash payment to every volunteer, made once, at the end of her first year of work, with a letter of thanks",
 "ok": false
 },
 {
-"t": "An expensive gift each year for the one volunteer with the best results in the group",
+"t": "An expensive gift each year for the one volunteer with the best results in the group, given at a public ceremony",
 "ok": false
 },
 {
-"t": "A rule that a volunteer who stops must return her materials and name her replacement",
+"t": "A rule that a volunteer who stops must return her materials and name her replacement before she is free to go",
 "ok": false
 }
 ]
@@ -263,15 +263,15 @@
 "ok": true
 },
 {
-"t": "They become more motivated, because they are trusted with more",
+"t": "They become more motivated, because being trusted with more tasks shows that they are valued",
 "ok": false
 },
 {
-"t": "Nothing changes, because the tasks are spread through the month",
+"t": "Nothing changes, because the new tasks are spread through the month and fit into the same visits",
 "ok": false
 },
 {
-"t": "Coverage of home visits rises, because they are at each home more often",
+"t": "Coverage of home visits rises, because the new tasks bring them to each home more often",
 "ok": false
 }
 ]
@@ -289,7 +289,7 @@
 "ok": true
 },
 {
-"t": "\"Good work, everyone. You are all doing very well, and I am proud of this group.\"",
+"t": "\"Good work, everyone. You are all doing very well, and I am proud of every one of you in this group.\"",
 "ok": false
 },
 {
@@ -297,7 +297,7 @@
 "ok": false
 },
 {
-"t": "\"Here is your score for the quarter. It is higher than the group's average.\"",
+"t": "\"Here is your score for the quarter. It is higher than the group's average, so keep it up.\"",
 "ok": false
 }
 ]
@@ -429,11 +429,11 @@
 "ok": true
 },
 {
-"t": "Twenty hours a week",
+"t": "About twenty hours a week",
 "ok": false
 },
 {
-"t": "One hour a month",
+"t": "About one hour a month",
 "ok": false
 },
 {
@@ -481,15 +481,15 @@
 "ok": true
 },
 {
-"t": "A Leader Neighbor, chosen by lot",
+"t": "A Leader Neighbor, chosen by lot at each meeting",
 "ok": false
 },
 {
-"t": "The coordinator",
+"t": "The coordinator, who also plans the training",
 "ok": false
 },
 {
-"t": "A member of the health committee",
+"t": "The Promoter, the nurse who supervises the Trainers",
 "ok": false
 }
 ]
@@ -543,7 +543,7 @@
 "ok": true
 },
 {
-"t": "Volunteers have not been trained",
+"t": "Volunteers have had too little training to earn pay",
 "ok": false
 },
 {
@@ -551,7 +551,7 @@
 "ok": false
 },
 {
-"t": "Paid staff object to it",
+"t": "Paid staff object when volunteers are paid too",
 "ok": false
 }
 ]
@@ -569,15 +569,15 @@
 "ok": true
 },
 {
-"t": "Because the manual requires it",
+"t": "The Care Groups manual requires a stipend for volunteers who serve every household",
 "ok": false
 },
 {
-"t": "Because volunteers refused to work without it",
+"t": "The volunteers refused to begin the work until a stipend was agreed",
 "ok": false
 },
 {
-"t": "To replace the Trainers",
+"t": "The stipend lets Leader Neighbors do the Trainers' work, so fewer Trainers are needed",
 "ok": false
 }
 ]
@@ -595,15 +595,15 @@
 "ok": true
 },
 {
-"t": "Whether the volunteers spend the stipend wisely",
+"t": "Whether the volunteers spend the stipend wisely, and whether their families know the amount",
 "ok": false
 },
 {
-"t": "Whether the stipend can be raised each year",
+"t": "Whether the stipend can be raised each year, so that it keeps up with the volunteers' wishes",
 "ok": false
 },
 {
-"t": "Nothing. A stipend removes the need to watch",
+"t": "Nothing more. A stipend takes the place of the checks that an unpaid program has to make",
 "ok": false
 }
 ]
@@ -621,15 +621,15 @@
 "ok": true
 },
 {
-"t": "A motorbike each year for the best volunteer",
+"t": "A motorbike each year for the best volunteer in the program",
 "ok": false
 },
 {
-"t": "A cash prize each month for the best group",
+"t": "A cash prize each month for the best group in each area",
 "ok": false
 },
 {
-"t": "A trip abroad for one volunteer in each area",
+"t": "A trip abroad each year for one volunteer in each area",
 "ok": false
 }
 ]
@@ -647,15 +647,15 @@
 "ok": true
 },
 {
-"t": "It keeps the data from them, so that low figures do not discourage",
+"t": "It keeps the data from them, so that low figures do not discourage those who are doing less well",
 "ok": false
 },
 {
-"t": "It tells them at each meeting to work harder",
+"t": "It tells them at each meeting to work harder, and reminds them of the targets they have not yet met",
 "ok": false
 },
 {
-"t": "It compares their results with those of the nurses each month",
+"t": "It compares their results with those of the nurses each month, so that they see how far they have to go",
 "ok": false
 }
 ]
@@ -673,15 +673,15 @@
 "ok": true
 },
 {
-"t": "So that her own household can be counted twice",
+"t": "So that her own household can be counted twice in the coverage figures",
 "ok": false
 },
 {
-"t": "Because supervisors inspect her kitchen",
+"t": "Because supervisors inspect her kitchen before she may teach a lesson",
 "ok": false
 },
 {
-"t": "It is not important",
+"t": "It is not important. Her task is to teach others, not to change her own habits",
 "ok": false
 }
 ]
@@ -699,7 +699,7 @@
 "ok": true
 },
 {
-"t": "Thank her for the extra effort",
+"t": "Thank her in public for the extra effort",
 "ok": false
 },
 {
@@ -707,7 +707,7 @@
 "ok": false
 },
 {
-"t": "Replace her",
+"t": "Replace her with someone who has more time",
 "ok": false
 }
 ]
@@ -729,11 +729,11 @@
 "ok": false
 },
 {
-"t": "Of the Trainer only",
+"t": "Of the Trainer who leads it",
 "ok": false
 },
 {
-"t": "None at all",
+"t": "None, to avoid jealousy",
 "ok": false
 }
 ]

@@ -136,13 +136,13 @@ MCQ[15.8]: The lesson on salt needs the agreement of the daughter who cooks, and
 + In the evening, when the daughter is at home
 - In the morning, when the person in care is alone
 - Never. The daughter does not have the condition
-- During the Care Group meeting
+- At midday, when the Leader Neighbor is free
 ! The person who decides needs to hear. Visit when she is there.
 MCQ[15.8]: At step one of a visit meant to follow up the lesson on salt, the man says that since yesterday his speech has been slurred. What does the Leader Neighbor do?
 + Stops the visit: he goes to the health facility today, and she calls the Promoter
 - Finishes the follow-up on salt first, and then advises him to see the nurse
 - Measures his blood pressure, and refers him only if the reading is raised
-- Notes it, and raises it at the next Care Group meeting
+- Notes it on the tablet, and raises it with the Trainer at the next Care Group meeting
 ! The check comes before the talking. A warning sign makes the visit an emergency, whatever the reading.
 
 == practice | Practice: a home visit
@@ -175,23 +175,23 @@ BLANK[15.8]: How often does the Care Group approach ask that each household is c
 
 MCQ[15.8]: Why does the manual say that group meetings alone are not enough?
 + Few families take up a new practice without follow-up in their own home
-- Meetings cost a program more than visits to each home do
-- Volunteers dislike leading meetings and prefer to visit homes
-- Most neighbors refuse to attend any meeting
+- Meetings cost a program more than visits to each home do, so fewer are held
+- Volunteers dislike leading meetings, and prefer to visit homes one by one
+- Most neighbors refuse to attend any meeting held outside their own home
 ! At home the lesson meets the family's real conditions and the people who decide.
 
 MCQ[15.8]: In the Ghana design, who makes the monthly check and who follows up the group lesson at home?
 + The Leader Neighbor does both, in the same visit
-- A nurse makes the check, and the Leader Neighbor follows up the lesson
-- The Trainer makes the check, and the Leader Neighbor follows up the lesson
-- The Leader Neighbor makes the check, and nobody follows up the lesson
+- A nurse checks, and the Leader Neighbor follows up
+- The Trainer checks, and the Leader Neighbor follows up
+- The Leader Neighbor checks, and nobody follows up
 ! One visitor, two tasks. Other programs may divide the work between two workers.
 
 MCQ[15.8]: In a visit that does both tasks, which comes first?
 + The check: warning signs, blood pressure and medicine
-- The follow-up of the lesson
-- Whichever the family prefers
-- The commitment for next month
+- The follow-up of the lesson, while it is still fresh
+- Whichever the family prefers to begin with that day
+- The commitment for next month, so that it is not forgotten
 ! If a warning sign is present, the lesson waits.
 
 MCQ[15.8]: In the Ghana design, which person moves up the Leader Neighbor's list of visits after the group lesson?
@@ -205,7 +205,7 @@ MCQ[15.8]: What should a Leader Neighbor share at a home visit?
 + The messages on the page that opens for this person's answer
 - All twelve lessons, so that any question can be answered
 - The whole of the month's lesson, picture by picture
-- Nothing. The visit is for the reading only
+- Nothing. The visit is for the reading and the referral only
 ! A visit is not a second full lesson. Two people with different answers hear different messages.
 
 BLANK[15.8]: A Leader Neighbor finds the obstacle with the family, offers a few ways around it, and lets the person choose one to try. What does the manual call this?
@@ -214,51 +214,51 @@ BLANK[15.8]: A Leader Neighbor finds the obstacle with the family, offers a few 
 
 MCQ[15.8]: Which commitment is most likely to be kept?
 + "I will walk with my wife inside the compound after the evening meal."
-- "I will live a healthier life from now on."
+- "I will live a healthier life from now on, in every way I can."
 - "I will follow all the lessons that you have taught us this year."
-- "I will try to do better before I next see you."
+- "I will try to do better with my food and my walking before I next see you."
 ! One step, chosen by the person, small enough to begin this week.
 
 MCQ[15.8]: A person has not kept the last commitment. What does the Leader Neighbor do first?
 + Asks what stood in the way, and listens
-- Scolds the person
-- Reports the person to the leaders
+- Reminds the person firmly of what was promised
+- Reports the person to the community leaders
 - Repeats the whole lesson more slowly
 ! Find the obstacle before offering a way around it.
 
 MCQ[15.8]: Why visit when the family member who cooks or who holds the money is at home?
 + That person often decides, and the obstacle may be his or hers to remove
-- So that more people are counted as reached by the visit
-- Because a person in care may not speak with a visitor alone
-- It is not useful. The lesson is meant for the person in care only
+- So that more people are counted as reached by the visit in the Register
+- Because a person in care may not speak with a visitor when alone at home
+- It is not useful. The lesson is meant only for the person in care, not for the family
 ! Drawing in the people who decide is one of the aims of the visit.
 
 MCQ[15.8]: When the tablet shows a question, how should the Leader Neighbor record the answer?
 + She taps the answer the person gives
 - She taps the answer she hopes for
 - She taps the answer most people give
-- She leaves it empty if the answer is not the right one
+- She leaves it empty if the answer is wrong
 ! The page that opens depends on the answer. A wrong tap gives the person the wrong messages.
 
 MCQ[15.8]: A person says the medicine was not taken because the clinic had none. What does the Leader Neighbor do?
 + Records it and tells her Trainer. It is not a matter for a commitment
-- Asks the person to commit to trying harder
+- Asks the person to commit to trying harder to get the medicine next time
 - Advises the person to take half a tablet each day until more arrives
-- Refers the person to the same clinic again that day
+- Refers the person to the same clinic again that day, as an emergency
 ! Some obstacles are the program's to remove. She never advises on medicine.
 
 MCQ[15.8]: Which households are invited to the monthly group lesson in the Ghana design, and which are not?
 + Households with a person in care are invited. Screening households receive visits only
-- Every household is invited, and none receives a visit
+- Every household is invited to the lesson, and none of them receives a home visit
 - Screening households are invited. Households with a person in care receive visits only
-- No household is invited. The lesson is for Leader Neighbors
+- No household is invited. The lesson is for the Leader Neighbors of the Care Group
 ! A screening household that has a raised reading moves to the monthly list.
 
 MCQ[15.8]: How does the Trainer help her Leader Neighbors with their visits?
 + She helps each plan whom to visit first, and goes with them from time to time to watch and coach
-- She makes the hardest visits for them, and tells each one afterward what was agreed
-- She tells them to hold meetings only, and to leave home visits to the nurses
-- She asks each one for a written report of every conversation
+- She makes the hardest visits for them, and tells each one afterward what was agreed with the family
+- She tells them to hold meetings only, and to leave the home visits to the nurses of the clinic
+- She asks each one for a written report of every conversation, and reads the reports at the meeting
 ! Planning at the meeting, and coaching in the field.
 
 == jobaid | Job aid

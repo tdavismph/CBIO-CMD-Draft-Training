@@ -32,58 +32,58 @@ CALC[8.4|M]: A project expects to send 270 people to the clinic after the census
 
 MCQ[8.7|M]: A final report says: "Among people whose first reading was raised, the average upper number fell by 11 points by the second reading, before any treatment. This shows the effect of our counselling." What is the best comment?
 + People picked for a high reading tend to read lower next time whatever is done, so this fall cannot be credited to counselling
-- The claim is sound, because the fall was measured
-- The fall proves that the machines were faulty
-- Eleven points is too small to report
+- The claim is sound, because the fall was measured on the same people with the same machine, so it shows what counselling did
+- A fall this large before any treatment proves that the machines were faulty, so both readings must be left out
+- Eleven points is too small a fall to be worth reporting, so the sentence can be dropped and nothing said about the readings
 ! Use the second reading as the starting point for change, and judge the project by the cascade for the whole population.
 
 MCQ[8.7|M]: Which sentence reports a result most honestly?
 + "Control among adults counted as having high blood pressure rose from 45 of 500 (9 percent) at the census to 190 of 560 (34 percent) two years later. We cannot say how much of this is due to the project."
-- "The project raised control by 25 percent."
-- "The project prevented 190 strokes."
-- "Control is now excellent in every household."
+- "The project raised control among adults with high blood pressure by 25 percent in two years, from 9 percent at the census to 34 percent. This rise is the result of our home visits."
+- "At the census 45 adults had their blood pressure under control, and two years later 190 did. The project has therefore prevented 190 strokes among the adults counted as having high blood pressure."
+- "Control was poor at the census and is now excellent in every household of the area. Two years of home visits by the Leader Neighbors have brought high blood pressure under control."
 ! It gives the number, the "out of" and the percentage for both dates, and it states the limit. The rise is 25 points, not 25 percent.
 
 MCQ[9.1]: A baseline shows that most people with high blood pressure in an area have been told, and that few of them take medicine. At the meetings, people say: "The clinic is far, the wait is long, and the tablets cost too much." What should the program do first?
 + Treat the two as one finding: work with the clinic on appointment times and supply, help households with health insurance, and support medicine-taking at home
-- Set the community's complaints aside and concentrate on finding new cases
-- Give up home visits and build a clinic
-- Wait for a second survey before deciding
+- Set the community's complaints aside as matters for the clinic, and put the first effort into finding new cases, since that is the work a census-based program does best
+- Give up the home visits and use the staff and the means of the project to build a clinic nearer to the community, with its own stock of tablets
+- Wait for a second survey to confirm what people say about distance, waiting and cost, and choose no priority until its results have been studied
 ! Program priorities join what the data show with what the community says. Here the two lists meet.
 
 MCQ[9.1]: In one area the largest loss in the cascade is between having high blood pressure and knowing it. In another it is between knowing and taking medicine. What follows?
 + The first work differs: finding and confirming in the first area, and reaching care and staying on medicine in the second
-- Both areas should follow the same plan in the same order
-- Neither area needs a plan until the losses are equal
-- The second area has no problem
+- Both areas should follow the same plan in the same order, so that their results can be compared fairly at the end of the project
+- The first work is the same in both: more lessons on salt and food, because lessons help everyone whatever the cascade shows
+- The second area needs little work, because people there already know, and a person who knows will go for medicine in time
 ! The list drawn from the data is local. The largest loss points to the first task.
 
 MCQ[9.1]: Community leaders ask a health project to clear the drains and to find work for young people. What is the best response?
 + Say plainly that these are beyond a health program, take the requests to those who can act, and ask what health problems matter most
-- Promise to do both by the end of the year
-- Tell the leaders that such requests are not serious
-- Ignore the requests and present the plan
+- Promise to do both by the end of the year, to win the leaders' trust, and look for the means once the health work has begun
+- Tell the leaders that such requests are not serious health matters, and that the meeting is only for high blood pressure and diabetes
+- Thank the leaders, say nothing more about the two requests, and go on to present the plan that the staff have prepared
 ! Acknowledge local priorities. Say what the program can and cannot do, and carry the request to the assembly member or another body.
 
 MCQ[9.2]: A team considers offering a blood test for cholesterol to every adult. The baseline does not show it as a main loss, the clinic has no means to act on the results, and the community has not asked for it. How does it fare on the three tests?
 + It fails all three, so it is not a first intervention
-- It passes all three
+- It passes all three, since more testing always helps
 - It passes the first test only, so it should start at once
-- The tests do not apply to laboratory work
+- The three tests do not apply to laboratory work
 ! Does it act on a main loss or cause here? Can we deliver it to everyone who needs it? Does the community want or accept it?
 
 MCQ[9.2]: Home checks of blood pressure pass all three tests. Counselling on salt passes all three. The clinic says it cannot see new patients until two nurses return from training next month. What does this change?
 + The order: the clinic must be ready before many people are found, so begin with what does not depend on it and agree the date for referrals
-- Nothing. Start everything at once
-- Everything. Cancel the home checks
-- Only the budget
+- Nothing. Both interventions passed the three tests, so start everything at once and let the clinic catch up when the nurses return
+- Everything. Cancel the home checks for this year, because there is no use in finding people the clinic is not able to see
+- Only the budget: the activities and their order stay as planned, and one month of waiting is added to the costs of the project
 ! Finding people comes before everything else, and the clinic must be ready before people are found.
 
 MCQ[9.4]: "Number of adults screened: 640." What is the best repair?
 + "Percentage of adults aged 35 or older whose blood pressure was measured in the past 12 months: 640 of 800, or 80 percent"
-- "Number of adults screened: 640, which exceeds the plan"
-- "Many adults were screened this year"
-- "Screening was well received in all Neighbor Groups"
+- "Number of adults screened at home visits and at Neighbor Group meetings: 640, which is more than the plan asked for"
+- "Many adults aged 35 or older had their blood pressure measured this year, and most Neighbor Groups took part in the screening"
+- "Screening was well received in all Neighbor Groups: 640 adults agreed to be measured and few refused"
 ! The repair adds the denominator, says exactly what is counted, and gives the period.
 
 CALC[9.4]: In one quarter, 150 people were referred after a second raised reading. The clinic's records show that 96 of them were seen within 30 days. What is the coverage?
@@ -92,9 +92,9 @@ CALC[9.4]: In one quarter, 150 people were referred after a second raised readin
 
 MCQ[9.4]: A report gives "control: 55 percent" for one Care Group area and "control: 20 percent" for another. The first is taken out of people on treatment and the second out of all people with high blood pressure. What is wrong?
 + The two figures have different denominators and cannot be compared
-- Nothing. The first area is doing better
-- The second area should be closed
-- Percentages cannot be used for control
+- Nothing. The first area is doing better and can teach the second
+- The second area is doing poorly and its volunteers need more training
+- Percentages cannot be used for control, only counts of people
 ! State the denominator every time. Compare like with like.
 
 SORT[9.4]: Sort each indicator into its kind.
@@ -108,30 +108,30 @@ C: Percentage of people with high blood pressure who have it under control
 
 MCQ[9.6]: A plan says: "Referrals will be followed up by everyone." Three months later, no one has followed them up. What should the plan have said?
 + One role in charge, what is done, and by when: for example, the Trainer reviews every open referral at each Care Group meeting
-- The same, in capital letters
-- That referrals are important
-- Nothing. Plans cannot prevent this
+- The same, with a line added that every member of staff and every volunteer will be held to account for open referrals
+- That referrals are the most important activity of the project, and that all staff must give them their full attention each month
+- Nothing different. A written plan cannot prevent this, since follow-up depends on the goodwill of each worker
 ! An activity that belongs to everyone belongs to no one. Name one role and a date.
 
 MCQ[9.6]: Which objective is written best?
 + "Raise the share of referred people seen at the clinic within 30 days from 50 percent to 75 percent by the end of month 12"
-- "Improve referral"
-- "Referrals should be better this year"
-- "Work hard on referrals in all areas"
+- "Improve referral from the home visit to the clinic for every person with a raised reading, in all Care Group areas"
+- "Referrals should be much better by the end of month 12 than they are now, and referred people should be seen at the clinic quickly"
+- "Work hard on referrals in all areas, with the Trainers and the clinic, until most people reach the clinic in good time"
 ! It begins with an action verb and carries an indicator, a target and a date.
 
 MCQ[10.3|M]: A survey of 300 adults reports that 9 of 27 people on treatment have their blood pressure under control. A manager writes: "Control is 33 percent." What should be added?
 + That the figure rests on 27 answers, so the true figure could be far higher or lower
-- That the figure rests on 300 answers
-- Nothing. The tablet worked it out
-- That the other 273 people have no high blood pressure
+- That the figure rests on 300 answers, so it is precise to within a few points
+- Nothing. The tablet worked the figure out, so it can be quoted as it stands
+- That the other 273 people have no high blood pressure, so control in the area is better than it looks
 ! Only people on treatment answer. Give the number who answered and the range.
 
 MCQ[10.3|M]: During the baseline, an enumerator finds that the adult chosen by the tablet is at work until evening. His wife is at home and willing. What does the pair do?
 + Record the best time to return, and come back for him
-- Interview his wife in his place
-- Interview the neighbor
-- Record a refusal
+- Interview his wife now, since she shares the household
+- Go next door and interview a neighbor of about the same age
+- Record a refusal and move on to the next household on the list
 ! Interviewers do not choose whom to interview. People who are easy to find differ from those who are not.
 
 CALC[10.4|M]: A survey needs 270 interviews. A pair completes an interview in 40 minutes, with 20 minutes of travel to the next household, and spends six hours a day in the field. There are 5 pairs.
@@ -142,35 +142,35 @@ CALC[10.4|M]: A survey needs 270 interviews. A pair completes an interview in 40
 
 MCQ[10.4|M]: A project has no money left for its survey at the end. The coordinator proposes that the Leader Neighbors ask the survey questions at their next home visits. What is the main objection?
 + A survey that checks the volunteers' results should not be carried out by those volunteers, and people will give kind answers to a neighbor
-- Leader Neighbors cannot read
-- Home visits are too short
-- The funder forbids surveys
+- Leader Neighbors cannot read well enough to ask survey questions, and only health workers with a diploma can carry out a survey
+- Home visits are too short for extra questions, and people in care would lose the time they need for their blood pressure reading
+- The funder agreed to home visits and not to surveys, so asking survey questions at a visit would break the agreement
 ! Keep the survey independent. The round at the end must be in the budget from the first day.
 
 MCQ[10.6|M]: At the baseline, 24 percent of adults could name two signs of a stroke (range 19 to 29). At the end, 51 percent could (range 45 to 57). What can be said?
 + The ranges do not overlap, so the rise is very likely real, though the survey alone does not prove its cause
-- Nothing. Two surveys can never be compared
-- The rise is exactly 27 points and was caused by the project
-- Knowledge has fallen
+- Nothing. Two surveys of different samples of people can never be compared, so no rise can be claimed
+- The rise is exactly 27 points, and the survey shows that the project's lessons were the cause of it
+- The ranges are too wide to judge, so knowledge of the signs may have stayed the same or even fallen
 ! Compare the ranges. A real change is not yet proof of its cause.
 
 MCQ[10.6|M]: The survey gives control among people on treatment as 38 percent, with a range from 29 to 48. The home-visit records for the same year give 61 percent, and the Register marks the row. What should the coordinator do?
 + Look for the reason: records that count old readings, different people reached, or readings recorded too favorably
-- Report 61 percent, because it is higher
-- Report 38 percent and delete the records
-- Ignore the mark
+- Report 61 percent, because the records cover everyone on treatment and the survey covers only a sample of them
+- Report 38 percent as the true figure, because enumerators are independent, and remove the records' figure from the report
+- Ignore the mark, because a gap between a sample and full records is expected, and report both figures without comment
 ! The mark shows a difference larger than chance explains. It does not show which source is right.
 
 MCQ[10.7|M]: A survey shows that 85 in 100 adults know that salt is harmful, 60 in 100 add it always or often, and one in three people prescribed medicine went without it last month because the dispensary had none. Where should effort go first?
 + To the supply of medicine, with the clinic and the district, because the gap is tied to strokes and its reason is known
-- To more lessons saying that salt is harmful
-- To a study of every result in the table
-- To repeating the survey
+- To more lessons saying that salt is harmful, because six in ten adults still add it and salt raises blood pressure
+- To a study of the reasons behind every result in the table, because no action is safe until each cause is understood
+- To repeating the survey with a larger sample, because a figure of one in three is too uncertain to take to the district
 ! Act where the gap is wide, tied to serious harm, and the reason is known. Study the reasons you do not know.
 
 MCQ[10.7|M]: Most adults know salt is harmful and most still add it. The team does not know why. What is the next step?
 + Choose this one behavior for a short study of the reasons
-- Teach the harm of salt more often
-- Drop salt from the plan
-- Start studies on ten behaviors at once
+- Teach the harm of salt more often and in more Neighbor Groups
+- Drop salt from the plan, because people will not change it
+- Start studies on ten behaviors at once, to save time later
 ! The survey says how many, not why. Choose carefully, and study one or two behaviors at a time.

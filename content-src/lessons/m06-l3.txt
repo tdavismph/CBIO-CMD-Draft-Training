@@ -26,9 +26,9 @@ N: Try this first.
 A project finishes its census. It finds that 37 adults in every 100 aged 35 or older have raised blood pressure, and that most of them have never been told. The coordinator takes the figures to the district health officer. The officer does not believe them. The clinics' records show far fewer patients. What should the coordinator do?
 MCQ[6.4]: The district health officer does not believe the project's figures on raised blood pressure. What should the coordinator do?
 + Invite district staff to come with the project on visits, to see how readings are taken and recorded, and offer to compare the figures together
-- Stop reporting the figures, to avoid a conflict with the district that could end the project
-- Send the figures to a newspaper, so that the district is forced to accept them
-- Lower the figures until they match the clinics' records
+- Stop reporting the figures to the district for the first year, to avoid a conflict with the officer that could end the whole project before it has begun
+- Send the figures to a newspaper and to the funder, so that the district is forced to accept them and to act on what they show
+- Lower the figures until they are close to the clinics' records, and report the lower figures to the district and to the community
 ! Something like this happened in Kenya, with deaths of newborn babies. The project took health service staff with it from house to house, and they saw for themselves. Figures that a partner has helped to collect are figures the partner believes. Clinic records show only the people who come, so a gap is to be expected.
 
 == teach | Why the health service comes first
@@ -143,9 +143,9 @@ B: The date of the end-of-project celebration
 ! Area, referral, the scope of volunteers' work, clinical review, data and review dates decide how the two sides work together. They are agreed first.
 MCQ[6.4]: What does it mean to "involve" the health service?
 + To plan together before work begins, agree what each side will do, share data regularly and review progress together
-- To send it a copy of the final report
-- To ask it for vehicles and nothing else
-- To inform it once the census is finished
+- To send it a copy of each report, and a copy of the final report with all the figures when the project ends
+- To ask it for nurses, vehicles and medicines as they are needed, and to thank it in public for each one
+- To inform it once the census is finished, present the figures to its officers and ask them to accept the plan
 ! Involvement means planning together and sharing information throughout.
 MATCH[6.5]: Match each partner to what it gives in the Ghana plan.
 The health service => The salaries of the nurses who serve as Promoters
@@ -187,37 +187,37 @@ BLANK[6.4]: From which day of a project should the health service be involved?
 
 MCQ[6.4]: Which is a reason to involve the health service from the start?
 + It receives the people you refer, sets the rules for each worker, and is the most likely long-term home for the work
-- It will then pay every cost of the project
-- It will carry out the census for the project
-- It is the only body allowed to visit households
+- It will then pay every cost of the project, from stipends and equipment to the census and the surveys
+- It will carry out the census and the home visits with its own nurses, so that the project needs no volunteers of its own
+- It is the only body that is allowed to visit households, measure blood pressure or keep a list of people
 ! The health service receives referrals, sets the rules, can use the data, and is the most likely long-term home for the work.
 
 MCQ[6.4]: Which point belongs in the first agreement with the health service?
 + Where people with raised readings are referred, and how many new patients a week the clinic can take
-- The menu for the training lunch
-- The brand of tablet the project will buy
-- The names of the funder's staff
+- The design of the certificate for volunteers, and the date on which the certificates will be handed out to them
+- The brand of tablet the project will buy, and the shop from which the tablets will be ordered
+- The date of the celebration at the end of the project, and who from the district will be invited
 ! Referral must be agreed before the first reading is taken, or the first person found has nowhere to go.
 
 MCQ[6.4]: The Register holds the readings at which a person is referred. Who should check these rules before they are used?
 + Staff with clinical authority, such as the clinic's own clinicians
-- The enumerators
-- The Leader Neighbors
-- Nobody. The app's rules need no review
+- The enumerators, who take the first readings at the census
+- The Leader Neighbors, since they apply the rules on every home visit
+- Nobody, because the rules built into the app are already correct
 ! In Ghana the rules are marked as drafts until clinical staff have reviewed them against national guidelines.
 
 MCQ[6.4]: Which data does the Ghana project plan to give the district health information system?
 + Monthly totals only, such as adults measured, raised readings, and referrals made and completed
-- The name and reading of every person
-- Nothing at all
-- Photographs of each household
+- The name, address and latest reading of every adult measured, so that clinics can find them
+- Nothing at all, since the law on personal data forbids a project to share any figure with others
+- A full copy of the Register every month, with each household, each visit and each referral in it
 ! Individual records are never passed on in this way. The agreement also covers how personal data are protected.
 
 MCQ[6.4]: In Kenya, how did the project answer the health service's doubt about its figures?
 + It took health service staff from door to door, so that they saw how the figures were collected
-- It stopped counting until the health service agreed
-- It published the figures without the health service
-- It lowered its figures to match the clinic records
+- It stopped its count of deaths until the health service agreed that the method could be trusted
+- It published its figures in the newspapers, so that the health service was pressed to accept them
+- It lowered its figures to match the district's records, and reported the gap only to its funder
 ! Figures that a partner has helped to collect are figures the partner believes.
 
 BLANK[6.5|M]: In the Ghana plan, who pays for medicines for people who are enrolled?
@@ -226,30 +226,30 @@ BLANK[6.5|M]: In the Ghana plan, who pays for medicines for people who are enrol
 
 MCQ[6.5|M]: An arrangement saves the project money by charging each referred patient a fee at the clinic. What should the coordinator do?
 + Refuse it, because it keeps the poorest people away, and look for another way to meet the clinic's need
-- Accept it, because the fee is small
-- Accept it, but charge only people from other areas
-- Accept it for the first year
+- Accept it, because the fee is small and the clinic has a real need that the project cannot meet
+- Accept it, but ask the clinic to charge the fee only to patients who come from outside the project area
+- Accept it for the first year, and ask the district to pay for the clerk from the second year on
 ! A contribution must never become a barrier between a person and care.
 
 MCQ[6.5|M]: Which contribution is "written down and specific"?
 + "The district will release two nurses for four days a month each"
-- "The district will support the project"
-- "The district is happy about the project"
-- "The district may help if it can"
+- "The district will support the project with staff whenever it can"
+- "The district is happy with the project and will say so in public"
+- "The district may lend some nurses if its clinics are not too busy"
 ! A commitment says who gives what, how much and how often.
 
 MCQ[6.5|M]: Why should costs that come every year move, over time, to a body with a yearly budget?
 + So that the work can continue when the grant ends
 - So that the project can spend its grant on vehicles
-- Because funders forbid yearly costs
-- Because yearly budgets are always larger
+- Because funders forbid a grant to pay any yearly cost
+- Because a yearly budget is always larger than a grant
 ! A grant ends. A body with a yearly budget, such as the health service or local government, can carry a cost for as long as it chooses to.
 
 MCQ[6.5|M]: In the Ghana plan, at what point is the arrangement most fragile?
 + Treatment depends on each patient being enrolled in the health insurance
-- The halls may be too large
-- The volunteers may measure too many people
-- The census may finish early
+- The halls of the congregations may be too small for the Care Group meetings
+- The equipment depends on the project and its funders, who pay for it only once
+- The census depends on enumerators, who may finish their work sooner than planned
 ! A person who is not enrolled may be diagnosed and still go without medicine. Find out early how many people this is.
 
 == jobaid | Job aid

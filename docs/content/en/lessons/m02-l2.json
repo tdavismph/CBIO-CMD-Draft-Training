@@ -59,15 +59,15 @@
 "ok": true
 },
 {
-"t": "Yes. Control rose by 30 points and every adult was measured, so the program raised it by 30 points.",
+"t": "Yes. Control rose by 30 points and every adult was measured at the start and again two years later, so the whole rise of 30 points can be credited to the program.",
 "ok": false
 },
 {
-"t": "No. Control rose in the whole country in the same years, which shows that the program had no effect.",
+"t": "No. Control also rose in the whole country in the same years, which shows that the rise in the program area was part of a national change and the program had no effect.",
 "ok": false
 },
 {
-"t": "It cannot be judged. Program data and national data are collected in different ways, so the two can never be set side by side.",
+"t": "It cannot be judged. Program data and national data are collected in different ways, so the two can never be set side by side, and no claim about the program can be made.",
 "ok": false
 }
 ]
@@ -260,11 +260,11 @@
 "ok": false
 },
 {
-"t": "Both areas used different ways of measuring blood pressure",
+"t": "The two areas used different ways of measuring blood pressure that year",
 "ok": false
 },
 {
-"t": "The comparison area proves the program caused the whole rise",
+"t": "The comparison area proves that the program caused the whole of the rise",
 "ok": false
 }
 ]
@@ -282,15 +282,15 @@
 "ok": true
 },
 {
-"t": "Three months is too long a time between two blood pressure readings",
+"t": "Three months is too long a time between two blood pressure readings, so the two averages cannot be set side by side",
 "ok": false
 },
 {
-"t": "An average cannot be used with blood pressure readings",
+"t": "An average cannot be used with blood pressure readings, so each person's two readings have to be reported one by one",
 "ok": false
 },
 {
-"t": "Two hundred people is too many to measure accurately",
+"t": "Two hundred people is too many to measure accurately, so a smaller group would have given a more reliable result",
 "ok": false
 }
 ]
@@ -514,7 +514,7 @@
 "ok": true
 },
 {
-"t": "They rely only on hospitals",
+"t": "They rely on hospitals to find and treat people who are ill",
 "ok": false
 },
 {
@@ -547,11 +547,11 @@
 "ok": false
 },
 {
-"t": "Volunteers with no training work alone in their villages, and report to nobody",
+"t": "Volunteers with no training work alone in their villages, and report to nobody in the organization",
 "ok": false
 },
 {
-"t": "Only men are employed, and they work from the clinics and do not visit homes",
+"t": "Only salaried men are employed, and they work from the clinics and do not visit homes in the villages",
 "ok": false
 }
 ]
@@ -580,7 +580,7 @@
 "ok": false
 },
 {
-"t": "Mapping and listing all the homes in poor city neighborhoods where BRAC works",
+"t": "Asking at each home about a cough of two weeks or more, as BRAC workers do in Bangladesh",
 "ok": false
 }
 ]
@@ -598,15 +598,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure did not change in either group",
+"t": "Blood pressure did not change in either group, so the visits were shown to add nothing",
 "ok": false
 },
 {
-"t": "Blood pressure rose where the program ran",
+"t": "Blood pressure rose where the program ran, because more people with high readings were found",
 "ok": false
 },
 {
-"t": "Every person with high blood pressure was cured",
+"t": "Every person with high blood pressure in the program villages was cured and stopped medicine",
 "ok": false
 }
 ]
@@ -624,15 +624,15 @@
 "ok": true
 },
 {
-"t": "Yes. The trial in South Asia used the full CBIO+ method with a census and Care Groups.",
+"t": "Yes. The trial in South Asia used the full CBIO+ method, with a census of every household and Care Groups. It found a larger fall in blood pressure where the program ran.",
 "ok": false
 },
 {
-"t": "Yes. The trial in Ghana tested Leader Neighbors and Care Groups.",
+"t": "Yes. The trial in Ghana tested Leader Neighbors and Care Groups at community health centers. The Ghana project is planned to repeat that trial in a second area.",
 "ok": false
 },
 {
-"t": "No, and no community program on high blood pressure has ever been tested.",
+"t": "No, and no community program on high blood pressure has ever been tested in a trial. The Ghana project is planned as the first test of any such program.",
 "ok": false
 }
 ]
@@ -669,15 +669,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure can never be measured accurately enough to show a fall",
+"t": "Blood pressure can never be measured accurately enough to show a fall, whatever machine is used and however careful the visitor is",
 "ok": false
 },
 {
-"t": "Health programs do not affect blood pressure, which depends only on age",
+"t": "Health programs do not affect blood pressure, which depends only on a person's age and on the family the person was born into",
 "ok": false
 },
 {
-"t": "Only hospitals can lower blood pressure, so a fall must come from hospital care",
+"t": "Only hospitals can lower blood pressure, so a fall in the program area must come from hospital care and not from home visits",
 "ok": false
 }
 ]
@@ -714,15 +714,15 @@
 "ok": true
 },
 {
-"t": "Reporting only the month in which control was highest",
+"t": "Reporting only the month of the year in which control was at its highest",
 "ok": false
 },
 {
-"t": "Leaving out of the report the people who stopped coming",
+"t": "Leaving out of the report the people who stopped coming during the year",
 "ok": false
 },
 {
-"t": "Using a different kind of machine at the end than at the start",
+"t": "Using a newer and better kind of machine at the end than at the start of the work",
 "ok": false
 }
 ]
@@ -740,15 +740,15 @@
 "ok": true
 },
 {
-"t": "Whether 55 is an odd or an even number",
+"t": "How exact: is the figure 55 percent, or was it rounded up from a lower number?",
 "ok": false
 },
 {
-"t": "Whether the report was printed in color",
+"t": "For which funder: was the report written for a donor, or for the health service?",
 "ok": false
 },
 {
-"t": "Whether the readings were taken in the morning",
+"t": "At what time: were the readings taken in the morning, or later in the day?",
 "ok": false
 }
 ]
@@ -788,15 +788,15 @@
 "ok": true
 },
 {
-"t": "A count of six people who were seen to avoid a stroke",
+"t": "A count of six named people who were seen to avoid a stroke this year",
 "ok": false
 },
 {
-"t": "A coverage figure for the stroke prevention service",
+"t": "A coverage figure for the stroke prevention service in the project area",
 "ok": false
 },
 {
-"t": "A measured fall in the stroke rate of the project area",
+"t": "A measured fall in the stroke rate of the project area since the baseline",
 "ok": false
 }
 ]
@@ -817,11 +817,11 @@
 "ok": true
 },
 {
-"t": "Families never agree to report a stroke",
+"t": "Families never agree to report a stroke, so the count is always too low",
 "ok": false
 },
 {
-"t": "Strokes are not related to blood pressure",
+"t": "Strokes are not related to blood pressure, so the rate says nothing about the work",
 "ok": false
 },
 {

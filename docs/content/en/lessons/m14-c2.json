@@ -125,7 +125,7 @@
 "icon": "clinic"
 },
 {
-"t": "Nothing, because it passed",
+"t": "Nothing, because it passed two days ago and she feels well today",
 "ok": false,
 "icon": "cross"
 }
@@ -143,7 +143,7 @@
 ]
 },
 "cap": "Her words would not come. Then it passed.",
-"nar": "Here is a question.\nA woman says: on Thursday my words would not come out. After a short time it passed. I feel well. Today is Saturday. What do you do? Tap one answer.\nThe first answer is: nothing, because it passed. The second answer is: touch the sign in the tablet, and help her go to the health facility today."
+"nar": "Here is a question.\nA woman says: on Thursday my words would not come out. After a short time it passed. I feel well. Today is Saturday. What do you do? Tap one answer.\nThe first answer is: nothing, because it passed two days ago and she feels well today. The second answer is: touch the sign in the tablet, and help her go to the health facility today."
 },
 {
 "id": "s07",
@@ -203,7 +203,7 @@
 "icon": "handshake"
 },
 {
-"t": "Scold him",
+"t": "Scold him, and say that he must find the money himself",
 "ok": false,
 "icon": "cross"
 }
@@ -227,7 +227,7 @@
 "icon": "clinic"
 },
 {
-"t": "You check again next month",
+"t": "You check her again on another day",
 "ok": false,
 "icon": "calendar"
 }
@@ -241,7 +241,7 @@
 ]
 },
 "cap": "He has not gone. No money for the fare.",
-"nar": "Here are two questions.\nA man was referred two weeks ago. He has not gone. He says he has no money for the fare. What do you do? Tap one answer.\nThe first answer is: scold him. The second answer is: record the reason, and agree on a way for him to go."
+"nar": "Here are two questions.\nA man was referred two weeks ago. He has not gone. He says he has no money for the fare. What do you do? Tap one answer.\nThe first answer is: scold him, and say that he must find the money himself. The second answer is: record the reason, and agree on a way for him to go."
 },
 {
 "id": "s11",
@@ -314,12 +314,12 @@
 "icon": "heart"
 },
 {
-"t": "Feeling hungry",
+"t": "Hunger",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "A sore knee for many years",
+"t": "An old sore knee",
 "ok": false,
 "icon": "house"
 }
@@ -344,7 +344,7 @@
 "icon": "calendar"
 },
 {
-"t": "Only if it gets worse",
+"t": "If it gets worse",
 "ok": false,
 "icon": "cross"
 }
@@ -364,7 +364,7 @@
 "icon": "warning"
 },
 {
-"t": "The reading",
+"t": "The normal reading",
 "ok": false,
 "icon": "check"
 }
@@ -384,12 +384,12 @@
 "icon": "warning"
 },
 {
-"t": "It opens a lesson on salt",
+"t": "It opens a lesson on salt for you to share with them",
 "ok": false,
 "icon": "book"
 },
 {
-"t": "Nothing",
+"t": "Nothing new. You go on with the other questions",
 "ok": false,
 "icon": "cross"
 }
@@ -409,12 +409,12 @@
 "icon": "clinic"
 },
 {
-"t": "A check again in four months",
+"t": "A check again on another day, as for any raised reading",
 "ok": false,
 "icon": "calendar"
 },
 {
-"t": "Nothing",
+"t": "Nothing today, because the person has no warning sign",
 "ok": false,
 "icon": "cross"
 }
@@ -434,7 +434,7 @@
 "icon": "check"
 },
 {
-"t": "When you save the visit",
+"t": "When you have saved the visit today",
 "ok": false,
 "icon": "cross"
 }
@@ -454,7 +454,7 @@
 "icon": "cross"
 },
 {
-"t": "Yes, when the reading is high",
+"t": "Yes, sometimes",
 "ok": false,
 "icon": "check"
 }
@@ -492,5 +492,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1005
+"words": 1022
 }

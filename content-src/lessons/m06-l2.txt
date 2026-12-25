@@ -169,23 +169,23 @@ BLANK[6.3]: Who calls the first public meeting?
 
 MCQ[6.3]: Only men come to the first meeting. What should you do?
 + Ask the leaders how the women can be reached, and meet them where they already gather
-- Cancel the work there, and choose a community where women attend
-- Ask the men to tell the women, and to answer on their behalf
-- Go ahead, since the project is about adults in general
+- Cancel the work there, and begin in another community where women attend the meetings
+- Ask the men to tell the women at home, and to give the women's answer on their behalf
+- Go ahead with the census, since the men who came have agreed on behalf of the whole community
 ! Women and men are both concerned, and changes in cooking pass through the hands of whoever cooks. Everyone concerned must be heard before the community can be said to agree.
 
 MCQ[6.3]: Why should a project in an area with several faiths hold its meetings in more than one kind of place?
 + If every meeting is in one faith's hall, other households may conclude that the project is not for them
-- The law forbids meetings in religious buildings
-- Halls are too small for any meeting
-- People listen better outdoors
+- A health project is not allowed to use a religious building, so each meeting needs a different public place
+- A single hall is too small for the whole community, so the same people have to be invited to several places
+- People of every faith listen better outdoors, so some meetings have to be moved out of the halls
 ! A census-based project must reach every household. The place of a meeting sends a message about who is welcome.
 
 MCQ[6.3]: A woman asks whether the project will bring medicine. It will not. What do you say?
 + Say honestly that it will not, and explain where treatment comes from and what the project does
-- Say yes, to keep her support, and hope that a donor will provide
-- Say that the question will be answered later
-- Change the subject to the census
+- Say yes, to keep her support in the meeting, and hope that a donor will provide tablets later
+- Say that the question about medicine will be answered later, once the census has been done
+- Thank her, and move on to the census and the measurements without answering her question
 ! Promise only what you can give. An honest no, with a clear account of what the project does, builds trust.
 
 MATCH[6.3]: Match each concern to an honest answer.
@@ -200,28 +200,28 @@ MCQ[6.3]: Which is the fifth of the seven parts of the five-minute talk?
 + What we can offer, and what we cannot
 - A list of every form the project uses
 - The history of the organization
-- The names of the donors
+- The names of the project's donors
 ! Saying what the project cannot offer, before anyone asks, prevents false hopes.
 
 MCQ[6.3]: When choosing where to begin, which community gives the approach its best chance?
 + One with many people at risk, clear leadership, people willing to serve as volunteers, and easy access for frequent visits
-- The one furthest from the office
-- The one whose leader asks for payment
-- The one with the fewest adults, so the work is lighter
+- One far from the office and hard to reach, where no other project has worked and the need is therefore greatest
+- One whose leader came forward first and decides for everyone, so that no further meetings with the community are needed
+- One with few adults and few people at risk, so that the first volunteers have light work while they are learning
 ! The manual gives four points: need, leadership and a history of working together, volunteers available, and easy access.
 
 MCQ[6.8]: At the door of a household, what comes straight after the greeting and your name?
 + Who you work with, and that the leaders of the community have agreed to the work
-- Wrapping the cuff round the person's arm
-- Asking for the person's age
-- Opening the tablet at the census page
+- The blood pressure check, with the cuff wrapped round the arm of the first adult
+- The age of each person in the household, and the names of those aged 35 or older
+- The tablet, opened at the census page, and the first questions about the household
 ! The person needs to know who you are and on whose word you come, before any question.
 
 MCQ[6.8]: A person agrees to be listed in the census but does not want her blood pressure measured. What do you do?
 + Record her as listed, do not measure, thank her, and tell her she may change her mind later
-- Explain that listing and measuring cannot be separated
-- Measure quickly before she can object
-- Remove the whole household from the census
+- Explain that listing and measuring cannot be separated, and that she must accept both or neither
+- Measure her quickly while you ask the census questions, and tell her afterward what you did
+- Remove her whole household from the census, since one person has refused a part of it
 ! Agreeing to be listed is not the same as agreeing to be measured. Each permission is asked for separately.
 
 BLANK[6.9]: What is the last of the seven parts of the five-minute talk?
@@ -230,9 +230,9 @@ BLANK[6.9]: What is the last of the seven parts of the five-minute talk?
 
 MCQ[6.9]: A household says no to a visit. What do you do?
 + Thank them, leave, and tell the person who supervises you
-- Explain again, more firmly, until they agree
-- Ask the neighbors to persuade them
-- Write that nobody was at home
+- Explain the project again, more firmly, until they agree
+- Leave, and ask their neighbors to persuade them for you
+- Leave, and write on the tablet that nobody was at home
 ! Do not argue and do not press. A household that was pressed will warn others.
 
 == jobaid | Job aid

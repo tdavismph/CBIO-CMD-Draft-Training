@@ -384,15 +384,15 @@
 "ok": true
 },
 {
-"t": "The protocol on the wall is dated 2017",
+"t": "The treatment protocol on the wall is dated 2017",
 "ok": false
 },
 {
-"t": "The bench in the waiting area is shared",
+"t": "People wait on one shared bench in the waiting area",
 "ok": false
 },
 {
-"t": "The nurse works on Tuesdays and Thursdays only",
+"t": "The clinic's weighing scale has not been checked this year",
 "ok": false
 }
 ]
@@ -410,15 +410,15 @@
 "ok": true
 },
 {
-"t": "A new building for the clinic, paid for by the project",
+"t": "A new building for the clinic, paid for by the project, so that there is room for everyone",
 "ok": false
 },
 {
-"t": "That Leader Neighbors will treat people at home on the other days",
+"t": "That Leader Neighbors will treat people at home on the days when the nurse is not at the clinic",
 "ok": false
 },
 {
-"t": "Nothing. Twenty a week is a small number",
+"t": "Nothing. Twenty people a week is a small number, and any clinic can take them in",
 "ok": false
 }
 ]
@@ -436,15 +436,15 @@
 "ok": true
 },
 {
-"t": "The nurse's salary for the next ten years",
+"t": "The salary of the clinic's nurse for the next ten years",
 "ok": false
 },
 {
-"t": "The district's supply of medicine",
+"t": "The district's whole supply of medicine for both conditions",
 "ok": false
 },
 {
-"t": "The cost of every family's insurance for life",
+"t": "The cost of renewing every family's insurance card, for life",
 "ok": false
 }
 ]
@@ -584,15 +584,15 @@
 "ok": true
 },
 {
-"t": "The funder asks for a report with photographs",
+"t": "The funder asks for a written report on each clinic, with photographs, before work begins",
 "ok": false
 },
 {
-"t": "So that the project can take over the clinic",
+"t": "The project needs to know the clinic well, so that it can take over the running of it",
 "ok": false
 },
 {
-"t": "To find fault with the nurses before work begins",
+"t": "Faults of the nurses can be written down early, in case people complain about them later",
 "ok": false
 }
 ]
@@ -610,15 +610,15 @@
 "ok": true
 },
 {
-"t": "An outside inspector, without warning the clinic",
+"t": "An outside inspector who comes without warning, so the clinic cannot prepare",
 "ok": false
 },
 {
-"t": "The Leader Neighbors, during their home visits",
+"t": "The Leader Neighbors, by asking each household about the clinic during home visits",
 "ok": false
 },
 {
-"t": "The funder's auditor, once the project has ended",
+"t": "The funder's auditor, in the final month, once the project's work has ended",
 "ok": false
 }
 ]
@@ -636,15 +636,15 @@
 "ok": true
 },
 {
-"t": "Assessment of the building's age",
+"t": "Assessment of the clinic by the community",
 "ok": false
 },
 {
-"t": "Attendance of staff at meetings",
+"t": "Attendance of clinic staff at monthly meetings",
 "ok": false
 },
 {
-"t": "Advertising of the clinic's services",
+"t": "Awareness of the conditions in the community",
 "ok": false
 }
 ]
@@ -662,15 +662,15 @@
 "ok": true
 },
 {
-"t": "Do you usually have the medicines that people need?",
+"t": "Do you usually have the medicines that people with these two conditions need each month?",
 "ok": false
 },
 {
-"t": "Would you say that supply is good here?",
+"t": "Would you say that the supply of medicine is good here, compared with other clinics nearby?",
 "ok": false
 },
 {
-"t": "Has the district promised to send more?",
+"t": "Has the district promised to send more, and when do you expect the next delivery to arrive?",
 "ok": false
 }
 ]
@@ -688,15 +688,15 @@
 "ok": true
 },
 {
-"t": "A large cuff is more comfortable to wear",
+"t": "A cuff that is too small reads too low on a large arm",
 "ok": false
 },
 {
-"t": "Small cuffs wear out more quickly",
+"t": "A larger cuff is more comfortable for most people to wear",
 "ok": false
 },
 {
-"t": "The colour of the cuff shows the reading",
+"t": "Small cuffs wear out quickly, so a spare one is needed",
 "ok": false
 }
 ]
@@ -714,15 +714,15 @@
 "ok": true
 },
 {
-"t": "Nothing remains. A covered medicine makes the visit free",
+"t": "Nothing remains. A medicine that is covered makes the whole visit free of cost",
 "ok": false
 },
 {
-"t": "Only the price of the tablets themselves",
+"t": "Only the price of the tablets themselves, which the family pays at the clinic",
 "ok": false
 },
 {
-"t": "Only the clinician's salary",
+"t": "A share of the clinician's salary, which each family pays at every visit",
 "ok": false
 }
 ]
@@ -740,15 +740,15 @@
 "ok": true
 },
 {
-"t": "It records each family's income",
+"t": "It records what each family earns and spends in a month",
 "ok": false
 },
 {
-"t": "It records how far each person can walk",
+"t": "It records how far each adult in the household is able to walk",
 "ok": false
 },
 {
-"t": "It does not help with this",
+"t": "It does not help with this, since it only counts people",
 "ok": false
 }
 ]
@@ -766,15 +766,15 @@
 "ok": true
 },
 {
-"t": "Routine referrals after two raised readings",
+"t": "Routine referrals of new people",
 "ok": false
 },
 {
-"t": "Referrals of people already seen in the last 30 days",
+"t": "Referrals of people already in care",
 "ok": false
 },
 {
-"t": "All referrals are paced in the same way",
+"t": "None. All are paced alike",
 "ok": false
 }
 ]
@@ -792,15 +792,15 @@
 "ok": true
 },
 {
-"t": "A long report sent to the funder",
+"t": "A long report to the funder, with a page of findings on each gap",
 "ok": false
 },
 {
-"t": "A complaint to the district about the clinic",
+"t": "A complaint to the district about the clinic, with a list of its faults",
 "ok": false
 },
 {
-"t": "A decision to stop the project",
+"t": "A decision to stop the project until the clinic has closed every gap",
 "ok": false
 }
 ]
@@ -818,15 +818,15 @@
 "ok": true
 },
 {
-"t": "Pay it, and say nothing about what happens later",
+"t": "Pay it for as long as the project lasts, and leave what happens afterwards for others to decide",
 "ok": false
 },
 {
-"t": "Never spend project money inside a clinic",
+"t": "Never spend project money inside a clinic, since everything there belongs to the health service",
 "ok": false
 },
 {
-"t": "Ask the families to pay the nurse",
+"t": "Ask the families in care to pay the nurse between them, since they are the ones who gain from her",
 "ok": false
 }
 ]
@@ -844,15 +844,15 @@
 "ok": true
 },
 {
-"t": "Screen anyway, and tell people to pray",
+"t": "Screening should go ahead as planned, and people with raised readings can be told to rest and pray",
 "ok": false
 },
 {
-"t": "Let Leader Neighbors start treatment at home",
+"t": "Leader Neighbors can be trained to start treatment at home, since no clinic within reach can do it",
 "ok": false
 },
 {
-"t": "Refer everyone to a private pharmacy",
+"t": "Everyone with a raised reading is sent to a private pharmacy, to buy medicine without being seen",
 "ok": false
 }
 ]

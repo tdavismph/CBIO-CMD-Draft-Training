@@ -20,10 +20,10 @@ V: icon | question
 C: A new family moves in.
 N: First, try a question. It is fine to get it wrong.
 A new family has come to live in a room in your Neighbor Group. They were not here at the census. What do you do? Tap one answer.
-The first answer is: nothing, because they are not on the list. The second answer is: add them in the tablet, so that they are counted too.
+The first answer is: nothing. The census is done, and they are not on the list. The second answer is: add them in the tablet, so that they are counted too.
 MCQ[7.9]: A new family has come to live in your Neighbor Group. What do you do?
 + {houses} Add them in the tablet, so that they are counted too
-- {cross} Nothing, because they are not on the list
+- {cross} Nothing. The census is done, and they are not on the list
 ! Add them. Everyone who lives in your group counts. The list must grow when a family comes.
 
 == teach | Your map
@@ -50,11 +50,11 @@ V: icon | question
 C: What does orange mean?
 N: Here is a question.
 On your map, one square is orange. What does that mean? Tap one answer.
-The first answer is: you visit that household every month. The second answer is: someone there is very sick. The third answer is: the family said no.
+The first answer is: you visit that household every month. The second answer is: someone in that household is very sick. The third answer is: that family said no at the census.
 MCQ[7.1]: On your map, a square is orange. What does that mean?
 + {calendar} You visit that household every month
-- {warning} Someone there is very sick
-- {cross} The family said no
+- {warning} Someone in that household is very sick
+- {cross} That family said no at the census
 ! Orange means a visit every month. Green means a visit about three times a year. The color does not show who is sick.
 
 == teach | From the map to the door
@@ -101,14 +101,14 @@ V: icon | question
 C: Where do you stand?
 N: Here are two questions.
 You are adding a new household. Where do you stand when you record the location? Tap one answer.
-The first answer is: at the door of the home. The second answer is: at your own home, later in the evening.
+The first answer is: at the door of the home. The second answer is: at your own home, that evening.
 MCQ[7.9]: Where do you stand when you record the location of a new household?
 + {house} At the door of the home
-- {sun} At your own home, later in the evening
+- {sun} At your own home, that evening
 ! Stand at the door. Then the square is in the right place, and the home goes to the right group.
 MCQ[7.9]: You have saved a new household. What happens next?
 + {group} It waits for your Trainer to confirm it
-- {cross} It is removed after one day
+- {cross} It joins your list. Nobody checks it
 ! Your Trainer checks it and confirms it. Then it is on your list.
 
 == whatif | What if?
@@ -133,19 +133,19 @@ MCQ[7.1]: What does the line on your map show?
 MCQ[7.1]: What does a green square mean?
 + {calendar} A household you visit about three times a year
 - {heart} A household where everyone is healthy for certain
-- {cross} An empty house
+- {cross} A household that has moved out of the group
 ! Green means a screening visit about three times a year. It does not tell you who is healthy.
 
 MCQ[7.1]: Does the map show who has high blood pressure?
 + {handshake} No. It shows only how often you visit
-- {heart} Yes, in orange
-- {warning} Yes, in red
+- {heart} Yes. An orange square means they have it
+- {warning} Yes. Those homes have a red square
 ! The map never shows who has a condition. This keeps each family's health private.
 
 MCQ[7.1]: You touch a square, then Open the household. What helps you find the door?
 + {talk} The words the census team wrote
-- {money} The price of the house
-- {cross} Nothing
+- {money} The rent that the family pays
+- {cross} Nothing. You must ask around
 ! The household page has a small map and words such as: yellow house beside the borehole, first door.
 
 MCQ[7.9]: Which button do you touch to add a new family?
@@ -162,8 +162,8 @@ MCQ[7.9]: What decides which Neighbor Group a new household joins?
 
 MCQ[7.9]: A cousin is staying with a family for two weeks. Do you add the cousin's household?
 + {cross} No. A visitor is not added
-- {houses} Yes, at once
-- {calendar} Yes, after two days
+- {houses} Yes. Add them at once
+- {calendar} Yes, but wait two days first
 ! Add families who have come to live here. A visitor is not added.
 
 MCQ[7.9]: Who confirms a new household that you add?

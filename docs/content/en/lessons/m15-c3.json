@@ -49,7 +49,7 @@
 "icon": "houses"
 },
 {
-"t": "Take her name off the list",
+"t": "Take her name off the list of the group",
 "ok": false,
 "icon": "cross"
 }
@@ -67,7 +67,7 @@
 ]
 },
 "cap": "She missed two meetings.",
-"nar": "First, try a question. It is fine to get it wrong.\nOne of your Leader Neighbors has missed two meetings. What do you do? Tap one answer.\nThe first answer is: visit her at home and ask how she is. The second answer is: take her name off the list."
+"nar": "First, try a question. It is fine to get it wrong.\nOne of your Leader Neighbors has missed two meetings. What do you do? Tap one answer.\nThe first answer is: visit her at home and ask how she is. The second answer is: take her name off the list of the group."
 },
 {
 "id": "s03",
@@ -132,7 +132,7 @@
 "icon": "nurse"
 },
 {
-"t": "Nothing",
+"t": "Wait for the next meeting",
 "ok": false,
 "icon": "cross"
 }
@@ -151,7 +151,7 @@
 ]
 },
 "cap": "A low number.",
-"nar": "Here is a question.\nYour page shows that one Leader Neighbor has done only two visits this month. Her tablet last connected thirty days ago. What do you do first? Tap one answer.\nThe first answer is: tell the nurse that she is not working. The second answer is: phone her or go to see her. The third answer is: nothing."
+"nar": "Here is a question.\nYour page shows that one Leader Neighbor has done only two visits this month. Her tablet last connected thirty days ago. What do you do first? Tap one answer.\nThe first answer is: tell the nurse that she is not working. The second answer is: phone her or go to see her. The third answer is: wait for the next meeting."
 },
 {
 "id": "s07",
@@ -211,12 +211,12 @@
 "icon": "handshake"
 },
 {
-"t": "At once, in front of the family",
+"t": "At once, in front of the man and all his family",
 "ok": false,
 "icon": "warning"
 },
 {
-"t": "Never",
+"t": "Never. She will learn it by herself",
 "ok": false,
 "icon": "cross"
 }
@@ -235,7 +235,7 @@
 ]
 },
 "cap": "After you watch a visit.",
-"nar": "Here is a question.\nYou watched a home visit. The Leader Neighbor took the blood pressure while the man was talking. When do you tell her? Tap one answer.\nThe first answer is: at once, in front of the family. The second answer is: afterward, alone, after you say what went well. The third answer is: never."
+"nar": "Here is a question.\nYou watched a home visit. The Leader Neighbor took the blood pressure while the man was talking. When do you tell her? Tap one answer.\nThe first answer is: at once, in front of the man and all his family. The second answer is: afterward, alone, after you say what went well. The third answer is: never. She will learn it by herself."
 },
 {
 "id": "s11",
@@ -282,12 +282,12 @@
 "icon": "listen"
 },
 {
-"t": "You have failed",
+"t": "You have failed. You must work harder",
 "ok": false,
 "icon": "warning"
 },
 {
-"t": "Record that you reached them all",
+"t": "Record that you reached them all. No one will know",
 "ok": false,
 "icon": "register"
 }
@@ -312,7 +312,7 @@
 "icon": "group"
 },
 {
-"t": "Sign a paper",
+"t": "Listen to the whole lesson again",
 "ok": false,
 "icon": "sun"
 }
@@ -326,7 +326,7 @@
 ]
 },
 "cap": "Three homes not reached.",
-"nar": "Here are two questions.\nA Leader Neighbor tells you she did not reach three of her homes this month. What do you say? Tap one answer.\nThe first answer is: you have failed. The second answer is: record that you reached them all. The third answer is: thank you for telling me. Which three, and why?"
+"nar": "Here are two questions.\nA Leader Neighbor tells you she did not reach three of her homes this month. What do you say? Tap one answer.\nThe first answer is: you have failed. You must work harder. The second answer is: record that you reached them all. No one will know. The third answer is: thank you for telling me. Which three, and why?"
 },
 {
 "id": "s14",
@@ -374,7 +374,7 @@
 "icon": "flipchart"
 },
 {
-"t": "Counting money",
+"t": "Paying out the stipend",
 "ok": false,
 "icon": "money"
 }
@@ -394,7 +394,7 @@
 "icon": "clinic"
 },
 {
-"t": "Resting",
+"t": "Teaching the same lesson again, for those who missed it the first time",
 "ok": false,
 "icon": "sun"
 }
@@ -414,7 +414,7 @@
 "icon": "register"
 },
 {
-"t": "Nothing",
+"t": "Nothing. The tablets send the records by themselves at home",
 "ok": false,
 "icon": "cross"
 }
@@ -434,7 +434,7 @@
 "icon": "phone"
 },
 {
-"t": "Nothing",
+"t": "Wait, and see if she comes to the next one",
 "ok": false,
 "icon": "cross"
 }
@@ -454,7 +454,7 @@
 "icon": "listen"
 },
 {
-"t": "To scold her",
+"t": "To scold her, so that she comes next time",
 "ok": false,
 "icon": "warning"
 }
@@ -474,7 +474,7 @@
 "icon": "houses"
 },
 {
-"t": "None",
+"t": "None at all",
 "ok": false,
 "icon": "cross"
 }
@@ -554,7 +554,7 @@
 "icon": "heart"
 },
 {
-"t": "They are afraid of you",
+"t": "They are afraid of you, and of losing their place in the group",
 "ok": false,
 "icon": "warning"
 }
@@ -591,5 +591,5 @@
 "T"
 ],
 "kind": "chw",
-"words": 1461
+"words": 1486
 }

@@ -28,9 +28,9 @@ A Leader Neighbor arrives for a monthly visit. Her plan is to talk about salt. T
 What should she do first?
 MCQ[14.2]: A Leader Neighbor comes to talk about salt. The man says he has had a heavy pain in his chest since yesterday. What does she do first?
 + Treat it as an emergency: help him get to the health facility today, and call the Promoter
-- Give the lesson on salt, then mention the pain to her Trainer next week
-- Take his blood pressure, and leave if it is normal
-- Tell him to rest and come back tomorrow
+- Give the lesson on salt as planned, then mention the pain to her Trainer at the next meeting
+- Take his blood pressure first, and treat it as an emergency only if the reading is raised
+- Tell him to rest today, and come back tomorrow to see whether the pain has passed
 ! Warning signs come before everything else. In the Register, a warning sign turns the visit into an emergency whatever the reading, and the counselling is left out so that nothing delays him.
 
 == teach | Why the home visit
@@ -124,9 +124,9 @@ ORDER[14.2]: Put the five steps of a visit in order.
 ! Warning signs come first. The reading comes before the talking, because it decides what the talk is about.
 MCQ[14.1]: Which household is visited every month in the Ghana design?
 + A household with a person in care, a person at risk, or a pregnant woman
-- Every household in the area
-- Only households that ask for a visit
-- Only households near the Leader Neighbor's home
+- Every household in the area, so that no person is missed between visits
+- Only a household that asks for a visit, or that the clinic has named
+- A household close to the Leader Neighbor's home, which she can reach easily
 ! Risk decides how often. Every other household has a screening visit about three times a year.
 
 == practice | Practice: Kojo and Ama
@@ -151,9 +151,9 @@ CALC[14.8]: A Leader Neighbor has 12 households on monthly visits and 16 on scre
 ! 12 monthly households, plus 16 x 3 / 12 = 4 screening households. 12 + 4 = 16.
 MCQ[14.8]: The training of Leader Neighbors ends on Friday. The blood pressure machines will arrive three weeks later. What is the risk?
 + Skills fade before they are used, and the first visits begin with people who have not measured for three weeks
-- None. Visits can begin without machines
-- The machines will be out of date
-- The Leader Neighbors will have too much time
+- None. Visits can begin without machines, and the readings can be added to each record when the machines arrive
+- The machines will be of a newer kind than those used in the training, and the method will differ
+- The Leader Neighbors will finish all their visits in three weeks and have nothing left to do
 ! Equipment must be in hand before the training ends. End the training with real visits, and begin at once.
 
 == whatif | What if?
@@ -172,65 +172,65 @@ BLANK[14.1]: About how many times a year does a household on the screening list 
 
 MCQ[14.1]: Which of these puts a household on the monthly list?
 + One raised reading that has not yet been confirmed
-- A normal reading in every adult
-- A child under five
-- A new roof
+- A normal reading in every adult aged 35 or older
+- A neighbor who asks for a visit to that home
+- A move to another room within the project area
 ! In care, at risk, or pregnant. One raised reading counts as at risk.
 
 MCQ[14.1]: A screening visit finds a raised reading in a woman never diagnosed. What happens to her household's schedule?
 + It moves to the monthly list
-- Nothing changes
-- It leaves the project
-- It is visited once a year
+- Nothing changes until it is confirmed
+- It passes to the clinic's list
+- It is visited again in 120 days
 ! The two lists are not fixed. Risk decides.
 
 MCQ[14.1]: Why does CBIO aim its home visits and not visit every household every month?
 + The home visit takes the most work, so most visits go where the risk is highest
-- Low-risk households refuse visits
-- The tablet allows only twelve households
-- The clinic forbids it
+- Low-risk households refuse visits, so the program stopped asking them each month
+- The tablet allows only twelve households on a list, so the others must wait
+- The clinic forbids monthly visits to any person it has not yet diagnosed
 ! More visits where the risk is higher, and at least some visits for everyone.
 
 MCQ[14.2]: What does the Leader Neighbor ask about first at every visit?
 + Warning signs, now or at any time since the last visit
-- Salt
-- The health insurance card
-- The neighbors
+- Salt in the food, and who cooks for the household
+- The health insurance card, and whether it is still active
+- The medicine, and whether it is taken every day
 ! A warning sign turns the visit into an emergency.
 
 MCQ[14.2]: In which step is the blood pressure measured?
 + Step two, before the talk about medicine and habits
-- Step five, at the end
-- Only when the person asks
-- Only at the first visit
+- Step five, at the end, after the small actions are agreed
+- Step four, after she has asked the question and listened
+- Step one, before she asks about warning signs
 ! The reading decides which counselling page the Register opens.
 
 MCQ[14.2]: A person in care says: "Should I take two tablets when my head aches?" What does the Leader Neighbor say?
 + "That is for the clinic to decide. Take it as they told you, and let us plan your next visit there."
-- "Yes, take two."
-- "No, stop the tablets."
-- "Take one of your husband's."
+- "Yes, take two on the days when your head aches, and go back to one when the pain has passed."
+- "No. A headache may come from the tablets, so stop them for a few days and see how you feel."
+- "Take one of yours and one of your husband's, because his tablets are stronger for a headache."
 ! She never advises a person to start, stop or change a medicine.
 
 MCQ[14.2]: At the first home visit, a woman says: "I will come to the meetings, and I do not want visits at home." What does the Leader Neighbor do?
 + Records "Group meetings only, no home visits", and does not press her
-- Visits her anyway
-- Removes her from the project
-- Asks her husband to decide
+- Visits her at home anyway, because every household on her list must be seen
+- Records "No", and removes her from the list for the monthly lesson
+- Records "Not now", and asks her husband to decide for the household
 ! Nobody is visited without agreeing to it. She stays on the list for the monthly lesson.
 
 MCQ[14.6]: A man with high blood pressure eats food cooked by his daughter-in-law. Who should be part of the talk about salt?
 + The daughter-in-law, because she decides what goes into the pot
-- Only the man
-- The neighbors
-- Nobody. Salt cannot be changed
+- Only the man, because the condition and the medicine are his own
+- The man's son, because he is the head of the whole household
+- Nobody. What a household eats cannot be changed from outside
 ! Bring in the person who decides.
 
 MCQ[14.6]: Which comes first when counselling?
 + Praise for what the family already does well
-- A list of everything they do wrong
-- A warning about stroke
-- A lecture
+- A list of everything the family does wrong
+- A warning about stroke, to get their attention
+- The messages on the page, read out in full
 ! Praise first, ask before telling, bring in the person who decides, explain the reason, agree on one small action.
 
 BLANK[14.6]: Complete the sentence.
@@ -239,23 +239,23 @@ BLANK[14.6]: Complete the sentence.
 
 MCQ[14.8]: Which of these must be agreed before the first visit is made?
 + How the clinic will receive a referred person, and how word will come back
-- The date of the final report
-- The color of the T-shirts
-- The name of the next project
+- The date of the final report, and who will write each of its sections
+- The color of the T-shirts and badges that the Leader Neighbors will wear
+- How the results will be presented to the district office at the end of the year
 ! A referral needs somewhere to go.
 
 MCQ[14.8]: A Leader Neighbor has 19 households on her monthly list. What follows?
 + Her load is above the limit of 15, and must be reduced or supported before she stops
-- Nothing. She will manage
-- She should visit only the first ten
-- She should make shorter visits and skip the reading
+- Nothing for now. A willing volunteer will manage, and the limit of 15 is only a guide
+- She should visit the first 15 on her list each month, and the other four when she has time
+- She should make shorter visits, and skip the reading for people whose last one was normal
 ! Check each worker's load before the visits begin.
 
 MCQ[14.8]: When should visits be planned?
 + When people are at home, which is often early, in the evening or at the weekend
-- Only between nine and three
-- Only when the clinic is open
-- At any time, without asking
+- Between nine and three on weekdays, when the clinic and the project office are open
+- In the hours that suit the Leader Neighbor best, whether or not people are in
+- At any time of day, without asking the family when its adults are at home
 ! Working adults are the people most often missed.
 
 == jobaid | Job aid

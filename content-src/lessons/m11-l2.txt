@@ -22,7 +22,7 @@ A team wants to study how people take their medicine. Which of these is the best
 MCQ[11.2]: Which is the best behavior statement?
 + Adults prescribed medicine for high blood pressure take it every day
 - Adults with high blood pressure should understand their medicine
-- Better use of medicines in every household of the area
+- Better use of medicines in every household of the program area
 - Adults with high blood pressure do not skip their tablets
 ! It names who, uses an action that can be seen, and gives the detail: every day.
 
@@ -126,27 +126,27 @@ V: icon | question
 N: Each statement has a fault. Choose the best correction.
 MCQ[11.2]: "Adults will be aware of the signs of a stroke." What is the best correction?
 + Household members take a person with a sign of stroke to hospital the same day
-- Adults will understand the signs of a stroke and why they matter
-- Adults and their families will be more aware of the signs
-- The signs of a stroke are known by every adult in the area
+- Adults will understand the signs of a stroke and why they matter for the family
+- Adults and their families will be more aware of the signs of a stroke than before
+- The signs of a stroke are known by every adult in each Care Group area
 ! "Be aware" cannot be seen. The correction names an action, with its details.
 MCQ[11.2]: "People who cook do not add too much salt." What is the best correction?
 + People who cook for a person with high blood pressure prepare the main meal without seasoning cubes
-- People who cook stop using too much salt
-- Families are discouraged from eating salty food
-- People who cook do not want salt in the food
+- People who cook for a person with high blood pressure stop using too much salt in the main meal
+- Families of a person with high blood pressure are discouraged from eating salty food at home
+- People who cook for a person with high blood pressure do not want salt or seasoning cubes in the food
 ! State the behavior positively: what to do, who does it, and when.
 MCQ[11.2]: "Adults referred for high blood pressure go to the clinic within two weeks and take their medicine every day." What is the fault?
 + It holds two behaviors, which have different barriers. Study one at a time
-- It is too short, and leaves out the details
-- It does not name the people who should do it
-- It uses the present, where the future is the rule
+- It is too short, and leaves out the details of how, where and for how long
+- It does not name the Priority Group, the people who should do it
+- It uses verbs in the present, where the guide's rule is the future
 ! One behavior for each study.
 MCQ[11.2]: The behavior is: adults prescribed medicine for high blood pressure take it every day. Who is a Non-Doer?
 + A woman prescribed medicine who took it on four of the last seven days
-- A man who has never had his blood pressure measured
+- A man who has never had his blood pressure measured by anyone
 - A woman whose reading was raised once and who was never prescribed anything
-- A girl of fifteen with no condition
+- A young man with normal blood pressure who takes no medicine at all
 ! A Non-Doer is in the Priority Group and does not do the behavior as stated. The others are not in the group and are not interviewed.
 
 == practice | Practice: which determinant?
@@ -163,8 +163,8 @@ How difficult is it to get your medicine each month? => Access
 MCQ[11.3]: A Non-Doer is asked about advantages. Which wording is correct?
 + "What would be the advantages of taking your medicine every day?"
 - "What are the advantages you get from taking it every day?"
-- "Why don't you take your medicine every day?"
-- "You know the advantages of your medicine, don't you?"
+- "Why don't you take your medicine every day, as you were told?"
+- "You know the advantages of taking it every day, don't you?"
 ! A Non-Doer does not do the behavior, so the question uses "would". "Why don't you" blames, and the last one leads.
 
 == whatif | What if?
@@ -199,30 +199,30 @@ MCQ[11.2]: Who is the Priority Group?
 
 MCQ[11.2]: For the behavior "cook the main meal without seasoning cubes", who is most likely the Priority Group?
 + The people who cook
-- The people with high blood pressure, whoever cooks
-- The sellers of seasoning cubes
-- The clinic's nurses
+- The people in care
+- The people who sell cubes
+- The nurses at the clinic
 ! The Priority Group is whoever does the action. The person with the condition may be in the Influencing Group, or the other way round.
 
 MCQ[11.2]: In the classification table, who is a Doer?
 + A person who meets every condition of the behavior statement
-- A person who meets at least one condition
-- A person who says that the behavior is good
-- Anyone the interviewer judges to be doing it
+- A person who meets at least one condition of the statement
+- A person who says that the behavior is good and worth doing
+- Anyone the interviewer judges to be doing the behavior well
 ! A Non-Doer fails any one condition.
 
 MCQ[11.2]: Which screening question follows the guide's rules?
 + "In the last seven days, on how many days did you take your medicine?"
-- "Do people here take their medicine every day?"
-- "You always take your tablets, don't you?"
-- "Why is it important to take medicine daily?"
+- "Do people around here take their medicine every day of the week?"
+- "You have taken your tablets every day this week, haven't you?"
+- "Why is it important for a person to take medicine every day?"
 ! Closed, about the person, about a set time, and not leading.
 
 MCQ[11.2]: What does it mean to relax the definition of the behavior?
 + To accept a slightly easier version on the day of the study, so that enough Doers are found
-- To promote an easier version of the behavior from now on
-- To count some Non-Doers as Doers, so the groups are equal
-- To drop the screening, and let each person choose a group
+- To promote an easier version of the behavior from now on, so that more people can manage to do it
+- To count some of the Non-Doers as Doers after the interviews, so that the two groups are equal
+- To drop the screening questions, and let each person choose which of the two groups to join
 ! Relax it only as far as needed. The project still promotes the full behavior.
 
 BLANK[11.3]: Which determinant asks "Who approves, and who disapproves?"
@@ -231,23 +231,23 @@ BLANK[11.3]: Which determinant asks "Who approves, and who disapproves?"
 
 MCQ[11.3]: What is self-efficacy?
 + A person's belief that he or she can do the behavior with what is known and at hand
-- A person's belief that the problem is serious
-- A person's income, and what it can buy
-- The approval of a person's family and neighbors
+- A person's belief that the problem is serious, and that he or she is likely to suffer from it
+- A person's belief that the behavior works, and that it will prevent the problem
+- The approval of a person's family and neighbors, and of others who matter to him or her
 ! It is asked with two questions: what makes it easy, and what makes it difficult.
 
 MCQ[11.3]: "If you take your medicine every day, how likely is it that you will avoid a stroke?" Which determinant is this?
 + Action efficacy: whether the behavior works
 - Susceptibility: whether the person feels at risk
-- Cues for action
-- Policy
+- Cues for action: whether the person remembers
+- Severity: whether the problem would be serious
 ! Susceptibility asks how likely the problem is. Action efficacy asks whether the behavior prevents it.
 
 MCQ[11.3]: Which determinants are asked with open questions?
 + The four main ones: self-efficacy, social norms, positive and negative consequences
-- All twelve of the determinants in the guide's list
-- None of them
-- Divine will and culture only
+- All twelve of the determinants in the guide's list, since people must answer in their own words
+- None of them: every question in the questionnaire has set answers to choose from
+- The eight that are added: access, cues for action, susceptibility and the rest
 ! The other eight are mostly closed questions with set answers.
 
 BLANK[11.3]: What is a cue for action?
@@ -256,16 +256,16 @@ BLANK[11.3]: What is a cue for action?
 
 MCQ[11.2]: With how many people does the guide suggest testing the questionnaire before copying it?
 + Six to ten people from the Priority Group
-- Nobody. Testing wastes copies
-- All ninety of the sample
-- Two members of the staff
+- Fifteen to twenty of the interviewers
+- All ninety people of the study sample
+- Two or three members of the project staff
 ! Test in the local language, correct, and then copy.
 
 MCQ[11.2]: Why should the interviewer not be the person's own Leader Neighbor?
 + People answer more freely to someone who does not visit them each month
-- Leader Neighbors cannot read a questionnaire
-- The guide forbids volunteers from interviewing
-- The Leader Neighbor would finish too quickly
+- Leader Neighbors cannot read a questionnaire well enough to ask it
+- The guide forbids all volunteers from taking part in interviews
+- The Leader Neighbor would hurry, since she already knows the person well
 ! People often say what they think their visitor hopes to hear.
 
 == jobaid | Job aid

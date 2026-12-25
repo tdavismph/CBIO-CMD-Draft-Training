@@ -114,7 +114,7 @@
 "icon": "calendar"
 },
 {
-"t": "Yes, she has it for certain",
+"t": "Yes. One raised reading is enough. She has it for certain",
 "ok": false,
 "icon": "cross"
 }
@@ -132,7 +132,7 @@
 ]
 },
 "cap": "A reading from the census.",
-"nar": "Here is a question.\nAt the census, a woman's blood pressure was raised. It was her first raised reading. Does this mean she has high blood pressure? Tap one answer.\nThe first answer is: yes, she has it for certain. The second answer is: not yet. She needs to be checked again on another day."
+"nar": "Here is a question.\nAt the census, a woman's blood pressure was raised. It was her first raised reading. Does this mean she has high blood pressure? Tap one answer.\nThe first answer is: yes. One raised reading is enough. She has it for certain. The second answer is: not yet. She needs to be checked again on another day."
 },
 {
 "id": "s06",
@@ -284,12 +284,12 @@
 "icon": "houses"
 },
 {
-"t": "A list of people at the clinic",
+"t": "A list of the sick people who go to the clinic",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "A list of people who pay",
+"t": "A list of homes that must pay tax or rent",
 "ok": false,
 "icon": "money"
 }
@@ -309,12 +309,12 @@
 "icon": "heart"
 },
 {
-"t": "To collect money",
+"t": "To collect a little money from every family for the health work",
 "ok": false,
 "icon": "money"
 },
 {
-"t": "To find people who broke a rule",
+"t": "To find the people who broke a rule and tell the leaders",
 "ok": false,
 "icon": "warning"
 }
@@ -334,12 +334,12 @@
 "icon": "person"
 },
 {
-"t": "Every child",
+"t": "Every child in each household",
 "ok": false,
 "icon": "family"
 },
 {
-"t": "Nobody",
+"t": "Nobody. The team only made a list",
 "ok": false,
 "icon": "cross"
 }
@@ -359,12 +359,12 @@
 "icon": "houses"
 },
 {
-"t": "The staff of the clinic",
+"t": "The nurses and other staff who work together at the clinic",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "All the Trainers",
+"t": "All the Leader Neighbors who work together with the same Trainer",
 "ok": false,
 "icon": "group"
 }
@@ -409,12 +409,12 @@
 "icon": "talk"
 },
 {
-"t": "Leave it. It is not your work",
+"t": "Leave it. Only homes on the list are your work",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Wait for the next census",
+"t": "Wait until the next census. That team will add it",
 "ok": false,
 "icon": "calendar"
 }
@@ -434,12 +434,12 @@
 "icon": "handshake"
 },
 {
-"t": "You tell her",
+"t": "I will tell you, but tell nobody",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "You show her your tablet",
+"t": "Here is my tablet. You can look",
 "ok": false,
 "icon": "phone"
 }
@@ -459,12 +459,12 @@
 "icon": "calendar"
 },
 {
-"t": "Given medicine by you",
+"t": "Given medicine by you that same day",
 "ok": false,
 "icon": "clinic"
 },
 {
-"t": "Taken off the list",
+"t": "Left alone until the next census",
 "ok": false,
 "icon": "cross"
 }
@@ -502,5 +502,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1050
+"words": 1055
 }

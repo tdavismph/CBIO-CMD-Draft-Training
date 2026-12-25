@@ -25,9 +25,9 @@ N: Try this first.
 In a neighborhood, most people on medicine for high blood pressure are still not under control. A project wants to know what helps. Whom should it learn from first?
 MCQ[12.1]: Most people on medicine in a neighborhood are not under control. Whom should the project learn from first?
 + Ordinary households there in which a person has stayed under control
-- A specialist from the teaching hospital
-- The richest households in the neighborhood
-- The households where control is worst
+- A specialist from the teaching hospital who treats high blood pressure
+- The richest households in the neighborhood, who can afford the most help
+- The households where control is worst, to see what went wrong for them
 ! Ordinary households that succeed have found something that works with what everyone has. The richest can do things others cannot afford.
 
 == teach | The idea
@@ -146,9 +146,9 @@ C: Household D: ordinary, under control, a private doctor paid from abroad
 ! A positive deviant household is ordinary, typical, and has succeeded without a special advantage. A nurse in the family and money from abroad are advantages. A well-off household where control has not been reached is the comparison.
 MCQ[12.2]: Only two households in Adom Junction qualify. The guide asks for at least four. What should the team do?
 + Join the inquiry with a closely linked neighborhood, and look again at the lists
-- Count Household D as well, to make up the number
-- Visit each of the two twice, at different meals
-- Add the shop owner's household and one other
+- Count Household B and Household D as well, since both are ordinary and under control
+- Visit each of the two households twice, at two different meals of the day
+- Add the shop owner's household and one other where a person is under control
 ! The guide allows closely linked communities to share an inquiry. Do not loosen the rules that make a household comparable to its neighbors.
 MATCH[12.3]: Match each kind of practice to what the team looks at.
 Medicine => Where it is kept, when it is taken, who reminds
@@ -199,51 +199,51 @@ Wealth ranking => The community decides what counts as poor, with signs that fit
 
 MCQ[12.1]: Why does the method look inside the community for solutions?
 + What ordinary households here already do is affordable, accepted, and can be seen to work
-- Advice from outside is always wrong for a community
-- An inquiry inside the community costs nothing at all
-- The guide does not allow outside experts to take part
+- Advice from outside is always wrong for a community, whatever the adviser knows
+- An inquiry inside the community costs nothing at all, and needs no training of the team
+- The guide does not allow outside experts or project staff to take part in the visits
 ! Solutions found in the community tend to last.
 
 MCQ[12.1]: For which problem was the Positive Deviance Inquiry developed?
 + Child malnutrition
-- High blood pressure in adults
+- High blood pressure
 - Malaria in pregnancy
-- Road injuries
+- Unsafe drinking water
 ! Its use for high blood pressure and diabetes in households is this course's proposal, and has not been tested.
 
 MCQ[12.1]: Why can an inquiry in households not tell a clinic how to treat?
 + Control also depends on the medicine and dose, which the clinician chooses
-- Households never tell the truth about medicine
-- Clinics are not allowed to read reports
-- The guide forbids contact with clinics
+- Households never tell the truth about their medicine to a visiting team
+- The households visited are too few, and a larger inquiry could guide treatment
+- The guide forbids a team to share any of its findings with a clinic
 ! The inquiry looks only for practices within a household's reach.
 
 MCQ[12.2]: In the guide, why is a first-born or only child left out when choosing positive deviant families?
 + One child is easier to feed and care for, so the family is not comparable with most
-- First-born children are rarely well nourished
-- The method is meant for large families only
-- An only child is not weighed
+- First-born children are rarely well nourished, so the team would find too few of them to visit
+- The method is meant for large families only, as they have most mouths to feed
+- An only child is not weighed with the others, so nobody knows how well it is growing
 ! The family must be typical, without a special advantage.
 
 MCQ[12.2]: An ordinary household has a person under control whose daughter, a nurse, brings the medicine each month. Is it a positive deviant household?
 + No. The nurse in the family is an advantage that others lack
 - Yes. The person is under control and the household is ordinary
-- Yes, if the daughter agrees to take part
-- Yes, but only in months when she is away
+- Yes, as long as the daughter agrees to be at the visit
+- No. Only a poor household can be one, and this household is ordinary
 ! The method looks for what a household achieves with what everyone has.
 
 MCQ[12.2]: Who decides what counts as "poor" in the wealth ranking?
 + The community, with signs that fit the place
-- The funder
-- A national poverty line only
-- The interviewer, by looking at the house
+- The funder, with one rule for every project
+- The Ministry, with a national poverty line
+- The visiting team, by looking at each house
 ! In Mali the sign was livestock. In Guatemala it was footwear.
 
 MCQ[12.2]: What must happen before a team visits a household found through the Register?
 + The household is asked for permission, and neighbors are not told why it was chosen
-- The household's name is announced at a community meeting
-- The household's readings are shown to its neighbors
-- Nothing. The Register gives the team the right to visit
+- The household's name is announced at a community meeting, so that everyone knows of the visit
+- The household's readings are shown to its neighbors, so that they can see it has succeeded
+- Nothing. The Register gives the team the right to visit any household that is listed in it
 ! A condition is private. The Register is used only as people agreed.
 
 ORDER[12.3]: Put the steps in order.
@@ -257,51 +257,51 @@ Share the findings and put them to use
 
 MCQ[12.3]: Why are the home visits timed for the cooking and eating of a meal?
 + So that the team can see what is done, not only hear what is said
-- So that the team can share the meal
-- Because people are away at other times
-- So that the visit is short
+- So that the team can share the meal, and the family feels at ease
+- Because the whole household is away at work at other times of the day
+- So that the team can teach a better way to cook while the meal is made
 ! People describe what they think they do. The team needs to watch.
 
 MCQ[12.3]: What does a Positive Deviance Inquiry produce?
 + A short list of local practices that successful ordinary households use, and that every household could use
-- A rate of control for the community, to compare with others
-- A list of households to blame for poor results
-- A diet plan drawn up by experts for every community alike
+- A rate of control for the whole community, which the project can then compare with the rates of other communities
+- A list of the households that have succeeded and of those that have not, for the leaders to announce
+- A diet plan and a daily routine drawn up by experts, to be followed by every community in the same way
 ! The list is built from several households and shaped into lessons, visits and cooking sessions.
 
 MCQ[12.3]: After the list of practices is made, which test is applied?
 + Could every household in the community do this?
-- Is it the practice the staff expected?
-- Is it used in the capital?
-- Is it the most expensive?
+- Is it the practice that the staff expected to find?
+- Has another project used it before this one?
+- Did the household with the best readings do it?
 ! A practice that only a few could afford is set aside.
 
 MCQ[12.4]: A clinic has had no blood pressure medicine for five months. Is this the time for an inquiry there?
 + No. What people need is not within reach. Put the supply right first
-- Yes. The shortage will show who copes best
-- Yes, if only better-off households are visited
-- Yes, since inquiries need no medicine
+- Yes. The shortage will show which households cope best without it
+- Yes, if the team visits only better-off households, which can buy it
+- No. The inquiry must wait for another season, when other foods are to be had
 ! The method looks for what ordinary households can do with what is at hand.
 
 MCQ[12.4]: Home visits began last month. Why wait before an inquiry?
 + Nobody has yet been under control for long enough to learn from
-- The Register cannot list households in its first year
-- The guide forbids inquiries in new projects
-- Leaders are never ready in the first month
+- The Register cannot list households in its first year of use
+- The guide forbids inquiries in the first year of a new project
+- The community's leaders are never committed in the first month
 ! The method needs households that have clearly succeeded.
 
 MCQ[12.4]: Why does a census-based project have an advantage in preparing an inquiry?
 + Every adult's readings are already recorded, so those who have succeeded can be found
-- It has more vehicles and staff than other projects
-- It does not need the community's leaders again
-- Its Register already describes each home, so no visits are needed
+- It has more vehicles and staff than other projects, so the home visits take less time
+- It has the leaders' agreement from the census, so it need not ask them or the households again
+- Its Register already describes each home and its habits, so no visits are needed at all
 ! In the guide, teams had to weigh every child first.
 
 MCQ[12.4]: How sure can a team be of what six household visits show?
 + They give ideas to try and watch, not proof
-- They prove what works for everyone
-- They replace the survey
-- They show nothing at all
+- They prove what works for every household
+- They can replace the next KPC survey
+- They show nothing a team could ever use
 ! Try each practice, watch the figures, and use a Barrier Analysis where it helps.
 
 == jobaid | Job aid

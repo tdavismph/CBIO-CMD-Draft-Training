@@ -22,10 +22,10 @@ V: icon | question
 C: Eight of twelve households visited.
 N: First, try a question. It is fine to get it wrong.
 Your numbers show that you visited eight of your twelve monthly households last month. What do you do? Tap one answer.
-The first answer is: hide the number from your Trainer. The second answer is: look at which four were missed, and ask why.
+The first answer is: hide the number from your Trainer, and say nothing. The second answer is: look at which four were missed, and ask why.
 MCQ[18.7]: You visited eight of your twelve monthly households. What do you do?
 + {listen} Look at which four were missed, and ask why
-- {person} Hide the number from your Trainer
+- {person} Hide the number from your Trainer, and say nothing
 ! Look at which were missed, and ask why. A number is there to help you, not to shame you.
 
 == teach | Where to find your numbers
@@ -64,11 +64,11 @@ V: icon | question
 C: Three open referrals.
 N: Here is a question.
 Your page shows three open referrals. What does this tell you? Tap one answer.
-The first answer is: three people have not yet been seen at the clinic. The second answer is: three people are cured. The third answer is: nothing.
+The first answer is: three people have not yet been seen at the clinic. The second answer is: three people went to the clinic and are now cured. The third answer is: nothing. That number is for the nurse only.
 MCQ[18.7]: Your page shows three open referrals. What does this tell you?
 + {clinic} Three people have not yet been seen at the clinic
-- {check} Three people are cured
-- {talk} Nothing
+- {check} Three people went to the clinic and are now cured
+- {talk} Nothing. That number is for the nurse only
 ! Three people were sent and have not been seen. Ask each of them, at your next visit, what is making it hard to go.
 
 == teach | Ask which, and ask why
@@ -107,12 +107,12 @@ V: icon | question
 C: Two questions.
 N: Here are two questions.
 The households you missed are all people who work until dark. What do you choose to do? Tap one answer.
-The first answer is: stop visiting those households. The second answer is: record that you visited them. The third answer is: visit them early, or on their day of rest, and tell your Trainer.
+The first answer is: stop visiting those households, as they are never home. The second answer is: record that you visited them, so your number looks good this month. The third answer is: visit them early, or on their day of rest, and tell your Trainer.
 The second question. How many things do you choose to do differently in a month? The first answer is: one thing. The second answer is: ten things.
 MCQ[18.7]: The households you missed all work until dark. What do you choose to do?
 + {sun} Visit them early, or on their day of rest, and tell your Trainer
-- {cross} Stop visiting those households
-- {register} Record that you visited them
+- {cross} Stop visiting those households, as they are never home
+- {register} Record that you visited them, so your number looks good this month
 ! Go at an hour when they are home. Tell your Trainer what you are trying.
 MCQ[18.7]: How many things do you choose to do differently in a month?
 + {check} One thing
@@ -134,7 +134,7 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[18.7]: How often do you look at your numbers?
 + {calendar} Once a month
-- {cross} Never
+- {cross} Once a year
 ! Look once a month, and think of last month.
 
 MCQ[18.7]: You visited ten of your twelve monthly households. How many are still waiting?
@@ -145,12 +145,12 @@ MCQ[18.7]: You visited ten of your twelve monthly households. How many are still
 
 MCQ[18.7]: What is a low number?
 + {question} A question: what is making this hard?
-- {warning} A shame to hide
+- {warning} A shame: you hide it from others
 ! A low number asks a question. It helps you find who is being missed.
 
 MCQ[18.7]: Do you ever record a visit you did not make, or a reading you did not take?
 + {cross} No, never
-- {check} Yes, to make the number look good
+- {check} Yes, sometimes
 ! Never. A false number hides a person who needs you.
 
 MCQ[18.7]: When a number is low, what two things do you ask?
@@ -160,33 +160,33 @@ MCQ[18.7]: When a number is low, what two things do you ask?
 
 MCQ[18.7]: What is an open referral?
 + {clinic} A person sent to the clinic who has not been seen there yet
-- {check} A person whose blood pressure is now good
-- {book} A lesson you have not taught yet
+- {check} A person who has been to the clinic and now has good blood pressure
+- {book} A lesson for your group that you have not taught yet
 ! Ask each one what is making it hard to go.
 
 MCQ[18.7]: The wife was home and you visited her. The husband was also due, and was out. Is the household done?
 + {calendar} Not yet. It stays on your list until you see him
-- {check} Yes. One person is enough
+- {check} Yes. You saw the wife, so the household is done
 ! A household is done when every person who was due has been seen.
 
 MCQ[18.7]: A Leader Neighbor's number goes from nine to ten of twelve households. What does this mean?
 + {house} One household changed. It is a small change
-- {sun} A very great change
+- {sun} She did much better. It is a big change
 ! With about twelve households, one changes the number a lot. Do not make much of it.
 
 MCQ[18.7]: Where does a Trainer talk with a Leader Neighbor about a low number?
 + {person} Alone with her
-- {group} In front of the whole Care Group
+- {group} In front of the Care Group
 ! Alone, and beginning with what is going well.
 
 MCQ[18.7]: A Leader Neighbor's tablet has not connected for three weeks. What should her Trainer do before judging her numbers?
 + {phone} Phone her. Her numbers are not complete
-- {cross} Mark her as failing
+- {cross} Mark her as failing. Her work is poor
 ! Her visits are counted only when her tablet connects.
 
 MCQ[18.7]: After you choose one thing to change, what do you do next month?
 + {chart} Look at your numbers again
-- {cross} Forget about it
+- {cross} Forget about it and move on
 ! If the number moved, keep going. If not, ask why again.
 
 == jobaid | Well done

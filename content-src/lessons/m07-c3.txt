@@ -20,10 +20,10 @@ V: icon | question
 C: A new household to confirm.
 N: First, try a question. It is fine to get it wrong.
 One of your Leader Neighbors has added a new household. The tablet asks you to confirm it. You do not know this family. What do you do first? Tap one answer.
-The first answer is: confirm it at once, to save time. The second answer is: check that it is a real household in the place shown.
+The first answer is: confirm it at once. The Leader Neighbor knows her own group. The second answer is: check that it is a real household in the place shown.
 MCQ[7.9]: A Leader Neighbor has added a household you do not know. What do you do first?
 + {house} Check that it is a real household in the place shown
-- {check} Confirm it at once, to save time
+- {check} Confirm it at once. The Leader Neighbor knows her own group
 ! Check first. Ask the Leader Neighbor, or go and look. Your check keeps the list true.
 
 == teach | Your Care Group area
@@ -50,10 +50,10 @@ V: icon | question
 C: One Leader Neighbor's households.
 N: Here is a question.
 You want to see only the households of one Leader Neighbor on your map. What do you do? Tap one answer.
-The first answer is: choose her name from the list above the map. The second answer is: ask her to lend you her tablet.
+The first answer is: choose her name from the list above the map. The second answer is: ask her to lend you her tablet for the day.
 MCQ[7.1]: You want to see only one Leader Neighbor's households on your map. What do you do?
 + {volunteer} Choose her name from the list above the map
-- {phone} Ask her to lend you her tablet
+- {phone} Ask her to lend you her tablet for the day
 ! Choose her name. The map then shows her households and the line around her Neighbor Group.
 
 == teach | Why lists change
@@ -99,16 +99,16 @@ V: icon | question
 C: The home is in another group.
 N: Here are two questions.
 A Leader Neighbor has added a household. The map shows that it stands in the group of another of your Leader Neighbors. What do you do? Tap one answer.
-The first answer is: confirm it and pass it to the Leader Neighbor of that group. The second answer is: keep it with the one who added it. The third answer is: remove it.
+The first answer is: confirm it and pass it to the Leader Neighbor of that group. The second answer is: confirm it and keep it with the Leader Neighbor who added it. The third answer is: remove it, because it was added in the wrong group.
 MCQ[7.9]: A new household stands in the group of another of your Leader Neighbors. What do you do?
 + {volunteer} Confirm it and pass it to the Leader Neighbor of that group
-- {person} Keep it with the one who added it
-- {cross} Remove it
+- {person} Confirm it and keep it with the Leader Neighbor who added it
+- {cross} Remove it, because it was added in the wrong group
 ! A household belongs to the group where it stands. Pass it on, and tell both Leader Neighbors.
 MCQ[7.9]: When do you touch Not a household here?
 + {cross} Only when there is no such household in that place
-- {talk} When a family says no to visits
-- {houses} When the home is in another group
+- {talk} When a family in that place says no to visits
+- {houses} When the home stands in another Leader Neighbor's group
 ! The button removes the entry. Use it only for a mistake.
 
 == teach | Keep the groups fair
@@ -134,32 +134,32 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[7.1]: What is your Care Group area?
 + {houses} The Neighbor Groups of your Leader Neighbors, joined together
-- {clinic} The clinic and its yard
-- {house} Your own home
+- {clinic} The clinic, its yard and the homes that stand near it
+- {house} Your own home and the homes that stand closest to it
 ! Your area is made of the Neighbor Groups of your Leader Neighbors.
 
 MCQ[7.1]: What does your map show?
 + {houses} The households of your whole Care Group
-- {money} What each family earns
-- {heart} Who has high blood pressure
+- {money} What each family in your area earns
+- {heart} The homes of people with high blood pressure
 ! It shows the households and how often each is visited. It never shows who has a condition.
 
 MCQ[7.9]: Where do you find new households that wait for you?
 + {group} On the My Care Group tab, on the card New households to confirm
-- {clinic} At the clinic
-- {phone} In a text message
+- {clinic} At the clinic, on the paper list that your Promoter keeps for you
+- {phone} In a text message that the Leader Neighbor sends to your phone
 ! Each new household waits on that card until you confirm it.
 
 MCQ[7.9]: What two things do you check before you confirm?
 + {check} That it is a real household, and that it is in the place shown
-- {money} That the family can pay, and that it has a phone
-- {heart} That someone is sick, and that they take medicine
+- {money} That the family can pay, and that it has a phone you can call
+- {heart} That someone in the home is sick, and that they take their medicine
 ! Is it real? Is it in the right place? Then confirm.
 
 MCQ[7.9]: Which rule decides the Neighbor Group of a household?
 + {house} It belongs to the group in which it lies
 - {talk} It belongs to the Leader Neighbor who found it first
-- {person} The family chooses
+- {person} The family chooses the group it wants
 ! Each Leader Neighbor visits homes close together. So the place decides.
 
 MCQ[7.9]: A new household lies in another Trainer's area. Who places it?
@@ -170,14 +170,14 @@ MCQ[7.9]: A new household lies in another Trainer's area. Who places it?
 
 MCQ[7.9]: A family said no to visits. Do you touch Not a household here?
 + {cross} No. They are still a household
-- {check} Yes
-- {calendar} Yes, after one month
+- {check} Yes. They are not part of the project
+- {calendar} Yes, but wait one month first
 ! That button is only for an entry made by mistake.
 
 MCQ[7.9]: One Leader Neighbor now has many more households than the others. What do you do?
 + {nurse} Tell your Promoter
-- {cross} Remove some households from her list
-- {sun} Nothing
+- {cross} Remove some households
+- {sun} Nothing for now
 ! Only the Administrator can change the groups. You bring the news to your Promoter.
 
 == jobaid | Well done

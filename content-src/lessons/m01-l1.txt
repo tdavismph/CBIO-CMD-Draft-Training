@@ -29,9 +29,9 @@ N: Before I teach anything, try this problem. Use what you already know. A wrong
 A clinic keeps good records. Last year it treated 400 adults for high blood pressure. The nurse in charge wants to know one thing: what share of all the adults with high blood pressure in the area are being treated? Which piece of information is the clinic missing?
 MCQ[1.1]: The clinic treated 400 adults for high blood pressure last year. To know what share of all adults with high blood pressure in its area are treated, what does the clinic still need?
 + A list of every adult who lives in the area, with a blood pressure reading for each, including those who never came
-- A count of the blood pressure tablets it received from the district
-- The number of adults who came to the clinic for any reason
-- The names of the 400 adults it treated
+- A count of the blood pressure tablets it received from the district last year, and of the tablets it gave out
+- The number of adults who came to the clinic for any reason last year, with a blood pressure reading for each one
+- The names and addresses of the 400 adults it treated, with the dates of every visit each of them made
 ! The clinic knows who came. It does not know who did not come. High blood pressure usually has no signs, so many people who have it never come. Only a list of every household and every adult in the area, with a reading for each, can show who was missed. Making that list is the "census" in census-based.
 
 == teach | Two halves of one name
@@ -179,9 +179,9 @@ Program priorities => A combination of the other two kinds of priority
 
 MCQ[1.1]: A program describes itself as "community-based". Why might it still not be census-based?
 + It may work in a community without including every household
-- It may not have a health facility in the community
+- It may not have a health facility of its own inside the community
 - It may be run by the government instead of an organization
-- It may use volunteers instead of paid workers
+- It may use unpaid volunteers instead of paid health workers
 ! Dr. Perry keeps the word "census" because a community-based program does not necessarily include every household and every person.
 
 MCQ[1.3]: A community asks for a shorter wait at the clinic. The local data show that many adults have raised blood pressure and do not know it. What should a CBIO program do?
@@ -193,8 +193,8 @@ MCQ[1.3]: A community asks for a shorter wait at the clinic. The local data show
 
 MCQ[1.3]: Why does a CBIO program collect local data when national health figures already exist?
 + Epidemiological priorities can differ from one place to another
-- National figures are usually wrong
-- Donors do not accept national figures
+- National figures are usually wrong, so a program cannot trust them
+- Donors do not accept national figures in a project's reports
 - Local data are cheaper to collect than national data
 ! What is true for a country may not be true for one program area, so priorities are set from local data.
 
@@ -204,15 +204,15 @@ BLANK[1.2]: What is the first step of the CBIO cycle?
 
 MCQ[1.2]: In the CBIO cycle, what happens after the program has been carried out and monitored for some years?
 + The community diagnosis is repeated and the cycle starts again
-- The program ends and the staff move to a new area
+- The program ends and the staff move on to work in a new area
 - The census is thrown away and a survey replaces it
-- The community takes over and data collection stops
+- The community takes over the program and data collection stops
 ! Health problems change, so the diagnosis is repeated. Lecture 01 gives five to seven years.
 
 MCQ[1.5]: Why is recording strokes and deaths at every home better than a sample survey for counting them in a program area?
 + A survey needs a very large sample to measure rare events, while home visits can record each event as it happens
 - Families refuse to answer a survey team's questions about deaths, but they will always tell a home visitor
-- Surveys are not allowed to ask about deaths, so only home visitors can record them
+- Survey teams are not allowed to ask families about deaths, so only regular home visitors can find and record them
 - Home visitors are better trained than survey teams, so the events they record are given the right cause
 ! Strokes, heart attacks and deaths are rare events, so a sample must be very large. A program in contact with every household can record each one directly.
 
@@ -225,9 +225,9 @@ MCQ[1.5]: Which of these is NOT one of the three things routine home visits do i
 
 MCQ[1.1]: What is a care cascade?
 + A series of counts, from all adults to those under control, where some people are lost at each step
-- A list of the medicines a clinic gives for high blood pressure, in order of strength
-- The order in which households are visited in a month, from first to last
-- A chain of referrals from the home to the clinic and then to the hospital
+- A list of the medicines a clinic gives for high blood pressure, in order from the weakest to the strongest
+- The order in which a visitor goes to the households in one month, from the first to the last
+- A chain of referrals that takes a person from the home to the clinic and then to the hospital
 ! A care cascade counts the adults in the population, those measured, those with the condition, those in care and those under control. It shows where people are lost.
 
 == jobaid | Job aid

@@ -35,11 +35,11 @@
 "ok": true
 },
 {
-"t": "Percentage of adults who can name two signs of a stroke",
+"t": "Percentage of adults who can name at least two signs of a stroke when asked",
 "ok": false
 },
 {
-"t": "Number of households with an adult aged 35 or older in the census",
+"t": "Number of households with an adult aged 35 or older counted in the census",
 "ok": false
 },
 {
@@ -65,15 +65,15 @@
 "ok": true
 },
 {
-"t": "People refuse to answer questions about illness",
+"t": "Most families refuse to answer an interviewer's questions about illness or death",
 "ok": false
 },
 {
-"t": "The rules for KPC surveys do not allow such questions",
+"t": "The rules for KPC surveys do not allow questions on such events",
 "ok": false
 },
 {
-"t": "A survey gives percentages, and events are counted as rates",
+"t": "A survey gives percentages, and such events can only be counted as rates",
 "ok": false
 }
 ],
@@ -121,15 +121,15 @@
 "ok": true
 },
 {
-"t": "To save the cost of printing and translating a new questionnaire",
+"t": "So that the project saves the cost of printing and translating a new questionnaire each time",
 "ok": false
 },
 {
-"t": "Because a question cannot be translated a second time without errors",
+"t": "Because a question cannot be translated a second time without adding new errors",
 "ok": false
 },
 {
-"t": "So that the interviewers can learn the questions by heart over time",
+"t": "So that the interviewers can learn the questions by heart and ask them more quickly each round",
 "ok": false
 }
 ],
@@ -155,11 +155,11 @@
 "ok": false
 },
 {
-"t": "The head of the household always answers",
+"t": "The head of the household always answers for everyone",
 "ok": false
 },
 {
-"t": "The oldest person is chosen",
+"t": "The oldest adult at home on the day is the one chosen",
 "ok": false
 }
 ],
@@ -211,15 +211,15 @@
 "ok": true
 },
 {
-"t": "The percentage who do",
+"t": "What share do",
 "ok": false
 },
 {
-"t": "How many adults were asked",
+"t": "How many were asked",
 "ok": false
 },
 {
-"t": "Which indicator was measured",
+"t": "What was measured",
 "ok": false
 }
 ],
@@ -263,7 +263,7 @@
 "ok": true
 },
 {
-"t": "A larger budget for the survey",
+"t": "A larger survey budget",
 "ok": false
 },
 {
@@ -297,7 +297,7 @@
 "ok": false
 },
 {
-"t": "Enumerators are paid less, so the survey costs the project less",
+"t": "Enumerators are paid less, so the survey costs the project less money",
 "ok": false
 },
 {
@@ -323,15 +323,15 @@
 "ok": true
 },
 {
-"t": "Judging whether the project met its targets",
+"t": "Judging at the end of the project whether it met the targets it set for itself",
 "ok": false
 },
 {
-"t": "Replacing the endline KPC survey",
+"t": "Replacing the endline KPC survey when there is too little time left to interview a full sample",
 "ok": false
 },
 {
-"t": "Measuring strokes in the whole population",
+"t": "Measuring how common strokes and deaths are among all adults in the program area",
 "ok": false
 }
 ],
@@ -353,7 +353,7 @@
 "ok": true
 },
 {
-"t": "Everyone who lives in the area",
+"t": "Everyone who lives in the program area",
 "ok": false
 },
 {
@@ -361,7 +361,7 @@
 "ok": false
 },
 {
-"t": "The interviewers",
+"t": "All the adults interviewed, whatever the question",
 "ok": false
 }
 ],
@@ -405,15 +405,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure cannot be measured in a survey",
+"t": "Blood pressure cannot be measured well during a survey interview",
 "ok": false
 },
 {
-"t": "People on treatment refuse surveys",
+"t": "People on treatment refuse surveys more often than other adults do",
 "ok": false
 },
 {
-"t": "The tablet rounds the figure",
+"t": "The tablet rounds the figure when it works out the percentage",
 "ok": false
 }
 ],
@@ -435,15 +435,15 @@
 "ok": true
 },
 {
-"t": "Missed no doses in the past 7 days",
+"t": "Missed no doses of prescribed medicine in the past 7 days",
 "ok": false
 },
 {
-"t": "Clinic visit for the condition in the past 3 months",
+"t": "Clinic visit for the diagnosed condition in the past 3 months",
 "ok": false
 },
 {
-"t": "Controlled, among those treated",
+"t": "Blood pressure under control, among the adults who are on treatment",
 "ok": false
 }
 ],
@@ -465,15 +465,15 @@
 "ok": true
 },
 {
-"t": "The number of interviewers who are free",
+"t": "The number of interviewers that the project can find and train",
 "ok": false
 },
 {
-"t": "The number of questions",
+"t": "The number of questions that every person has to answer",
 "ok": false
 },
 {
-"t": "The number of volunteers",
+"t": "The largest group that answers any one of the questions",
 "ok": false
 }
 ],
@@ -517,15 +517,15 @@
 "ok": true
 },
 {
-"t": "Interviewers are not trusted with lists",
+"t": "Interviewers are not trusted with lists of names, so the supervisor keeps each list until the morning of the interview",
 "ok": false
 },
 {
-"t": "It would take longer",
+"t": "Choosing takes time, so the pairs would finish fewer interviews in a day and the survey would cost more",
 "ok": false
 },
 {
-"t": "The funder forbids it",
+"t": "People chosen by an interviewer feel singled out, so they are more likely to refuse or to stop the interview",
 "ok": false
 }
 ],
@@ -567,15 +567,15 @@
 "ok": true
 },
 {
-"t": "Intervals are more accurate than a random draw",
+"t": "Intervals give a more accurate result than a random draw from a list",
 "ok": false
 },
 {
-"t": "The enumerators prefer it",
+"t": "The Enumerator pairs find counting households easier than using a list",
 "ok": false
 },
 {
-"t": "It makes the interviews shorter",
+"t": "It makes each interview shorter, so the census can finish much sooner",
 "ok": false
 }
 ],
@@ -597,15 +597,15 @@
 "ok": true
 },
 {
-"t": "The tablet cannot store a new number",
+"t": "The tablet cannot store a new number once the first census record has been saved",
 "ok": false
 },
 {
-"t": "The funder must approve each change",
+"t": "The funder must approve each change, and that would stop the census for weeks",
 "ok": false
 },
 {
-"t": "The census would have to start again",
+"t": "The census would have to start again from the first household of the area",
 "ok": false
 }
 ],
@@ -627,15 +627,15 @@
 "ok": true
 },
 {
-"t": "They are shorter than any other questions",
+"t": "They are shorter than any other questions, so the interview takes less time",
 "ok": false
 },
 {
-"t": "They need no translation",
+"t": "They need no translation, because every language already has them",
 "ok": false
 },
 {
-"t": "They are required by law in every country",
+"t": "They are required by law in every country that runs such surveys",
 "ok": false
 }
 ],
@@ -657,15 +657,15 @@
 "ok": true
 },
 {
-"t": "To check whether the person is telling lies, and report it",
+"t": "To find out which people are telling lies, and report their names to the supervisor",
 "ok": false
 },
 {
-"t": "To sell medicine",
+"t": "So that the clinic can be told the names of the people who are not taking their medicine",
 "ok": false
 },
 {
-"t": "Because the questions are too hard",
+"t": "Because the questions on medicine are too hard for most people to answer in an interview",
 "ok": false
 }
 ],
@@ -687,15 +687,15 @@
 "ok": true
 },
 {
-"t": "The interview is friendlier and so more accurate",
+"t": "People feel at ease with her, and so their answers are more honest and accurate",
 "ok": false
 },
 {
-"t": "Nothing changes",
+"t": "The answers stay the same, because people already know what they believe",
 "ok": false
 },
 {
-"t": "The interview becomes shorter and better",
+"t": "The interview goes faster, and the results are just as good as before",
 "ok": false
 }
 ],
@@ -717,15 +717,15 @@
 "ok": true
 },
 {
-"t": "At any time, to improve it",
+"t": "At any time in the project, to improve it. Clear questions give better answers",
 "ok": false
 },
 {
-"t": "Only at the endline",
+"t": "Only at the endline. By then the team knows which questions did not work",
 "ok": false
 },
 {
-"t": "Whenever an interviewer finds it awkward",
+"t": "Whenever an interviewer finds it awkward. She knows best how people respond",
 "ok": false
 }
 ],
@@ -807,11 +807,11 @@
 "ok": true
 },
 {
-"t": "Nothing changes, since the sample is the same size",
+"t": "Nothing changes in the plan, since the sample is the same size",
 "ok": false
 },
 {
-"t": "Fewer interviewers are needed, since each walks further",
+"t": "Fewer interviewers are needed, since each one walks further in a day",
 "ok": false
 },
 {
@@ -837,15 +837,15 @@
 "ok": true
 },
 {
-"t": "The interviews are longer in a random sample",
+"t": "The interviews take longer when the sample is random",
 "ok": false
 },
 {
-"t": "The interviewers walk more slowly on their own",
+"t": "The interviewers walk more slowly when they work alone",
 "ok": false
 },
 {
-"t": "It needs more places than the area has",
+"t": "A random sample needs more interviews than a cluster sample",
 "ok": false
 }
 ],
@@ -867,15 +867,15 @@
 "ok": true
 },
 {
-"t": "The manager's estimate, from experience",
+"t": "The manager's estimate, from her experience of other surveys",
 "ok": false
 },
 {
-"t": "The report of another country's survey",
+"t": "The published report of a survey in another country",
 "ok": false
 },
 {
-"t": "The figures in the funder's template",
+"t": "The figures printed in the funder's planning template",
 "ok": false
 }
 ],
@@ -947,7 +947,7 @@
 "ok": true
 },
 {
-"t": "The color of the forms",
+"t": "The number of questions in the survey",
 "ok": false
 },
 {
@@ -955,7 +955,7 @@
 "ok": false
 },
 {
-"t": "The names of the donors",
+"t": "The names of the people to interview",
 "ok": false
 }
 ],
@@ -1155,15 +1155,15 @@
 "ok": true
 },
 {
-"t": "Nothing can be said from two surveys alone",
+"t": "Nothing can be said, because two surveys alone are too few to compare",
 "ok": false
 },
 {
-"t": "The change is exactly 42 points, with no doubt",
+"t": "The change is exactly 42 points, with no doubt at all",
 "ok": false
 },
 {
-"t": "The program is proven to have caused the change",
+"t": "The change is real, and the program is proven to have caused it",
 "ok": false
 }
 ],
@@ -1185,15 +1185,15 @@
 "ok": true
 },
 {
-"t": "That the survey is wrong and should be repeated",
+"t": "That the survey is wrong and should be repeated with a new sample, because the records cover everyone and the survey only a few",
 "ok": false
 },
 {
-"t": "That the records are wrong and should be deleted",
+"t": "That the records are wrong and should be deleted, because a survey by independent interviewers is always right",
 "ok": false
 },
 {
-"t": "Nothing. Records and surveys never agree",
+"t": "Nothing of use: records and surveys measure in different ways, so their figures can never be expected to agree",
 "ok": false
 }
 ],
@@ -1215,15 +1215,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure measured in the past 12 months",
+"t": "Blood pressure measured by a health worker in the past 12 months",
 "ok": false
 },
 {
-"t": "Names at least two signs of a stroke",
+"t": "Knows that too much salt can cause health problems",
 "ok": false
 },
 {
-"t": "Controlled, among those on treatment",
+"t": "Blood pressure controlled, among those on treatment",
 "ok": false
 }
 ],
@@ -1245,7 +1245,7 @@
 "ok": true
 },
 {
-"t": "National figures are always less exact than a project's own survey",
+"t": "National figures are always less exact than a project's own survey of its area",
 "ok": false
 },
 {
@@ -1275,15 +1275,15 @@
 "ok": true
 },
 {
-"t": "Eighty-one in a hundred know that salt is harmful",
+"t": "Eighty-one in a hundred adults know that too much salt can cause health problems, which is the highest result",
 "ok": false
 },
 {
-"t": "A result that has no denominator",
+"t": "A percentage that looks very poor but is reported with no denominator, so nobody knows how many people answered",
 "ok": false
 },
 {
-"t": "The highest result in the table",
+"t": "The result that rests on the most answers, because it has the narrowest range and is the most certain of all",
 "ok": false
 }
 ],
@@ -1305,15 +1305,15 @@
 "ok": true
 },
 {
-"t": "People were not telling the truth about what they know",
+"t": "People were not telling the truth about what they know, so the figure for knowledge must be set aside",
 "ok": false
 },
 {
-"t": "The survey made an error",
+"t": "The interviewers made an error somewhere, because the two figures cannot both be true of the same people",
 "ok": false
 },
 {
-"t": "Salt is not a problem here",
+"t": "Salt is not a problem here, because most people already know the harm that it can do",
 "ok": false
 }
 ],
@@ -1335,15 +1335,15 @@
 "ok": true
 },
 {
-"t": "Teach it again, more often",
+"t": "Teach it again, more often, at every home visit",
 "ok": false
 },
 {
-"t": "Remove it from the indicators",
+"t": "Remove it from the project's list of indicators",
 "ok": false
 },
 {
-"t": "Repeat the KPC next month",
+"t": "Repeat the whole KPC survey in the next month",
 "ok": false
 }
 ],
@@ -1365,15 +1365,15 @@
 "ok": true
 },
 {
-"t": "Do one for every indicator, before services begin",
+"t": "Do one for every poor result, before services begin, so that nothing is missed",
 "ok": false
 },
 {
-"t": "Never do them. The KPC gives the reasons",
+"t": "Never do them. The KPC survey already gives the reasons for each result",
 "ok": false
 },
 {
-"t": "Leave them to the funder's own researchers",
+"t": "Leave them to the funder's own researchers, who have the skills and the time",
 "ok": false
 }
 ],
@@ -1399,11 +1399,11 @@
 "ok": false
 },
 {
-"t": "A new set of questions",
+"t": "A new set of KPC questions",
 "ok": false
 },
 {
-"t": "A second, fuller census",
+"t": "A second and fuller census",
 "ok": false
 }
 ],

@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "The seventh area has the best health",
+"t": "The seventh area has the best health of the seven",
 "ok": false
 },
 {
-"t": "The seventh Trainer is the best",
+"t": "The seventh Trainer is the best at her work",
 "ok": false
 },
 {
-"t": "Deaths cannot be compared between areas",
+"t": "Deaths cannot be compared from one area to another",
 "ok": false
 }
 ]
@@ -201,15 +201,15 @@
 "ok": true
 },
 {
-"t": "Nothing, because the signs have passed",
+"t": "Nothing is recorded, because the signs have passed and he says that he feels fine now",
 "ok": false
 },
 {
-"t": "A note to check him again in four months",
+"t": "It is noted on his page, and she checks him again at his next screening visit in four months",
 "ok": false
 },
 {
-"t": "Advice to rest and drink water",
+"t": "It is treated as tiredness: he is advised to rest and drink water, and to tell her if it returns",
 "ok": false
 }
 ]
@@ -227,15 +227,15 @@
 "ok": true
 },
 {
-"t": "No. He died outside the area",
+"t": "No. He died outside the area, so the hospital's area counts it",
 "ok": false
 },
 {
-"t": "Only if the hospital reports it",
+"t": "Only if the hospital reports the death to the project itself",
 "ok": false
 },
 {
-"t": "Only if he was under 60",
+"t": "Yes, but only if he was in care for high blood pressure",
 "ok": false
 }
 ]
@@ -253,15 +253,15 @@
 "ok": true
 },
 {
-"t": "Yes. It happened in the area",
+"t": "Yes. It happened inside the project area, so it is one of the project's events for the year",
 "ok": false
 },
 {
-"t": "Yes, as a death",
+"t": "Yes. Every stroke that a Leader Neighbor hears of is counted, whoever the person is",
 "ok": false
 },
 {
-"t": "Only if she recovers",
+"t": "Only if the hospital where she was taken is the one that uses the same Register",
 "ok": false
 }
 ]
@@ -307,15 +307,15 @@
 "ok": true
 },
 {
-"t": "Area 4: it has the most deaths",
+"t": "Area 4: it has the most deaths and the most admissions of the four, so its care must be the weakest",
 "ok": false
 },
 {
-"t": "Area 2: it has the fewest deaths of those that reported",
+"t": "Area 2: it has fewer deaths and admissions than Areas 1 and 4, so events are missed there",
 "ok": false
 },
 {
-"t": "None. The differences are chance",
+"t": "None. With numbers this small, every difference between the four areas can be chance",
 "ok": false
 }
 ]
@@ -333,15 +333,15 @@
 "ok": true
 },
 {
-"t": "Record four deaths for the area so that it matches the others",
+"t": "Record four deaths for the area, the average of the other three, so that this year's report is complete and the areas can be compared",
 "ok": false
 },
 {
-"t": "Replace the Trainer",
+"t": "Replace the Trainer and the two Leader Neighbors with new people, because a year of missed events shows that they cannot do this work",
 "ok": false
 },
 {
-"t": "Wait another year",
+"t": "Wait another year, and act only if Area 3 again records nothing, because one quiet year in a small area can be chance",
 "ok": false
 }
 ]
@@ -447,15 +447,15 @@
 "ok": true
 },
 {
-"t": "How much do you earn?",
+"t": "How much has your household spent on medicine since I last visited?",
 "ok": false
 },
 {
-"t": "Who are your neighbors?",
+"t": "Have you taken less salt in your food since the last group lesson?",
 "ok": false
 },
 {
-"t": "Why were you not at the last lesson?",
+"t": "Why were you not at the last group lesson, and will you come to the next one?",
 "ok": false
 }
 ]
@@ -473,15 +473,15 @@
 "ok": true
 },
 {
-"t": "They watch the clinic's staff",
+"t": "They watch the clinic's staff and tell the Promoter when a person is turned away",
 "ok": false
 },
 {
-"t": "They report to the police",
+"t": "They are asked to watch their neighbors and report anyone who does not take medicine",
 "ok": false
 },
 {
-"t": "They read the hospital's records",
+"t": "They read the hospital's records each month and copy the admissions into the Register",
 "ok": false
 }
 ]
@@ -499,15 +499,15 @@
 "ok": true
 },
 {
-"t": "The census",
+"t": "The census, which counted every person in the household once",
 "ok": false
 },
 {
-"t": "The KPC survey",
+"t": "The KPC survey, which asks a sample of households at the end",
 "ok": false
 },
 {
-"t": "The budget",
+"t": "The Leader Neighbor's monthly visit list, which the tablet draws up",
 "ok": false
 }
 ]
@@ -525,15 +525,15 @@
 "ok": true
 },
 {
-"t": "Who has the most households?",
+"t": "Who has the most households still to visit before we next meet?",
 "ok": false
 },
 {
-"t": "Who was late?",
+"t": "Who was late with a report, or absent, since we last met?",
 "ok": false
 },
 {
-"t": "Who wants to stop?",
+"t": "Who wants to stop being a Leader Neighbor after this month?",
 "ok": false
 }
 ]
@@ -551,15 +551,15 @@
 "ok": true
 },
 {
-"t": "At the end of the quarter",
+"t": "Within the week",
 "ok": false
 },
 {
-"t": "When the Trainer asks",
+"t": "At the next meeting",
 "ok": false
 },
 {
-"t": "After the funeral rites are complete, however long",
+"t": "After the funeral",
 "ok": false
 }
 ]
@@ -577,15 +577,15 @@
 "ok": true
 },
 {
-"t": "As a normal visit",
+"t": "As a normal visit: the signs have passed and nothing more is done",
 "ok": false
 },
 {
-"t": "As a refusal",
+"t": "As a routine referral: the person goes to the clinic when they can",
 "ok": false
 },
 {
-"t": "As a move",
+"t": "As a visit to repeat: she comes back in a week to ask again",
 "ok": false
 }
 ]
@@ -603,15 +603,15 @@
 "ok": true
 },
 {
-"t": "Anyone who is in the area on the day",
+"t": "Anyone who is in the area on the day of the event, including people who are visiting",
 "ok": false
 },
 {
-"t": "Only people who die at home",
+"t": "People on the register, but only if the event takes place inside the area",
 "ok": false
 },
 {
-"t": "Only people under treatment",
+"t": "Only people who are under treatment at the clinic that uses the Register",
 "ok": false
 }
 ]
@@ -629,15 +629,15 @@
 "ok": true
 },
 {
-"t": "Too many people report each event",
+"t": "Too many people report each event, and the record becomes confused",
 "ok": false
 },
 {
-"t": "The tablet records events by itself",
+"t": "The tablet records events by itself, so the Leader Neighbor stops asking",
 "ok": false
 },
 {
-"t": "The clinic reports every event twice",
+"t": "The clinic reports every event twice, and one of the two is deleted",
 "ok": false
 }
 ]
@@ -655,15 +655,15 @@
 "ok": true
 },
 {
-"t": "It does not matter",
+"t": "It does not matter much, because every area misses about the same share of its events",
 "ok": false
 },
 {
-"t": "Too few events make the budget smaller",
+"t": "A program that records too few events will be given a smaller budget in the next year",
 "ok": false
 },
 {
-"t": "It makes the census wrong",
+"t": "A program with few strokes and deaths on record will seem to be doing harm when it is not",
 "ok": false
 }
 ]
@@ -681,15 +681,15 @@
 "ok": true
 },
 {
-"t": "Remove the person from the register",
+"t": "Remove the person from the register, because six months without contact means a move",
 "ok": false
 },
 {
-"t": "Assume the person is well",
+"t": "Assume the person is well, since a family in trouble would have called",
 "ok": false
 },
 {
-"t": "Wait for the next census",
+"t": "Wait for the next census, which will show whether the person still lives in the area",
 "ok": false
 }
 ]
@@ -707,15 +707,15 @@
 "ok": true
 },
 {
-"t": "It records only deaths in hospital",
+"t": "It records only the deaths that take place in hospital, where a doctor can confirm the cause",
 "ok": false
 },
 {
-"t": "It asks the funder to count",
+"t": "Its supervisors copy each health worker's register every month and add up the events again",
 "ok": false
 },
 {
-"t": "It repeats the census each month",
+"t": "It repeats the full census from time to time, and counts as dead or moved everyone not found",
 "ok": false
 }
 ]
@@ -733,15 +733,15 @@
 "ok": true
 },
 {
-"t": "The routine system is useless",
+"t": "The routine system is useless and the second look must replace it",
 "ok": false
 },
 {
-"t": "The second look made mistakes",
+"t": "The second look counted two deaths that did not happen",
 "ok": false
 },
 {
-"t": "Deaths have risen",
+"t": "Deaths in the area have risen since the last check was made",
 "ok": false
 }
 ]

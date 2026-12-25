@@ -25,8 +25,8 @@ A census pair comes to a compound with one gate. Inside are four doors round a y
 How many households should the pair record?
 MCQ[7.2]: One gate, four doors: parents with one son's family who eat together; a second son's family who cook for themselves; a tenant who cooks for herself; a store. How many households?
 + Three households, and the store is recorded as not a home
-- One household, because there is one gate
-- Four households, because there are four doors
+- One household, because all four doors are behind one gate
+- Four households, because there are four doors round the yard
 - Two households, because there are two families by blood
 ! A household is the people who share food from the same pot. The parents and the first son's family are one. The second son's family is another. The tenant is a third. The store is recorded too, as a building that is not a home, so that nobody later thinks it was missed.
 
@@ -133,8 +133,8 @@ B: Six rooms round one yard, each let to a different family
 ! Ask who cooks and eats together. People who share the pot are one household, however many they are. People who cook apart are separate households, even under one roof.
 MCQ[7.2]: A kiosk stands at the roadside. What does the census pair need to find out?
 + Whether anyone usually sleeps there
-- How much the kiosk earns
-- Who owns the land
+- How much money the kiosk earns
+- Who owns the land it stands on
 - Whether the kiosk has a number painted on it
 ! If someone usually sleeps there, it is a household. If nobody does, it is recorded as not a home. Either way it is recorded.
 
@@ -143,21 +143,21 @@ V: icon | question
 N: Three more questions.
 MCQ[7.2]: Houses stand in blocks. Where does the numbering of a block begin, by the trainer's guide?
 + At the south of the block, going clockwise
-- At the largest house
-- At the house of the leader
-- Wherever the team arrives first
+- In the south of the area, going in a zigzag
+- At the house of the leader, as a sign of respect
+- Wherever the team happens to arrive first
 ! In blocks: start at the south and go clockwise. Your project may choose another rule, as long as every team uses the same one.
 MCQ[7.2]: A family does not want a number painted on its house. What do you do?
 + Do not mark the house; keep its number on the map and in the record, and note that the house is not marked
-- Paint the number when the family is out
-- Leave the household out of the census
-- Paint a larger number, so that the family gets used to it
+- Paint the number at a time when the family is out, because every house in the area has to carry one
+- Leave the household off the map and out of the census, since the family has refused to take part
+- Ask the leaders to tell the family that it must accept the number, then come back the next day and paint it
 ! Permission is asked at every house. A household that refuses the paint is still listed.
 MCQ[7.2]: In a crowded compound, why does the census pair describe the place in words as well as recording the location?
 + One location may cover the whole compound, and the words show which door
-- The tablet cannot record a location in a city
-- The description replaces the house number
-- The words are needed for the family's health insurance
+- The tablet cannot record a location anywhere in a crowded city area
+- The description replaces the house number, which the Register does not give
+- The clinic needs the words to register the family for health insurance
 ! The location shows the compound. The words show which door.
 
 == whatif | What if?
@@ -176,9 +176,9 @@ BLANK[7.2]: What does the manual call the number given to a house?
 
 MCQ[7.2]: Which is NOT one of the jobs of the number?
 + To show the neighbors which households have a person with a condition
-- To let a worker find the household again
-- To make sure no door is missed and none is counted twice
-- To link the map, the census record and the visit list
+- To let a worker find the household again, month after month
+- To make sure that no door is missed and that none is counted twice
+- To link the house on the map, the census record and the worker's visit list
 ! A number means only that a household has been listed. It never shows anything about health.
 
 BLANK[7.2]: What is the manual's test of a household?
@@ -187,51 +187,51 @@ BLANK[7.2]: What is the manual's test of a household?
 
 MCQ[7.2]: Three households live in building 14. How are they numbered, by the manual's rule?
 + 14 A, 14 B and 14 C, each with its own record
-- 14, 15 and 16
-- All three share one record under 14
+- 14, 15 and 16, each with its own record
+- All three share one record under number 14
 - Only the owner's household is numbered
 ! The households carry the same house number with a letter, and each has its own record.
 
 MCQ[7.2]: Why does it matter in this project that two households are not recorded as one?
 + The household is the unit of the work: the monthly list and the counselling about food are organized by household
-- Two households cost twice as much to visit
-- The tablet cannot hold more than six people in a household
-- The clinic charges by the household
+- Each household must have a different house number, and two households may never share the number of one building
+- The tablet cannot hold more than six people in one household, so a large household has to be split into two records
+- The clinic charges each household for its care, so two households recorded as one would pay too little
 ! A wrong household gives the Leader Neighbor a wrong list from the first day.
 
 MCQ[7.2]: A room in a compound is locked. A neighbor says a man lives there and comes home at night. How is it recorded?
 + As nobody home, with the best time to come back
-- As vacant
-- As a refusal
-- It is not recorded
+- As vacant or not a home, because the door is locked
+- As a refusal, because nobody opened the door
+- It is not recorded until the man has been seen
 ! If someone lives there, it is a call-back, not an empty building.
 
 MCQ[7.2]: In the CMD Register, in which three ways can a worker find a household?
 + By the name of its head, by its house number, or by its square on the map
-- By the color of its door, its rent or its landlord
-- Only by walking to it
-- Only by asking the Administrator
+- By the number painted on its door, by its street, or by the name of its landlord
+- By walking to it, by asking a neighbor, or by asking the Leader Neighbor
+- By asking the Administrator, the Promoter or the Survey supervisor
 ! The household's page also shows the description of the place and a small map.
 
 MCQ[7.2]: A household has a house number and belongs to a Neighbor Group. Which of the two can change when the groups are redrawn?
 + The Neighbor Group
 - The house number
-- Both
-- Neither
+- Both can change
+- Neither can change
 ! The house number says where the household is. The Neighbor Group says who visits it, and that can change.
 
 MCQ[7.2]: What must be done before a number is painted on a house?
 + Ask the family's permission, after explaining what the number is for
-- Ask the neighbors' permission
-- Measure the family's blood pressure
-- Nothing. The leaders have already agreed
+- Ask the neighbors' permission, since they will see the number
+- Finish the census interview and measure the adults in the household
+- Nothing. The leaders have agreed for every house in the area
 ! The manual says always to seek informed consent to number a house.
 
 MCQ[7.2]: Why should every pair walk its streets and compounds in one fixed order?
 + A pair that follows a fixed order is far less likely to skip a door or record one twice
-- The tablet refuses records entered out of order
-- The order decides which households are visited monthly
-- Leaders require houses to be visited from south to north
+- The tablet refuses to save a record that is entered out of the order of the houses
+- The order of walking decides which households are visited monthly and which only for screening
+- The leaders of the area require all houses to be visited from south to north
 ! A known order makes gaps and repeats easy to see.
 
 CALC[7.2]: A compound has 9 doors. Two are stores where nobody sleeps. Behind the other doors, two pairs of rooms are each used by one household that shares a pot, and the rest are one household to a door. How many households?

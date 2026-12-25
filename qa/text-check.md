@@ -4,7 +4,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 
 | Lesson | Type | Narration words | Grade | Target (at or below) | Result |
 |---|---|---|---|---|---|
-| m01-c1 | chw | 1162 | 2.5 | 5.5 | ok |
+| m01-c1 | chw | 1187 | 2.5 | 5.5 | ok |
 | m01-l1 | std | 2310 | 5.8 | 9.0 | ok |
 | m01-l2 | std | 1920 | 5.2 | 9.0 | ok |
 | m01-l3 | std | 1857 | 5.8 | 9.0 | ok |
@@ -13,20 +13,20 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m03-l1 | std | 1867 | 5.8 | 9.0 | ok |
 | m03-l2 | std | 1994 | 5.9 | 9.0 | ok |
 | m03-l3 | std | 1930 | 5.4 | 9.0 | ok |
-| m04-c1 | chw | 1159 | 2.7 | 5.5 | ok |
+| m04-c1 | chw | 1201 | 2.7 | 5.5 | ok |
 | m04-l1 | std | 2597 | 5.8 | 9.0 | ok |
 | m04-l2 | std | 2555 | 4.9 | 9.0 | ok |
 | m05-l1 | data | 2186 | 5.5 | 9.0 | ok |
 | m05-l2 | data | 1817 | 5.5 | 9.0 | ok |
 | m05-l3 | data | 2134 | 5.2 | 9.0 | ok |
-| m06-c1 | chw | 1310 | 2.0 | 5.5 | ok |
+| m06-c1 | chw | 1343 | 2.0 | 5.5 | ok |
 | m06-l1 | std | 2054 | 5.7 | 9.0 | ok |
 | m06-l2 | std | 2085 | 4.8 | 9.0 | ok |
 | m06-l3 | std | 2139 | 5.3 | 9.0 | ok |
 | m06-l4 | std | 2269 | 6.1 | 9.0 | ok |
-| m07-c1 | chw | 1045 | 2.7 | 5.5 | ok |
-| m07-c2 | chw | 992 | 2.3 | 5.5 | ok |
-| m07-c3 | chw | 1097 | 3.1 | 5.5 | ok |
+| m07-c1 | chw | 1050 | 2.7 | 5.5 | ok |
+| m07-c2 | chw | 999 | 2.3 | 5.5 | ok |
+| m07-c3 | chw | 1116 | 3.2 | 5.5 | ok |
 | m07-l1 | std | 2079 | 4.4 | 9.0 | ok |
 | m07-l2 | std | 1977 | 4.5 | 9.0 | ok |
 | m07-l3 | std | 2579 | 4.4 | 9.0 | ok |
@@ -46,19 +46,19 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m11-l3 | std | 1198 | 4.5 | 9.0 | ok |
 | m11-l4 | std | 1331 | 4.8 | 9.0 | ok |
 | m12-l1 | std | 1882 | 5.5 | 9.0 | ok |
-| m13-c1 | chw | 1025 | 2.2 | 5.5 | ok |
-| m13-c2 | chw | 1057 | 2.3 | 5.5 | ok |
+| m13-c1 | chw | 1031 | 2.2 | 5.5 | ok |
+| m13-c2 | chw | 1079 | 2.4 | 5.5 | ok |
 | m13-l1 | std | 1759 | 5.5 | 9.0 | ok |
 | m13-l2 | std | 1829 | 5.6 | 9.0 | ok |
 | m13-l3 | std | 2076 | 4.4 | 9.0 | ok |
-| m14-c1 | chw | 1025 | 1.9 | 5.5 | ok |
-| m14-c2 | chw | 1003 | 2.0 | 5.5 | ok |
-| m14-c3 | chw | 971 | 2.7 | 5.5 | ok |
+| m14-c1 | chw | 1043 | 2.0 | 5.5 | ok |
+| m14-c2 | chw | 1020 | 2.0 | 5.5 | ok |
+| m14-c3 | chw | 976 | 2.7 | 5.5 | ok |
 | m14-l1 | std | 1871 | 4.5 | 9.0 | ok |
 | m14-l2 | std | 2310 | 5.1 | 9.0 | ok |
 | m15-c1 | chw | 1097 | 2.7 | 5.5 | ok |
-| m15-c2 | chw | 1208 | 1.8 | 5.5 | ok |
-| m15-c3 | chw | 1461 | 2.4 | 5.5 | ok |
+| m15-c2 | chw | 1224 | 1.8 | 5.5 | ok |
+| m15-c3 | chw | 1486 | 2.3 | 5.5 | ok |
 | m15-l1 | std | 1842 | 5.7 | 9.0 | ok |
 | m15-l2 | std | 1577 | 4.5 | 9.0 | ok |
 | m15-l3 | std | 1545 | 4.7 | 9.0 | ok |
@@ -67,7 +67,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m15-l6 | std | 1646 | 4.7 | 9.0 | ok |
 | m15-l7 | std | 1835 | 4.4 | 9.0 | ok |
 | m15-l8 | std | 1850 | 4.7 | 9.0 | ok |
-| m16-c1 | chw | 1472 | 2.7 | 5.5 | ok |
+| m16-c1 | chw | 1488 | 2.7 | 5.5 | ok |
 | m16-l1 | std | 1719 | 4.5 | 9.0 | ok |
 | m16-l2 | std | 1799 | 5.1 | 9.0 | ok |
 | m16-l3 | std | 1633 | 4.5 | 9.0 | ok |
@@ -75,7 +75,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m16-l5 | std | 1508 | 5.2 | 9.0 | ok |
 | m17-l1 | std | 1887 | 4.6 | 9.0 | ok |
 | m17-l2 | std | 1972 | 3.9 | 9.0 | ok |
-| m18-c1 | chw | 1115 | 2.4 | 5.5 | ok |
+| m18-c1 | chw | 1143 | 2.4 | 5.5 | ok |
 | m18-l1 | data | 2202 | 4.8 | 9.0 | ok |
 | m18-l2 | data | 1887 | 5.2 | 9.0 | ok |
 | m19-l1 | std | 1853 | 4.8 | 9.0 | ok |

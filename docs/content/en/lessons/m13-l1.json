@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "Nothing, because a volunteer cannot diagnose a stroke",
+"t": "Nothing, until the clinic confirms that it was a stroke",
 "ok": false
 },
 {
-"t": "Nothing, because he has recovered",
+"t": "Nothing, because he has recovered and is walking again at home",
 "ok": false
 },
 {
-"t": "Only that he missed a visit",
+"t": "Only that he missed a visit while he was in the hospital",
 "ok": false
 }
 ]
@@ -264,15 +264,15 @@
 "ok": true
 },
 {
-"t": "No, because it had nothing to do with blood pressure",
+"t": "No, because it was not caused by blood pressure",
 "ok": false
 },
 {
-"t": "Only if the family asks",
+"t": "Only if the family asks for it",
 "ok": false
 },
 {
-"t": "Only if she was under control",
+"t": "Only if her blood pressure was under control",
 "ok": false
 }
 ]
@@ -290,15 +290,15 @@
 "ok": true
 },
 {
-"t": "Stroke, because he had high blood pressure",
+"t": "Stroke",
 "ok": false
 },
 {
-"t": "Heart attack, because it is the most common",
+"t": "Heart attack",
 "ok": false
 },
 {
-"t": "Nothing. The death is left out until the cause is found",
+"t": "No record yet",
 "ok": false
 }
 ]
@@ -364,7 +364,7 @@
 "ok": false
 },
 {
-"t": "Census interviews",
+"t": "Census interviews and maps",
 "ok": false
 }
 ]
@@ -382,7 +382,7 @@
 "ok": true
 },
 {
-"t": "A cold",
+"t": "A bad cold",
 "ok": false
 },
 {
@@ -434,7 +434,7 @@
 "ok": true
 },
 {
-"t": "She examines the person and decides",
+"t": "She examines the person and decides what the illness was",
 "ok": false
 },
 {
@@ -442,7 +442,7 @@
 "ok": false
 },
 {
-"t": "The neighbors vote",
+"t": "She asks the neighbors, and records what most of them say",
 "ok": false
 }
 ]
@@ -460,15 +460,15 @@
 "ok": true
 },
 {
-"t": "The cost of the funeral",
+"t": "The cost of the funeral and who paid for it",
 "ok": false
 },
 {
-"t": "The names of everyone who attended",
+"t": "The names of everyone who attended the funeral",
 "ok": false
 },
 {
-"t": "A medical certificate",
+"t": "A medical certificate signed by the hospital doctor",
 "ok": false
 }
 ]
@@ -486,15 +486,15 @@
 "ok": true
 },
 {
-"t": "The whole household is removed",
+"t": "The whole household leaves the lists, because the person in care has died",
 "ok": false
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes until the Trainer confirms the death at a meeting",
 "ok": false
 },
 {
-"t": "The household moves to another Leader Neighbor",
+"t": "The household moves to another Leader Neighbor, who starts new records",
 "ok": false
 }
 ]
@@ -512,15 +512,15 @@
 "ok": true
 },
 {
-"t": "It is recorded as moved away",
+"t": "It is recorded as moved away, and its people leave the lists",
 "ok": false
 },
 {
-"t": "It is removed from the project",
+"t": "It is removed from the project until the next census finds it",
 "ok": false
 },
 {
-"t": "It stays with the first Leader Neighbor",
+"t": "It stays with the first Leader Neighbor, who knows the family best",
 "ok": false
 }
 ]
@@ -538,15 +538,15 @@
 "ok": true
 },
 {
-"t": "It makes the population look larger than the census",
+"t": "It makes the population look smaller than the census found, and coverage look too high",
 "ok": false
 },
 {
-"t": "It cannot harm them",
+"t": "It cannot harm them, because the figures count only the visits that were really made",
 "ok": false
 },
 {
-"t": "It lowers the number of Leader Neighbors",
+"t": "The Leader Neighbor is credited with visits that she did not make to that household",
 "ok": false
 }
 ]
@@ -564,15 +564,15 @@
 "ok": true
 },
 {
-"t": "For one month only",
+"t": "For one month only, until the midwife takes over her care",
 "ok": false
 },
 {
-"t": "Only if her first reading is raised",
+"t": "Only for as long as her readings at home stay raised",
 "ok": false
 },
 {
-"t": "She is not visited",
+"t": "She is not visited, because antenatal care replaces the visits",
 "ok": false
 }
 ]
@@ -590,15 +590,15 @@
 "ok": true
 },
 {
-"t": "A second reading next month",
+"t": "A second reading on another day, and a referral only if that is raised too",
 "ok": false
 },
 {
-"t": "Nothing, if she feels well",
+"t": "Nothing, if she feels well. She rests and is checked again next month",
 "ok": false
 },
 {
-"t": "Advice to eat less salt, and no referral",
+"t": "Advice to eat less salt, and no referral unless her next reading is raised",
 "ok": false
 }
 ]
@@ -616,15 +616,15 @@
 "ok": true
 },
 {
-"t": "Because the funder pays for each event",
+"t": "To show the funder each year that strokes and deaths fell, which is the proof that the work succeeded",
 "ok": false
 },
 {
-"t": "To blame the volunteers",
+"t": "To find which Leader Neighbors missed a person, so that their supervisors can correct them one by one",
 "ok": false
 },
 {
-"t": "There is no reason",
+"t": "There is no real reason. A small project could leave events out and record them when it grows larger",
 "ok": false
 }
 ]

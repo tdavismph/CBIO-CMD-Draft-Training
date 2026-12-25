@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "Tells her that the Promoter will hear of this mistake",
+"t": "Tells her that the Promoter will hear of this mistake at their next meeting",
 "ok": false
 },
 {
-"t": "Corrects the reading on the tablet and says nothing",
+"t": "Corrects the reading on the tablet herself, and says nothing more about it to her",
 "ok": false
 },
 {
-"t": "Marks the step \"no\" on her checklist and goes home",
+"t": "Marks the step \"no\" on her checklist, and goes home without speaking of the visit",
 "ok": false
 }
 ]
@@ -288,15 +288,15 @@
 "ok": true
 },
 {
-"t": "She works harder and better than before",
+"t": "She works harder and better than she did before",
 "ok": false
 },
 {
-"t": "She reports each mistake that she makes",
+"t": "She reports each mistake as soon as she makes it",
 "ok": false
 },
 {
-"t": "Her readings become more accurate",
+"t": "Her readings become more accurate with time",
 "ok": false
 }
 ]
@@ -360,11 +360,11 @@
 "ok": false
 },
 {
-"t": "That the new Leader Neighbors can wait until next quarter",
+"t": "That the two new Leader Neighbors can wait for a visit until next quarter",
 "ok": false
 },
 {
-"t": "That she will skip one Care Group meeting to free the hours",
+"t": "That she will skip one Care Group meeting this month to free the hours",
 "ok": false
 }
 ]
@@ -382,15 +382,15 @@
 "ok": true
 },
 {
-"t": "The nearest ones, the oldest, and the friendliest",
+"t": "Those nearest her home, those she knows best, and those free in the mornings",
 "ok": false
 },
 {
-"t": "Those who ask, those who complain, and the leaders",
+"t": "Those who ask for a visit, those who complain, and those whom leaders name",
 "ok": false
 },
 {
-"t": "Those with the best scores, as a reward",
+"t": "Those with the best scores, as a reward, and those who never miss a meeting",
 "ok": false
 }
 ]
@@ -500,11 +500,11 @@
 "ok": true
 },
 {
-"t": "Who is to blame for it, and what is the penalty?",
+"t": "Who is to blame for each fault, and what is the penalty for it?",
 "ok": false
 },
 {
-"t": "How much has been spent, and who has spent it?",
+"t": "How much has been spent this month, and who has spent it?",
 "ok": false
 },
 {
@@ -544,15 +544,15 @@
 "ok": true
 },
 {
-"t": "The worker's own home and family",
+"t": "The worker's own home and family, to see how she lives",
 "ok": false
 },
 {
-"t": "The market, where families meet",
+"t": "The market, where most of the families meet each week",
 "ok": false
 },
 {
-"t": "The district office's figures",
+"t": "The district office's figures for the same month",
 "ok": false
 }
 ]
@@ -596,7 +596,7 @@
 "ok": true
 },
 {
-"t": "The field coordinator",
+"t": "The project's field coordinator",
 "ok": false
 },
 {
@@ -604,7 +604,7 @@
 "ok": false
 },
 {
-"t": "The district director",
+"t": "The Promoter, who is a nurse",
 "ok": false
 }
 ]
@@ -670,15 +670,15 @@
 "ok": true
 },
 {
-"t": "Leader Neighbors are not to be trusted with machines",
+"t": "Leader Neighbors are volunteers, and cannot be trusted with a machine for long",
 "ok": false
 },
 {
-"t": "The clinic takes every reading again in any case",
+"t": "A good score often means that a worker has learned to hide her mistakes",
 "ok": false
 },
 {
-"t": "It fills the time when no checklist is due",
+"t": "It fills the time at a visit in the months when no scored checklist is due",
 "ok": false
 }
 ]
@@ -712,7 +712,7 @@
 "ok": true
 },
 {
-"t": "She should work evenings and every weekend",
+"t": "She should work in the evenings and at every weekend",
 "ok": false
 },
 {
@@ -720,7 +720,7 @@
 "ok": false
 },
 {
-"t": "Plans never fit, so it does not matter",
+"t": "Plans never fit the month, so it does not matter",
 "ok": false
 }
 ]
@@ -742,7 +742,7 @@
 "ok": false
 },
 {
-"t": "The far workers are the best, and set the standard",
+"t": "The far workers are the best ones, and they set the standard",
 "ok": false
 },
 {

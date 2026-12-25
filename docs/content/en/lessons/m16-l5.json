@@ -387,15 +387,15 @@
 "ok": true
 },
 {
-"t": "Medicine B only, since it is the least reported",
+"t": "Medicine A only, the one with the most reports in the month",
 "ok": false
 },
 {
-"t": "None, since supply is the district's business",
+"t": "None of them, since the supply of medicine is the district's business",
 "ok": false
 },
 {
-"t": "All four, whatever the number of reports",
+"t": "All four, whatever the number of reports in the month",
 "ok": false
 }
 ]
@@ -421,7 +421,7 @@
 "ok": false
 },
 {
-"t": "Tells him to wait, and raises it at next month's meeting",
+"t": "Tells him to wait, and raises it at next month's meeting with the clinic",
 "ok": false
 }
 ]
@@ -569,15 +569,15 @@
 "ok": true
 },
 {
-"t": "Only at the district hospital laboratory",
+"t": "At the clinic, where everyone is sent with a referral slip",
 "ok": false
 },
 {
-"t": "At the Promoter's own home",
+"t": "At home, during the Leader Neighbor's visit",
 "ok": false
 },
 {
-"t": "At the market, on any day",
+"t": "At the district hospital laboratory, on a fixed day",
 "ok": false
 }
 ]
@@ -599,11 +599,11 @@
 "ok": false
 },
 {
-"t": "An emergency referral, the same day",
+"t": "An emergency referral to the nearest facility, the same day",
 "ok": false
 },
 {
-"t": "Nothing, until next year's test",
+"t": "Nothing more, until the test in a later year",
 "ok": false
 }
 ]
@@ -621,15 +621,15 @@
 "ok": true
 },
 {
-"t": "A third and a fourth finger-prick test",
+"t": "A third and a fourth finger-prick test, at the next two weekly morning sessions",
 "ok": false
 },
 {
-"t": "Advice from the Leader Neighbor on which medicine to take",
+"t": "Advice from the Leader Neighbor on which medicine to take, and how much",
 "ok": false
 },
 {
-"t": "Removal from the list of people to test",
+"t": "A diagnosis of diabetes by the Promoter, who starts the medicine that day",
 "ok": false
 }
 ]
@@ -647,15 +647,15 @@
 "ok": true
 },
 {
-"t": "Repeats the test in a week",
+"t": "Repeats the test, fasting, at a morning session next week",
 "ok": false
 },
 {
-"t": "Tells the person to fast for longer",
+"t": "Tells the person to fast for longer next time",
 "ok": false
 },
 {
-"t": "Records it and continues with the next person",
+"t": "Records it, and continues the session with the next person",
 "ok": false
 }
 ]
@@ -673,15 +673,15 @@
 "ok": true
 },
 {
-"t": "It is wiped and kept for the next person",
+"t": "It is wiped clean, and kept in the testing kit for the next person",
 "ok": false
 },
 {
-"t": "It is wrapped in paper and left in the hall's bin",
+"t": "It is wrapped in paper, and left in the bin of the meeting hall",
 "ok": false
 },
 {
-"t": "It is given to the person to take home",
+"t": "It is given to the person who was tested, to take home and throw away",
 "ok": false
 }
 ]
@@ -707,7 +707,7 @@
 "ok": false
 },
 {
-"t": "An emergency referral",
+"t": "An emergency referral, the same day",
 "ok": false
 }
 ]
@@ -747,15 +747,15 @@
 "ok": true
 },
 {
-"t": "Suggests a similar medicine from a private pharmacy",
+"t": "Suggests a similar medicine that a private pharmacy nearby may have",
 "ok": false
 },
 {
-"t": "Tells the person to take half the usual dose",
+"t": "Tells the person to take half the usual dose of any tablets that are left",
 "ok": false
 },
 {
-"t": "Closes the report, since nothing can be done",
+"t": "Closes the report, since nothing more can be done until supplies come",
 "ok": false
 }
 ]
@@ -791,15 +791,15 @@
 "ok": true
 },
 {
-"t": "It shows which nurse is to blame for each gap",
+"t": "It shows which nurse or clerk is to blame for each gap, so that those in charge can act",
 "ok": false
 },
 {
-"t": "It replaces the clinic's own stock records",
+"t": "It replaces the clinic's own stock records, which take the staff many hours to keep up",
 "ok": false
 },
 {
-"t": "It lets the project order medicine in place of the clinic",
+"t": "It lets the project order medicine in place of the clinic, which is quicker",
 "ok": false
 }
 ]
@@ -817,15 +817,15 @@
 "ok": true
 },
 {
-"t": "The name and reading of every person measured",
+"t": "The name and reading of every person measured, so that the district can follow each one",
 "ok": false
 },
 {
-"t": "Each Leader Neighbor's checklist scores",
+"t": "Each Leader Neighbor's checklist scores, with her name and her Care Group",
 "ok": false
 },
 {
-"t": "Nothing at all",
+"t": "Nothing at all, since everything in the Register is private to the project",
 "ok": false
 }
 ]
@@ -843,15 +843,15 @@
 "ok": true
 },
 {
-"t": "A vote on which nurse worked hardest",
+"t": "A written list of all that was said, for the files",
 "ok": false
 },
 {
-"t": "A new target for the number of referrals",
+"t": "A new target for the number of referrals next month",
 "ok": false
 },
 {
-"t": "A promise to meet less often",
+"t": "A date for the next meeting, and nothing more",
 "ok": false
 }
 ]

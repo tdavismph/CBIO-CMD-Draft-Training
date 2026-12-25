@@ -27,9 +27,9 @@ N: Try this first.
 A Trainer has ninety minutes with her Leader Neighbors. She explains the new lesson carefully for seventy minutes, and answers questions for twenty. What is missing?
 MCQ[15.7]: A Trainer explains the lesson for 70 minutes and answers questions for 20. What is missing?
 + The Leader Neighbors never practised teaching it, and no one discussed what makes the behavior hard
-- Nothing. The lesson was thorough, and the Leader Neighbors had time to ask questions
-- A written test at the end, to show what each Leader Neighbor had understood
-- A longer explanation, since 70 minutes is short for a whole lesson
+- Nothing. The lesson was thorough, and the Leader Neighbors had twenty minutes to ask their questions
+- A written test at the end, to show the Trainer what each Leader Neighbor had understood of the lesson
+- A longer explanation, since 70 minutes is short for a whole lesson that each of them will have to teach
 ! Within two weeks each Leader Neighbor must teach this lesson herself. She needs to have done it once, with coaching.
 
 == teach | Twelve lessons, one a month
@@ -157,16 +157,16 @@ BLANK[15.7]: About how long does a group lesson take, by the flipcharts' own tim
 
 MCQ[15.7]: What happens in the step called "attendance and troubleshooting"?
 + The leader notes who came, and asks how the last commitments went and what was hard
-- The leader reports her own hours and travel for the month
-- The group agrees the price of salt and other goods at the market
-- The leader reads out each person's last blood pressure
+- The leader reports her own hours and travel for the month, and the group checks them
+- The leader names those who were absent last time, and warns them in front of the group
+- The leader reads out each person's last blood pressure, and the group discusses the readings
 ! It shows that the last lesson did not end when the meeting ended.
 
 MCQ[15.7]: What happens in "practice and coaching" at the Care Group meeting?
 + Each Leader Neighbor practises teaching the lesson, and the Trainer coaches
-- The Trainer reads the story again, and the Leader Neighbors listen
-- Each Leader Neighbor takes a short written test on the lesson
-- The Promoter speaks to the group about its results
+- The Trainer reads the story again, and the Leader Neighbors listen and take notes
+- Each Leader Neighbor takes a short written test on the month's lesson
+- The Promoter speaks to the group about its results and how to improve them
 ! No Leader Neighbor should leave without having taught the lesson once.
 
 MCQ[15.7]: Why does the lesson begin with a game?
@@ -178,30 +178,30 @@ MCQ[15.7]: Why does the lesson begin with a game?
 
 MCQ[15.7]: After the story, what does the leader do first?
 + Asks what people here do now, and listens without correcting
-- Asks whether they have memorised the messages
+- Asks whether they have memorised the messages of the last lesson
 - Names those who did not keep their last commitment
-- Explains each picture at length
+- Explains each picture at length, before anyone speaks
 ! Learn what people do now, before telling them anything.
 
 MCQ[15.7]: Which step is most often skipped, and most separates a Care Group lesson from a health talk?
 + The discussion of barriers and solutions
-- The taking of attendance
-- The story
-- The game
+- The taking of attendance and troubleshooting
+- The reading of the flipchart story
+- The game at the start of the meeting
 ! Knowing is not doing. The group looks for answers to what makes the behavior hard.
 
 MCQ[15.7]: How does the lesson end?
 + Each person says what she will try before the next meeting
-- With a short test on what was taught in the lesson
+- With a short test on what was taught in the lesson that day
 - With the leader asking whether anyone has a question
 - With the leader's summary of the lesson and nothing more
 ! A commitment that a person chooses and says aloud is more often kept.
 
 MCQ[15.7]: How does the Neighbor Group meeting differ from the Care Group meeting?
 + It has the same steps, and in place of practising to teach, neighbors tell each other the main messages
-- It is a different lesson, chosen by the Leader Neighbor, and has only three of the steps
-- It has the same steps except the activity and the commitment
-- It has the same steps and lasts twice as long, about three hours
+- It is a different lesson, chosen by the Leader Neighbor for her group, and it has only three of the eight steps
+- It has the same steps except the activity and the commitment, which are kept for the Leader Neighbors only
+- It has the same steps and lasts twice as long, about three hours, because family members come as well
 ! The lesson is the same.
 
 BLANK[15.7]: How many monthly lessons do the Neighbor Groups receive in the Ghana project?
@@ -210,16 +210,16 @@ BLANK[15.7]: How many monthly lessons do the Neighbor Groups receive in the Ghan
 
 MCQ[15.7]: Who is invited to the Neighbor Group's monthly lesson in Ghana?
 + The people in care in that Neighbor Group, and their family members
-- Every adult in all 26 households
-- Only people who have had a stroke
-- The Leader Neighbors of the whole Care Group
+- Every adult aged 35 or older in all 26 households of the group
+- Only the people in care, since family members would take too much room
+- The Leader Neighbors of the whole Care Group, with their Trainer
 ! Eleven or twelve people, each with someone from home. Other households are reached by screening visits.
 
 MCQ[15.7]: What happens to a person in care who misses the monthly lesson?
 + The person moves up the Leader Neighbor's home visit list, and hears the main messages at home
-- The person is removed from the program
-- The person must wait for next month's lesson
-- Nothing. Attendance is not noted
+- The person is taken off the Leader Neighbor's monthly list until he or she attends a meeting again
+- The person must wait for next month's lesson, since each lesson is taught to the group only once
+- Nothing happens. Attendance at the monthly lesson is not noted, and the home visits go on as before
 ! The home visit follows up the lesson.
 
 MCQ[15.7]: Where do the lessons of a Care Group program come from?
@@ -238,9 +238,9 @@ MCQ[15.7]: In the activity of the lesson on salt, who measures the salt?
 
 MCQ[15.7]: What is the Activity Leader's task?
 + To gather the things needed for the lesson's activity before the meeting
-- To lead the whole lesson in place of the Leader Neighbor
-- To measure blood pressure at the meeting
-- To record attendance on the tablet
+- To lead the whole lesson in place of the Leader Neighbor when she is absent
+- To measure each person's blood pressure at the meeting, before the game
+- To record attendance on the tablet, and to report it to the Trainer
 ! One member of the group does this each time.
 
 == jobaid | Job aid

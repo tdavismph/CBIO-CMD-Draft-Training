@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "No. The target is met, so the team can move on",
+"t": "No. The target is met, so the team can move on to the other indicators",
 "ok": false
 },
 {
-"t": "Only the budget line for medicines this year",
+"t": "Only the budget line for medicines, since more people now take them",
 "ok": false
 },
 {
-"t": "Only whether next year's target should be raised",
+"t": "Just one thing: whether to raise next year's target, as this one is met",
 "ok": false
 }
 ]
@@ -377,15 +377,15 @@
 "ok": true
 },
 {
-"t": "The clinic that South uses is turning people away: take it to the district",
+"t": "The clinic that South uses is turning people away: take the cases to the district health office",
 "ok": false
 },
 {
-"t": "Families in South refuse the clinic: ask the leaders to speak at an assembly",
+"t": "Families in South refuse the clinic: ask the community leaders to speak at an assembly",
 "ok": false
 },
 {
-"t": "The census in South is wrong: count the households again first",
+"t": "The census in South is wrong: count the households again before reading any other figure",
 "ok": false
 }
 ]
@@ -419,15 +419,15 @@
 "ok": true
 },
 {
-"t": "As exact, since Leader Neighbors ask every month",
+"t": "As exact. Leader Neighbors ask every month, and they know each household well",
 "ok": false
 },
 {
-"t": "As worthless, since people never tell the truth",
+"t": "As worthless. People never tell a visitor the truth, so leave it out of reports",
 "ok": false
 },
 {
-"t": "As the clinic's figure, which the project cannot question",
+"t": "As the clinic's own figure. The project records it and has no right to question it",
 "ok": false
 }
 ]
@@ -509,7 +509,7 @@
 "ok": false
 },
 {
-"t": "Hand out the printed table by Care Group, and ask the leaders to explain it afterward.",
+"t": "Hand out the printed table by Care Group, and ask the community leaders to explain it to people afterward.",
 "ok": false
 }
 ]
@@ -527,15 +527,15 @@
 "ok": true
 },
 {
-"t": "It gives him the list, since he means well",
+"t": "That he means well. It gives him the list, and asks him to keep the names to himself",
 "ok": false
 },
 {
-"t": "It gives the figures for his Neighbor Group only",
+"t": "That names are private. It gives him the figures for his own Neighbor Group only, since they name no one",
 "ok": false
 },
 {
-"t": "It tells him to ask the Leader Neighbor in private",
+"t": "That the team cannot say. It tells him to ask the Leader Neighbor of that area in private",
 "ok": false
 }
 ]
@@ -553,15 +553,15 @@
 "ok": true
 },
 {
-"t": "Insist that the figures are correct, since every household is visited",
+"t": "Insist that the figures are correct, since every household is visited and nothing is sampled",
 "ok": false
 },
 {
-"t": "Stop sharing figures with the district until the doubt has passed",
+"t": "Stop sharing figures with the district for now, and wait until the doubt has passed by itself",
 "ok": false
 },
 {
-"t": "Change the project's figures to match the district's own records",
+"t": "Change the project's figures to match the district's own records, so the two reports agree",
 "ok": false
 }
 ]
@@ -685,15 +685,15 @@
 "ok": true
 },
 {
-"t": "Nothing. It is still above the target",
+"t": "Nothing for now. It is still above the target, which is what counts",
 "ok": false
 },
 {
-"t": "Raise the target to 85, the best figure",
+"t": "Raise the target to 85, the best figure reached so far",
 "ok": false
 },
 {
-"t": "Stop measuring it, since it is met",
+"t": "Stop measuring it, since the target has been met twice",
 "ok": false
 }
 ]
@@ -711,15 +711,15 @@
 "ok": true
 },
 {
-"t": "A large improvement in a single month",
+"t": "A large improvement. Her home visits have worked well this month",
 "ok": false
 },
 {
-"t": "A recording error. Control cannot move so fast",
+"t": "A recording error. Control cannot move so fast in one month",
 "ok": false
 },
 {
-"t": "She has gained two new households this month",
+"t": "Two new households. Her group has grown during this month",
 "ok": false
 }
 ]
@@ -737,15 +737,15 @@
 "ok": true
 },
 {
-"t": "In the effort of its Leader Neighbors",
+"t": "In the effort of its Leader Neighbors, who need closer supervision",
 "ok": false
 },
 {
-"t": "In the census, which counted too many adults",
+"t": "In the census, which counted too many adults in that one area",
 "ok": false
 },
 {
-"t": "In the season, which affects every indicator alike",
+"t": "In the season of the year, which affects every indicator alike",
 "ok": false
 }
 ]
@@ -763,15 +763,15 @@
 "ok": true
 },
 {
-"t": "Whether the clinic has changed its opening hours",
+"t": "Whether the clinic it uses has changed its opening hours or its staff",
 "ok": false
 },
 {
-"t": "Whether the district has changed its report form",
+"t": "Whether the district has changed the form for its monthly report",
 "ok": false
 },
 {
-"t": "Whether the targets were set too high for everyone",
+"t": "Whether the targets were set too high for every Care Group",
 "ok": false
 }
 ]
@@ -789,15 +789,15 @@
 "ok": true
 },
 {
-"t": "A percentage only",
+"t": "A percentage and the target, with no numbers behind them",
 "ok": false
 },
 {
-"t": "The names of the people concerned",
+"t": "The names of the people concerned, and their last readings",
 "ok": false
 },
 {
-"t": "The amount spent on that activity",
+"t": "The amount spent on that activity, and the budget for it",
 "ok": false
 }
 ]
@@ -830,15 +830,15 @@
 "ok": true
 },
 {
-"t": "The survey is cheaper than the Register",
+"t": "The survey is cheaper and faster than the Register, and will replace it in time",
 "ok": false
 },
 {
-"t": "The Register cannot count percentages",
+"t": "The Register cannot work out percentages, so the survey has to supply them",
 "ok": false
 },
 {
-"t": "The district requires two reports",
+"t": "The district health office requires two reports from every project, one of them from a survey",
 "ok": false
 }
 ]
@@ -856,15 +856,15 @@
 "ok": true
 },
 {
-"t": "As the full table, with every percentage",
+"t": "As the full table, with every percentage and how it was counted",
 "ok": false
 },
 {
-"t": "Successes only, to keep people encouraged",
+"t": "With successes only, so that people stay encouraged and keep coming",
 "ok": false
 },
 {
-"t": "By reading out each household's result",
+"t": "By reading out the result of each household, so that all can learn",
 "ok": false
 }
 ]
@@ -882,15 +882,15 @@
 "ok": true
 },
 {
-"t": "Only pictures, with no numbers",
+"t": "Simple pictures and plain words, with no numbers at all",
 "ok": false
 },
 {
-"t": "The names of people who refused the clinic",
+"t": "The names of the people who refused to go to the clinic",
 "ok": false
 },
 {
-"t": "Nothing. It has its own figures",
+"t": "Nothing from the project, since it already has its own figures",
 "ok": false
 }
 ]
@@ -908,15 +908,15 @@
 "ok": true
 },
 {
-"t": "Every person's readings, with names",
+"t": "Every person's readings, with names, so the clinic can follow up",
 "ok": false
 },
 {
-"t": "Each Leader Neighbor's checklist scores",
+"t": "Each Leader Neighbor's checklist scores and visits done",
 "ok": false
 },
 {
-"t": "Nothing, until the project ends",
+"t": "Nothing at all, until the project ends and hands over",
 "ok": false
 }
 ]
@@ -934,15 +934,15 @@
 "ok": true
 },
 {
-"t": "As a complaint about the clinic's staff",
+"t": "As a formal complaint about the clinic's staff, signed by the coordinator",
 "ok": false
 },
 {
-"t": "Not at all, since supply is not the project's business",
+"t": "Not at all: supply is the health service's business and not the project's",
 "ok": false
 },
 {
-"t": "At a community meeting, with the district present, by surprise",
+"t": "By surprise, at a community meeting with the district officer present",
 "ok": false
 }
 ]

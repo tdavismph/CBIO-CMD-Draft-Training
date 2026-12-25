@@ -58,7 +58,7 @@
 "ok": true
 },
 {
-"t": "By about one in a hundred",
+"t": "By about one in every hundred",
 "ok": false
 },
 {
@@ -354,11 +354,11 @@
 "ok": true
 },
 {
-"t": "It was the same in both",
+"t": "It was about the same: the difference could be due to chance",
 "ok": false
 },
 {
-"t": "It was higher in the CBIO areas",
+"t": "It was higher in the CBIO areas, where more deaths were registered",
 "ok": false
 },
 {
@@ -398,15 +398,15 @@
 "ok": true
 },
 {
-"t": "Child malnutrition had risen",
+"t": "The share of young children who were malnourished had risen",
 "ok": false
 },
 {
-"t": "Care Group Volunteers had stopped visiting",
+"t": "Most Care Group Volunteers had stopped visiting homes",
 "ok": false
 },
 {
-"t": "The census had missed half the households",
+"t": "The census had missed half the households in the area",
 "ok": false
 }
 ]
@@ -424,7 +424,7 @@
 "ok": true
 },
 {
-"t": "It stayed the same",
+"t": "It stayed the same, at 1,243 per 100,000 live births",
 "ok": false
 },
 {
@@ -484,7 +484,7 @@
 "ok": false
 },
 {
-"t": "Impact, estimated by a model",
+"t": "Impact, estimated",
 "ok": false
 }
 ]
@@ -502,7 +502,7 @@
 "ok": true
 },
 {
-"t": "Coverage figures are always too high, because health workers report more services than they give",
+"t": "Coverage figures are always too high, because health workers report more services than they have really given",
 "ok": false
 },
 {
@@ -558,11 +558,11 @@
 "ok": false
 },
 {
-"t": "It means that 63 percent of the children were reached",
+"t": "It means that 63 percent of the children were reached by services",
 "ok": false
 },
 {
-"t": "It means that the lives of 63 children were saved",
+"t": "It means that the lives of exactly 63 children were saved",
 "ok": false
 }
 ]

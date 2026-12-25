@@ -59,15 +59,15 @@
 "ok": true
 },
 {
-"t": "The staff are well organized",
+"t": "The staff are well organized and keep their records up to date",
 "ok": false
 },
 {
-"t": "The project needs more forms to capture missing information",
+"t": "The project needs more forms to capture the information that is missing",
 "ok": false
 },
 {
-"t": "Afternoon home visits are not possible",
+"t": "Afternoon home visits are not possible, so forms are a good use of the time",
 "ok": false
 }
 ]
@@ -348,15 +348,15 @@
 "ok": true
 },
 {
-"t": "Vehicles: motorbikes for supervisors and a car for the manager",
+"t": "Vehicles: motorbikes for all the supervisors and a car for the manager",
 "ok": false
 },
 {
-"t": "Computers: tablets for the census and a server for the data",
+"t": "Computers: tablets for the census and a server to hold the data",
 "ok": false
 },
 {
-"t": "Buildings: an office, a store and a training room",
+"t": "Buildings: an office, a store for equipment and a training room",
 "ok": false
 }
 ]
@@ -370,11 +370,11 @@
 "why": "Ratios vary widely between scattered mountain hamlets and crowded towns. Work out a realistic number for your own area.",
 "opts": [
 {
-"t": "The distance between houses, the terrain, and how the worker travels",
+"t": "The distance between houses, and how much there is to do at each visit",
 "ok": true
 },
 {
-"t": "A fixed international standard of households for each worker",
+"t": "A fixed international standard of households for each front-line worker",
 "ok": false
 },
 {
@@ -382,7 +382,7 @@
 "ok": false
 },
 {
-"t": "The number of forms and registers that the project uses",
+"t": "The number of staff in the project office who are there to support her",
 "ok": false
 }
 ]
@@ -400,15 +400,15 @@
 "ok": true
 },
 {
-"t": "Only the front-line workers, since they alone meet the families",
+"t": "The front-line workers alone, since no one else meets the families",
 "ok": false
 },
 {
-"t": "Only the managers, who then pass on what the others need to know",
+"t": "Only the managers, who then pass on to the others what they need to know",
 "ok": false
 },
 {
-"t": "Only the people who enter data, since errors come from them",
+"t": "Just the people who enter the data, since the errors come from them",
 "ok": false
 }
 ]
@@ -437,10 +437,10 @@
 "3.4"
 ],
 "q": "What does the trainer's guide advise about computers?",
-"why": "Computers add training and support needs and can distance data from the community. A warning sign in the guide is a specialist \"reinventing the wheel\".",
+"why": "Computers add training and support needs and can take the data further away from the community.",
 "opts": [
 {
-"t": "The system must also be able to work with paper and pencil, and the community must be able to see its own data",
+"t": "Staff and community members must be able to see and understand their own numbers, with a paper summary as a backup",
 "ok": true
 },
 {
@@ -493,11 +493,11 @@
 "ok": false
 },
 {
-"t": "Estimating how many went from last year's figure, and entering that number in the report",
+"t": "Estimating how many went from last year's figure, and entering that number in the report until a count can be made",
 "ok": false
 },
 {
-"t": "Stopping the follow-up until the next survey, which will find the people who were missed",
+"t": "Stopping the follow-up until the next survey, which will find the people who were missed and say why they did not go",
 "ok": false
 }
 ]
@@ -519,7 +519,7 @@
 "ok": false
 },
 {
-"t": "The first census finds more households than expected, and the plan must be changed",
+"t": "The first census finds more households than expected, and the plan and the budget must be changed",
 "ok": false
 },
 {
@@ -541,15 +541,15 @@
 "ok": true
 },
 {
-"t": "So that the project need not meet the community leaders itself",
+"t": "So that the project need not meet the community leaders itself, and can begin its census sooner",
 "ok": false
 },
 {
-"t": "Because the Ministry must pay the salaries of all project staff",
+"t": "Because the Ministry must pay the salaries of all project staff from the first month of the work",
 "ok": false
 },
 {
-"t": "Because only Ministry staff are allowed to visit families at home",
+"t": "Because only Ministry staff are allowed to visit families at home and measure blood pressure",
 "ok": false
 }
 ]
@@ -567,11 +567,11 @@
 "ok": true
 },
 {
-"t": "Sending the district a full final report, with all the data, when the project ends",
+"t": "Sending the district a full final report, with all the data, when the project comes to an end",
 "ok": false
 },
 {
-"t": "Asking the district for vehicles and fuel at the start, and for nothing else",
+"t": "Asking the district for vehicles and fuel at the start, and for nothing else after that",
 "ok": false
 },
 {

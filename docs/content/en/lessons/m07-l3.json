@@ -61,15 +61,15 @@
 "ok": true
 },
 {
-"t": "Nothing. It saves time and reaches the people who need care",
+"t": "Nothing is wrong. The plan saves time, and it takes the census pairs straight to the people who are known to need care for high blood pressure",
 "ok": false
 },
 {
-"t": "It is wrong only because the clinic's list may be out of date",
+"t": "The only fault is that the clinic's list may be out of date, so a few of the known cases may have moved away or changed their address",
 "ok": false
 },
 {
-"t": "The neighbors might be offended",
+"t": "The neighbors of those houses might be offended, because they would see that the census pairs went to some doors and passed their own",
 "ok": false
 }
 ]
@@ -411,15 +411,15 @@
 "ok": true
 },
 {
-"t": "Because the funder pays for each door",
+"t": "The funder pays the project for each door that is visited, so every door adds to what the project receives",
 "ok": false
 },
 {
-"t": "Because known cases are already cured",
+"t": "People who are known to have it are already in care at the clinic, so the project has nothing more to do for them",
 "ok": false
 },
 {
-"t": "Because the clinic's records are secret",
+"t": "The clinic's records are secret, so the project has no way to learn which homes have a person with high blood pressure",
 "ok": false
 }
 ]
@@ -437,15 +437,15 @@
 "ok": true
 },
 {
-"t": "Every person in the household, including children",
+"t": "Everyone in the household, children too",
 "ok": false
 },
 {
-"t": "Only adults who say they feel unwell",
+"t": "Adults who say they feel unwell",
 "ok": false
 },
 {
-"t": "Only adults already told that they have high blood pressure",
+"t": "Every adult aged 18 or older who agrees",
 "ok": false
 }
 ]
@@ -463,15 +463,15 @@
 "ok": true
 },
 {
-"t": "Two blood pressure readings",
+"t": "Two readings of blood pressure",
 "ok": false
 },
 {
-"t": "Height and waist",
+"t": "A measure of height and waist",
 "ok": false
 },
 {
-"t": "Questions about what a health worker has already told the person",
+"t": "Questions about what a health worker has said",
 "ok": false
 }
 ]
@@ -489,15 +489,15 @@
 "ok": true
 },
 {
-"t": "So that they can be fined for being absent",
+"t": "So that the person who answers can agree to the census on their behalf",
 "ok": false
 },
 {
-"t": "Because the tablet will not save a household with one adult",
+"t": "Because the tablet will not save a household that has only one adult",
 "ok": false
 },
 {
-"t": "They are not listed",
+"t": "They are not listed. The pair lists only the adults it can see and measure",
 "ok": false
 }
 ]
@@ -515,15 +515,15 @@
 "ok": true
 },
 {
-"t": "Standing, straight after walking to the door",
+"t": "Standing up straight with the arm hanging down at the side, as soon as the person has come to the door",
 "ok": false
 },
 {
-"t": "Lying down with the arm above the head",
+"t": "Lying down on a bed or a mat for five minutes, with the arm raised above the level of the head",
 "ok": false
 },
 {
-"t": "Any way that is comfortable, while answering the questions",
+"t": "Seated in any way that is comfortable, with legs crossed if the person likes, while answering the questions",
 "ok": false
 }
 ]
@@ -541,7 +541,7 @@
 "ok": true
 },
 {
-"t": "The oldest child at home",
+"t": "The oldest child, if no adult is at home",
 "ok": false
 },
 {
@@ -549,7 +549,7 @@
 "ok": false
 },
 {
-"t": "Any visitor who is present",
+"t": "Any adult who is present, even a visitor",
 "ok": false
 }
 ]
@@ -571,11 +571,11 @@
 "ok": false
 },
 {
-"t": "Tells her it is nothing to worry about",
+"t": "Tells her it is nothing to worry about, since she feels well",
 "ok": false
 },
 {
-"t": "Says nothing about the reading",
+"t": "Says nothing about the reading, and leaves it to the volunteer",
 "ok": false
 }
 ]
@@ -597,11 +597,11 @@
 "ok": false
 },
 {
-"t": "Yes, unless she is pregnant",
+"t": "Yes, unless she is pregnant, when the nurse measures her later",
 "ok": false
 },
 {
-"t": "No. Women are not measured at the census",
+"t": "No. Women are not measured at the census, only at the clinic",
 "ok": false
 }
 ]
@@ -619,15 +619,15 @@
 "ok": true
 },
 {
-"t": "The whole household is done again from the start",
+"t": "The household is not saved, and the interview is done again when he is home",
 "ok": false
 },
 {
-"t": "He is removed from the list",
+"t": "He is removed from the list, since only adults who are at home can be recorded",
 "ok": false
 },
 {
-"t": "His wife's reading is recorded for him",
+"t": "His wife answers the health questions for him, and her reading is recorded as his",
 "ok": false
 }
 ]
@@ -663,15 +663,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure is more accurate at night",
+"t": "A blood pressure reading is more accurate in the evening, after the person has rested from the day's work",
 "ok": false
 },
 {
-"t": "Enumerators are paid more in the evening",
+"t": "Enumerators are paid more for evening and weekend shifts, so these shifts are easier to fill with good pairs",
 "ok": false
 },
 {
-"t": "Families refuse less often after dark",
+"t": "Families refuse less often after dark, because the neighbors cannot see the census pair at their door",
 "ok": false
 }
 ]

@@ -12,15 +12,15 @@
 "ok": true
 },
 {
-"t": "The lowest reading a person has ever had",
+"t": "The lowest blood pressure reading a person has had, with which later readings are compared",
 "ok": false
 },
 {
-"t": "The budget for the first year",
+"t": "The budget for the first year, with which the spending of later years is compared",
 "ok": false
 },
 {
-"t": "The list of volunteers",
+"t": "A target set before the work begins, which the project promises the funder to reach",
 "ok": false
 }
 ],
@@ -42,15 +42,15 @@
 "ok": true
 },
 {
-"t": "It is cheaper",
+"t": "It costs less to collect than the records that a clinic keeps each day",
 "ok": false
 },
 {
-"t": "Clinic records are always wrong",
+"t": "Clinic records are filled in with less care and are usually wrong",
 "ok": false
 },
 {
-"t": "It includes laboratory tests",
+"t": "It includes a laboratory test of blood sugar for every adult listed",
 "ok": false
 }
 ],
@@ -92,15 +92,15 @@
 "ok": true
 },
 {
-"t": "Only a person diagnosed at a hospital",
+"t": "A person whom a clinic or hospital has diagnosed, and nobody else, whatever the census reading",
 "ok": false
 },
 {
-"t": "Any person who feels unwell",
+"t": "A person with a raised reading on two separate days, as the project requires before it refers",
 "ok": false
 },
 {
-"t": "Only a person with a reading of 180 over 110 or more",
+"t": "Only a person with a reading of 180 over 110 or more at the census, with or without medicine",
 "ok": false
 }
 ],
@@ -130,7 +130,7 @@
 "ok": false
 },
 {
-"t": "48 percent",
+"t": "48 out of 100, or 48 percent",
 "ok": false
 }
 ],
@@ -156,7 +156,7 @@
 "ok": false
 },
 {
-"t": "All households",
+"t": "People with high blood pressure",
 "ok": false
 },
 {
@@ -182,15 +182,15 @@
 "ok": true
 },
 {
-"t": "Diabetes is measured twice by law",
+"t": "Blood sugar is tested by enumerators at the census and again by nurses in the first months, since one result is never enough",
 "ok": false
 },
 {
-"t": "The census is done twice",
+"t": "The census is done twice, at the start and at the end, and diabetes is counted on each of the two occasions",
 "ok": false
 },
 {
-"t": "The clinic reports once a year",
+"t": "The clinic reports its patients with diabetes once a year, so the project has to wait for the second report",
 "ok": false
 }
 ],
@@ -212,15 +212,15 @@
 "ok": true
 },
 {
-"t": "Deaths do not matter in this project",
+"t": "Lowering blood pressure has not been shown to prevent strokes or deaths, so there is nothing for the project to count",
 "ok": false
 },
 {
-"t": "Families refuse to talk about deaths",
+"t": "Families will not talk to enumerators about adults who died, so a study of past deaths would find almost nothing",
 "ok": false
 },
 {
-"t": "The Register cannot record a death",
+"t": "The Register has no place to record a stroke or a death, so the project keeps no count of them at any time",
 "ok": false
 }
 ],
@@ -246,11 +246,11 @@
 "ok": false
 },
 {
-"t": "The clinic's register",
+"t": "The clinic's register of patients",
 "ok": false
 },
 {
-"t": "The budget",
+"t": "The large trials from Module 2",
 "ok": false
 }
 ],
@@ -272,15 +272,15 @@
 "ok": true
 },
 {
-"t": "Nothing about it",
+"t": "Nothing about it: 70 in every 100 is enough to describe all the adults in the area",
 "ok": false
 },
 {
-"t": "That all adults were measured",
+"t": "That all adults were measured, because those who were out will be reached at the call-backs",
 "ok": false
 },
 {
-"t": "That the missing 30 are healthy",
+"t": "That the missing 30 in every 100 are likely to be healthy, since they were out at work or busy that day",
 "ok": false
 }
 ],
@@ -302,11 +302,11 @@
 "ok": true
 },
 {
-"t": "The funder",
+"t": "The funder of the project",
 "ok": false
 },
 {
-"t": "A journal",
+"t": "The district health office",
 "ok": false
 },
 {
@@ -332,15 +332,15 @@
 "ok": true
 },
 {
-"t": "Percentages are easier to write",
+"t": "A percentage is easier to read and to write in a report than a count",
 "ok": false
 },
 {
-"t": "Counts are always wrong",
+"t": "A count is often copied wrongly, and a percentage is checked twice",
 "ok": false
 },
 {
-"t": "Funders ask for percentages",
+"t": "Funders and district offices ask for percentages in every report",
 "ok": false
 }
 ],
@@ -388,7 +388,7 @@
 "ok": false
 },
 {
-"t": "All households",
+"t": "All households in the area",
 "ok": false
 },
 {
@@ -484,11 +484,11 @@
 "ok": false
 },
 {
-"t": "115 percent",
+"t": "115 percentage points",
 "ok": false
 },
 {
-"t": "45 points",
+"t": "45 percentage points",
 "ok": false
 }
 ],
@@ -518,7 +518,7 @@
 "ok": false
 },
 {
-"t": "There is no loss",
+"t": "There is no loss at any of the steps",
 "ok": false
 }
 ],
@@ -540,15 +540,15 @@
 "ok": true
 },
 {
-"t": "As 25 percent, compared with other groups",
+"t": "As a percentage: 25",
 "ok": false
 },
 {
-"t": "As 2 percent",
+"t": "As a rank among groups",
 "ok": false
 },
 {
-"t": "It should be left out of all records",
+"t": "As nothing: leave it out",
 "ok": false
 }
 ],
@@ -570,15 +570,15 @@
 "ok": true
 },
 {
-"t": "37.5 percent: the average of 50 and 25",
+"t": "37.5 percent: the average",
 "ok": false
 },
 {
-"t": "75 percent",
+"t": "75 percent: 50 plus 25",
 "ok": false
 },
 {
-"t": "50 percent",
+"t": "50 percent: 40 of 80",
 "ok": false
 }
 ],
@@ -600,15 +600,15 @@
 "ok": true
 },
 {
-"t": "Only the figure for women",
+"t": "Only the figure for women, which is the more complete of the two",
 "ok": false
 },
 {
-"t": "Only the average",
+"t": "Only the average of the two, because one figure is easier to remember",
 "ok": false
 },
 {
-"t": "Nothing about the difference",
+"t": "The whole-area figure alone, since the difference will be gone after call-backs",
 "ok": false
 }
 ],
@@ -630,15 +630,15 @@
 "ok": true
 },
 {
-"t": "Percentages are not allowed in reports",
+"t": "Percentages are not accepted in reports to the district or the funder",
 "ok": false
 },
 {
-"t": "Counts are easier to compare between areas",
+"t": "Counts are easier than percentages to compare between areas and years",
 "ok": false
 },
 {
-"t": "Funders do not understand percentages",
+"t": "A percentage is less exact than a count, and is often worked out wrongly by hand",
 "ok": false
 }
 ],
@@ -700,15 +700,15 @@
 "ok": true
 },
 {
-"t": "In the order of house numbers",
+"t": "In the order of house numbers, so that every Neighbor Group has the same wait",
 "ok": false
 },
 {
-"t": "Youngest first",
+"t": "Urgent referrals at once; then the newly confirmed; then people already diagnosed",
 "ok": false
 },
 {
-"t": "Those who ask most often first",
+"t": "People who ask most often first; then the oldest; then everyone else by age",
 "ok": false
 }
 ],
@@ -750,15 +750,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The average is under the limit",
+"t": "Nothing needs to change: the average list is under the limit of 15, and other Leader Neighbors have fewer households",
 "ok": false
 },
 {
-"t": "She should visit only the first 15 and ignore the rest",
+"t": "Tell her to visit the first 15 households every month, and to see the others only at the screening visits",
 "ok": false
 },
 {
-"t": "She should be replaced",
+"t": "Wait and see: if she falls behind after some months, replace her with a neighbor who has more free time",
 "ok": false
 }
 ],
@@ -800,15 +800,15 @@
 "ok": true
 },
 {
-"t": "That the project caused all of the change",
+"t": "That the project, and nothing else, caused all of the change that is seen",
 "ok": false
 },
 {
-"t": "That strokes and deaths fell",
+"t": "That strokes and deaths were counted and fell during the project",
 "ok": false
 },
 {
-"t": "That any other area would change in the same way",
+"t": "That any other area would change in the same way with the same work",
 "ok": false
 }
 ],
@@ -830,15 +830,15 @@
 "ok": true
 },
 {
-"t": "The first reading is always wrong",
+"t": "The first reading is taken by an enumerator and is always wrong, whoever is measured",
 "ok": false
 },
 {
-"t": "The second reading is always higher",
+"t": "The second reading is always higher than the first, which makes the project look more modest",
 "ok": false
 },
 {
-"t": "The Register cannot store first readings",
+"t": "The Register stores only the latest reading of a person, so the first one is lost after a month",
 "ok": false
 }
 ],
@@ -860,15 +860,15 @@
 "ok": true
 },
 {
-"t": "Because volunteers cannot measure blood pressure",
+"t": "Because Leader Neighbors are not allowed to measure blood pressure after the first year of visits",
 "ok": false
 },
 {
-"t": "Because the census must be done every year",
+"t": "Because the census of every household has to be done again each year, with new house numbers",
 "ok": false
 },
 {
-"t": "To give the enumerators more work",
+"t": "So that the enumerators stay employed until the end and can replace volunteers who stop",
 "ok": false
 }
 ],
@@ -890,15 +890,15 @@
 "ok": true
 },
 {
-"t": "\"No other factor could explain this change.\"",
+"t": "\"No factor other than the project could explain this change.\"",
 "ok": false
 },
 {
-"t": "\"The limits of this study are not worth listing.\"",
+"t": "\"The limits of this comparison are too small to be worth listing.\"",
 "ok": false
 },
 {
-"t": "\"Control rose in every household.\"",
+"t": "\"Control rose in every household that a Leader Neighbor visited.\"",
 "ok": false
 }
 ],

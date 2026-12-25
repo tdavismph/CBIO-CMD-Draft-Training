@@ -126,12 +126,12 @@
 "icon": "handshake"
 },
 {
-"t": "Tell her she is wrong",
+"t": "Tell her she is wrong, and give the answer",
 "ok": false,
 "icon": "cross"
 },
 {
-"t": "Laugh",
+"t": "Say nothing, and show the next picture",
 "ok": false,
 "icon": "warning"
 }
@@ -150,7 +150,7 @@
 ]
 },
 "cap": "A wrong answer.",
-"nar": "Here is a question.\nYou ask what a picture means. One neighbor gives a wrong answer. What do you do? Tap one answer.\nThe first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong. The third answer is: laugh."
+"nar": "Here is a question.\nYou ask what a picture means. One neighbor gives a wrong answer. What do you do? Tap one answer.\nThe first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong, and give the answer. The third answer is: say nothing, and show the next picture."
 },
 {
 "id": "s07",
@@ -223,12 +223,12 @@
 "icon": "handshake"
 },
 {
-"t": "A long talk from you",
+"t": "A long talk from you about the pictures",
 "ok": false,
 "icon": "talk"
 },
 {
-"t": "A second game",
+"t": "A second game before they go",
 "ok": false,
 "icon": "sun"
 }
@@ -253,7 +253,7 @@
 "icon": "register"
 },
 {
-"t": "Read the story",
+"t": "Read the story from the flipchart, and then ask the questions",
 "ok": false,
 "icon": "flipchart"
 }
@@ -267,7 +267,7 @@
 ]
 },
 "cap": "Time is short.",
-"nar": "Here are two questions.\nYour lesson is running late. Which step must you still do before people go home? Tap one answer.\nThe first answer is: a second game. The second answer is: a long talk from you. The third answer is: each person says what she will do."
+"nar": "Here are two questions.\nYour lesson is running late. Which step must you still do before people go home? Tap one answer.\nThe first answer is: a second game before they go. The second answer is: a long talk from you about the pictures. The third answer is: each person says what she will do."
 },
 {
 "id": "s12",
@@ -315,7 +315,7 @@
 "icon": "group"
 },
 {
-"t": "Writing a report",
+"t": "Who is here?",
 "ok": false,
 "icon": "register"
 }
@@ -335,7 +335,7 @@
 "icon": "listen"
 },
 {
-"t": "Tell them what they do wrong",
+"t": "Tell them what they do wrong, and why",
 "ok": false,
 "icon": "talk"
 }
@@ -355,7 +355,7 @@
 "icon": "question"
 },
 {
-"t": "Keep the tablet in your bag",
+"t": "Show it and tell them at once what it means",
 "ok": false,
 "icon": "book"
 }
@@ -375,7 +375,7 @@
 "icon": "group"
 },
 {
-"t": "Only you, while they watch",
+"t": "You, as they watch",
 "ok": false,
 "icon": "guide"
 }
@@ -395,7 +395,7 @@
 "icon": "question"
 },
 {
-"t": "How much does the project pay?",
+"t": "How much money do you spend on salt each week?",
 "ok": false,
 "icon": "money"
 }
@@ -415,7 +415,7 @@
 "icon": "handshake"
 },
 {
-"t": "Everyone goes home early",
+"t": "You tell each person what she must do",
 "ok": false,
 "icon": "sun"
 }
@@ -435,7 +435,7 @@
 "icon": "sun"
 },
 {
-"t": "Five hours",
+"t": "About five hours",
 "ok": false,
 "icon": "warning"
 }
@@ -455,7 +455,7 @@
 "icon": "register"
 },
 {
-"t": "Nothing",
+"t": "Nothing. Your Trainer records who came to your lesson",
 "ok": false,
 "icon": "cross"
 }
@@ -475,7 +475,7 @@
 "icon": "family"
 },
 {
-"t": "Nobody. People come if they hear of it",
+"t": "Nobody. You wait at the place, and people come if they hear of it",
 "ok": false,
 "icon": "houses"
 }
@@ -495,7 +495,7 @@
 "icon": "clinic"
 },
 {
-"t": "Yes, stop it",
+"t": "Yes. You can stop that one for now if it makes you feel unwell",
 "ok": false,
 "icon": "talk"
 }
@@ -532,5 +532,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1208
+"words": 1224
 }

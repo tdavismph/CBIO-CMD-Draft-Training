@@ -35,11 +35,11 @@
 "ok": true
 },
 {
-"t": "It was the same in both",
+"t": "It was about the same: the difference could be due to chance",
 "ok": false
 },
 {
-"t": "It was higher in the CBIO areas",
+"t": "It was higher in the CBIO areas, where more deaths were registered",
 "ok": false
 },
 {
@@ -89,15 +89,15 @@
 "ok": true
 },
 {
-"t": "Child malnutrition had risen",
+"t": "The share of young children who were malnourished had risen",
 "ok": false
 },
 {
-"t": "Care Group Volunteers had stopped visiting",
+"t": "Most Care Group Volunteers had stopped visiting homes",
 "ok": false
 },
 {
-"t": "The census had missed half the households",
+"t": "The census had missed half the households in the area",
 "ok": false
 }
 ],
@@ -120,7 +120,7 @@
 "ok": true
 },
 {
-"t": "It stayed the same",
+"t": "It stayed the same, at 1,243 per 100,000 live births",
 "ok": false
 },
 {
@@ -190,7 +190,7 @@
 "ok": false
 },
 {
-"t": "Impact, estimated by a model",
+"t": "Impact, estimated",
 "ok": false
 }
 ],
@@ -213,7 +213,7 @@
 "ok": true
 },
 {
-"t": "Coverage figures are always too high, because health workers report more services than they give",
+"t": "Coverage figures are always too high, because health workers report more services than they have really given",
 "ok": false
 },
 {
@@ -279,11 +279,11 @@
 "ok": false
 },
 {
-"t": "It means that 63 percent of the children were reached",
+"t": "It means that 63 percent of the children were reached by services",
 "ok": false
 },
 {
-"t": "It means that the lives of 63 children were saved",
+"t": "It means that the lives of exactly 63 children were saved",
 "ok": false
 }
 ],
@@ -310,7 +310,7 @@
 "ok": true
 },
 {
-"t": "They rely only on hospitals",
+"t": "They rely on hospitals to find and treat people who are ill",
 "ok": false
 },
 {
@@ -345,11 +345,11 @@
 "ok": false
 },
 {
-"t": "Volunteers with no training work alone in their villages, and report to nobody",
+"t": "Volunteers with no training work alone in their villages, and report to nobody in the organization",
 "ok": false
 },
 {
-"t": "Only men are employed, and they work from the clinics and do not visit homes",
+"t": "Only salaried men are employed, and they work from the clinics and do not visit homes in the villages",
 "ok": false
 }
 ],
@@ -380,7 +380,7 @@
 "ok": false
 },
 {
-"t": "Mapping and listing all the homes in poor city neighborhoods where BRAC works",
+"t": "Asking at each home about a cough of two weeks or more, as BRAC workers do in Bangladesh",
 "ok": false
 }
 ],
@@ -399,15 +399,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure did not change in either group",
+"t": "Blood pressure did not change in either group, so the visits were shown to add nothing",
 "ok": false
 },
 {
-"t": "Blood pressure rose where the program ran",
+"t": "Blood pressure rose where the program ran, because more people with high readings were found",
 "ok": false
 },
 {
-"t": "Every person with high blood pressure was cured",
+"t": "Every person with high blood pressure in the program villages was cured and stopped medicine",
 "ok": false
 }
 ],
@@ -430,15 +430,15 @@
 "ok": true
 },
 {
-"t": "Yes. The trial in South Asia used the full CBIO+ method with a census and Care Groups.",
+"t": "Yes. The trial in South Asia used the full CBIO+ method, with a census of every household and Care Groups. It found a larger fall in blood pressure where the program ran.",
 "ok": false
 },
 {
-"t": "Yes. The trial in Ghana tested Leader Neighbors and Care Groups.",
+"t": "Yes. The trial in Ghana tested Leader Neighbors and Care Groups at community health centers. The Ghana project is planned to repeat that trial in a second area.",
 "ok": false
 },
 {
-"t": "No, and no community program on high blood pressure has ever been tested.",
+"t": "No, and no community program on high blood pressure has ever been tested in a trial. The Ghana project is planned as the first test of any such program.",
 "ok": false
 }
 ],
@@ -485,15 +485,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure can never be measured accurately enough to show a fall",
+"t": "Blood pressure can never be measured accurately enough to show a fall, whatever machine is used and however careful the visitor is",
 "ok": false
 },
 {
-"t": "Health programs do not affect blood pressure, which depends only on age",
+"t": "Health programs do not affect blood pressure, which depends only on a person's age and on the family the person was born into",
 "ok": false
 },
 {
-"t": "Only hospitals can lower blood pressure, so a fall must come from hospital care",
+"t": "Only hospitals can lower blood pressure, so a fall in the program area must come from hospital care and not from home visits",
 "ok": false
 }
 ],
@@ -540,15 +540,15 @@
 "ok": true
 },
 {
-"t": "Reporting only the month in which control was highest",
+"t": "Reporting only the month of the year in which control was at its highest",
 "ok": false
 },
 {
-"t": "Leaving out of the report the people who stopped coming",
+"t": "Leaving out of the report the people who stopped coming during the year",
 "ok": false
 },
 {
-"t": "Using a different kind of machine at the end than at the start",
+"t": "Using a newer and better kind of machine at the end than at the start of the work",
 "ok": false
 }
 ],
@@ -571,15 +571,15 @@
 "ok": true
 },
 {
-"t": "Whether 55 is an odd or an even number",
+"t": "How exact: is the figure 55 percent, or was it rounded up from a lower number?",
 "ok": false
 },
 {
-"t": "Whether the report was printed in color",
+"t": "For which funder: was the report written for a donor, or for the health service?",
 "ok": false
 },
 {
-"t": "Whether the readings were taken in the morning",
+"t": "At what time: were the readings taken in the morning, or later in the day?",
 "ok": false
 }
 ],
@@ -630,15 +630,15 @@
 "ok": true
 },
 {
-"t": "A count of six people who were seen to avoid a stroke",
+"t": "A count of six named people who were seen to avoid a stroke this year",
 "ok": false
 },
 {
-"t": "A coverage figure for the stroke prevention service",
+"t": "A coverage figure for the stroke prevention service in the project area",
 "ok": false
 },
 {
-"t": "A measured fall in the stroke rate of the project area",
+"t": "A measured fall in the stroke rate of the project area since the baseline",
 "ok": false
 }
 ],
@@ -661,11 +661,11 @@
 "ok": true
 },
 {
-"t": "Families never agree to report a stroke",
+"t": "Families never agree to report a stroke, so the count is always too low",
 "ok": false
 },
 {
-"t": "Strokes are not related to blood pressure",
+"t": "Strokes are not related to blood pressure, so the rate says nothing about the work",
 "ok": false
 },
 {

@@ -166,21 +166,21 @@ V: icon | clipboard
 N: Here are the findings for one clinic. Answer the questions.
 MCQ[16.4]: Which finding most threatens the people who will be started on treatment?
 + The medicine was out of stock for 31 of the last 90 days
-- The protocol on the wall is dated 2017
-- The bench in the waiting area is shared
-- The nurse works on Tuesdays and Thursdays only
+- The treatment protocol on the wall is dated 2017
+- People wait on one shared bench in the waiting area
+- The clinic's weighing scale has not been checked this year
 ! A person started on treatment who finds no medicine one month in three will stop. Take this to the people in charge of supply before the first referral.
 MCQ[16.4]: The project expects to refer about 20 new people a week to this clinic. What should be agreed first?
 + Which sessions the nurse will keep for referred people, and who covers when she is away
-- A new building for the clinic, paid for by the project
-- That Leader Neighbors will treat people at home on the other days
-- Nothing. Twenty a week is a small number
+- A new building for the clinic, paid for by the project, so that there is room for everyone
+- That Leader Neighbors will treat people at home on the days when the nurse is not at the clinic
+- Nothing. Twenty people a week is a small number, and any clinic can take them in
 ! One nurse on two days a week is the limit on everything else. Pace the referrals to the sessions she can give.
 MCQ[16.4]: Which gap could the project's line for clinic support reasonably fill before the census?
 + A cuff for large arms, and blood sugar strips that are in date
-- The nurse's salary for the next ten years
-- The district's supply of medicine
-- The cost of every family's insurance for life
+- The salary of the clinic's nurse for the next ten years
+- The district's whole supply of medicine for both conditions
+- The cost of renewing every family's insurance card, for life
 ! Small items of equipment and supplies. What the health service must carry in the long run needs a longer answer.
 
 == whatif | What if?
@@ -207,79 +207,79 @@ CALC[16.4]: A review visit takes 4 hours with the journey. A person has 6 visits
 
 MCQ[16.4]: Why assess the clinic before the first referral?
 + A referral is a promise, and the first visits decide what the neighborhood hears
-- The funder asks for a report with photographs
-- So that the project can take over the clinic
-- To find fault with the nurses before work begins
+- The funder asks for a written report on each clinic, with photographs, before work begins
+- The project needs to know the clinic well, so that it can take over the running of it
+- Faults of the nurses can be written down early, in case people complain about them later
 ! If people arrive and find no nurse or no medicine, they do not go again.
 
 MCQ[16.4]: Who should carry out the assessment?
 + Staff of the clinic and representatives of the community, together with the project
-- An outside inspector, without warning the clinic
-- The Leader Neighbors, during their home visits
-- The funder's auditor, once the project has ended
+- An outside inspector who comes without warning, so the clinic cannot prepare
+- The Leader Neighbors, by asking each household about the clinic during home visits
+- The funder's auditor, in the final month, once the project's work has ended
 ! The people in charge of the clinic are partners who will carry the treatment for years.
 
 MCQ[16.4]: In the package called HEARTS, what does the letter A stand for?
 + Access to essential medicines and equipment
-- Assessment of the building's age
-- Attendance of staff at meetings
-- Advertising of the clinic's services
+- Assessment of the clinic by the community
+- Attendance of clinic staff at monthly meetings
+- Awareness of the conditions in the community
 ! H, healthy-lifestyle counselling. E, evidence-based protocols. A, access to medicines and technology. R, risk-based management. T, team-based care. S, systems for monitoring.
 
 MCQ[16.4]: When checking medicines, which question gives the truest answer?
 + Is it on the shelf today, and how many days was it out of stock in the last three months?
-- Do you usually have the medicines that people need?
-- Would you say that supply is good here?
-- Has the district promised to send more?
+- Do you usually have the medicines that people with these two conditions need each month?
+- Would you say that the supply of medicine is good here, compared with other clinics nearby?
+- Has the district promised to send more, and when do you expect the next delivery to arrive?
 ! Ask about today, and see for yourself. Then ask about the recent past.
 
 MCQ[16.4]: Why look for cuffs in more than one size?
 + A cuff that is too small reads too high on a large arm
-- A large cuff is more comfortable to wear
-- Small cuffs wear out more quickly
-- The colour of the cuff shows the reading
+- A cuff that is too small reads too low on a large arm
+- A larger cuff is more comfortable for most people to wear
+- Small cuffs wear out quickly, so a spare one is needed
 ! A wrong cuff can send a person for treatment that is not needed.
 
 MCQ[16.4]: The medicine is covered by insurance. Which cost to a family remains?
 + The journey, the hours of waiting, and tests that insurance does not cover
-- Nothing remains. A covered medicine makes the visit free
-- Only the price of the tablets themselves
-- Only the clinician's salary
+- Nothing remains. A medicine that is covered makes the whole visit free of cost
+- Only the price of the tablets themselves, which the family pays at the clinic
+- A share of the clinician's salary, which each family pays at every visit
 ! For someone who earns by the day, time is often the largest cost.
 
 MCQ[16.4]: How does the census help the project see who may be unable to use the clinic?
 + It records whether each household's insurance card is active
-- It records each family's income
-- It records how far each person can walk
-- It does not help with this
+- It records what each family earns and spends in a month
+- It records how far each adult in the household is able to walk
+- It does not help with this, since it only counts people
 ! The Register can count the people in care who have no active cover.
 
 MCQ[16.4]: Which referrals are never paced or delayed?
 + Emergency and prompt referrals
-- Routine referrals after two raised readings
-- Referrals of people already seen in the last 30 days
-- All referrals are paced in the same way
+- Routine referrals of new people
+- Referrals of people already in care
+- None. All are paced alike
 ! A warning sign or a very high reading goes at once. Only routine referrals are spread out.
 
 MCQ[16.4]: An assessment finds five gaps. What should it end in?
 + A short plan in the agreement, with a name and a date beside each gap
-- A long report sent to the funder
-- A complaint to the district about the clinic
-- A decision to stop the project
+- A long report to the funder, with a page of findings on each gap
+- A complaint to the district about the clinic, with a list of its faults
+- A decision to stop the project until the clinic has closed every gap
 ! Then check every quarter, and assess fully every year.
 
 MCQ[16.4]: The project could pay for a nurse's salary to fill a gap. What does this lesson advise?
 + Agree first who will take the cost over, since the health service must carry it in the long run
-- Pay it, and say nothing about what happens later
-- Never spend project money inside a clinic
-- Ask the families to pay the nurse
+- Pay it for as long as the project lasts, and leave what happens afterwards for others to decide
+- Never spend project money inside a clinic, since everything there belongs to the health service
+- Ask the families in care to pay the nurse between them, since they are the ones who gain from her
 ! Small equipment and supplies are easy to give. Running costs need an owner before the project ends.
 
 MCQ[16.4]: No facility within reach can treat these conditions. What follows?
 + Screening should wait until treatment is available, since finding people who cannot be treated does harm
-- Screen anyway, and tell people to pray
-- Let Leader Neighbors start treatment at home
-- Refer everyone to a private pharmacy
+- Screening should go ahead as planned, and people with raised readings can be told to rest and pray
+- Leader Neighbors can be trained to start treatment at home, since no clinic within reach can do it
+- Everyone with a raised reading is sent to a private pharmacy, to buy medicine without being seen
 ! Ask the district which facility can treat, assess it, and count the cost of the journey.
 
 == jobaid | Job aid

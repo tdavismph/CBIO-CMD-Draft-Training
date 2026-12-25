@@ -28,7 +28,7 @@ N: Try this first.
 An eighteen-month project is entering its last three months. Its coordinator now visits the district health office for the first time, to ask it to take over the support of forty-eight volunteers, their blood pressure machines and tablets, and the Register. What is the most likely answer?
 MCQ[19.3]: In its last three months, a project asks the district for the first time to take over 48 volunteers, their equipment and the Register. What is the likely answer?
 + The district has no staff time, budget or plan for them, and cannot
-- The district agrees at once, since the volunteers are trained
+- The district agrees at once, since the volunteers are already trained
 - The district takes the tablets, and thanks the volunteers
 - The district agrees, and asks for forty-eight more volunteers
 ! A health office plans its staff and budget years ahead. What was never part of its plan cannot be added in three months.
@@ -124,15 +124,15 @@ Replacing a failed blood pressure machine => A named person, with a budget
 ! Each part needs someone who has agreed to carry it. Treatment was the health service's from the start. Tools need a name and a budget.
 MCQ[19.1]: Which part matters most to protect when a project of this kind ends?
 + Treatment at the clinic for the people already found
-- A new census of every household each year
-- The project's own office and vehicle
-- The printed reports of the project
+- A new census of every household in the area each year
+- The project's own office and vehicle in the district
+- The printed reports and maps that the project made
 ! If medicine, review and supply hold, most of what the project found is protected.
 MCQ[19.1]: The studies in Mozambique found most volunteers still at work years later. Why can a project like Ghana's not simply expect the same?
 + Those volunteers were unpaid, needed no equipment, and served mothers who moved on
-- Those volunteers were nurses of the health service
-- Those studies found that volunteers always stop
-- Mozambique has no high blood pressure
+- Those volunteers were nurses of the health service, with a duty to go on visiting
+- Those studies looked at one country, and nothing found there applies elsewhere
+- Those volunteers had a stipend, which the government kept paying for years after
 ! Here a stipend ends, machines must keep working, and nobody in care graduates. The project must find out, and plan.
 
 == practice | Practice: what can the district take over?
@@ -180,16 +180,16 @@ BLANK[19.1]: When should planning for handover begin?
 
 MCQ[19.1]: What did the studies in Mozambique find, years after projects had ended?
 + Most volunteers were still visiting mothers at least once a month
-- All the volunteers had stopped within the first year
-- Most volunteers were being paid by the government
-- The projects had restarted with new outside funds
+- Almost all the volunteers had stopped their visits within the first year
+- Most volunteers were being paid by the government to go on visiting
+- The projects had started again with new funds from outside
 ! Tom Davis reports 93 percent still visiting. Those volunteers had never been paid.
 
 MCQ[19.1]: Which of these helps volunteer work to last?
 + Light work, of a few hours a week, and a link to the clinic
-- More households for each volunteer every year
-- A promise of payment that nobody has agreed to keep
-- Independence from the health service and its staff
+- More households for each volunteer every year, to build her skill
+- A promise of payment that nobody has yet agreed to keep
+- Full independence from the health service and its nurses
 ! Do not overwork volunteers. Keep them known, thanked and linked to the health service.
 
 BLANK[19.1]: What should volunteers be told from the first day?
@@ -198,16 +198,16 @@ BLANK[19.1]: What should volunteers be told from the first day?
 
 MCQ[19.1]: Why is the question of what continues harder for high blood pressure than for a program for mothers?
 + Nobody in care graduates, and the work needs machines and medicine
-- High blood pressure is rare, so few people need care
-- Mothers never stop needing monthly visits
-- Volunteers cannot learn to measure blood pressure
+- High blood pressure is rare, so few people need care for long
+- Mothers never leave their groups, while people with high blood pressure do
+- Volunteers cannot learn to measure blood pressure correctly
 ! A person in care needs support for life, and the number in care grows.
 
 MCQ[19.1]: In the Ghana design, which part is already carried by the health service?
 + The nurses who supervise the Trainers and test blood sugar
-- The Leader Neighbors' stipend
-- The census enumerators
-- The project's tablets
+- The stipend of the Leader Neighbors and the Trainers
+- The enumerators who visit every household for the census
+- The project's tablets and blood pressure machines
 ! The Promoters are the health service's own nurses. Whether these duties stay with them afterward is for the service to decide.
 
 MCQ[19.1]: Be honest about what will stop. Which is most likely to be more than anyone can take on?
@@ -219,37 +219,37 @@ MCQ[19.1]: Be honest about what will stop. Which is most likely to be more than 
 
 MCQ[19.3]: What happened when the Ministry in Bolivia tried to copy the model?
 + It trained staff and could not put the method in place, for lack of resources
-- It trained staff, and put the method in place everywhere within a year
-- It studied the model, and rejected it as poor in quality
+- It trained staff, and put the method in place in every district within a year
+- It studied the model for some years, and rejected it as poor in quality
 - It took over the project's area, and asked the project to leave
 ! Quality was admired. The conditions made copying it very hard. A lighter version was discussed.
 
 MCQ[19.3]: According to Dr. Perry, what does a Ministry need in order to support Care Groups?
 + A person with time given to it: a new post, or part of a health worker's time
-- A new hospital in each district that has Care Groups
-- A motorbike for each volunteer
-- Nothing more. Care Groups run by themselves once trained
+- A new hospital in each district that has Care Groups, with staff of its own
+- A motorbike for each volunteer, with fuel, so that every home can be reached
+- Nothing more. Care Groups run by themselves once the volunteers are trained
 ! Governments have found it hard to give that time.
 
 MCQ[19.3]: Which part can a district most easily take over?
 + A task that fits its staff's duties, and that they already do with the project
-- A task that needs a new kind of worker, recruited and paid
-- A task that needs transport the district does not have
-- A task no one there has seen done, handed over with a guide
+- A task that needs a new kind of worker, recruited and paid by the district
+- A task that needs transport or supplies the district does not have yet
+- A task no one there has seen done, handed over on the last day with a written guide
 ! Fit with existing duties, means to do it, and practice alongside the project.
 
 MCQ[19.3]: A part of the program fails the tests. What does the course advise?
 + Make it lighter, and test the lighter version with the health service
-- Hand it over as it is, and let the health service adapt it
-- Leave it out of the plan that the health service is shown
-- End the whole program, since one part cannot last
+- Hand it over as it is, and let the health service adapt it in its own time
+- Leave it out of the plan that the health service is shown and signs
+- End the whole program early, since a part of it cannot last
 ! A streamlined version that lasts is better than a full one that stops.
 
 MCQ[19.2]: Which is a part of a handover plan?
 + How we will know it is working after we leave
-- The holiday list of the project's staff
-- The price paid for each tablet
-- The readings of every person in care
+- The holiday list of the project's staff for the year
+- The price the project paid for each tablet
+- The latest readings of every person in care
 ! What continues, who carries it, what they need, the timetable, what is handed over, and how we will know.
 
 ORDER[19.2]: Put the three phases of a handover in order.

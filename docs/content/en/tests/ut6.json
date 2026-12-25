@@ -16,15 +16,15 @@
 "ok": true
 },
 {
-"t": "No. Groups must have exactly 10 volunteers",
+"t": "No. A group of 14 volunteers is above the manual's ceiling for a Care Group",
 "ok": false
 },
 {
-"t": "No. Volunteers must be appointed by the health service",
+"t": "No. Volunteers must be appointed by the health service, not by their neighbors",
 "ok": false
 },
 {
-"t": "No. Meetings must last at least three hours",
+"t": "No. A meeting of 90 minutes is too short for every volunteer to practise",
 "ok": false
 }
 ]
@@ -42,15 +42,15 @@
 "ok": true
 },
 {
-"t": "Care Groups do not work",
+"t": "The results show that Care Groups do not work in this setting",
 "ok": false
 },
 {
-"t": "The volunteers were lazy",
+"t": "The volunteers lacked commitment, and new ones should be named in their place",
 "ok": false
 },
 {
-"t": "The lectures were too short",
+"t": "The lectures were too few, and one every month would mend the results",
 "ok": false
 }
 ]
@@ -68,15 +68,15 @@
 "ok": true
 },
 {
-"t": "It ignores the ceiling, since the manual is for mothers",
+"t": "It ignores the ceiling, since the manual was written for programs for mothers and children",
 "ok": false
 },
 {
-"t": "Each Leader Neighbor has an assistant",
+"t": "Each Leader Neighbor has an assistant from her Neighbor Group, who visits half of the households",
 "ok": false
 },
 {
-"t": "The households are visited once a year only",
+"t": "All 26 households are visited every second month, which keeps her hours within the weekly limit",
 "ok": false
 }
 ]
@@ -164,15 +164,15 @@
 "ok": true
 },
 {
-"t": "Fix the groups at once, since the tablet is exact",
+"t": "Fix the groups at once, since the tablet places each household exactly and changes cause confusion",
 "ok": false
 },
 {
-"t": "Ask each household which group it would like",
+"t": "Ask each household which group it would like to join, and move it there before the groups are fixed",
 "ok": false
 },
 {
-"t": "Form the groups by the alphabet instead",
+"t": "Set the proposal aside and form the groups from the census list, in the order of the house numbers",
 "ok": false
 }
 ]
@@ -190,15 +190,15 @@
 "ok": true
 },
 {
-"t": "Appoint the teacher, since she is best qualified",
+"t": "Appoint the teacher, since she has the most schooling of all",
 "ok": false
 },
 {
-"t": "Ask the clinic to choose",
+"t": "Ask the clinic's nurse to choose from the names put forward",
 "ok": false
 },
 {
-"t": "Choose by drawing lots among those present",
+"t": "Have lots drawn among those present, so that no one is offended",
 "ok": false
 }
 ]
@@ -216,15 +216,15 @@
 "ok": true
 },
 {
-"t": "Thank them for the extra effort and continue",
+"t": "Thank them all for the extra effort, and go on with the weighing",
 "ok": false
 },
 {
-"t": "Replace the two who stopped",
+"t": "Replace the two who stopped with people who have more free time",
 "ok": false
 },
 {
-"t": "Lengthen the meetings to explain why the task matters",
+"t": "Lengthen the meetings, to explain to everyone why the added task matters so much",
 "ok": false
 }
 ]
@@ -242,15 +242,15 @@
 "ok": true
 },
 {
-"t": "A costly prize for the one Leader Neighbor with the best results",
+"t": "A costly prize for the one Leader Neighbor with the best results, given in front of the others",
 "ok": false
 },
 {
-"t": "A cash bonus this year that cannot be repeated next year",
+"t": "A cash bonus for everyone this year, though the budget cannot repeat it next year",
 "ok": false
 },
 {
-"t": "Nothing, since they receive a stipend",
+"t": "Nothing at all, since they already receive a stipend each month for the work they do",
 "ok": false
 }
 ]
@@ -268,15 +268,15 @@
 "ok": true
 },
 {
-"t": "The game and the attendance",
+"t": "The game to open the meeting, and the record of who attended and who was absent",
 "ok": false
 },
 {
-"t": "The story and the pictures",
+"t": "The story about a family, and the pictures with their messages printed in bold",
 "ok": false
 },
 {
-"t": "None. This is a complete lesson",
+"t": "None. With a game, a story, pictures and time for questions, the lesson is complete",
 "ok": false
 }
 ]
@@ -294,15 +294,15 @@
 "ok": true
 },
 {
-"t": "Skip the activity next time, to save time",
+"t": "Skip the activity next time, and give the time to the pictures",
 "ok": false
 },
 {
-"t": "Explain the measuring twice, more slowly",
+"t": "Do the measuring twice herself, more slowly, so that everyone at the back can see",
 "ok": false
 },
 {
-"t": "Show a picture of the bowl instead",
+"t": "Show a picture of the bowl and the spoons instead of real salt",
 "ok": false
 }
 ]
@@ -320,15 +320,15 @@
 "ok": true
 },
 {
-"t": "The four households nearest to her home",
+"t": "The four households nearest to her home, whatever list they are on, so that she loses no time walking and can fit all four into one afternoon",
 "ok": false
 },
 {
-"t": "Four screening households that fall due next month",
+"t": "Four screening households that fall due next month, so that she is ahead of her list before the monthly visits and the referrals take up her time",
 "ok": false
 },
 {
-"t": "The four people who spoke most at the lesson",
+"t": "The four people in care who spoke most at the lesson and made a commitment there, since they are the most likely to have tried the new behavior and to welcome her visit",
 "ok": false
 }
 ]
@@ -346,15 +346,15 @@
 "ok": true
 },
 {
-"t": "Tell him that he must walk thirty minutes every day",
+"t": "Tell him that he must walk thirty minutes every day, whatever his hours of work",
 "ok": false
 },
 {
-"t": "Record that he refuses, and move on",
+"t": "Record that he refuses the advice, and move on to the next person in the household",
 "ok": false
 },
 {
-"t": "Repeat the whole lesson, picture by picture",
+"t": "Repeat the whole lesson for him, picture by picture, until he agrees that walking matters",
 "ok": false
 }
 ]
@@ -372,15 +372,15 @@
 "ok": true
 },
 {
-"t": "It goes ahead first, since the family is gathered",
+"t": "It goes ahead first, since the whole family has gathered for it",
 "ok": false
 },
 {
-"t": "It goes ahead if her blood pressure is normal",
+"t": "It goes ahead if her blood pressure today is normal",
 "ok": false
 },
 {
-"t": "It is replaced by the lesson on emergencies",
+"t": "It is replaced by the flipchart lesson on emergencies",
 "ok": false
 }
 ]
@@ -414,15 +414,15 @@
 "ok": true
 },
 {
-"t": "She is replaced",
+"t": "She stops visiting at once, and her Neighbor Group is asked to choose another adult",
 "ok": false
 },
 {
-"t": "Nothing, until the next observation in six months",
+"t": "Nothing more than a note in the Register, until the next observation falls due in six months",
 "ok": false
 },
 {
-"t": "Her score is announced at the Care Group meeting",
+"t": "Her score is announced at the Care Group meeting, so that the others can help her",
 "ok": false
 }
 ]
@@ -440,15 +440,15 @@
 "ok": true
 },
 {
-"t": "Replace the six Leader Neighbors",
+"t": "Ask the six Neighbor Groups to choose new Leader Neighbors, since these readings cannot be trusted",
 "ok": false
 },
 {
-"t": "Lower the target score",
+"t": "Lower the target score for this Care Group until its Leader Neighbors have more experience",
 "ok": false
 },
 {
-"t": "Nothing, since their total scores were above 70",
+"t": "Nothing for now, since the total score of each of the six was still above the target of 70",
 "ok": false
 }
 ]
@@ -498,15 +498,15 @@
 "ok": true
 },
 {
-"t": "Nothing, since the group total is 85 percent",
+"t": "Nothing this month, since the group total is 85 percent and one low row does not change the figure for the Care Group",
 "ok": false
 },
 {
-"t": "Report to the Promoter that she has stopped working",
+"t": "Report to the Promoter that she has stopped working, and ask for a new Leader Neighbor to be chosen for her Neighbor Group",
 "ok": false
 },
 {
-"t": "Divide her households among the others at once",
+"t": "Divide her twelve monthly households among the other Leader Neighbors at once, so that no person in care goes without a visit",
 "ok": false
 }
 ]
@@ -524,15 +524,15 @@
 "ok": true
 },
 {
-"t": "Whether the tablet has room for them",
+"t": "Whether the visit form on the tablet has room for twelve more",
 "ok": false
 },
 {
-"t": "Whether the questions can be made compulsory",
+"t": "Whether the answers can be made compulsory, so that none are left blank",
 "ok": false
 },
 {
-"t": "Nothing. More data is always better",
+"t": "Nothing. More data on diet can only help the program later",
 "ok": false
 }
 ]
@@ -550,15 +550,15 @@
 "ok": true
 },
 {
-"t": "Hand everything to the clinic on the last day",
+"t": "Keep the full program running to the last day, and then hand everything to the clinic with a written list of what it should carry on",
 "ok": false
 },
 {
-"t": "Double the stipend for the last six months",
+"t": "Double the stipend for the last six months, so that the Leader Neighbors feel valued and are more willing to go on afterward",
 "ok": false
 },
 {
-"t": "Say nothing until the final week, so that nobody loses heart",
+"t": "Say nothing about the end until the final week, so that nobody loses heart and the visits stay at full strength to the last",
 "ok": false
 }
 ]
@@ -576,15 +576,15 @@
 "ok": true
 },
 {
-"t": "Fully. Care Groups always last",
+"t": "Fully: the volunteers, the meetings and the method are the same, so Leader Neighbors can be expected to go on visiting for years after the project",
 "ok": false
 },
 {
-"t": "Not at all. The evidence is worthless",
+"t": "Not at all: evidence from programs for mothers and children says nothing about adults, so there is no reason to hope that any Leader Neighbor will go on",
 "ok": false
 },
 {
-"t": "Only if the project is also in Mozambique",
+"t": "Only in a country like Mozambique: what volunteers do after a project depends on the nation's customs, and not on how the work was designed",
 "ok": false
 }
 ]
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "The community respects the volunteers",
+"t": "The community and its leaders know the volunteers, value their work and say so in public",
 "ok": false
 },
 {
-"t": "The work stays within a few hours a week",
+"t": "The work stays light, within a few hours a week, so that the volunteers do not tire and stop",
 "ok": false
 },
 {
-"t": "People were told from the start that the project would end",
+"t": "People were told the truth from the start: the project trains them, and then it will leave",
 "ok": false
 }
 ]

@@ -27,9 +27,9 @@ A project has only two nurses. The manager decides that the volunteers should do
 What is the main problem with this plan?
 MCQ[4.2]: Volunteers with two days of training are asked to test blood, tell people their diagnosis and advise on tablets. What is the main problem?
 + These tasks belong to trained health workers; volunteers who diagnose and advise on medicine can harm people and may break the law
-- Volunteers will finish the work too quickly, and the nurses will have nothing to do
-- People prefer to pay a nurse, so the project will lose income
-- There is no problem, as long as the volunteers are supervised once a year
+- Volunteers will finish the work too quickly; the two nurses will then have too little to do and the health service may move them
+- People prefer to pay a nurse for a blood test; the project will lose the income that it needs to pay for its equipment and stipends
+- There is no problem with the plan itself; two days are enough if a supervisor watches each volunteer at work once a year
 ! Each role has a limit, called its scope of practice: the tasks a person is trained and allowed to do. In the Ghana project, volunteers measure blood pressure, counsel and refer. Blood tests are done by nurses. Diagnosis and medicine belong to the clinic.
 
 == teach | The levels at a glance
@@ -207,9 +207,9 @@ SCEN[4.5|M]: Stipend or no stipend
 
 MCQ[4.1]: In the Ghana project, who elects a Leader Neighbor?
 + The adults aged 35 or older of the Neighbor Group she or he will serve
-- The clinic manager
-- The donor
-- The enumerators
+- The manager of the clinic that will receive her or his referrals
+- The coordinator and the Promoters, from the people who apply for the role
+- The enumerators, when they register the households at the census
 ! A Leader Neighbor is chosen by the neighbors she or he will serve, from among themselves.
 
 == whatif | What if?
@@ -235,16 +235,16 @@ BLANK[4.1]: In the Ghana project, what is the general name for the role of a Lea
 
 MCQ[4.1]: What does a Leader Neighbor Trainer do at every Care Group meeting?
 + Goes through each referral that is still open and asks what has happened
-- Tests the blood sugar of each Leader Neighbor
-- Pays the clinic for the patients it has seen
-- Elects a new Leader Neighbor for each Neighbor Group
+- Tests the blood sugar of each Leader Neighbor with a finger-prick, before the lesson
+- Pays each Leader Neighbor for the home visits she has recorded
+- Elects a new Leader Neighbor for each Neighbor Group in her area
 ! The Trainer reviews every open referral at each meeting until it is closed. This is how people who do not reach the clinic are found again.
 
 MCQ[4.2]: Which task may a Leader Neighbor do in the Ghana project?
 + Measure blood pressure and explain the reading in plain words
-- Tell a person that he has diabetes
-- Advise a person to take two tablets instead of one
-- Prick a finger for a blood sugar test
+- Tell a person that he has diabetes, and explain what that means
+- Advise a person to take two tablets a day instead of one
+- Prick a finger for a blood sugar test at the group lesson
 ! A Leader Neighbor measures, counsels and refers. She does not diagnose, advise on medicine or take blood.
 
 BLANK[4.2]: In the Ghana project, which role does the finger-prick blood sugar tests?
@@ -253,30 +253,30 @@ BLANK[4.2]: In the Ghana project, which role does the finger-prick blood sugar t
 
 MCQ[4.2]: What closes a referral in the Ghana project?
 + Clinic staff record the consultation in the Register, or a Trainer or Promoter closes it as declined or seen elsewhere
-- The Leader Neighbor marks it closed when she has given the referral slip
-- It closes by itself after 14 days
-- The person phones the coordinator
+- The Leader Neighbor marks it closed on her tablet when she has given the person the referral slip and explained why it matters
+- It closes by itself in the Register after 14 days, whether or not the person has been seen at the clinic
+- The person phones the coordinator to say that he has been to the clinic, and the coordinator closes it
 ! A Leader Neighbor cannot close a referral. It stays open until the clinic records the visit, or until a Trainer or Promoter closes it with a reason.
 
 MCQ[4.2]: Who is best placed to carry out the census in the Ghana plan?
 + Temporary enumerators working in pairs, with a survey supervisor who checks their work
-- The clinic's doctors, between patients
-- The Leader Neighbors, before they have been elected
-- Nobody: the clinic's patient list is used instead
+- The clinic's doctors and nurses, in the hours between seeing their patients
+- The Leader Neighbors, working in pairs, with their Trainers to check their work
+- Nobody: the clinic's list of patients is used in place of a visit to every household
 ! The Neighbor Groups are formed from the census list, so the Leader Neighbors do not exist yet. Enumerators are hired for a few weeks.
 
 MCQ[4.5|M]: According to Dr. Perry, about how many hours a week is a fair request of an unpaid volunteer?
 + Three to four hours
-- One hour
+- One hour at most
 - Ten to twelve hours
-- Twenty hours
+- Twenty hours or more
 ! Three to four hours a week is described as fair. At eight hours or more it is appropriate to pay.
 
 MCQ[4.5|M]: Why does the Ghana project give Leader Neighbors a modest stipend?
 + The work is heavier and more clinical than in most Care Group projects, and other organizations nearby already pay stipends
-- The Care Group manual requires every volunteer to be paid
-- Volunteers are not allowed to measure blood pressure unless they are paid
-- The stipend replaces supervision and recognition
+- The Care Group manual requires every volunteer to be paid, and the project follows the manual in all of its rules
+- Volunteers are not allowed to measure blood pressure unless they are paid, under the rules of the health service
+- The stipend replaces supervision and recognition, which the project then does not need to plan or to pay for
 ! The stipend follows from the size and kind of work. Recognition and supervision are still needed.
 
 BLANK[4.1]: In the Ghana project, about how many Leader Neighbors does one Trainer lead?

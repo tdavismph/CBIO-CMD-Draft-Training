@@ -23,8 +23,8 @@ N: Try this first.
 An interviewer asks, "What makes it difficult for you to take your medicine every day?" The man is silent for a moment. What should the interviewer do?
 MCQ[11.4]: The man is silent after an open question. What should the interviewer do?
 + Wait, and give him time to think
-- Suggest an answer, such as "Is it the cost?"
-- Move to the next question
+- Suggest an answer: "Is it the cost?"
+- Move on to the next question
 - Repeat the question more loudly
 ! Suggesting an answer puts the interviewer's idea on the form. Silence usually means he is thinking.
 
@@ -119,8 +119,8 @@ MCQ[11.4]: A woman says, "It is hard." What should the interviewer have done?
 MCQ[11.4]: One man says, "My pastor says prayer is enough, and the elders at church say the same." How is he counted?
 + Once, under "leaders at the place of prayer disapprove"
 - Twice, under "leaders at the place of prayer disapprove"
-- Not at all
-- Once for each person he names
+- Not at all, because he gave two answers to one question
+- Once under "pastor" and once under "elders at church"
 ! A person counts once for a code, however many ways it is said.
 MATCH[11.4]: Match each rule for the interviewer to the error it replaces.
 Interview one person, alone if possible => Interviewing a group together
@@ -161,35 +161,35 @@ MCQ[11.4]: Two answers: "My husband says the tablets are a waste of money" and "
 + Together, as "husband disapproves"
 - Separately, since the words differ
 - Under "tablets run out before the review"
-- They should not be coded
+- Not at all, since each was said only once
 ! The same meaning takes the same code.
 
 MCQ[11.4]: Which code is specific enough to act on?
 + "Tablets run out before the review"
-- "Problems of access"
-- "Many problems at home"
-- "Lack of resources"
+- "Problems of access to medicine"
+- "Many kinds of problems at home"
+- "Lack of resources in the family"
 ! A vague code does not tell the team what to change.
 
 MCQ[11.4]: A woman gives three different answers to one question. How is she counted?
 + Once under each of the three codes
-- Once only, under her first answer
-- Three times under one code
-- Not at all
+- Once only, under the first answer given
+- Three times under the first of the codes
+- Once, under the code most people gave
 ! One person can count under several codes, and once only for each.
 
 MCQ[11.4]: What is counted before any coding begins?
 + The number of Doer forms and of Non-Doer forms
-- The number of answers on each form
-- The number of households in each area
-- The number of interviewers
+- The number of answers written on each form
+- The number of households in each Care Group
+- The number of forms from each interviewer
 ! These totals are the base for every percentage.
 
 MCQ[11.4]: Why should each interviewer talk with both Doers and Non-Doers?
 + So that one person's way of asking does not look like a difference between the groups
-- So that each interviewer walks less far
-- So that the forms are easier to sort afterward
-- Because Doers are shy with strangers
+- So that each interviewer walks less far, and can finish more forms in the half day of field work
+- So that the forms are easier to sort afterward into the two piles for counting
+- So that each interviewer gets practice with both versions of the research questions
 ! Mix the groups among the interviewers.
 
 BLANK[11.4]: An interviewer asks "What else?" until the person has nothing to add. What is this called?
@@ -198,44 +198,44 @@ BLANK[11.4]: An interviewer asks "What else?" until the person has nothing to ad
 
 MCQ[11.4]: Which of these is an interviewer's error?
 + Giving an example of an answer
-- Waiting in silence
+- Waiting in silence for a reply
 - Reading the question as written
 - Asking the person to explain
 ! An example becomes the answer.
 
 MCQ[11.4]: Why does the guide prefer interviews with one person at a time to a group discussion?
 + In a group, people tend to follow the first speaker
-- A group takes less time than interviews
-- A group needs a room and a leader
-- One person alone gives shorter answers
+- A group takes more time than ninety interviews
+- A group needs a room, a leader and a note-taker
+- One person alone gives shorter answers to code
 ! Each person's own reasons are what the study needs.
 
 MCQ[11.4]: From where should the 45 Doers and 45 Non-Doers be drawn?
 + From several places, near and far from the clinic
 - From one neighborhood, so that all answers can be compared
-- From the families of the project's staff
-- From the clinic's waiting room only
+- From the families of the project's staff and volunteers
+- From the clinic's waiting room on a review day
 ! A mix of places gives a fuller picture of the Priority Group. People in a clinic's waiting room are mostly people who come.
 
 MCQ[11.4]: Only one person out of ninety mentions a certain reason. What does the guide do with it?
 + It is not made into a code
 - It becomes the main finding
-- It is counted as ten
-- The study is repeated
+- It is given its own code
+- It is added to the nearest code
 ! Codes are made from answers found on two or more forms.
 
 MCQ[11.4]: When should the team code the answers?
 + Together, on the day of the interviews or soon after
-- A month later, by one person working alone
-- Never. A spreadsheet finds the groups by itself
+- A month later, by one member of staff working alone
+- Never. The guide's spreadsheet finds the groups by itself
 - Before the interviews, so that interviewers only tick a code
 ! The interviewer who heard the answer can say what was meant.
 
 MCQ[11.4]: The dispensary has had none of the main medicine for six weeks. Is this a good time for a study on taking it every day?
 + No. Nearly everyone would be a Non-Doer, for a reason already known
-- Yes. The shortage will make the answers clearer
-- Yes, if only Doers are interviewed
-- Yes, if the interviews are held at the dispensary
+- Yes. The shortage will make people's answers clearer to code
+- No. In a shortage nearly everyone is a Doer, so there is nobody to compare
+- Yes, if the interviews are held at the dispensary on a review day
 ! Ask what is going on locally before choosing when and where to go.
 
 == jobaid | Job aid

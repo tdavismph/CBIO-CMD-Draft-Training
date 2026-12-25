@@ -11,9 +11,9 @@ N: This test covers Modules 1 to 4. Each question is a short case from the field
 N: Read each case and choose the best answer.
 MCQ[1.7]: A clinic report says: "Our staff saw 9,600 patients with high blood pressure or diabetes this year. Medicine was in stock all year. Patient satisfaction was high." A visitor asks how many adults in the area have never had their blood pressure measured, and how many patients have stopped coming. Nobody knows. What does this tell you about the program?
 + It waits for patients: it counts the services it gives, but it does not know the whole population or who is missing from care
-- It is a CBIO+ program: it has trained staff, and it reports each year on the services they give
+- It is a CBIO+ program: it has trained staff and medicine, and it reports each year on every service that they give to patients
 - It is a CBIO+ program: high patient satisfaction and medicine in stock are the impact measures that the method asks for
-- It is a failing program: 9,600 patients in a year is too few, whatever else it counts
+- It is a failing program: 9,600 patients in a year is too few for a clinic with medicine in stock, whatever else it counts or reports
 ! A program that uses the CBIO method knows every household and every adult in its area. Counting patients seen is useful, but it cannot show who was missed or who dropped out.
 
 SORT[1.7]: A manager lists what her program does. Sort each item: does it belong to the CBIO method, or is it common to most programs for high blood pressure?
@@ -28,30 +28,30 @@ B: Training for health workers
 
 MCQ[2.5]: Your program measured every adult at the census and again at the end. Among adults with high blood pressure, control rose from 12 to 42 percent in two years. In the same years, a national campaign on salt ran on radio, and national surveys showed control rising from 12 to 18 percent. How should your report describe the result?
 + Control rose by 30 points, far faster than the national rise. The campaign may explain part of it. Changes in treatment and habits in our area are consistent with the program explaining more
-- The program raised control by 30 points in two years. Measuring every adult proves that the rise was the program's work
-- Control rose across the whole country in the same years. The rise was therefore caused by the campaign, and the program had no effect
-- Control rose, but nothing can be said about why. No statement about the program can be made until a randomized trial is done
+- The program raised control by 30 points in two years. Every adult was measured at both times, so there is no sampling error. That proves the whole rise was the program's work
+- Control rose across the whole country in the same years, from 12 to 18 percent. The rise in our area was therefore caused by the radio campaign, and the program had no effect of its own
+- Control rose by 30 points, but nothing can be said about why. With a national campaign in the same years, no statement about the program can be made until a randomized trial is done
 ! The area rose by 30 points and the country by 6. Part of the rise would have happened anyway. A fair report gives the rise, compares it with the national trend, names the other cause, and shows the changes in services that could explain the rest.
 
 MCQ[2.5]: A program reports that strokes in its area fell from 6 in one year to 2 in the next, among about 1,400 adults aged 35 or older. The director wants to announce that strokes fell by two thirds. What do you advise?
 + Do not announce a fraction. The numbers are too small for one year to show a trend. Report the events, review each one, and follow the count over several years
-- Announce it. A fall from 6 to 2 is a fall of two thirds, and every stroke was recorded, so the figure is exact and can be trusted
-- Announce the fraction to funders only. Give the community and the health service the numbers without the fraction
-- Stop recording strokes. With so few adults the numbers will always be too small to be of any use to the program
+- Announce it. A fall from 6 to 2 is a fall of two thirds. Every home is visited and every stroke was recorded, so the figure is exact and can be trusted
+- Announce the fraction to funders only, since they expect a result. Give the community and the health service the two numbers without the fraction
+- Stop recording strokes, and say nothing of them. With so few adults the numbers will always be too small to be of any use to the program, to the community or to the health service
 ! With so few events, the count can change a great deal from year to year by chance. Each event is still reviewed, and the count is followed over a longer period before a trend is claimed.
 
 MCQ[2.5]: A report says: "The 150 people we referred had an average upper reading of 165. Four months later their average was 152. Our home visits lowered blood pressure by 13 points." What is the main weakness?
 + The group was picked for high readings, so its average would be lower on a second measurement even with no program
-- Four months is too long between two readings
-- The upper reading cannot be averaged across people
-- One hundred and fifty people are too many to follow
+- Four months is too long between two readings, so the two averages are no longer measures of the same thing
+- The upper reading cannot be averaged across people, so a fall of 13 points in an average has no meaning
+- The readings were taken at home, and only readings taken at a clinic by a nurse can be compared over time
 ! This is regression to the mean. A fair result follows all adults with high blood pressure, or compares with a group picked in the same way.
 
 MCQ[2.6|M]: Your board asks why the project spends effort on a census and a register when a screening day every month would be simpler. Which answer uses the evidence best?
 + A census shows what share of all adults we have measured and who is missing, and the register lets us follow each person until treatment and control. A screening day cannot show these
-- A census is required by every funder and by the health service, so the project has no choice in the matter
-- Screening days never find anyone with high blood pressure, so they are of no use
-- The census costs the project nothing, because volunteers do it in their free time
+- A census is required by every funder and by the health service, so the project has no choice in the matter. A screening day would have to be approved by both, and neither of them would agree
+- A screening day never finds anyone with high blood pressure, because people who feel well do not come. Only a census finds them, so the register is the one tool that is of any use
+- A census costs the project nothing, because volunteers do it in their free time, and the register is free as well. A screening day each month needs paid nurses and a hired place
 ! Coverage needs a known population. Only a list of everyone shows who was missed and what happened to those found. The census does take effort, and the answer should not pretend it is free.
 
 MCQ[2.6|M]: A partner argues against reporting a stroke rate from a new project of 4,500 people that will run for 18 months. Which part of the partner's argument is sound?
@@ -63,58 +63,58 @@ MCQ[2.6|M]: A partner argues against reporting a stroke rate from a new project 
 
 MCQ[3.2|M]: An organization has a grant of 18 months to work with market traders who sleep in the city during the week and return to villages across three regions at weekends. It asks whether to use CBIO+. What do you advise?
 + CBIO+ fits badly here: the time is short and the population cannot be defined by where it lives. Suggest a different approach, or a settled area and a longer commitment
-- CBIO+ fits well here: traders are busy and seldom reach clinics, and the method was designed for people who are hard to reach
-- CBIO+ fits well here, on one condition: the census must be repeated every week, so that the register follows the traders as they move
-- CBIO+ fits well here, on one condition: the volunteers must be paid, so that they can travel with the traders
+- CBIO+ fits well here: traders are busy and seldom reach clinics, and the method was designed for people who are hard to reach. Begin the census at the market, where they can be found
+- CBIO+ fits well here, on one condition: the census must be repeated every week, so that the register follows the traders as they move between the city and their villages
+- CBIO+ fits well here, on one condition: the volunteers must be paid, so that they can travel with the traders at weekends and keep up the home visits in each village
 ! CBIO+ needs a defined and fairly stable population and a long commitment, or a clear plan for who carries the work on. This case has neither.
 
 MCQ[3.2|M]: A church health program has worked for twelve years in a settled, poor part of a city. Its clinic treats high blood pressure and has medicine. It has secure funds for six more years, and the district health office wants to work with it. A small survey suggests that most adults with high blood pressure there do not know it. Does CBIO+ fit?
 + Yes. The population is defined and stable, the commitment is long, funding is secure, a clinic can treat, and the health service is involved
-- No. City people move too often for any census, whatever the local facts are
-- No. CBIO+ is meant for places with no clinic, and here a clinic already treats high blood pressure
-- Only if the program first builds a hospital, so that the people found by the census have somewhere to be referred
+- No. City people move too often for any census, whatever the local facts are, and a register of a city area is always out of date within a few months
+- No. CBIO+ is meant for places with no clinic, and here a clinic already treats high blood pressure and has medicine for those who come
+- Only if the program first builds a hospital of its own, so that the many people found by the census have somewhere to be referred
 ! All four conditions are met, there is a working clinic, and many people are being missed. That is where the approach fits best.
 
 MCQ[3.2|M]: A donor offers funds to measure the blood pressure of every adult in a rural district. The only health center has had no blood pressure medicine for six months. What do you advise?
 + Solve the supply of medicine first, or as part of the project. Finding people who cannot be treated harms them and harms trust
-- Go ahead. Knowing one's blood pressure is useful even with no treatment
-- Go ahead, and train volunteers to advise people which tablets to buy in the market
-- Refuse all work in the district for good
+- Go ahead. Knowing one's blood pressure is useful even with no treatment, and the figures will show the district how great the need is
+- Go ahead, and train the volunteers to advise people with raised readings which tablets to buy in the market until the supply returns
+- Refuse the funds, and do no work in the district for good. A health center without medicine shows that the district cannot be a partner
 ! A project that finds people must be able to link them to treatment. The clinic is assessed before the census.
 
 MCQ[3.3|M]: A district health officer tells you: "Volunteers should not be measuring blood pressure. They are not nurses." Which reply is best?
 + In trials, community workers with short training measured reliably. In our design they only measure, counsel and refer; they never diagnose or advise on medicine; nurses do all blood tests; and supervisors check the technique with a checklist
-- Volunteers are as good as nurses, so the difference does not matter
-- You are right. We will ask the volunteers to guess who looks unwell and send those people to the clinic
-- The donor has already approved the design, so the question is closed
+- Volunteers are as good as nurses, so the difference does not matter. A machine gives the reading, not the person who holds it. In our design the volunteers need no checklist and no supervisor, and the nurses are free for other work
+- You are right, and we will change the design. The volunteers will not measure. We will ask them to judge by eye who looks unwell at each home visit, and to send those people to the clinic, where a nurse will take the first reading
+- The donor has already approved the design, and our national office has seen it, so the question is closed. The volunteers begin measuring next month. If the district has concerns, it may write to the donor, and we will pass the letter on
 ! The answer to this objection is evidence from trials, a clear limit on what volunteers do, and supervision. The concern is fair and deserves a full answer.
 
 MCQ[3.5|M]: Six months after the start, you visit a Leader Neighbor Trainer. She says her Leader Neighbors spend more time tapping the tablet than talking with families. She has not seen her Promoter for two months. Nobody in her Care Group knows how many of their referred neighbors reached the clinic. Which warning signs do you see, and what comes first?
 + Data collected and not used, and weak supervision. Restart the monthly meetings with the Promoter, and go through the referral list and the group's own results at every Care Group meeting
-- No warning signs. Careful recording shows a strong project, and the results will be looked at when the project ends
-- Leader Neighbors who hide behind their tablets. Warn them, and replace those whose visits do not improve within a month
-- Too little data reaching the office. Add a paper form for each visit, so that the office has more figures
+- No warning signs. Careful recording shows a strong project, and a Trainer who works without her Promoter shows a confident one. The results will all be looked at together when the project ends
+- Leader Neighbors who hide behind their tablets, and a Trainer who lets them. Warn each of them, and replace those whose visits do not improve within a month of the warning
+- Too little data reaching the office, and weak recording. Add a paper form for each visit and each referral, so that the office has more figures to send back to the Promoter
 ! Staff should spend the least time collecting data and the most time using it. No supervision and no use of results are warning signs for the manager, not faults of the volunteers.
 
 MCQ[3.7|M]: An organization has run Care Groups well for six years. It has funding for 18 months only, with a chance of more later. It wants to add work on high blood pressure with the CBIO method. Which sequence fits best, and what does it give up?
 + Care Groups first, with each volunteer listing and measuring her households at the start. It reaches households quickly with what the team knows. It gives up the full census and baseline, so it acts without the whole picture until those are added
-- Foundation first. Spend the first year on the census and the community diagnosis, and begin home visits in the last six months. It gives up nothing, because the data will be complete
-- All together, with no mentor. With short funding everything must start in the first month. It gives up nothing
-- None of the three. The CBIO method cannot be added to Care Groups that are already running
+- Foundation first, as in every CBIO project. Spend the first year on the map, the census, the baseline and the community diagnosis, and begin home visits in the last six months. It gives up nothing, because by then the data will be complete and the plan will be sound
+- All together, with no mentor. With short funding, the census, the baseline, the training and the home visits must all start in the first month. It gives up nothing, because a team that knows Care Groups can learn the CBIO method as it goes
+- None of the three. The CBIO method cannot be added to Care Groups that are already running, because their households were never chosen by a census. The organization should close its groups, and begin again in a new area when it has longer funding
 ! With short, uncertain funding and a team that knows Care Groups, starting with Care Groups reaches people soonest. The trade-off is that households outside the groups are not listed and there is no baseline for the whole population.
 
 MCQ[3.7|M]: A team new to both CBIO and Care Groups plans a census that will measure every adult in March. It plans to form Care Groups and begin home visits in March of the following year. What is the main risk?
 + People found with raised readings are referred and then left without support at home for a year, and many will stop treatment
-- The census will be out of date after one month
-- The clinic will have too few patients during the year
-- The team will forget how to use the tablets
+- The census will be out of date after one month, so every household will have to be listed and measured a second time
+- The clinic will have too few patients during the year, since nobody is referred until the home visits begin
+- The team will forget how to use the tablets and the machines, and all of its training will have to be given again
 ! High blood pressure needs treatment for life. Keep the gap between finding people and supporting them at home as short as possible.
 
 MCQ[3.7|M]: A project plans to start its census next Monday. The clinic has not yet been visited, and nobody there knows about the project. What should the coordinator do?
 + Hold the census until there is at least a place to send urgent cases and a named person at the clinic
-- Start the census, and tell people with very high readings to wait for news
-- Start the census, and let the enumerators give out tablets to urgent cases
-- Cancel the project
+- Start the census on Monday as planned, and tell people with very high readings to wait at home for news
+- Start the census on Monday, and let the enumerators give out tablets to urgent cases until the clinic is ready
+- Cancel the project, since a clinic that was not part of the plan from the start cannot be brought in later
 ! The first readings will find people who need a clinic at once. The link to the clinic comes before the first measurement, in every sequence.
 
 CALC[4.3]: A project area has 7,200 people, with 3.6 people in each household. One Leader Neighbor serves 25 households. A Care Group has 8 Leader Neighbors and one Trainer. Work out the structure. Round up at each step.
@@ -130,23 +130,23 @@ CALC[4.3]: After the census, a Leader Neighbor has 13 households on her monthly 
 
 MCQ[4.4]: Your plan gives each Leader Neighbor 26 households. In one part of the area, homes are spread along a road so that a Leader Neighbor would need an hour and a half to walk to her furthest household. What do you change?
 + Choose more Leader Neighbors in that part, each serving fewer households within about 45 minutes' walk
-- Nothing. Twenty-six households is the planning figure, so the plan is sound
-- Keep 26 households, and ask her to visit the furthest homes every second month
-- Leave that part out of the project area, and tell its families to come to the clinic
+- Nothing. Twenty-six households is the planning figure for every Leader Neighbor, so the plan is sound as it stands
+- Keep 26 households for her, and ask her to visit the furthest homes every second month in place of every month
+- Leave that part out of the project area, and tell its families to come to the clinic to be measured
 ! The number of households is not the only test. The furthest home should be about 45 minutes' walk away. Where homes are scattered, each Leader Neighbor serves fewer households.
 
 MCQ[4.4]: After the census, one Neighbor Group has 22 households with a person in care or at risk. What is the best plan?
 + Redraw the groups, adding a Leader Neighbor if needed, so that no monthly list is longer than 15
-- Visit each of the 22 every second month
-- Move 7 households to the screening list until the others improve
-- Ask the Trainer to visit the extra 7 households herself every month, for good
+- Keep the group as it is, and have the Leader Neighbor visit each of the 22 households every second month
+- Move the 7 households in least need to the screening list, until some of the others improve
+- Ask the Trainer to take the extra 7 households and to visit them herself every month, for good
 ! Every household that needs a monthly visit must get one, and a monthly list above 15 is too long for one volunteer. The structure is adjusted.
 
 MCQ[4.5|M]: A project wants every person with diabetes to have a finger-prick test at home each month. It plans to give this task to Leader Neighbors, who have had two days of training. The country's rules say only nurses may take blood. What do you advise?
 + Keep blood tests with the nurses, as the rules require, and plan the testing around what the nurses can do. Leader Neighbors can ask about signs of high and low sugar and refer
-- Give the task to the Leader Neighbors. They live closest and can reach each home
-- Give the task to community leaders. They are respected, and families will accept it from them
-- Ignore the rule for the length of the project
+- Give the task to the Leader Neighbors, with one more day of training. They live closest and can reach each home every month, and a nurse can check their results at the Care Group meeting
+- Give the task to community leaders, with the nurses' agreement. They are respected, families will accept the test from them, and the nurses can supply the strips and check the results
+- Set the rule aside for the length of the project, as a trial. If the Leader Neighbors test safely for a year, the results can be shown to the Ministry, which may then change the rule
 ! Each role has a scope of practice. A project works within the country's rules, and plans its nurse time to match.
 
 MCQ[4.5|M]: In a town project, volunteers will each lead a monthly group lesson, visit 14 households a month, measure blood pressure, use a tablet and follow referrals. The work is expected to take eight to ten hours a week. How should the role be treated?

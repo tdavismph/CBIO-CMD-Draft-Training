@@ -29,9 +29,9 @@ N: Try this first. A wrong answer costs nothing.
 A new project has funding. The manager wants to show progress quickly. In the first month she sends twelve enumerators into a crowded part of a city with tablets and blood pressure machines. They knock on doors and begin to ask who lives in each house, how old each person is, and whether they may measure blood pressure and waist. No meeting has been held with the leaders of the area. What is likely to happen?
 MCQ[6.1]: Enumerators begin a census, with measurements, and no meeting with local leaders. What is likely to happen?
 + Many households refuse or give incomplete answers, leaders feel passed over, and rumors start about why strangers are measuring people
-- Households answer fully and truthfully, because the questions are about their own health
-- Leaders are pleased that the project did not take up their time
-- Nothing changes, since a census does not depend on leaders
+- Households answer fully and truthfully, because the questions are about their own health, and leaders hear of it later and approve
+- Leaders are pleased that the project did not take up their time with meetings, and they tell every household to welcome the enumerators
+- Nothing changes for the census, since counting and measuring people in their homes depends on each household and not on its leaders
 ! A stranger who asks to list a household and to measure the people in it has not earned a yes. Families protect themselves by refusing or by giving safe answers. Leaders who were not asked feel passed over. The census is then incomplete, and the damage lasts.
 
 == teach | Why trust comes first
@@ -173,9 +173,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[6.1]: Why does trust come before the census?
 + Households answer truthfully and agree to be measured only for people they trust
-- The census is not allowed by law until trust is certified
-- Tablets cannot be used where leaders have not agreed
-- Trust makes the census cheaper to print
+- The law does not allow a census until trust has been certified by an official
+- Enumerators cannot use their tablets in an area where leaders have not agreed
+- Funders release the money for a census only when leaders have shown trust
 ! Questions about a household, and measurements of the body, are agreed to only for people a family trusts.
 
 BLANK[6.1]: Complete Kevin Kayandu's sentence.
@@ -196,57 +196,57 @@ BLANK[6.1]: What should a project ask for before each activity in a community?
 MCQ[6.1]: A man in the project area suddenly cannot speak clearly and one arm is weak. The project has no emergency service. What does this lesson advise?
 + Do what you can to help the family reach a hospital at once
 - Tell the family to wait, and raise it at the next Care Group meeting
-- Explain that the project only does prevention
+- Explain to the family that the project only does prevention
 - Measure his blood pressure three times and come back tomorrow
 ! These are warning signs of a stroke. A program that is absent when someone is in danger will not be believed, and in this project same-day referral is part of the work.
 
 MCQ[6.1]: Most program staff cannot live in the communities they serve. What practical meaning does Dr. Perry give to "live with the people"?
 + Recruit and support people who already live there, as volunteers, workers and leaders
-- Visit each community for a week once a year, and sleep in a family's home
-- Hire nurses from elsewhere, and require them to move in
-- Hold all meetings by telephone
+- Visit each community for a week once a year, and sleep in a family's home each time
+- Hire trained nurses from elsewhere, and require them to live in the community for years
+- Stay in the office, and keep in touch with each community by telephone and messages
 ! People who already live in the community are trusted, and they will still be there when the project's staff have moved on. In Ghana the Leader Neighbors are elected from among their own neighbors.
 
 MCQ[6.1]: Which action damages trust?
 + Promising free medicine that the project cannot provide
-- Listening before proposing
-- Bringing the results back to the community
-- Joining the community's own meetings
+- Listening to the leaders before proposing any plan
+- Bringing the census results back to the community
+- Joining the meetings that the community already holds
 ! A broken promise is remembered for years. Promise only what you can give.
 
 MCQ[6.1]: The Ghana census was planned to start after Ramadan. What principle does this show?
 + Trust is built at the pace and on the calendar of the community, not of the grant
-- A census can only be done in certain months of the year
-- Muslim households are left out of the census
-- Enumerators do not work in the first quarter of the year
+- A census gives true numbers only in certain months of the year, whatever the place
+- Muslim households are counted later than the others, in a separate census of their own
+- The grant's timetable decides when the census starts, and the community fits in with it
 ! Many households in the area would be fasting. Respecting the community's calendar is part of earning its trust.
 
 MCQ[6.2]: Which group is easy to forget when listing the people to meet for a project on high blood pressure?
 + Herbalists and sellers of medicines, from whom many people already buy remedies
-- The project's own enumerators
-- The funder's accountant
-- Children under five
+- The project's own enumerators, who will go from door to door for the census
+- The funder's accountant, who checks how the money for the census is spent
+- The children under five, who are the main concern of a project on child health
 ! People who already sell remedies have influence and may fear losing customers. Understand their concern before the project begins.
 
 MCQ[6.2]: What do the columns of the chart of people to meet hold?
 + Who they are, what they care about, what they may fear, and how to involve them
-- Their age, the size of their house, and their blood pressure
-- Their name, their salary and their telephone number
-- Only their name
+- Their name, their age, the size of their house, and their blood pressure
+- Who they are, what they earn, where they live, and their telephone number
+- Who they are, and nothing else, so that the list stays short and easy to read
 ! The chart helps you understand each person's concern before you speak to them.
 
 MCQ[6.2]: In what order should first contacts be made?
 + Those whose permission is needed first, then community leaders, then the community as a whole, then households
-- Households first, then leaders if a problem arises
-- The funder first, then nobody else
-- Any order, since everyone will hear in the end
+- Households first, to show quick progress, then community leaders and the district health office if a problem arises
+- The community as a whole first, in a meeting the project calls, then its leaders in private, then households
+- Any order that fits the staff's travel plans, since every leader and household will hear of the project in the end
 ! No household is visited before its leaders have agreed. Customs differ, so ask local people what order is right.
 
 MCQ[6.2]: In the Ghana project many volunteers come from Christian congregations. Why did the plan add meetings with Muslim leaders?
 + Much of the area is Muslim, and a census-based project must reach every household whatever its faith
-- Muslim leaders asked to be paid
-- The clinic is owned by a mosque
-- The law requires it for every project
+- The project planned a separate service for Muslim households, run from the mosque by its own volunteers
+- The clinic that receives the referrals is owned by a mosque, so its leaders have to approve the project first
+- The law requires every project of any kind to hold meetings with the leaders of each faith in its area
 ! Coverage must be universal, and no check or visit is tied to attending a church.
 
 == jobaid | Job aid

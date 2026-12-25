@@ -56,7 +56,7 @@
 "ok": true
 },
 {
-"t": "All 300 adults",
+"t": "All 300 adults, whether or not they have medicine",
 "ok": false
 },
 {
@@ -64,7 +64,7 @@
 "ok": false
 },
 {
-"t": "Only the women",
+"t": "Only those counted as having high blood pressure",
 "ok": false
 }
 ]
@@ -267,15 +267,15 @@
 "ok": true
 },
 {
-"t": "The result rests on 300 people, like every result in the survey",
+"t": "The result rests on 300 people, like every other result in the survey, so it is just as precise",
 "ok": false
 },
 {
-"t": "Forty percent is exact, because the tablet worked it out",
+"t": "Forty percent is exact, because the tablet worked it out from the answers without error",
 "ok": false
 },
 {
-"t": "The 270 others were wrongly left out",
+"t": "The 270 others were wrongly left out, so the survey must go back and ask them too",
 "ok": false
 }
 ]
@@ -293,15 +293,15 @@
 "ok": true
 },
 {
-"t": "The results by area will be ready next week",
+"t": "The tablet can sort the 300 interviews by Care Group area, so the results for each of the seven areas will be ready next week",
 "ok": false
 },
 {
-"t": "The survey should be repeated seven times",
+"t": "A survey of 300 has about 43 interviews in each area, and that is more than enough to give every indicator separately for each of the seven Care Group areas",
 "ok": false
 },
 {
-"t": "Results by area are forbidden",
+"t": "The Register does not record which area a person lives in, so nobody can ever work out the results for a single Care Group area",
 "ok": false
 }
 ]
@@ -355,15 +355,15 @@
 "ok": true
 },
 {
-"t": "Always the first household the pair completes",
+"t": "The first one the pair completes",
 "ok": false
 },
 {
-"t": "The household nearest to the office",
+"t": "The one nearest to the office",
 "ok": false
 },
 {
-"t": "The one that the supervisor prefers",
+"t": "The one the supervisor picks",
 "ok": false
 }
 ]
@@ -437,7 +437,7 @@
 "ok": true
 },
 {
-"t": "Everyone who lives in the area",
+"t": "Everyone who lives in the program area",
 "ok": false
 },
 {
@@ -445,7 +445,7 @@
 "ok": false
 },
 {
-"t": "The interviewers",
+"t": "All the adults interviewed, whatever the question",
 "ok": false
 }
 ]
@@ -481,15 +481,15 @@
 "ok": true
 },
 {
-"t": "Blood pressure cannot be measured in a survey",
+"t": "Blood pressure cannot be measured well during a survey interview",
 "ok": false
 },
 {
-"t": "People on treatment refuse surveys",
+"t": "People on treatment refuse surveys more often than other adults do",
 "ok": false
 },
 {
-"t": "The tablet rounds the figure",
+"t": "The tablet rounds the figure when it works out the percentage",
 "ok": false
 }
 ]
@@ -507,15 +507,15 @@
 "ok": true
 },
 {
-"t": "Missed no doses in the past 7 days",
+"t": "Missed no doses of prescribed medicine in the past 7 days",
 "ok": false
 },
 {
-"t": "Clinic visit for the condition in the past 3 months",
+"t": "Clinic visit for the diagnosed condition in the past 3 months",
 "ok": false
 },
 {
-"t": "Controlled, among those treated",
+"t": "Blood pressure under control, among the adults who are on treatment",
 "ok": false
 }
 ]
@@ -533,15 +533,15 @@
 "ok": true
 },
 {
-"t": "The number of interviewers who are free",
+"t": "The number of interviewers that the project can find and train",
 "ok": false
 },
 {
-"t": "The number of questions",
+"t": "The number of questions that every person has to answer",
 "ok": false
 },
 {
-"t": "The number of volunteers",
+"t": "The largest group that answers any one of the questions",
 "ok": false
 }
 ]
@@ -577,15 +577,15 @@
 "ok": true
 },
 {
-"t": "Interviewers are not trusted with lists",
+"t": "Interviewers are not trusted with lists of names, so the supervisor keeps each list until the morning of the interview",
 "ok": false
 },
 {
-"t": "It would take longer",
+"t": "Choosing takes time, so the pairs would finish fewer interviews in a day and the survey would cost more",
 "ok": false
 },
 {
-"t": "The funder forbids it",
+"t": "People chosen by an interviewer feel singled out, so they are more likely to refuse or to stop the interview",
 "ok": false
 }
 ]
@@ -619,15 +619,15 @@
 "ok": true
 },
 {
-"t": "Intervals are more accurate than a random draw",
+"t": "Intervals give a more accurate result than a random draw from a list",
 "ok": false
 },
 {
-"t": "The enumerators prefer it",
+"t": "The Enumerator pairs find counting households easier than using a list",
 "ok": false
 },
 {
-"t": "It makes the interviews shorter",
+"t": "It makes each interview shorter, so the census can finish much sooner",
 "ok": false
 }
 ]
@@ -645,15 +645,15 @@
 "ok": true
 },
 {
-"t": "The tablet cannot store a new number",
+"t": "The tablet cannot store a new number once the first census record has been saved",
 "ok": false
 },
 {
-"t": "The funder must approve each change",
+"t": "The funder must approve each change, and that would stop the census for weeks",
 "ok": false
 },
 {
-"t": "The census would have to start again",
+"t": "The census would have to start again from the first household of the area",
 "ok": false
 }
 ]
@@ -671,15 +671,15 @@
 "ok": true
 },
 {
-"t": "They are shorter than any other questions",
+"t": "They are shorter than any other questions, so the interview takes less time",
 "ok": false
 },
 {
-"t": "They need no translation",
+"t": "They need no translation, because every language already has them",
 "ok": false
 },
 {
-"t": "They are required by law in every country",
+"t": "They are required by law in every country that runs such surveys",
 "ok": false
 }
 ]
@@ -697,15 +697,15 @@
 "ok": true
 },
 {
-"t": "To check whether the person is telling lies, and report it",
+"t": "To find out which people are telling lies, and report their names to the supervisor",
 "ok": false
 },
 {
-"t": "To sell medicine",
+"t": "So that the clinic can be told the names of the people who are not taking their medicine",
 "ok": false
 },
 {
-"t": "Because the questions are too hard",
+"t": "Because the questions on medicine are too hard for most people to answer in an interview",
 "ok": false
 }
 ]
@@ -723,15 +723,15 @@
 "ok": true
 },
 {
-"t": "The interview is friendlier and so more accurate",
+"t": "People feel at ease with her, and so their answers are more honest and accurate",
 "ok": false
 },
 {
-"t": "Nothing changes",
+"t": "The answers stay the same, because people already know what they believe",
 "ok": false
 },
 {
-"t": "The interview becomes shorter and better",
+"t": "The interview goes faster, and the results are just as good as before",
 "ok": false
 }
 ]
@@ -749,15 +749,15 @@
 "ok": true
 },
 {
-"t": "At any time, to improve it",
+"t": "At any time in the project, to improve it. Clear questions give better answers",
 "ok": false
 },
 {
-"t": "Only at the endline",
+"t": "Only at the endline. By then the team knows which questions did not work",
 "ok": false
 },
 {
-"t": "Whenever an interviewer finds it awkward",
+"t": "Whenever an interviewer finds it awkward. She knows best how people respond",
 "ok": false
 }
 ]

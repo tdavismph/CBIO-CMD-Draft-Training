@@ -27,9 +27,9 @@ N: Try this first.
 A Trainer watches one of her Leader Neighbors at a home visit. The Leader Neighbor takes the blood pressure while the man is talking, and does not ask what makes it hard to take his medicine. When should the Trainer say so?
 MCQ[15.9]: A Leader Neighbor misses two steps at a home visit. When should her Trainer say so?
 + Afterward, in private, after first saying what went well
-- At once, in front of the family
+- At once, in front of the family, so that the visit is put right
 - At the next Care Group meeting, in front of the group
-- Never
+- Never. Correcting a volunteer only discourages her
 ! The observer does not interrupt. Correcting a Leader Neighbor in front of her neighbors costs her their respect. One exception follows in this lesson.
 
 == teach | Who observes whom
@@ -136,8 +136,8 @@ CALC[15.9]: First: 40 yes, 6 no, 4 not applicable. Second: 30 yes, 15 no, 5 not 
 MCQ[15.9]: Which of the three should be observed again after four weeks?
 + The second, at 67 percent
 - The third, at 92 percent
-- All three, every week
-- None of them
+- All three, every week for a month
+- The first, at 87 percent
 ! The Register's target for a Leader Neighbor is 70 percent. A score below it brings a repeat observation.
 CALC[15.9]: A Promoter has 28 Leader Neighbors in her four Care Groups. At their latest home visit checklist, 21 reached 70 percent or more. What percentage is that?
 ? Leader Neighbors at target = 75 ~ 0.5 | percent
@@ -185,23 +185,23 @@ BLANK[15.9]: What score does the Care Groups manual ask each worker to reach?
 
 MCQ[15.9]: Who observes the Leader Neighbors?
 + The Trainer who leads their Care Group
-- The neighbors
-- The funder's own officer
-- No one. They are volunteers
+- The neighbors whom they visit each month
+- The funder's own officer, once a year
+- No one, because they are volunteers
 ! At a home visit and at a group lesson, each at least once in six months.
 
 MCQ[15.9]: Who observes a Trainer leading her Care Group meeting?
 + The Promoter
 - Another Trainer
 - A Leader Neighbor
-- The clinic's pharmacist
+- The coordinator
 ! With the group session checklist, at least every three months.
 
 MCQ[15.9]: What does the observer do during a visit?
 + Sits to one side, answers the checklist, and does not interrupt unless someone's safety is at risk
-- Corrects each mistake kindly, as soon as it happens
-- Takes over the visit if the Leader Neighbor loses her place
-- Talks quietly with the family about the Leader Neighbor
+- Corrects each mistake kindly, as soon as it happens, so that the family is not given a wrong message
+- Takes over the visit if the Leader Neighbor loses her place, and hands it back to her near the end
+- Talks quietly with the family about the Leader Neighbor, and asks whether they are content with her
 ! Feedback comes afterward, in private.
 
 BLANK[15.9]: How does feedback begin?
@@ -211,8 +211,8 @@ BLANK[15.9]: How does feedback begin?
 MCQ[15.9]: Five of seven Leader Neighbors in a Care Group did not take the blood pressure properly. What should the Promoter look at?
 + How the Trainer takes a blood pressure herself, and how the skill was taught
 - The attitude of each of the five, and whether they should be replaced
-- The neighbors
-- Nothing. One step does not matter if the total score is high
+- The people they visit, and whether those people keep still for the reading
+- Nothing. One missed step does not matter if the total scores are at the target
 ! When nearly everyone misses the same step, the cause lies in how it was taught. The group's readings are also in doubt.
 
 MCQ[15.9]: One Leader Neighbor scores 45 percent. The other six in her group score above 80. What fits?
@@ -224,29 +224,29 @@ MCQ[15.9]: One Leader Neighbor scores 45 percent. The other six in her group sco
 
 MCQ[15.9]: A Leader Neighbor scores 92 percent, and one of the steps answered no is "asked about each warning sign". What should her Trainer conclude?
 + The score is good, and this one step must be put right before anything else
-- Nothing needs to change, since she is well above the target
-- The checklist is wrong to count that step
-- She should be observed again in six months, as usual
+- Nothing needs to change, since she is well above the target for a Leader Neighbor
+- The checklist is wrong to count that step, since no warning sign was present
+- She should be observed again in six months, as usual, and praised for the score
 ! A high score can hide one serious miss. Read the steps, not only the total.
 
 MCQ[15.9]: A Leader Neighbor has one low score, on a day when her child was ill. What should the Trainer conclude?
 + Nothing yet. One score is one day. Observe again
-- That her neighbors should choose another
-- That she is not able to make a visit
+- That her neighbors should choose another in her place
+- That she is not able to make a visit alone
 - That the checklist is too hard for her
 ! Look at two or three observations before drawing a conclusion.
 
 MCQ[15.9]: What does the Trainer decide before giving feedback?
 + Which positives to name, which steps answered no matter most, and what next step she hopes the Leader Neighbor will choose
-- How to make the Leader Neighbor feel the weight of each mistake, so that she will not repeat any of them
-- Whether to tell the neighbors and the leaders the score
-- Nothing. She reads the form aloud from top to bottom and gives the score at the end
+- How to make the Leader Neighbor feel the weight of each mistake, so that she will not repeat any of them at the next home visit
+- Whether to tell the neighbors and the leaders her score, and how to present it so that they still respect her
+- Nothing. She reads the form aloud from top to bottom, step by step, and gives the score and the target at the end
 ! Plan the feedback from the checklist.
 
 MCQ[15.9]: How is a step answered when it did not arise in the visit, for example when no blood pressure check was due?
 + Not applicable, which leaves it out of the score
-- Yes, to be kind
-- No, since it was not done
+- Yes, since nothing was done wrongly there
+- No, since the step was not done at this visit
 - It is left empty, and the checklist is not saved
 ! The score counts only the steps answered yes or no.
 

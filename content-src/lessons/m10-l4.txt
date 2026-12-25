@@ -27,9 +27,9 @@ A survey reports that 33 percent of people on treatment for high blood pressure 
 Has control improved?
 MCQ[10.6]: Control among people on treatment was 33 percent (36 answers), and later 41 percent (90 answers). Has it improved?
 + It cannot be said. With so few answers, a difference of eight points may be chance
-- Yes. 41 is more than 33, and both were measured in the same way
-- No. With so few answers, the true figure has probably fallen
-- Yes. It has improved by exactly eight points
+- Yes. 41 is more than 33, and both figures were measured in the same way by the same survey
+- No. With so few answers, the true figure has probably fallen since the start
+- Yes. It has improved by exactly eight points, and the larger second survey proves it
 ! A result from a sample is an estimate with a range around it. With 36 answers the range runs from about 20 to about 50 percent.
 
 == teach | Four numbers in every row
@@ -151,9 +151,9 @@ MCQ[10.6]: Which result in the table is the least precise?
 ! Fewer answers give a wider range. This one rests on 36 answers and is about 29 points wide.
 MCQ[10.6]: A later survey finds that 50 percent of adults add salt always or often, with a range from 44 to 56. The baseline was 63, with a range from 57 to 68. What can be said?
 + The ranges do not overlap, so the fall is very likely real
-- Nothing can be said from two surveys
-- Added salt has risen
-- The baseline figure was wrong
+- Nothing can be said, because two surveys are too few to compare
+- Adding salt has become more common since the baseline
+- The ranges overlap, so the fall may be no more than chance
 ! The later range ends at 56 and the baseline range begins at 57. A real change is still not proof of its cause.
 
 == practice | Practice: what to do with the results
@@ -211,65 +211,65 @@ BLANK[10.6]: Two results have the same percentage. One rests on 300 answers and 
 
 MCQ[10.6]: A baseline is 46 percent (range 40 to 52). A later survey gives 88 percent (range 84 to 91). What can be said?
 + The ranges do not overlap, so the change is very likely real
-- Nothing can be said from two surveys alone
-- The change is exactly 42 points, with no doubt
-- The program is proven to have caused the change
+- Nothing can be said, because two surveys alone are too few to compare
+- The change is exactly 42 points, with no doubt at all
+- The change is real, and the program is proven to have caused it
 ! A real change is not yet proof of its cause, but it is more than chance.
 
 MCQ[10.6]: The Register marks a home-visit figure that falls outside the survey's range. What does the mark tell you?
 + To look for the reason: the records may be too favorable, or the visits may reach different people from the survey
-- That the survey is wrong and should be repeated
-- That the records are wrong and should be deleted
-- Nothing. Records and surveys never agree
+- That the survey is wrong and should be repeated with a new sample, because the records cover everyone and the survey only a few
+- That the records are wrong and should be deleted, because a survey by independent interviewers is always right
+- Nothing of use: records and surveys measure in different ways, so their figures can never be expected to agree
 ! The mark shows a difference larger than chance explains. It does not show which source is right.
 
 MCQ[10.6]: An indicator is marked "lower is better". Which is one of these?
 + Always or often adds salt at the table or in cooking
-- Blood pressure measured in the past 12 months
-- Names at least two signs of a stroke
-- Controlled, among those on treatment
+- Blood pressure measured by a health worker in the past 12 months
+- Knows that too much salt can cause health problems
+- Blood pressure controlled, among those on treatment
 ! Read the name of the indicator before the number. For added salt, a high figure is bad news.
 
 MCQ[10.6]: Why compare your results with national figures with care?
 + The national survey may have measured a different age group or asked in a different way
-- National figures are always less exact than a project's own survey
+- National figures are always less exact than a project's own survey of its area
 - Local figures are always higher, because a project works where needs are greatest
 - A project is not allowed to publish its results beside the national figures
 ! A survey of adults aged 35 to 79 will find more high blood pressure than one of adults aged 18 to 69.
 
 MCQ[10.7]: Which result most clearly calls for action?
 + One in three people prescribed medicine went without it last month because of cost or an empty dispensary
-- Eighty-one in a hundred know that salt is harmful
-- A result that has no denominator
-- The highest result in the table
+- Eighty-one in a hundred adults know that too much salt can cause health problems, which is the highest result
+- A percentage that looks very poor but is reported with no denominator, so nobody knows how many people answered
+- The result that rests on the most answers, because it has the narrowest range and is the most certain of all
 ! Act where the gap is wide and the result is tied to serious harm.
 
 MCQ[10.7]: Eighty-one in a hundred know salt is harmful, and sixty-three in a hundred add it always or often. What does this show?
 + Knowledge is high and practice has not followed, so the work is on the practice and its reasons
-- People were not telling the truth about what they know
-- The survey made an error
-- Salt is not a problem here
+- People were not telling the truth about what they know, so the figure for knowledge must be set aside
+- The interviewers made an error somewhere, because the two figures cannot both be true of the same people
+- Salt is not a problem here, because most people already know the harm that it can do
 ! People may know and still not do. Teaching the harm again will change little.
 
 MCQ[10.7]: A behavior is poor and you do not know why. What is the next step?
 + Choose it for a closer study of the reasons
-- Teach it again, more often
-- Remove it from the indicators
-- Repeat the KPC next month
+- Teach it again, more often, at every home visit
+- Remove it from the project's list of indicators
+- Repeat the whole KPC survey in the next month
 ! The survey says how many, not why. Module 11 covers the studies that find the reasons.
 
 MCQ[10.7]: What is Ira Stollak's advice on studies of barriers?
 + Choose carefully, and do them from time to time, not all at the start
-- Do one for every indicator, before services begin
-- Never do them. The KPC gives the reasons
-- Leave them to the funder's own researchers
+- Do one for every poor result, before services begin, so that nothing is missed
+- Never do them. The KPC survey already gives the reasons for each result
+- Leave them to the funder's own researchers, who have the skills and the time
 ! Each study takes people, days and analysis.
 
 MCQ[10.7]: The survey shows people go without medicine, and you already know that the dispensary is out of stock. What do you need?
 + The supply, not another study
 - A larger sample next time
-- A new set of questions
-- A second, fuller census
+- A new set of KPC questions
+- A second and fuller census
 ! Study the reasons you do not know. Act on the ones you do.
 
 == jobaid | Job aid

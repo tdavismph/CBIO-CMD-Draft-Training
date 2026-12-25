@@ -30,8 +30,8 @@ What was missing?
 MCQ[9.6]: Everyone agreed that people with raised readings would be helped to reach the clinic. Six months later most have not gone. What was most likely missing?
 + A written plan that says who does what, and by when
 - Enough goodwill among those who had agreed
-- A larger meeting, with more leaders present
-- A second census, to find the people again
+- A larger meeting, with more leaders and clinic staff present
+- A second census, to find the people with raised readings
 ! Agreement is not a plan. A plan names the action, the person responsible and the date.
 
 == teach | From the meeting to a written plan
@@ -144,9 +144,9 @@ B: The date the health committee next meets to hear the Trainer's report
 ! The program's plan says what staff will do. The community's page says what the community will do. The two fit together.
 MCQ[9.6]: Which objective is written best?
 + "Measure the blood pressure of 95 percent of adults aged 35 or older in the project area by the end of month 12"
-- "Improve the health of adults in all parts of the project area by the end of the year"
-- "Care for high blood pressure will be strengthened in all Neighbor Groups during the first twelve months"
-- "Leader Neighbors should try to measure as many adults as they can, as soon as they can"
+- "Improve the health of adults aged 35 or older in all parts of the project area by the end of the first year"
+- "Care for high blood pressure will be strengthened in all Neighbor Groups during the first twelve months of visits"
+- "Leader Neighbors should try to measure as many adults aged 35 or older as they can, as soon as they are able"
 ! It begins with an action verb and carries an indicator, a target and a date.
 ORDER[9.6]: Put the manual's startup steps in order.
 1. Community mobilization
@@ -203,13 +203,13 @@ MCQ[9.6]: Which of these is a part of an implementation plan?
 + Who is responsible for each activity
 - The names of all household members
 - The blood pressure reading of each person
-- The map legend
+- The list of landmarks on the map
 ! The plan names objectives, who is reached, activities, who is responsible, the schedule, what is needed, and how progress is followed.
 MCQ[9.6]: How does the manual say an objective should be written?
 + As a sentence that begins with an action verb, with a measurable indicator and a target
-- As a single word or a short title, so that it is easy to remember
-- As a question that the team will try to answer by the end of the year
-- As a sentence without numbers or dates, so that the plan stays flexible
+- As a single word or a short title, so that staff and volunteers can easily remember it
+- As a question that the team will try to answer with the community by the end of the year
+- As a sentence without numbers or dates, so that the plan can stay flexible
 ! For example: measure the blood pressure of 95 percent of adults aged 35 or older by the end of month 12.
 BLANK[9.6]: In the manual's startup schedule, when is the first evaluation workshop held?
 ? At about ___ months. = 18
@@ -225,20 +225,20 @@ MCQ[9.6]: What happens at the annual evaluation workshop?
 ! The manual says it usually takes three to five days, and its results feed the next year's plan.
 MCQ[9.6]: Why does the Ghana work plan start its census in the middle of March and pause it at Easter?
 + The census is kept away from the fast of Ramadan and from a major holiday, when people are tired, busy or away
-- The tablets are delivered only in March
-- Blood pressure is lower in March
-- The clinic is closed in February
+- The tablets for the census are delivered only in March, and they have to be returned to the supplier at Easter
+- Blood pressure is lower in March than in other months, so readings taken then are the most accurate of the year
+- The clinic is closed in February and again at Easter, so no referrals from the census could be seen at those times
 ! Dates are chosen for local reasons. Confirm every date with the people who will do the work and with community leaders.
 MCQ[9.6]: Dr. Perry says the work plan is drawn from the resources available. What do resources include?
 + Staff, volunteers and what the community can give, as well as funds
-- Funds only: what the funder and the organization give
-- Vehicles, tablets and other equipment the project owns
-- Only those items that appear in the funder's budget
+- Funds only: what the funder and the organization are able to give
+- Vehicles, tablets and the other equipment that the project already owns
+- Whatever appears as a line in the budget agreed with the funder
 ! He stresses that resources are not just money.
 MCQ[9.7]: An objective reads: "Strengthen screening." What does it lack?
 + A measurable indicator, a target and a date
-- A longer title, and a full sentence
-- The name of the funder and partner
+- A longer title, written as a full sentence
+- The names of the funder and of the main partners
 - Nothing. Short objectives are best
 ! Rewrite it, for example: raise the share of adults aged 35 or older measured in the past 12 months from 80 to 95 percent by the end of year one.
 MCQ[9.7]: An activity on the schedule is marked "everyone" in the column for who is in charge. What is the risk?

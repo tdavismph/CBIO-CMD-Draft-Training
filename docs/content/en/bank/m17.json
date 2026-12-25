@@ -74,11 +74,11 @@
 "ok": true
 },
 {
-"t": "Who is to blame for it, and what is the penalty?",
+"t": "Who is to blame for each fault, and what is the penalty for it?",
 "ok": false
 },
 {
-"t": "How much has been spent, and who has spent it?",
+"t": "How much has been spent this month, and who has spent it?",
 "ok": false
 },
 {
@@ -128,15 +128,15 @@
 "ok": true
 },
 {
-"t": "The worker's own home and family",
+"t": "The worker's own home and family, to see how she lives",
 "ok": false
 },
 {
-"t": "The market, where families meet",
+"t": "The market, where most of the families meet each week",
 "ok": false
 },
 {
-"t": "The district office's figures",
+"t": "The district office's figures for the same month",
 "ok": false
 }
 ],
@@ -190,7 +190,7 @@
 "ok": true
 },
 {
-"t": "The field coordinator",
+"t": "The project's field coordinator",
 "ok": false
 },
 {
@@ -198,7 +198,7 @@
 "ok": false
 },
 {
-"t": "The district director",
+"t": "The Promoter, who is a nurse",
 "ok": false
 }
 ],
@@ -279,15 +279,15 @@
 "ok": true
 },
 {
-"t": "Leader Neighbors are not to be trusted with machines",
+"t": "Leader Neighbors are volunteers, and cannot be trusted with a machine for long",
 "ok": false
 },
 {
-"t": "The clinic takes every reading again in any case",
+"t": "A good score often means that a worker has learned to hide her mistakes",
 "ok": false
 },
 {
-"t": "It fills the time when no checklist is due",
+"t": "It fills the time at a visit in the months when no scored checklist is due",
 "ok": false
 }
 ],
@@ -331,7 +331,7 @@
 "ok": true
 },
 {
-"t": "She should work evenings and every weekend",
+"t": "She should work in the evenings and at every weekend",
 "ok": false
 },
 {
@@ -339,7 +339,7 @@
 "ok": false
 },
 {
-"t": "Plans never fit, so it does not matter",
+"t": "Plans never fit the month, so it does not matter",
 "ok": false
 }
 ],
@@ -366,7 +366,7 @@
 "ok": false
 },
 {
-"t": "The far workers are the best, and set the standard",
+"t": "The far workers are the best ones, and they set the standard",
 "ok": false
 },
 {
@@ -458,15 +458,15 @@
 "ok": true
 },
 {
-"t": "To make the arithmetic shorter for the supervisor",
+"t": "To make the arithmetic shorter and quicker for the supervisor",
 "ok": false
 },
 {
-"t": "So that every worker can reach 100 percent",
+"t": "So that every worker is able to reach a score of 100 percent",
 "ok": false
 },
 {
-"t": "Because the checklist counts each of them as a \"no\"",
+"t": "Because the checklist already counts each of them as a \"no\" answer",
 "ok": false
 }
 ],
@@ -489,15 +489,15 @@
 "ok": true
 },
 {
-"t": "The score is above target, so nothing needs to be said",
+"t": "The score is above target, so nothing needs to be said about that one step",
 "ok": false
 },
 {
-"t": "The checklist is wrong and should not be used",
+"t": "The checklist is wrong to give such a score, and it should not be used again",
 "ok": false
 },
 {
-"t": "She should be replaced before her next visit",
+"t": "She is careless, and must be replaced before she makes another visit",
 "ok": false
 }
 ],
@@ -543,11 +543,11 @@
 "ok": true
 },
 {
-"t": "With the score, as a percentage",
+"t": "With the score, and how far it is from the target",
 "ok": false
 },
 {
-"t": "With the most serious mistake",
+"t": "With the most serious mistake, so that it is not forgotten",
 "ok": false
 },
 {
@@ -628,11 +628,11 @@
 "ok": true
 },
 {
-"t": "The supervisor reads the list of faults once more",
+"t": "The supervisor reads the list of faults once more, so that none is forgotten",
 "ok": false
 },
 {
-"t": "She signs the checklist, and a warning if below target",
+"t": "She signs the checklist, and also a warning if she is below target",
 "ok": false
 },
 {
@@ -659,15 +659,15 @@
 "ok": true
 },
 {
-"t": "Five careless workers, who each need a warning",
+"t": "Five careless workers, who each need a warning from their Trainer",
 "ok": false
 },
 {
-"t": "A fault in the one worker who did not miss it",
+"t": "Five separate weaknesses, to be coached one worker at a time",
 "ok": false
 },
 {
-"t": "Nothing that a supervisor can act on",
+"t": "A chance result, which will most likely right itself next quarter",
 "ok": false
 }
 ],
@@ -690,15 +690,15 @@
 "ok": true
 },
 {
-"t": "Corrects each mistake at once, as it happens",
+"t": "Corrects each mistake at once, while the family is there",
 "ok": false
 },
 {
-"t": "Takes over the visit if the worker falters",
+"t": "Takes over the visit herself if the worker falters",
 "ok": false
 },
 {
-"t": "Talks with the neighbors about the worker",
+"t": "Talks quietly with the neighbors about the worker",
 "ok": false
 }
 ],
@@ -721,15 +721,15 @@
 "ok": true
 },
 {
-"t": "Whenever a step is done in the wrong order",
+"t": "Whenever a step of the checklist is left out or done in the wrong order",
 "ok": false
 },
 {
-"t": "When the visit is taking longer than planned",
+"t": "When the visit is taking much longer than planned, and other visits are waiting",
 "ok": false
 },
 {
-"t": "Never, whatever happens in the house",
+"t": "Never, whatever happens in the house, since the manual forbids any interruption",
 "ok": false
 }
 ],
@@ -756,11 +756,11 @@
 "ok": false
 },
 {
-"t": "Tells the family that the worker is being tested today",
+"t": "Tells the family that the worker is being tested today, and may make mistakes",
 "ok": false
 },
 {
-"t": "Opens the person's record and reads out the last readings",
+"t": "Opens the person's record, and reads out the last readings to the family",
 "ok": false
 }
 ],
