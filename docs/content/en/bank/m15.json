@@ -2297,5 +2297,401 @@
 "M",
 "N"
 ]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Care Group has 8 Leader Neighbors. 7 attended the meeting. What is the attendance, to the nearest whole number?",
+"why": "7 / 8 = 87.5, which rounds to 88 percent.",
+"fields": [
+{
+"label": "Attendance",
+"ans": 88.0,
+"tol": 0.6,
+"unit": "percent"
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Leader Neighbor has 12 monthly households. This month 9 are done. What percentage is that?",
+"why": "9 of 12 is 75 percent.",
+"fields": [
+{
+"label": "Monthly visits done",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Care Group held 2 meetings with 7 Leader Neighbors expected at each. 6 came to the first and 5 to the second. What is the attendance for the month, to the nearest whole number?",
+"why": "11 of 14 is 79 percent.",
+"fields": [
+{
+"label": "Attendance",
+"ans": 79.0,
+"tol": 0.6,
+"unit": "percent"
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Who records which Leader Neighbors came to a Care Group meeting?",
+"why": "Each Leader Neighbor records the attendance at her own group lesson.",
+"opts": [
+{
+"t": "The Trainer, after each meeting",
+"ok": true
+},
+{
+"t": "The nurse at the clinic",
+"ok": false
+},
+{
+"t": "The coordinator, at the office",
+"ok": false
+},
+{
+"t": "Each Leader Neighbor, for herself",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "When does a household count as done for the month?",
+"why": "A household visited in part stays on the Today list.",
+"opts": [
+{
+"t": "When every member who is due has been visited",
+"ok": true
+},
+{
+"t": "When any one member has been visited",
+"ok": false
+},
+{
+"t": "When the Leader Neighbor has passed the house",
+"ok": false
+},
+{
+"t": "When the household came to the group lesson",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.10"
+],
+"q": "Which level of attendance at Care Group meetings does the manual treat as a sign of a problem?",
+"why": "Look for the cause: the day, the place, the Trainer, or something in the community.",
+"fields": [
+{
+"pre": "Below",
+"post": "percent.",
+"ans": [
+"70"
+],
+"why": ""
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "By the manual's guide, what share of households should be reached each month, at the least?",
+"why": "In this design the guide applies to the monthly households. Screening households are visited about three times a year.",
+"opts": [
+{
+"t": "80 of every 100",
+"ok": true
+},
+{
+"t": "20 of every 100",
+"ok": false
+},
+{
+"t": "50 of every 100",
+"ok": false
+},
+{
+"t": "It does not matter",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A Care Group's total is 69 of 81 visits done. One Leader Neighbor has done 4 of 11. What does this show?",
+"why": "Read the rows as well as the columns.",
+"opts": [
+{
+"t": "A fair total can hide one Neighbor Group that has had almost nothing. Read across the rows",
+"ok": true
+},
+{
+"t": "The total is 85 percent, above the guide, and nothing more need be done",
+"ok": false
+},
+{
+"t": "The Register is wrong. No Leader Neighbor does so few",
+"ok": false
+},
+{
+"t": "Her households do not wish to take part, and should be taken off the list",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A Leader Neighbor's tablet last connected 24 days ago, and her figures are low. What is the first thing to find out?",
+"why": "Her records reach the Trainer only when her tablet connects.",
+"opts": [
+{
+"t": "Whether the work was not done, or was done and has not been sent",
+"ok": true
+},
+{
+"t": "Whether she should be replaced",
+"ok": false
+},
+{
+"t": "Whether the other Leader Neighbors are also low",
+"ok": false
+},
+{
+"t": "Nothing. Low figures speak for themselves",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A Leader Neighbor makes an emergency referral on a Tuesday. The next Care Group meeting is in nine days. How does the Trainer learn of it?",
+"why": "Urgent news does not wait for the tablet to connect.",
+"opts": [
+{
+"t": "The Leader Neighbor phones the same day",
+"ok": true
+},
+{
+"t": "From the tablet, at the next meeting",
+"ok": false
+},
+{
+"t": "From the monthly report",
+"ok": false
+},
+{
+"t": "From the clinic, if the person goes",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Why does the manual advise keeping records simple?",
+"why": "Collect only what you will use.",
+"opts": [
+{
+"t": "Extra questions take time and invite guesses",
+"ok": true
+},
+{
+"t": "Tablets hold only a few records",
+"ok": false
+},
+{
+"t": "Volunteers dislike numbers",
+"ok": false
+},
+{
+"t": "Supervisors have no time to read them",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A figure in a report is low. What does it tell the Promoter?",
+"why": "Ask in the place before deciding. Then act, and look again next month.",
+"opts": [
+{
+"t": "Where to look. She must go and ask to learn why",
+"ok": true
+},
+{
+"t": "Who is to blame",
+"ok": false
+},
+{
+"t": "That the Leader Neighbors should be replaced",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Why read the number and what it is out of, and not only the percentage?",
+"why": "Fifty percent of four is two people.",
+"opts": [
+{
+"t": "A percentage of a very small number can mislead",
+"ok": true
+},
+{
+"t": "Percentages are always wrong",
+"ok": false
+},
+{
+"t": "The number is easier to say aloud",
+"ok": false
+},
+{
+"t": "The Register does not show percentages",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Why does it help that each Leader Neighbor can see her own results?",
+"why": "Figures should go back to the people who produced them.",
+"opts": [
+{
+"t": "She can check them, and has more reason to keep her records true",
+"ok": true
+},
+{
+"t": "She can compare herself with others and win a prize",
+"ok": false
+},
+{
+"t": "It saves the Trainer from visiting her",
+"ok": false
+},
+{
+"t": "It does not help. Results are for supervisors",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
 }
 ]

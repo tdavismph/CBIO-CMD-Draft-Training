@@ -1,0 +1,972 @@
+{
+"id": "m15-l7",
+"comps": [
+"15.10"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 14 (the Care Group register and the neighbor group register; keeping registers simple) and Lesson 15 (the monthly reports of the promoter, supervisor and coordinator; the calculations for attendance). Lesson 3 (at least 80 of 100 households reached each month; attendance below 70 percent as a sign of a problem).",
+"CMD Register, build 0.64, and the CMD Register Training, lessons 2.8, 2.12, 3.1, 4.3, 4.4 and 4.5: the Leader Neighbor's Group lesson page and My results; the Trainer's My Care Group page (the table of Leader Neighbors; recording a Care Group meeting; tablet last connected, shown in amber after 16 days); the Promoter's Quality page; Reports, section 8, \"Work done\"; Care Groups compared; the rule that a household counts as done only when every member who is due has been visited.",
+"Lessons m13-l1 (events, deaths and moves), m14-l2 (finding who is being missed), m15-l6 and m18-l2 of this course."
+],
+"unverified": [
+"The manual was read through a reading tool, in parts and in paraphrase. Its paper registers use marks for attended, absent and seen at home, and letters for births and deaths. This lesson describes them in one paragraph for programs without tablets.",
+"The Register sets no target for attendance at meetings or for monthly visits done. This lesson uses the manual's two marks (attendance below 70 percent, and at least 80 of 100 households reached each month) as guides. For review by the project lead.",
+"The tables in this lesson follow the columns of the Register's pages. Their figures are invented.",
+"The advice for a lost or broken tablet (visit priority households with the Trainer or a neighboring Leader Neighbor until it is replaced) is the course's own.",
+"The four questions for reading a report (who came, who was reached, what happened, how well) were written for this course."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"The records a Care Group program keeps",
+"Who records what, and where it shows",
+"Attendance and visits done",
+"Finding the problem in the figures"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. A Care Group program promises to reach every household on its list, every month. Its records are how it knows whether it does.\nIn many programs the records are two paper registers and a monthly report. In the Ghana project they are kept on tablets, in the CMD Register. The Leader Neighbor (Care Group Volunteer) records her visits and her group lesson. The Leader Neighbor Trainer (Care Group Promoter) records each Care Group meeting. The Register adds them up.\nIn this lesson you will see what is recorded and by whom, read a Trainer's table and a Promoter's report, work out attendance and visits done, and find where a program is slipping.\nThe manual gives one warning before all else. Keep records simple. Every added question takes time from the visit, and tempts tired people to fill it with guesses.",
+"links": [
+{
+"t": "Open the CMD Register Training",
+"u": "https://tdavismph.github.io/CMD-Register-Training/"
+}
+]
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "7 Leader Neighbors. 5 attended. What is the attendance?",
+"why": "5 divided by 7, times 100, is 71 percent.",
+"fields": [
+{
+"label": "Attendance",
+"ans": 71.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA Care Group has 7 Leader Neighbors. Five came to the meeting. What is the attendance, to the nearest whole number?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Four things to know each month",
+"points": [
+"Each fact is recorded once, by the person who saw it",
+"The totals are worked out, not filled in"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Who came? Attendance at Care Group meetings and at group lessons ; Who was reached? Monthly visits done, and screening up to date ; What happened? Referrals, events, deaths and moves ; How well? Checklist scores"
+]
+},
+"table": [
+[
+"Question",
+"What is recorded",
+"Who records it"
+],
+[
+"Who came?",
+"Leader Neighbors at each Care Group meeting",
+"The Trainer"
+],
+[
+"Who came?",
+"People in care at each Neighbor Group lesson",
+"The Leader Neighbor"
+],
+[
+"Who was reached?",
+"Each home visit, person by person",
+"The Leader Neighbor"
+],
+[
+"What happened?",
+"Referrals, events, deaths, moves",
+"The Leader Neighbor, and the clinic for the result of a referral"
+],
+[
+"How well?",
+"The two checklists",
+"The Trainer and the Promoter"
+]
+],
+"nar": "A Care Group program needs to know four things every month.\nWho came? There are two kinds of meeting, so there are two attendances. The Trainer records which Leader Neighbors came to each Care Group meeting. Each Leader Neighbor records which of her people in care came to the month's lesson, and who came with them.\nWho was reached? Each home visit is recorded as it is made, person by person. From these the Register counts the monthly visits done and the screening households that are up to date.\nWhat happened? Referrals made and their results. Events such as a stroke, a death or a move, which you studied in Module 13.\nHow well? The scores of the two checklists from the last lesson.\nTwo things about this are worth noticing.\nEach fact is recorded once, by the person who saw it. The Leader Neighbor does not fill in a second form about her visits. The Trainer does not copy her Leader Neighbors' figures into a report.\nAnd the totals are worked out by the Register. In a program on paper, a worker adds up her registers each month and writes a report, and her supervisor adds up the reports. Every sum is a chance for a mistake. Here nobody adds anything. The figures are as good as the records beneath them, and no better.\nA program without tablets keeps the same four things on paper. The manual's Care Group register has a line for each volunteer and a column for each lesson, with a mark for attended, absent or seen at home. Each volunteer has a similar register for her neighbors, or reports aloud."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The Trainer's table",
+"points": [
+"One row for each Leader Neighbor",
+"\"Done\" means every member who is due has been visited",
+"Read across the rows as well as down the columns"
+],
+"visual": {
+"type": "icon",
+"args": [
+"register"
+]
+},
+"table": [
+[
+"Care Group 3, March",
+"Monthly visits done",
+"Group lesson held",
+"People in care at the lesson",
+"Care Group meetings attended"
+],
+[
+"A",
+"12 of 12",
+"Yes",
+"10 of 12",
+"2 of 2"
+],
+[
+"B",
+"11 of 11",
+"Yes",
+"9 of 11",
+"2 of 2"
+],
+[
+"C",
+"9 of 12",
+"Yes",
+"6 of 12",
+"2 of 2"
+],
+[
+"D",
+"12 of 13",
+"Yes",
+"11 of 13",
+"1 of 2"
+],
+[
+"E",
+"4 of 11",
+"No",
+"0 of 11",
+"0 of 2"
+],
+[
+"F",
+"10 of 10",
+"Yes",
+"8 of 10",
+"2 of 2"
+],
+[
+"G",
+"11 of 12",
+"Yes",
+"10 of 12",
+"2 of 2"
+],
+[
+"All",
+"69 of 81",
+"6 of 7",
+"54 of 81",
+"11 of 14"
+]
+],
+"nar": "The Trainer has a page called My Care Group. Its main table has one row for each of her Leader Neighbors. The table here shows four of its columns, for a Care Group of seven.\nMonthly visits done. Of the households with a person in care or at risk, how many has she visited this month? A household counts as done only when every member who is due has been visited. If she saw the husband and the wife was out, the household is not done, and it stays on her Today list.\nGroup lesson held. Has she taught the month's lesson to her Neighbor Group?\nPeople in care at the lesson. How many of them came? The Register calls them patients.\nCare Group meetings attended. Of the two meetings this month, how many did she come to?\nThe page has more columns: screening households up to date, open referrals, the latest checklist scores, and when her tablet last connected.\nNow read the table. Down the columns first. Visits done: sixty-nine of eighty-one. Lessons held: six of seven. Attendance at lessons: fifty-four of eighty-one. Meetings attended: eleven of fourteen.\nThen across the rows. Six of the seven are doing most of their visits. E has done four of eleven, held no lesson, and come to neither meeting. The totals for the group look fair. The row for E shows eleven households that have had almost nothing this month.\nThat is the first skill of reading a table like this. A good total can hide one Leader Neighbor, and behind her a whole Neighbor Group.\nC is different. She comes to every meeting and holds her lesson, and half her people in care do not come to it. That is another kind of question."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What the tablet has not yet sent",
+"points": [
+"A low figure may mean work not done, or work not yet sent",
+"Check the column \"Tablet last connected\" first",
+"A Leader Neighbor sees her own results"
+],
+"visual": {
+"type": "steps",
+"args": [
+"A Leader Neighbor records on her own tablet ; The record reaches the Trainer when the tablet connects ; The Trainer brings a connection to each Care Group meeting ; More than 16 days without connecting: shown in amber ; Urgent news goes by phone"
+]
+},
+"nar": "Before you conclude anything about E, look at one more column: tablet last connected.\nA Leader Neighbor records on her own tablet. Her records reach the Trainer and the Promoter (nurse supervisor) only when the tablet connects. In Ghana the Trainer carries a small router to each Care Group meeting, and the tablets connect there.\nSo a Leader Neighbor who has missed two meetings may have made every visit, and the Register does not know it yet. A tablet that last connected more than sixteen days ago is shown in amber. It has missed a meeting.\nA low figure, then, can mean two things. The work was not done. Or the work was done and has not been sent. The Trainer finds out which by calling her, or going to see her.\nFor the same reason, urgent news does not wait for the tablet. If a Leader Neighbor has an emergency referral, or a person whose medicine is out of stock, she phones her Trainer, and the Trainer phones the Promoter the same day.\nThe records also flow the other way. Each Leader Neighbor has a page called My results, with her own figures: how many of her adults have been checked, how many referrals are open, and her checklist scores. A worker who can see her own numbers has less reason to fear them, and more reason to keep them true.\nThat matters. A Leader Neighbor must feel able to say, \"I did not reach three households this month\", without shame. If only good news is welcome, only good news will be recorded."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "The Promoter's report",
+"points": [
+"Each row gives a number and what it is out of",
+"The Area box narrows the report to one Care Group",
+"Figures go up. Questions and help come down"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Work done, March",
+"Care Group 3",
+"Care Group 5"
+],
+[
+"Monthly home visits done",
+"69 of 81",
+"50 of 84"
+],
+[
+"Group lessons held",
+"6 of 7",
+"7 of 7"
+],
+[
+"People in care at group lessons",
+"54 of 81",
+"61 of 84"
+],
+[
+"Care Group meetings held (two expected)",
+"2 of 2",
+"1 of 2"
+],
+[
+"Leader Neighbors at Care Group meetings",
+"11 of 14",
+"4 of 7"
+],
+[
+"Referrals seen at the facility",
+"9 of 11",
+"3 of 10"
+]
+],
+"nar": "The Promoter sees the same figures for all her Care Groups. In the Register's Reports, the section called Work done has a line for each: monthly home visits done, screening households up to date, group lessons held, attendance at group lessons, Care Group meetings held, and Leader Neighbors' attendance at them. A page called Care Groups compared shows one bar for each Care Group on each measure, with the lowest in red.\nEach row gives a number and what it is out of, and then the percentage. Read all three. Fifty percent of four is two people.\nThis course suggests four questions for reading any such report. Who came? Who was reached? What happened? How well?\nTake the table, for two Care Groups.\nWho came? Care Group 3 held both its meetings, with eleven of fourteen attendances. Care Group 5 held one meeting of two, and four of seven came.\nWho was reached? Care Group 3 did sixty-nine of eighty-one monthly visits. Care Group 5 did fifty of eighty-four.\nWhat happened? In Care Group 3, nine of eleven people referred have been seen at the facility. In Care Group 5, three of ten.\nEvery line says the same thing about Care Group 5. And the second Care Group meeting of the month is the one where open referrals are gone through. It was not held."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Working out the figures",
+"points": [
+"Attendance below 70 percent: look for the cause",
+"Monthly households: at least 80 of every 100 visited each month"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Attended or done, divided by expected, times 100"
+]
+},
+"table": [
+[
+"",
+"Care Group 5"
+],
+[
+"Monthly home visits done",
+"50 / 84 = 60 percent"
+],
+[
+"People in care at group lessons",
+"61 / 84 = 73 percent"
+],
+[
+"Leader Neighbors at the meeting held",
+"4 / 7 = 57 percent"
+],
+[
+"Referrals seen at the facility",
+"3 / 10 = 30 percent"
+]
+],
+"nar": "The arithmetic is the same each time. Divide those who attended, or the visits done, by the number expected, and multiply by a hundred. The Register does this for you. You should still be able to check it, and to do it on paper when a tablet is not at hand.\nFor Care Group 5, monthly visits done were fifty of eighty-four: sixty percent. Attendance of people in care at lessons was sixty-one of eighty-four: seventy-three percent. Attendance of Leader Neighbors at the one meeting held was four of seven: fifty-seven percent.\nThe Register sets no target for these lines. The Care Groups manual gives two marks that serve as guides.\nAttendance at Care Group meetings below seventy percent is a sign of a problem. Care Group 5 is at fifty-seven.\nAt least eighty of every hundred households should be reached each month. Among its monthly households, Care Group 5 is at sixty.\nAlways look at what a figure is divided by. Monthly visits are divided by the households that are due this month. If people who have moved away are still on the list, the figure will look worse than it is. If households with a newly raised reading have not been moved to the monthly list, it will look better than it is. The Register keeps these lists itself, from what is recorded. So the list is only as true as the records of moves, deaths and readings."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "From the figures to the cause",
+"points": [
+"A figure shows where to look. It does not say why",
+"Ask, in the place, before deciding",
+"Then act, and look again next month"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Low attendance in one Care Group: the day, the place, the Trainer, something in the community? ; One Leader Neighbor absent twice: visit her ; Few visits done by one Leader Neighbor: too many households, a faulty tablet, or discouraged? ; Few people at one group lesson: the hour, the place, or how it is taught? ; Referrals not seen: what is stopping people at the clinic door?"
+]
+},
+"nar": "A figure shows where to look. It does not tell you why. As in Module 18, you must go and ask.\nLow attendance in one Care Group. Has the meeting day begun to clash with the market? Is the place too far for some? Has the Trainer been late or absent herself? Has something happened in the community?\nOne Leader Neighbor absent twice. Visit her at home. She may be ill, or have found paid work. Her tablet or her blood pressure machine may have failed. She may wish to stop and not know how to say so.\nFew visits done by one Leader Neighbor. Does she have too many monthly households? You saw in Module 14 that more than fifteen will not fit in her hours. Are people out when she calls?\nFew people in care at one group lesson. Is it held at an hour when people are at work? Is the place hard to reach for someone who has had a stroke? Or is the lesson a lecture? The checklist for a group lesson will show that.\nReferrals not seen at the facility. This is not about the Leader Neighbors alone. What happens when people arrive at the clinic? Module 16 takes this up.\nIn the case of Care Group 5, the Promoter went to see. The Trainer had been unwell for five weeks and had told no one. One meeting had not been held, the tablets had not connected, and the open referrals had not been gone through. The Promoter led the next two meetings herself, and the coordinator arranged for a Trainer from a neighboring group to cover. Two months later the visits done were above eighty percent.\nThen give the figures back. Show each Care Group its own attendance and visits at its meeting, as you learned to do in Module 18."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: read the Trainer's table",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "How many attendances at Care Group meetings were there this month, out of 14, and what is the attendance to the nearest whole number?",
+"why": "2 + 0 + 2 + 2 + 2 + 1 + 2 = 11. 11 of 14 is 79 percent.",
+"fields": [
+{
+"label": "Attendances",
+"ans": 11.0,
+"tol": 0.0,
+"unit": "of 14"
+},
+{
+"label": "Attendance",
+"ans": 79.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "B shows 2 of 11 visits done. What should the Trainer do first?",
+"why": "A low figure can mean work not done, or work not yet sent. Find out which, and find out why she has missed two meetings.",
+"opts": [
+{
+"t": "Phone or visit her. Her tablet has not connected for 31 days, so her visits may not have been sent",
+"ok": true
+},
+{
+"t": "Report her to the Promoter as not working",
+"ok": false
+},
+{
+"t": "Ask her Neighbor Group to choose another Leader Neighbor",
+"ok": false
+},
+{
+"t": "Nothing. The figure will correct itself",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "C has done every visit and attended every meeting, and only 4 of her 12 people in care came to her lesson. What should the Trainer look at?",
+"why": "She is working. The lesson is not drawing people. Ask them why, and watch one.",
+"opts": [
+{
+"t": "When and where the lesson is held, and how she teaches it. Observe it with the checklist",
+"ok": true
+},
+{
+"t": "Her blood pressure readings, since they are probably wrong as well",
+"ok": false
+},
+{
+"t": "Nothing. Home visits matter, and lessons do not",
+"ok": false
+},
+{
+"t": "Whether the eight people who stayed away should be removed from her list",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"register"
+]
+},
+"table": [
+[
+"Care Group 6, May",
+"Monthly visits done",
+"People in care at the lesson",
+"Care Group meetings attended",
+"Tablet last connected"
+],
+[
+"A",
+"11 of 12",
+"10 of 12",
+"2 of 2",
+"3 days ago"
+],
+[
+"B",
+"2 of 11",
+"9 of 11",
+"0 of 2",
+"31 days ago"
+],
+[
+"C",
+"12 of 12",
+"4 of 12",
+"2 of 2",
+"3 days ago"
+],
+[
+"D",
+"10 of 13",
+"11 of 13",
+"2 of 2",
+"3 days ago"
+],
+[
+"E",
+"12 of 12",
+"10 of 12",
+"2 of 2",
+"3 days ago"
+],
+[
+"F",
+"9 of 10",
+"8 of 10",
+"1 of 2",
+"17 days ago"
+],
+[
+"G",
+"10 of 10",
+"9 of 10",
+"2 of 2",
+"3 days ago"
+]
+],
+"nar": "Here is part of a Trainer's table for Care Group 6. Answer the questions."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: read the report",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "Work out the monthly home visits done for each Care Group, to the nearest whole number.",
+"why": "72 / 80 = 90 percent. 49 / 82 = 60 percent.",
+"fields": [
+{
+"label": "Care Group 1",
+"ans": 90.0,
+"tol": 0.5,
+"unit": "percent"
+},
+{
+"label": "Care Group 2",
+"ans": 60.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "In Care Group 2 nearly every Leader Neighbor attends, and the lessons are well attended, yet only 60 percent of monthly visits are done. What should the Promoter look at first?",
+"why": "The meetings are working and the visits are not arriving. Some Leader Neighbors may have too many monthly households, or visits may be counted as not done because one member of the household is still due.",
+"opts": [
+{
+"t": "The Trainer's table, row by row: whether one or two Leader Neighbors have done few visits, or all are a little behind, and how many monthly households each has",
+"ok": true
+},
+{
+"t": "The attendance at Care Group meetings, since that is always the cause",
+"ok": false
+},
+{
+"t": "The number of deaths recorded in the Care Group this month",
+"ok": false
+},
+{
+"t": "The spelling of names in the list of households",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A Leader Neighbor's record shows every visit done on the first two days of every month, each with a reading of exactly 130 over 80. What should her Trainer do?",
+"why": "Records with no variation at all are unusual. Check with care, and without accusing. She may need help with the machine, or with reporting honestly.",
+"opts": [
+{
+"t": "Go with her on her visits, and ask a few households, kindly, when they were last seen",
+"ok": true
+},
+{
+"t": "Praise her before the group as its best Leader Neighbor",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "Report her to the leaders for false records, and ask for a new Leader Neighbor to be chosen",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Work done, June",
+"Care Group 1",
+"Care Group 2"
+],
+[
+"Monthly home visits done",
+"72 of 80",
+"49 of 82"
+],
+[
+"People in care at group lessons",
+"66 of 80",
+"68 of 82"
+],
+[
+"Care Group meetings held",
+"2 of 2",
+"2 of 2"
+],
+[
+"Leader Neighbors at Care Group meetings",
+"13 of 14",
+"13 of 14"
+]
+],
+"nar": "Here is part of a Promoter's report. Work out the figures and find the problem."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a Leader Neighbor says she is afraid to show how few visits she made?",
+"a": "Thank her for saying it. Say in the Care Group that a true low figure is worth more than a false high one. Then help: look at her list with her, and go with her to the households she finds hardest."
+},
+{
+"q": "What if a tablet is lost or broken?",
+"a": "She tells her Trainer the same day. Records that had already been sent are safe. Until a tablet is replaced she visits her priority households with her Trainer or a neighboring Leader Neighbor, so that no one in care goes unseen."
+},
+{
+"q": "What if supervisors ask for ten more questions in the visit?",
+"a": "Ask what decision each question would serve. If no one can say, do not add it. Extra questions lengthen the visit and invite guesses."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Care Group has 8 Leader Neighbors. 7 attended the meeting. What is the attendance, to the nearest whole number?",
+"why": "7 / 8 = 87.5, which rounds to 88 percent.",
+"fields": [
+{
+"label": "Attendance",
+"ans": 88.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Leader Neighbor has 12 monthly households. This month 9 are done. What percentage is that?",
+"why": "9 of 12 is 75 percent.",
+"fields": [
+{
+"label": "Monthly visits done",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Care Group held 2 meetings with 7 Leader Neighbors expected at each. 6 came to the first and 5 to the second. What is the attendance for the month, to the nearest whole number?",
+"why": "11 of 14 is 79 percent.",
+"fields": [
+{
+"label": "Attendance",
+"ans": 79.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Who records which Leader Neighbors came to a Care Group meeting?",
+"why": "Each Leader Neighbor records the attendance at her own group lesson.",
+"opts": [
+{
+"t": "The Trainer, after each meeting",
+"ok": true
+},
+{
+"t": "The nurse at the clinic",
+"ok": false
+},
+{
+"t": "The coordinator, at the office",
+"ok": false
+},
+{
+"t": "Each Leader Neighbor, for herself",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "When does a household count as done for the month?",
+"why": "A household visited in part stays on the Today list.",
+"opts": [
+{
+"t": "When every member who is due has been visited",
+"ok": true
+},
+{
+"t": "When any one member has been visited",
+"ok": false
+},
+{
+"t": "When the Leader Neighbor has passed the house",
+"ok": false
+},
+{
+"t": "When the household came to the group lesson",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.10"
+],
+"q": "Which level of attendance at Care Group meetings does the manual treat as a sign of a problem?",
+"why": "Look for the cause: the day, the place, the Trainer, or something in the community.",
+"fields": [
+{
+"pre": "Below",
+"post": "percent.",
+"ans": [
+"70"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "By the manual's guide, what share of households should be reached each month, at the least?",
+"why": "In this design the guide applies to the monthly households. Screening households are visited about three times a year.",
+"opts": [
+{
+"t": "80 of every 100",
+"ok": true
+},
+{
+"t": "20 of every 100",
+"ok": false
+},
+{
+"t": "50 of every 100",
+"ok": false
+},
+{
+"t": "It does not matter",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A Care Group's total is 69 of 81 visits done. One Leader Neighbor has done 4 of 11. What does this show?",
+"why": "Read the rows as well as the columns.",
+"opts": [
+{
+"t": "A fair total can hide one Neighbor Group that has had almost nothing. Read across the rows",
+"ok": true
+},
+{
+"t": "The total is 85 percent, above the guide, and nothing more need be done",
+"ok": false
+},
+{
+"t": "The Register is wrong. No Leader Neighbor does so few",
+"ok": false
+},
+{
+"t": "Her households do not wish to take part, and should be taken off the list",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A Leader Neighbor's tablet last connected 24 days ago, and her figures are low. What is the first thing to find out?",
+"why": "Her records reach the Trainer only when her tablet connects.",
+"opts": [
+{
+"t": "Whether the work was not done, or was done and has not been sent",
+"ok": true
+},
+{
+"t": "Whether she should be replaced",
+"ok": false
+},
+{
+"t": "Whether the other Leader Neighbors are also low",
+"ok": false
+},
+{
+"t": "Nothing. Low figures speak for themselves",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A Leader Neighbor makes an emergency referral on a Tuesday. The next Care Group meeting is in nine days. How does the Trainer learn of it?",
+"why": "Urgent news does not wait for the tablet to connect.",
+"opts": [
+{
+"t": "The Leader Neighbor phones the same day",
+"ok": true
+},
+{
+"t": "From the tablet, at the next meeting",
+"ok": false
+},
+{
+"t": "From the monthly report",
+"ok": false
+},
+{
+"t": "From the clinic, if the person goes",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Why does the manual advise keeping records simple?",
+"why": "Collect only what you will use.",
+"opts": [
+{
+"t": "Extra questions take time and invite guesses",
+"ok": true
+},
+{
+"t": "Tablets hold only a few records",
+"ok": false
+},
+{
+"t": "Volunteers dislike numbers",
+"ok": false
+},
+{
+"t": "Supervisors have no time to read them",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A figure in a report is low. What does it tell the Promoter?",
+"why": "Ask in the place before deciding. Then act, and look again next month.",
+"opts": [
+{
+"t": "Where to look. She must go and ask to learn why",
+"ok": true
+},
+{
+"t": "Who is to blame",
+"ok": false
+},
+{
+"t": "That the Leader Neighbors should be replaced",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Why read the number and what it is out of, and not only the percentage?",
+"why": "Fifty percent of four is two people.",
+"opts": [
+{
+"t": "A percentage of a very small number can mislead",
+"ok": true
+},
+{
+"t": "Percentages are always wrong",
+"ok": false
+},
+{
+"t": "The number is easier to say aloud",
+"ok": false
+},
+{
+"t": "The Register does not show percentages",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Why does it help that each Leader Neighbor can see her own results?",
+"why": "Figures should go back to the people who produced them.",
+"opts": [
+{
+"t": "She can check them, and has more reason to keep her records true",
+"ok": true
+},
+{
+"t": "She can compare herself with others and win a prize",
+"ok": false
+},
+{
+"t": "It saves the Trainer from visiting her",
+"ok": false
+},
+{
+"t": "It does not help. Results are for supervisors",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 15 has the four questions for reading a report, the calculations, and the columns of the Trainer's table.\nIn the last lesson of this module you will look at what helps Care Groups go on after a project ends."
+}
+],
+"module": 15,
+"title": "Registers and reports",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1857
+}
