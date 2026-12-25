@@ -1,0 +1,864 @@
+{
+"id": "m13-l3",
+"comps": [
+"13.5",
+"13.6",
+"13.7"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, \"Verbal autopsies\" (pp. 64 to 67): the two tasks of the interview (probable cause, and the blockage on \"the road to survival\"); the interview held between one week and one month after a death; who is interviewed; the interviewer's manner (gentle, taking time, offering no judgments); the recommendation of a trained person without ongoing contact with the family; review by a supervisor or physician; the workshop at which deaths are analyzed.",
+"Curamericas Child Verbal Autopsy Form and Maternal Verbal Autopsy Form (CBIO Library): the family's own account first; the timed questions on recognizing the problem, deciding to seek care, reaching a facility and receiving care.",
+"CBIO Lecture Transcripts, Lecture 12, 13:35 to 15:13 (Henry Perry): local programs' own verbal autopsies; no method is perfect. Lecture 15, 08:00 (Guatemala): a verbal autopsy for every death.",
+"CMD Register, build 0.64: each person's record of readings, medicine questions, referrals and clinic visits; the referral list reviewed at Care Group meetings; the household emergency plan page; stroke signs that pass treated as an emergency; Reports, section 7."
+],
+"unverified": [
+"The review interview taught in this lesson is the course's own proposal. It is not a tool of the Ghana project, it is not in the CMD Register, and no form for it exists. It adapts the manual's verbal autopsy for children and mothers to adults with high blood pressure or diabetes. It needs review by the project lead, by Ira Stollak and by a clinician before it is used.",
+"The lesson divides what is learned into a \"long road\" (was the condition found, confirmed, treated and kept under treatment) and a \"short road\" (the four delays on the day). The four delays come from the Curamericas forms. The long road is the care cascade of Module 8 applied to one person. The division is the course's own.",
+"The lesson does not try to assign a medical cause of death. The World Health Organization publishes verbal autopsy questionnaires for adult deaths, which were not read in this run. The lesson says only that they exist, that they need trained analysts, and that this course does not teach them.",
+"The choice of which events are reviewed (every death of a person in care or at risk, and every stroke and heart attack) and of who asks (a Promoter, with the Trainer) is the course's suggestion. The 2005 manual recommends a trained person without ongoing contact with the family.",
+"The advice that a stroke should reach hospital as fast as possible is general clinical teaching. No time limit is given because none was taken from a source. For clinical review.",
+"The case of the man called Yaw is invented for teaching."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"What a review after a death or a stroke is for",
+"Which events, when, and who asks",
+"The long road and the short road",
+"From one family's story to a change in the work"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. This lesson is about what a program does after a person it follows has died, or has had a stroke or a heart attack.\nIn programs for mothers and children, CBIO uses a verbal autopsy. This is an interview with the family, held some days after a death. Its purpose is to learn the likely cause, and what happened on the way to care. The word autopsy usually means a medical examination of a body. A verbal autopsy involves no examination. It is a conversation.\nThis course proposes the same kind of conversation for a project on high blood pressure and diabetes. We call it a review interview. You should know at the start that it is a proposal. The Ghana project has no such form, and the CMD Register does not hold one. Your project must decide whether and how to use it, with clinical advice.\nThis is a sober subject. Take it at your own pace."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "A man on the monthly list dies of a stroke. A worker says: \"He stopped his tablets. It was his own fault.\" What has the project learned?",
+"why": "Blame ends the inquiry. The questions that matter are why he stopped, whether anyone knew, and how many hours passed before he reached a hospital.",
+"opts": [
+{
+"t": "Nothing yet. It does not know why he stopped, or what happened on the day, so the next person will be lost in the same way",
+"ok": true
+},
+{
+"t": "Everything it needs. The cause is known",
+"ok": false
+},
+{
+"t": "That the Leader Neighbor should be replaced",
+"ok": false
+},
+{
+"t": "That home visits do not work",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA man on a Leader Neighbor's monthly list dies of a stroke. At the next Care Group meeting, someone says: \"He stopped his tablets in June. It was his own fault.\" The meeting moves on.\nWhat has the project learned?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What the review is for",
+"points": [
+"Two findings: the long road, and the short road",
+"The purpose is to prevent, never to blame",
+"Each review feeds a meeting where patterns are seen"
+],
+"visual": {
+"type": "steps",
+"args": [
+"To find where the person was lost on the way to control ; To find the delays on the day of the event ; To act, so that the next person is not lost at the same place"
+]
+},
+"nar": "The 2005 manual gives the verbal autopsy two tasks. The first is to establish the probable cause of death. The second is to find what the manual calls the blockage on the road to survival. A sick child must travel a road: someone sees the danger, someone decides to seek help, the family reaches care, and the care is given. A child can be stopped at any of these points.\nFor an adult with high blood pressure or diabetes, the road is longer, and this course divides it in two.\nThe long road runs for months or years before the event. Was the condition ever found? Was it confirmed at a clinic? Did treatment begin? Did the person stay on it? Was the blood pressure under control? This is the care cascade of Module 8, for one person.\nThe short road is the day of the event itself. Did the family recognize the signs? Did they decide to go? Did they reach a hospital? Was care given there?\nA person can be lost on either road. The review looks at both.\nThis review does not try to establish a medical cause of death. The family's report, and the hospital's paper where there is one, are recorded as they are. The World Health Organization publishes questionnaires for assigning the cause of adult deaths from a family's account. They need trained analysts, and this course does not teach them.\nA third purpose follows from the first two: to act. The manual says that by understanding what contributed to a death, staff can design ways to keep the same blockage from stopping the next person.\nOne thing a review is never for is blame. It does not ask who was at fault. Families and health workers must both be able to trust that."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Which events, and why all of them",
+"points": [
+"Every death of a person in care or at risk",
+"Every stroke and every heart attack, whether the person lived or died",
+"All of them, not a selection"
+],
+"visual": {
+"type": "icon",
+"args": [
+"heart ; family"
+]
+},
+"nar": "Which events are followed by a review?\nThe manual names all deaths of children under five and all deaths of women in pregnancy and childbirth, and says that a project may set other groups on the strength of its own findings.\nThis course suggests two groups for a project like Ghana's. The first is every death of a person who was in care or at risk, from any illness. The second is every stroke and every heart attack, whether the person lived or died.\nA death from an injury needs no interview. Its record is enough.\nThe word that matters is all. Why not choose a few, to save time? This course sees three reasons.\nA selection gives a false picture. If reviews are held only where the family is easy to talk to, the hardest stories are left out, and those are often the ones with the most to teach.\nThe numbers are small. A project the size of Ghana's may see one or two such events in a month. Each one is needed to see a pattern.\nAnd every family is treated alike. No family is left to wonder why it was chosen, or why it was passed over.\nA stroke that the person survives is as valuable to review as a death, and in one way more so. The person can tell the story."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Before the visit: read the record",
+"points": [
+"A census-based project already knows much of the long road",
+"Read the person's record before you go",
+"Go to learn what the record cannot show"
+],
+"visual": {
+"type": "steps",
+"args": [
+"When was the first raised reading? ; Was it checked again, and when? ; Was the person referred, and did the person reach the clinic? ; What does the record say about medicine? ; When was the last visit, and what was the reading?"
+]
+},
+"nar": "Here a census-based project has a great advantage. Much of the long road is already written down.\nBefore visiting the family, the nurse opens the person's record and reads it from the beginning.\nWhen was the first raised reading: at the census, or later? Was it checked again on another day, and how soon?\nWas the person referred? How many days passed before the clinic saw them? Did they reach the clinic at all? An open referral stays on the list until the clinic records the visit or a worker closes it.\nWhat does the record say about medicine? At each monthly visit, a person in care is asked whether the medicine is taken every day. Is there a visit at which the answer became no? What reason was recorded? Was a medicine reported as out of stock?\nWhen was the last home visit, and what was the reading? Were visits missed in the months before?\nWrite these down as a short line of dates. You will often find the place where the person was lost before you leave the office. A referral that stayed open for ten weeks. Three months without a visit. A note that the dispensary had no tablets.\nThen go to the family to learn what the record cannot show: why, and what happened on the last day."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "When, who asks, and who answers",
+"points": [
+"Not in the first days of mourning",
+"Not so late that details are lost",
+"Not the family's own Leader Neighbor, alone"
+],
+"visual": {
+"type": "steps",
+"args": [
+"When: after the first weeks of mourning, when the family is ready ; Who asks: a nurse, with the Trainer, gentle, offering no judgment ; Who answers: the person who was there through the illness, or the survivor"
+]
+},
+"nar": "When is the interview held? For a death, the manual says between one week and one month afterward. It does not recommend going sooner, out of respect for the family's mourning. And it warns that after thirty days, details begin to be forgotten. Local custom decides the exact day. In many communities there are fixed days of prayer or remembrance after a death. Ask a leader, and do not come before them.\nFor a stroke or a heart attack that the person survived, wait until the person is home and settled.\nWho asks the questions? The 2005 manual recommends a trained person who does not have ongoing contact with the family. Its reason is that a family may hold back with someone it will see again every month, and most of all if the story touches on that person's own work.\nIn this work the story nearly always touches the Leader Neighbor's own work, because she visited the person. So this course suggests that a Promoter (nurse supervisor) asks, with the Leader Neighbor Trainer (Care Group Promoter) beside her. The Leader Neighbor (Care Group Volunteer) introduces them at the door, if the family wishes, and then leaves.\nWhoever asks, the manual describes the manner needed: gentle, skilled, willing to take time, and offering no judgments or opinions.\nWho answers? The family member who was with the person through the illness and on the last day. Often this is the husband or wife, or a grown child. For an event that the person survived, the person answers too.\nBegin by asking whether the family is willing. Say that the purpose is to help other families. They may say no, and they may stop at any time."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The family's account",
+"points": [
+"First, let the family tell it in their own way",
+"Then ask about the months before",
+"Write their words, not your conclusions"
+],
+"visual": {
+"type": "icon",
+"args": [
+"listen ; talk"
+]
+},
+"nar": "The Curamericas forms begin with the family's own account, and so should this conversation.\nAsk one open question. \"Please tell me what happened, from the time you first noticed that he was unwell.\" Then listen. Do not interrupt, and do not correct. Write down what is said, in the family's words.\nWhen the account is finished, ask about the months before. The record has given you dates. Now you can ask why.\n\"I see that he went to the clinic in May. What happened there?\" \"He told the volunteer in July that he had stopped the tablets. Can you tell me about that?\" \"Did anyone go with him to the clinic?\"\nListen for the reasons the family gives, and for those they pass over. He felt well, so he saw no need. The tablets finished and there was no money that week. The clinic told him to come back and did not say when. Someone at his place of prayer said that herbs would cure it. He did not want his employer to know.\nDo not argue with any of it. Do not say \"he should have\". A reason that sounds foolish to a nurse was a good reason to the person who had it, and it is exactly what the project needs to know.\nAsk one more thing, gently. \"Is there anything we could have done differently?\" Families will often say something that no record shows."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "The delays on the day",
+"points": [
+"For each: at what day and hour?",
+"The gaps between the times are the delays"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Recognizing that the problem needs care ; 2. Deciding to seek care ; 3. Reaching a hospital ; 4. Receiving care there"
+]
+},
+"table": [
+[
+"Delay",
+"Ask",
+"Examples of causes"
+],
+[
+"1. Recognizing",
+"When did someone first see that something was wrong? When did they see that it was serious?",
+"The signs were not known. \"He was only tired.\" The signs passed and came back"
+],
+[
+"2. Deciding",
+"When was the decision made to go?",
+"Waiting for the person who decides or pays. Fear of the cost. Prayer or a remedy tried first. Night"
+],
+[
+"3. Reaching",
+"When did they reach the hospital?",
+"No transport. No money for the fare. Not knowing where to go. Sent from one facility to another"
+],
+[
+"4. Receiving care",
+"When did a health worker begin to treat?",
+"A long wait. Payment asked first. No doctor on duty. No medicine"
+]
+],
+"nar": "After the family's account, return to the last day and mark four points on it. These come from the Curamericas forms. At each, write the day and the hour.\nThe first is recognizing the problem. When did someone first see that something was wrong? When did they understand that it was serious?\nThe second is deciding to seek care. When was that decision made?\nThe third is reaching a hospital. When did the person arrive?\nThe fourth is receiving care. When did a health worker begin to treat?\nThe times do the work. His speech slurred at seven on Sunday evening. The family decided to go at noon on Monday. The gap is seventeen hours, and it holds two delays: the night in which nobody understood what the signs meant, and the morning spent waiting for the brother who would pay.\nFor a stroke and for a heart attack, hours matter. Treatment works best when it starts soon after the signs begin, and the person should be taken to hospital at once.\nOne delay is special to this work. The signs of a stroke may come and pass. The family is relieved and does nothing. A full stroke then follows within days. When a family says \"it happened once before, last week, and went away\", write the day. That was the first chance."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "From one story to a change in the work",
+"points": [
+"One story shows a gap. Several show a pattern",
+"The clinic sits at the table",
+"Actions, not blame"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Write a one-page summary, with no name ; Bring it to a review meeting each quarter ; Look for what repeats ; Agree one or two actions, with a person and a date ; Check at the next meeting that they were done"
+]
+},
+"nar": "A review that ends in a file has helped no one.\nAfter each interview, the nurse writes a one-page summary. It has the line of dates from the record, the family's account in a few sentences, the place on the long road where the person was lost, and the four times of the last day. It carries no name.\nEach quarter, the team holds a review meeting. The manual describes a workshop in which deaths are analyzed together. The coordinator, the Promoters and the Trainers take part, and so does someone from the clinic, because part of every story takes place there.\nGo through the summaries one by one. Then ask what repeats.\nPerhaps three of five people had stopped their medicine when it ran out. That points to the dispensary, to the cost, and to how referrals back to the clinic are followed.\nPerhaps in four of five, the family waited through the night. That points to the lessons on the signs of a stroke, and to the household emergency plan that the Leader Neighbor goes through at home visits. Does each family know the signs, where to go, how to get there at night, and who will pay?\nPerhaps two were people on screening visits whose raised reading had never been checked again. That points to the second readings.\nAgree one or two actions. Give each a person and a date. At the next meeting, begin by asking whether they were done.\nTell the Leader Neighbors what was learned, without names. They are the ones who will carry it to the next household."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: find the delays",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"13.7"
+],
+"q": "Work out the delays on the last day, in hours.",
+"why": "Sunday 7 in the evening to Monday noon is 17 hours. Noon to 2 is 2 hours. 2 to 4 is 2 hours. Most of the 21 hours were lost at home.",
+"fields": [
+{
+"label": "From the first signs to the decision to go (Sunday 7 in the evening to Monday noon)",
+"ans": 17.0,
+"tol": 0.5,
+"unit": "hours"
+},
+{
+"label": "From the decision to reaching the hospital",
+"ans": 2.0,
+"tol": 0.5,
+"unit": "hours"
+},
+{
+"label": "From reaching the hospital to the start of treatment",
+"ans": 2.0,
+"tol": 0.5,
+"unit": "hours"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "Where on the long road was Yaw lost?",
+"why": "The census found him and the clinic treated him once. The loss came after: medicine that ran out, a belief that feeling well meant being well, and a referral that nobody followed to its end.",
+"opts": [
+{
+"t": "He was found, confirmed and started on treatment, and then was not kept on it: his tablets ran out, and the referral back stayed open for two months",
+"ok": true
+},
+{
+"t": "He was never found",
+"ok": false
+},
+{
+"t": "He was never referred",
+"ok": false
+},
+{
+"t": "He was under control",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "Which action answers the largest delay of the last day?",
+"why": "Seventeen of the twenty-one hours passed before the family decided to go. Eleven of them were the night in which nobody knew what the signs meant.",
+"opts": [
+{
+"t": "Teaching every household the signs of a stroke and going through its emergency plan: where to go, how, and who pays, at any hour",
+"ok": true
+},
+{
+"t": "Asking the hospital to treat faster",
+"ok": false
+},
+{
+"t": "Buying an ambulance",
+"ok": false
+},
+{
+"t": "Removing people who stop their tablets from the list",
+"ok": false
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"13.6"
+],
+"q": "Is each finding from the long road or the short road?",
+"why": "The long road is the care cascade for one person. The short road is the four delays on the day.",
+"cats": [
+"Long road: the months before",
+"Short road: the last day"
+],
+"items": [
+[
+"The tablets finished in June and he did not go back",
+0
+],
+[
+"The referral back to the clinic stayed open for two months",
+0
+],
+[
+"The August visit was missed",
+0
+],
+[
+"The family thought he was only tired",
+1
+],
+[
+"They waited for the brother who would pay",
+1
+],
+[
+"Two hours passed at the hospital before treatment began",
+1
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"When",
+"What happened"
+],
+[
+"March",
+"Census: average reading 168 over 104. He had never been told"
+],
+[
+"March, ten days later",
+"The Promoter checks again: 170 over 100. Referred"
+],
+[
+"May",
+"First clinic visit. One month of tablets"
+],
+[
+"June",
+"Tablets finished. He does not go back"
+],
+[
+"July",
+"Monthly visit: \"I feel well. I have stopped.\" Referral back to the clinic made"
+],
+[
+"August",
+"Monthly visit missed. The referral is still open"
+],
+[
+"Sunday, 7 in the evening",
+"His speech slurs and his right arm is weak. \"He is tired.\" He sleeps"
+],
+[
+"Monday, 6 in the morning",
+"He cannot stand"
+],
+[
+"Monday, noon",
+"His brother arrives with money. They decide to go"
+],
+[
+"Monday, 2 in the afternoon",
+"They reach the hospital"
+],
+[
+"Monday, 4 in the afternoon",
+"A doctor begins treatment. He dies on Wednesday"
+]
+],
+"nar": "Read the story of a man of 58, here called Yaw. It is invented. Then answer."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: timing and respect",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"13.6"
+],
+"q": "The visit to the widow",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "The Trainer tells you that the family's prayers for the dead end on Friday. The Leader Neighbor says: \"I can ask her the questions myself tomorrow. She knows me.\"",
+"who": "Leader Neighbor",
+"say": "\"It would be quicker. I visit her anyway.\"",
+"ch": [
+[
+"Thank her, and explain that you and the Trainer will go after Friday. Ask her to tell the widow you are coming, and to introduce you at the door",
+"wait"
+],
+[
+"Agree. Let the Leader Neighbor ask the questions tomorrow",
+"ln"
+]
+]
+},
+"ln": {
+"id": "ln",
+"end": "bad",
+"title": "The widow says little",
+"text": "The Leader Neighbor made the monthly visits. The widow does not want to say, to her face, that her husband hid his tablets when she came. The account is short and polite. The team learns nothing, and the family's mourning was interrupted."
+},
+"wait": {
+"id": "wait",
+"ctx": "The next week you sit with the widow. She tells the story. Then she says:",
+"who": "Widow",
+"say": "\"Perhaps if I had taken him that night. Is it my fault?\"",
+"ch": [
+[
+"\"You did what anyone would have done with what you knew. We are asking so that other families will know the signs sooner. Thank you for telling us.\"",
+"kind"
+],
+[
+"\"Yes. If you had gone at once, he might have lived.\"",
+"blame"
+]
+]
+},
+"blame": {
+"id": "blame",
+"end": "bad",
+"title": "A wound that does not heal",
+"text": "What you said may even be true, and it has helped nobody. She will carry it for years, and she will tell her neighbors not to speak to the project. A review never assigns fault."
+},
+"kind": {
+"id": "kind",
+"end": "good",
+"title": "She is heard, and the project learns",
+"text": "She goes on to tell you that he was ashamed of taking tablets \"like an old man\", and that he hid them. No record showed that. You thank her, ask whether she would like her own blood pressure checked on another day, and leave. At the review meeting, the team discusses how to speak with men about medicine."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"home"
+]
+},
+"nar": "You are a Promoter. A man on a Leader Neighbor's list died twelve days ago. Choose what you do."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the family does not want to talk?",
+"a": "Thank them and leave. Record that the review was declined. Complete the summary from the record alone. It still shows the long road."
+},
+{
+"q": "What if the story shows that a worker made a mistake?",
+"a": "Say so plainly at the review, without naming the worker in the summary. Ask what in the system allowed it: was she trained for this, was she alone, did her Trainer know? Then correct the system, and speak with the worker privately and kindly."
+},
+{
+"q": "What if the story shows a failure at the clinic or the hospital?",
+"a": "Bring it to the clinic's representative at the review, as a finding and not as an accusation. Give the times. Ask what would help. A clinic that is attacked stops coming to the meeting."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "What is a verbal autopsy?",
+"why": "It involves no examination. It is a conversation.",
+"opts": [
+{
+"t": "An interview with the family after a death, to learn the likely cause and what happened on the way to care",
+"ok": true
+},
+{
+"t": "A medical examination of the body",
+"ok": false
+},
+{
+"t": "A court hearing",
+"ok": false
+},
+{
+"t": "A form filled in by the hospital",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "What does this course call the two parts of what a review looks for?",
+"why": "The long road is the care cascade for one person. The short road is the four delays.",
+"opts": [
+{
+"t": "The long road, in the months before, and the short road, on the day",
+"ok": true
+},
+{
+"t": "The high road and the low road",
+"ok": false
+},
+{
+"t": "The census and the survey",
+"ok": false
+},
+{
+"t": "The numerator and the denominator",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "What is a review never for?",
+"why": "It does not ask who was at fault. Families and workers must both be able to trust that.",
+"opts": [
+{
+"t": "Blame",
+"ok": true
+},
+{
+"t": "Learning",
+"ok": false
+},
+{
+"t": "Acting",
+"ok": false
+},
+{
+"t": "Listening",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "Is the review interview in this lesson a tool of the Ghana project?",
+"why": "The lesson says so at the start. It adapts the manual's verbal autopsy to this work.",
+"opts": [
+{
+"t": "No. It is this course's proposal, for each project to decide on with clinical advice",
+"ok": true
+},
+{
+"t": "Yes. It is in the Register",
+"ok": false
+},
+{
+"t": "Yes. It is required by law",
+"ok": false
+},
+{
+"t": "Yes. It is done at the census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "Why review every such event and not a selection?",
+"why": "The hardest stories often have the most to teach.",
+"opts": [
+{
+"t": "A selection gives a false picture, the numbers are small, and every family is treated alike",
+"ok": true
+},
+{
+"t": "To fill the nurses' time",
+"ok": false
+},
+{
+"t": "Because the funder counts them",
+"ok": false
+},
+{
+"t": "There is no reason",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "What should the nurse do before visiting the family?",
+"why": "A census-based project already knows much of the long road. Go to learn what the record cannot show.",
+"opts": [
+{
+"t": "Read the person's record from the beginning and write down the dates",
+"ok": true
+},
+{
+"t": "Ask the neighbors what they think",
+"ok": false
+},
+{
+"t": "Decide who was at fault",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "When does the manual say the interview after a death should be held?",
+"why": "Not in the first days of mourning, and not so late that details are lost. Local custom decides the day.",
+"opts": [
+{
+"t": "Between one week and one month after the death",
+"ok": true
+},
+{
+"t": "On the day of the death",
+"ok": false
+},
+{
+"t": "After one year",
+"ok": false
+},
+{
+"t": "At the funeral",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "Why does this course suggest that the family's own Leader Neighbor should not ask the questions alone?",
+"why": "The manual recommends a trained person without ongoing contact with the family.",
+"opts": [
+{
+"t": "The story nearly always touches her own visits, and a family may hold back with someone it sees every month",
+"ok": true
+},
+{
+"t": "She cannot write",
+"ok": false
+},
+{
+"t": "She is too busy",
+"ok": false
+},
+{
+"t": "The family does not know her",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "How should the conversation begin, after the family agrees?",
+"why": "Let the family tell it in their own way first. Write their words.",
+"opts": [
+{
+"t": "With one open question, and then listening without interrupting",
+"ok": true
+},
+{
+"t": "With the list of dates, read aloud",
+"ok": false
+},
+{
+"t": "With advice about salt",
+"ok": false
+},
+{
+"t": "With the question \"why did you wait?\"",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"13.7"
+],
+"q": "Put the four delays in order.",
+"why": "At each point, write the day and the hour. The gaps between the times are the delays.",
+"steps": [
+"Recognizing that the problem needs care",
+"Deciding to seek care",
+"Reaching a hospital",
+"Receiving care there"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "A family says: \"The same weakness came last week and went away after an hour.\" Why does this matter?",
+"why": "Write the day. A full stroke often follows such signs within days.",
+"opts": [
+{
+"t": "Signs of a stroke that pass are a warning, and that day was the first chance to seek care",
+"ok": true
+},
+{
+"t": "It does not matter, because it passed",
+"ok": false
+},
+{
+"t": "It shows that the family is careless",
+"ok": false
+},
+{
+"t": "It shows that it was not a stroke",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "In three of five reviews, the person had stopped medicine when it ran out. What should the review meeting do?",
+"why": "One story shows a gap. Several show a pattern. A pattern calls for an action.",
+"opts": [
+{
+"t": "Agree one or two actions on supply, cost and the follow-up of referrals, each with a person and a date",
+"ok": true
+},
+{
+"t": "Conclude that people are careless",
+"ok": false
+},
+{
+"t": "Hold five more reviews before acting",
+"ok": false
+},
+{
+"t": "Stop referring people",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "Who should sit at the quarterly review meeting besides the project's own staff?",
+"why": "Part of every story takes place at the clinic. Bring findings, not accusations.",
+"opts": [
+{
+"t": "Someone from the clinic",
+"ok": true
+},
+{
+"t": "The families concerned",
+"ok": false
+},
+{
+"t": "The funder only",
+"ok": false
+},
+{
+"t": "Nobody",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 13 has the questions to read from the record, the points for the conversation, the table of the four delays, and the steps of the review meeting. The materials for this module include a role play of the conversation for nurses and Trainers.\nYou have finished the lessons of Module 13. Module 14 is about the routine home visit."
+}
+],
+"module": 13,
+"title": "Learning from each death or serious event: the review interview",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2083
+}

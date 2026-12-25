@@ -1,0 +1,239 @@
+comps: 13.1
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Vital events" (pp. 63 to 66): the goal of tracking all births and deaths; the local vital events notebook and the central registers; the monthly and quarterly checks.
+source: CBIO Lecture Transcripts, Lecture 12, 00:04 to 13:35 (Henry Perry): what vital events are (births, deaths and migrations); under-reporting; "you can't do it half-baked"; rigor and supervision.
+source: CMD Register, build 0.64 (README; `src/data.js`; `src/ui.js`) and CBIO+ CMD Register Training, lesson 2.9 "An event, a death or a move": events recorded outside a visit (stroke, heart attack, hospital admission for blood pressure or sugar, foot ulcer, amputation); a death with its reported cause chosen from a short list (stroke; heart attack or sudden collapse; heart failure; kidney failure; diabetes complication; other illness; injury; not known); a move away; a person who has died or moved no longer appears on the lists; a person with a stroke or heart attack on record is followed as a survivor (monthly visits, the medicine question at every visit, a household emergency plan); a pregnant woman is followed each month and for six weeks after the pregnancy ends; Reports, section 7, "Events and deaths", with its note that deaths at this population size are too few to show an effect and are recorded to close each person's record.
+source: Lessons m08-l1 and m08-l3 of this course (why a small project cannot show a change in strokes or deaths).
+unverified: This module replaces the maternal and child health course's module on registers of pregnancies, births and deaths and on verbal autopsy. Its content was written for this course from the Register and has had no clinical review. For review.
+unverified: The plain-language descriptions of a stroke, a heart attack, a foot ulcer and an amputation are general health teaching written for this lesson. For clinical review.
+unverified: The lesson says that a volunteer records what the family reports and does not diagnose, and that the clinic's record takes the place of the family's report where the two differ. The second part is the course's advice. How the Register reconciles a clinic record with a volunteer's report was not checked.
+unverified: The lesson says that a hospital admission is recorded when a person stayed at least one night because of blood pressure or sugar. The Register's label is "Hospital admission for BP or sugar"; the one-night rule is the course's reading of the training example.
+unverified: The lesson says a project's record of a death does not replace the registration of the death with the civil authorities. What the civil registration rules are in any country was not checked.
+unverified: The advice that the Trainer asks about events at each Care Group meeting is the course's own. The Ghana documents say that she reviews open referrals at those meetings.
+unverified: The lesson says births are not registered in a project on high blood pressure and diabetes, and that children are counted only. This follows the Ghana census.
+
+== intro | Welcome
+V: icon | guide
+* The census counted everyone once
+* Now every serious event, death and move is recorded as it happens
+* This lesson: what is recorded, and why
+* Next: finding every event, then learning from each one
+N: Welcome to Module 13.
+The census counted everyone once. From that day on, the count begins to go out of date. People die. Someone has a stroke. A woman becomes pregnant. Families move in and out.
+In CBIO these changes are recorded as they happen. In programs for mothers and children, the events are pregnancies, births and deaths. In a project on high blood pressure and diabetes, the list is different, and this module teaches it.
+Module 13 has three lessons for coordinators and nurses. This one sets out which events are recorded and what each record holds. The second is about finding every event, so that none is missed. The third is about the conversation with the family that follows a death or a stroke, and what the team learns from it.
+Leader Neighbors (Care Group Volunteers) and Leader Neighbor Trainers (Care Group Promoters) have two lessons of their own in this module.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A Leader Neighbor hears at the market that a man on her monthly list was taken to hospital last week. His wife says his face dropped on one side and he could not speak. He is home now and walks with a stick.
+What does the Leader Neighbor record?
+MCQ[13.1]: A man on the monthly list was taken to hospital. His wife says his face dropped and he could not speak. He is home now. What is recorded?
++ A stroke, as the family reports it, and a hospital admission
+- Nothing, because a volunteer cannot diagnose a stroke
+- Nothing, because he has recovered
+- Only that he missed a visit
+! The volunteer records what the family tells her. She does not diagnose. The record changes how he is followed: from now on he is visited every month as a survivor, and his medicine is asked about at every visit.
+
+== teach | What is recorded, and why
+V: steps | To keep the list of people true ; To follow more closely a person who has had a stroke or heart attack ; To learn from each death and serious event ; To count events honestly, year by year ; To prepare for a larger program
+* Vital events: births, deaths, and people who move in or out
+* This work adds the serious events that it aims to prevent
+* A small project records them to learn, not to prove
+N: Dr. Perry gives the formal definition. Vital events are births, deaths and migrations, which means people who move into the area or out of it.
+The 2005 manual states the goal in strong words: to track absolutely all births and deaths in the program area. A project on high blood pressure and diabetes keeps the same standard for a different list. It does not register births. It records deaths, moves, and the serious events that the work is meant to prevent.
+Why record them? There are five reasons.
+The list of people stays true. A person who has died or moved must leave the visit lists, and every percentage in Module 8 depends on a correct denominator.
+A person who has had a stroke or a heart attack is at high risk of another. Once the event is on record, that person is followed more closely.
+The team can learn from each death and each serious event. Was the person known to have high blood pressure? Was medicine being taken? How long did it take to reach care? The third lesson of this module covers this.
+Events can be counted honestly, year by year.
+And the records prepare for a larger program. Module 8 explained that in an area of a few thousand people, strokes and deaths in a year are too few to show whether the project reduced them. The Register says the same beside its own table of deaths. A program ten times the size could show it, and only if events were recorded properly from the first day.
+
+== teach | Five serious events
+V: icon | heart ; warning
+| Event | What the family may say |
+| Stroke | "His face dropped on one side." "She could not speak." "His arm and leg went weak." |
+| Heart attack | "He had a heavy pain in the chest and could not breathe." "She collapsed." |
+| Hospital admission for blood pressure or sugar | "They kept her in the ward for three nights because her pressure was too high." |
+| Foot ulcer | "He has a sore on his foot that will not heal." |
+| Amputation | "They removed two toes." "They took the leg below the knee." |
+N: The CMD Register records five kinds of serious event. Here they are in plain words.
+A stroke happens when part of the brain is suddenly damaged, because a blood vessel is blocked or has burst. High blood pressure is its leading cause. The signs are sudden: a face that droops on one side, an arm or a leg that goes weak, speech that is lost or confused.
+A heart attack happens when the blood supply to part of the heart is suddenly blocked. The person often has a heavy pain in the chest, with breathlessness or sweating, or collapses.
+A hospital admission is recorded when a person was kept in hospital, for at least a night, because of blood pressure or blood sugar.
+A foot ulcer is an open sore on the foot that does not heal. In a person with diabetes it is dangerous, because the feet lose feeling and blood supply, and a sore can become infected without much pain.
+An amputation is the removal of a toe, a foot or part of a leg. It is often the end of a foot ulcer that was found too late.
+The last two are the reason why a person with diabetes is asked about the feet at home visits.
+One rule applies to all five. The volunteer records what the family reports. She does not decide whether it was a stroke. She chooses the event that fits the family's words, and the record says who reported it. Where the clinic has its own record of the event, the clinic's record is the firmer one.
+
+== teach | A death
+V: icon | heart ; register
+* The date, and the cause as the family reports it
+* "Not known" is an honest answer
+* The person leaves the lists. The household does not
+N: When a person on the register dies, the death is recorded on that person's page.
+The record holds the date and the cause as the family reports it. The Register offers a short list: stroke; heart attack or sudden collapse; heart failure; kidney failure; a complication of diabetes; another illness; an injury; and not known.
+This is a reported cause. It is what the family understood from the hospital, or what they saw. It is not a medical certificate. Many families will not know, and "not known" is an honest answer. Do not press a grieving family for a cause, and do not guess one for them.
+Every death is recorded, whatever its cause. A woman on the monthly list who dies in a road accident is recorded, with injury as the cause. The purpose is first to keep the list true. A project that records only the deaths that seem to belong to its subject will soon have a list it cannot trust.
+What changes in the Register? The person no longer appears on any visit list. No worker will knock on the door next month and ask for someone who has died. The household stays. If nobody else in it is in care or at risk, it moves from monthly visits to screening visits. If the husband or wife is 35 or older, they are still followed, and a later lesson explains why they deserve particular care.
+The project's record does not replace the family's duty to register the death with the civil authorities, where the law requires it.
+
+== teach | A move
+V: compare | Moved away: The person or household has left the project area; Recorded as moved; No longer on any list || Moved within the area: The household now stands in another Neighbor Group; It passes to that group's Leader Neighbor; Its records go with it
+* Moves are vital events too
+* In a city they are the most frequent event of all
+* A person in care who moves should leave with a plan
+N: Moves are vital events too. In a city neighborhood they are the most frequent event of all. Tenants change rooms. A son takes his mother to live with him in another town.
+There are two kinds.
+A person, or a whole household, moves out of the project area. This is recorded as moved away, on each person's page. They leave the lists.
+A household moves to another place inside the project area. It is still the project's responsibility. It passes to the Leader Neighbor of the group where it now stands, and its records go with it. Module 7 showed how a household is added and confirmed.
+Record a move as soon as it is known. An unrecorded move does two kinds of harm. The Leader Neighbor's list shows visits that cannot be made, month after month. And the figures are wrong: the person counts as "not visited", or "lost from care", when in truth the person lives somewhere else.
+A person in care who is about to move deserves a last visit. Ask where they are going. Remind them to carry their clinic card and their medicine, and to find a clinic in the new place in the first week. A move is one of the commonest moments at which people stop treatment.
+New arrivals are the other half. Module 7 covered them.
+
+== teach | Pregnancy
+V: icon | calendar ; heart
+* A raised reading in pregnancy is handled differently
+* A pregnant woman is visited every month, and for six weeks after
+* The project records the pregnancy. It does not replace antenatal care
+N: Why does a project on high blood pressure and diabetes record pregnancies?
+Because high blood pressure in pregnancy is a danger of its own. It can appear within weeks in a woman whose pressure was normal before, and it is a leading cause of the death of mothers.
+So the Ghana project asks every woman under 50 whether she is pregnant, at the census and at visits. When the answer is yes, two things change.
+She is visited every month, whatever her age and whatever her last reading. The monthly visits continue for six weeks after the pregnancy ends.
+Any raised reading leads to a referral at once. The rule of two readings on separate days does not apply to her.
+The project does not take the place of antenatal care. The Leader Neighbor encourages the woman to attend, and the midwife remains in charge of the pregnancy. The project adds one thing: a blood pressure reading at home every month, between clinic visits.
+The project does not register the birth. When a visit records that the pregnancy has ended, the six weeks begin to count.
+
+== teach | Who records, and who looks at the records
+V: cascade | Family and neighbors ; Leader Neighbor: records the event on the person's page ; Trainer: reviews events at each Care Group meeting ; Promoter and coordinator: follow-up, review, reports ; Clinic staff: record what they see in the same Register
+* One person is responsible for each household's record
+* Supervisors look every month at what has come in
+* Complete, readable, and no event entered twice
+N: Who keeps these records?
+The 2005 manual describes two levels. In each area, one person keeps a local notebook of vital events. Each month, a supervisor gathers the notebooks and copies the events into central registers for the whole program. Every three months, the supervisor goes through every notebook to see that it is complete and readable, and that no event has been entered twice.
+With the CMD Register, the tablet does the copying. The Leader Neighbor records the event once, on the person's page, with the button Record an event, a death or a move. It reaches the central record when her tablet connects.
+The supervisors' task remains. The Trainer should ask about events at each Care Group meeting, when she goes through the open referrals. The Promoter (nurse supervisor) looks each month at what has come in from each Care Group, and asks about a group that has gone quiet. The Reports page counts the events since home visits began, and the deaths since the census by reported cause.
+This project has one more recorder. The clinic's staff use the same Register. When a person is admitted, or a diagnosis is made, the clinic's record reaches the project without passing through the family.
+Dr. Perry is blunt about the standard needed. If you are going to register vital events, he says, you have to do it right. It cannot be done by halves. If the staff themselves do not trust the figures, no one else will. Real rigor and strong supervision are what allow you to show your results with confidence.
+
+== practice | Practice: what kind of record?
+V: icon | question
+N: Sort each report. Is it recorded as a serious event, as a death, as a move, or is it not an event for the register?
+SORT[13.1]: What kind of record is each of these?
+@ Serious event | Death | Move | Not an event for the register
+A: "They kept him in the ward four nights because his sugar was very high"
+A: "She has a sore under her foot that has not healed for two months"
+B: "He collapsed at the lorry park and was dead when they reached the hospital"
+C: "The whole family has gone to live in Kumasi"
+C: "She has gone to stay with her daughter in another town, for good"
+D: "He had malaria last week and is better now"
+D: "Her daughter had a baby"
+! An admission for sugar and a foot ulcer are serious events. A death is recorded whatever its cause. People who have left for good are recorded as moved. An ordinary illness and a birth are not events for this register.
+MCQ[13.1]: A woman on the monthly list dies in a road accident. Is her death recorded?
++ Yes, with injury as the reported cause
+- No, because it had nothing to do with blood pressure
+- Only if the family asks
+- Only if she was under control
+! Every death is recorded. The first purpose is to keep the list of people true.
+MCQ[13.1]: A family says of a man who died: "We do not know what it was. He was sick for a week." What cause is recorded?
++ Not known
+- Stroke, because he had high blood pressure
+- Heart attack, because it is the most common
+- Nothing. The death is left out until the cause is found
+! The cause is recorded as the family reports it. Do not guess, and do not press them.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if the family says it was "pressure" and the hospital paper says stroke? || Record a stroke. A hospital's word is firmer than a general term. If you have not seen a paper, record what the family says in the nearest words on the list.
+W: What if a person had a stroke two years before the census? || That is not a new event. At the census and at the first visit the person is asked about a past stroke or heart attack, and a yes marks the person as a survivor, who is followed in the same way.
+W: What if a household moves away and comes back three months later? || Tell the Trainer. The household is found again in the Register and its records continue. Do not add it as if it were new, or its history is lost and its people are counted twice.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[13.1]: According to Dr. Perry, what are vital events?
++ Births, deaths and migrations
+- Clinic visits and laboratory tests
+- Home visits and group lessons
+- Census interviews
+! Migration means people who move into the area or out of it.
+
+MCQ[13.1]: Which of these is one of the five serious events recorded in the CMD Register?
++ A foot ulcer
+- A cold
+- A missed group lesson
+- A raised reading
+! The five are stroke, heart attack, hospital admission for blood pressure or sugar, foot ulcer and amputation.
+
+MCQ[13.1]: Why is a person followed more closely after a stroke or heart attack is recorded?
++ A person who has had one is at high risk of another
+- To punish the family for not preventing it
+- Because the clinic pays for each visit
+- So that the person can be removed from the list sooner
+! A survivor is visited every month, and the medicine is asked about at every visit.
+
+MCQ[13.1]: Who decides what kind of event is recorded when a Leader Neighbor hears of one?
++ She records what the family reports, and does not diagnose
+- She examines the person and decides
+- She waits a year to see whether it happens again
+- The neighbors vote
+! Where the clinic has its own record, that record is the firmer one.
+
+MCQ[13.1]: What does the record of a death hold?
++ The date, and the cause as the family reports it
+- The cost of the funeral
+- The names of everyone who attended
+- A medical certificate
+! "Not known" is an honest answer.
+
+MCQ[13.1]: What happens in the Register when a person's death is recorded?
++ The person no longer appears on any visit list, and the household stays
+- The whole household is removed
+- Nothing changes
+- The household moves to another Leader Neighbor
+! No worker will come and ask for someone who has died. The others in the household are still followed.
+
+MCQ[13.1]: A household moves to a room in another Neighbor Group inside the project area. What happens?
++ It passes to the Leader Neighbor of that group, with its records
+- It is recorded as moved away
+- It is removed from the project
+- It stays with the first Leader Neighbor
+! It is still the project's responsibility. A household belongs to the group where it stands.
+
+MCQ[13.1]: Why does an unrecorded move harm the figures?
++ The person is counted as not visited or lost from care, when the person lives somewhere else
+- It makes the population look larger than the census
+- It cannot harm them
+- It lowers the number of Leader Neighbors
+! It also leaves the Leader Neighbor with a visit she cannot make, month after month.
+
+MCQ[13.1]: In the Ghana project, for how long is a pregnant woman visited every month?
++ Through the pregnancy and for six weeks after it ends
+- For one month only
+- Only if her first reading is raised
+- She is not visited
+! High blood pressure in pregnancy can appear within weeks, and it is a leading cause of the death of mothers.
+
+MCQ[13.1]: A pregnant woman has one raised reading at a home visit. What follows?
++ A referral at once, without waiting for a second reading on another day
+- A second reading next month
+- Nothing, if she feels well
+- Advice to eat less salt, and no referral
+! The rule of two readings does not apply in pregnancy.
+
+MCQ[13.1]: Why does the project record events when it is too small to show that it reduced them?
++ To keep the list true, to follow survivors closely, to learn from each event, and to prepare for a larger program
+- Because the funder pays for each event
+- To blame the volunteers
+- There is no reason
+! A small project records events to learn, not to prove.
+
+BLANK[13.1]: Complete Dr. Perry's standard for registering events.
+? It cannot be done by ___. = halves | half
+! If the staff themselves do not trust the figures, no one else will.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 13 has the five serious events with the words a family may use, the list of reported causes of death, the two kinds of move, and the two changes that follow a pregnancy.
+In the next lesson you will learn how events are found, why they are missed, and how supervisors check.

@@ -1,0 +1,1129 @@
+[
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "According to Dr. Perry, what are vital events?",
+"why": "Migration means people who move into the area or out of it.",
+"opts": [
+{
+"t": "Births, deaths and migrations",
+"ok": true
+},
+{
+"t": "Clinic visits and laboratory tests",
+"ok": false
+},
+{
+"t": "Home visits and group lessons",
+"ok": false
+},
+{
+"t": "Census interviews",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Which of these is one of the five serious events recorded in the CMD Register?",
+"why": "The five are stroke, heart attack, hospital admission for blood pressure or sugar, foot ulcer and amputation.",
+"opts": [
+{
+"t": "A foot ulcer",
+"ok": true
+},
+{
+"t": "A cold",
+"ok": false
+},
+{
+"t": "A missed group lesson",
+"ok": false
+},
+{
+"t": "A raised reading",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Why is a person followed more closely after a stroke or heart attack is recorded?",
+"why": "A survivor is visited every month, and the medicine is asked about at every visit.",
+"opts": [
+{
+"t": "A person who has had one is at high risk of another",
+"ok": true
+},
+{
+"t": "To punish the family for not preventing it",
+"ok": false
+},
+{
+"t": "Because the clinic pays for each visit",
+"ok": false
+},
+{
+"t": "So that the person can be removed from the list sooner",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Who decides what kind of event is recorded when a Leader Neighbor hears of one?",
+"why": "Where the clinic has its own record, that record is the firmer one.",
+"opts": [
+{
+"t": "She records what the family reports, and does not diagnose",
+"ok": true
+},
+{
+"t": "She examines the person and decides",
+"ok": false
+},
+{
+"t": "She waits a year to see whether it happens again",
+"ok": false
+},
+{
+"t": "The neighbors vote",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "What does the record of a death hold?",
+"why": "\"Not known\" is an honest answer.",
+"opts": [
+{
+"t": "The date, and the cause as the family reports it",
+"ok": true
+},
+{
+"t": "The cost of the funeral",
+"ok": false
+},
+{
+"t": "The names of everyone who attended",
+"ok": false
+},
+{
+"t": "A medical certificate",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "What happens in the Register when a person's death is recorded?",
+"why": "No worker will come and ask for someone who has died. The others in the household are still followed.",
+"opts": [
+{
+"t": "The person no longer appears on any visit list, and the household stays",
+"ok": true
+},
+{
+"t": "The whole household is removed",
+"ok": false
+},
+{
+"t": "Nothing changes",
+"ok": false
+},
+{
+"t": "The household moves to another Leader Neighbor",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A household moves to a room in another Neighbor Group inside the project area. What happens?",
+"why": "It is still the project's responsibility. A household belongs to the group where it stands.",
+"opts": [
+{
+"t": "It passes to the Leader Neighbor of that group, with its records",
+"ok": true
+},
+{
+"t": "It is recorded as moved away",
+"ok": false
+},
+{
+"t": "It is removed from the project",
+"ok": false
+},
+{
+"t": "It stays with the first Leader Neighbor",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Why does an unrecorded move harm the figures?",
+"why": "It also leaves the Leader Neighbor with a visit she cannot make, month after month.",
+"opts": [
+{
+"t": "The person is counted as not visited or lost from care, when the person lives somewhere else",
+"ok": true
+},
+{
+"t": "It makes the population look larger than the census",
+"ok": false
+},
+{
+"t": "It cannot harm them",
+"ok": false
+},
+{
+"t": "It lowers the number of Leader Neighbors",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "In the Ghana project, for how long is a pregnant woman visited every month?",
+"why": "High blood pressure in pregnancy can appear within weeks, and it is a leading cause of the death of mothers.",
+"opts": [
+{
+"t": "Through the pregnancy and for six weeks after it ends",
+"ok": true
+},
+{
+"t": "For one month only",
+"ok": false
+},
+{
+"t": "Only if her first reading is raised",
+"ok": false
+},
+{
+"t": "She is not visited",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A pregnant woman has one raised reading at a home visit. What follows?",
+"why": "The rule of two readings does not apply in pregnancy.",
+"opts": [
+{
+"t": "A referral at once, without waiting for a second reading on another day",
+"ok": true
+},
+{
+"t": "A second reading next month",
+"ok": false
+},
+{
+"t": "Nothing, if she feels well",
+"ok": false
+},
+{
+"t": "Advice to eat less salt, and no referral",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Why does the project record events when it is too small to show that it reduced them?",
+"why": "A small project records events to learn, not to prove.",
+"opts": [
+{
+"t": "To keep the list true, to follow survivors closely, to learn from each event, and to prepare for a larger program",
+"ok": true
+},
+{
+"t": "Because the funder pays for each event",
+"ok": false
+},
+{
+"t": "To blame the volunteers",
+"ok": false
+},
+{
+"t": "There is no reason",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"13.1"
+],
+"q": "Complete Dr. Perry's standard for registering events.",
+"why": "If the staff themselves do not trust the figures, no one else will.",
+"fields": [
+{
+"pre": "It cannot be done by",
+"post": ".",
+"ans": [
+"halves | half"
+],
+"why": ""
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "Which question belongs at the start of every home visit?",
+"why": "A sign that came and went is as important as one that is present.",
+"opts": [
+{
+"t": "Have you had any of these signs now, or at any time since I last visited?",
+"ok": true
+},
+{
+"t": "How much do you earn?",
+"ok": false
+},
+{
+"t": "Who are your neighbors?",
+"ok": false
+},
+{
+"t": "Why were you not at the last lesson?",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "Why are Leader Neighbors called the program's \"eyes and ears\"?",
+"why": "Community members are in the best position to learn of events.",
+"opts": [
+{
+"t": "They live among their households and hear of a funeral or an illness the same day",
+"ok": true
+},
+{
+"t": "They watch the clinic's staff",
+"ok": false
+},
+{
+"t": "They report to the police",
+"ok": false
+},
+{
+"t": "They read the hospital's records",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "Which source learns of a hospital admission without the family telling anyone?",
+"why": "What the clinic records reaches the project directly. A hospital elsewhere does not, so ask for the discharge paper.",
+"opts": [
+{
+"t": "The clinic's own record, where the clinic uses the same Register",
+"ok": true
+},
+{
+"t": "The census",
+"ok": false
+},
+{
+"t": "The KPC survey",
+"ok": false
+},
+{
+"t": "The budget",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "What question should a Trainer ask at every Care Group meeting?",
+"why": "A Trainer who never asks will never hear.",
+"opts": [
+{
+"t": "Who has died, moved, or been in hospital since we last met?",
+"ok": true
+},
+{
+"t": "Who has the most households?",
+"ok": false
+},
+{
+"t": "Who was late?",
+"ok": false
+},
+{
+"t": "Who wants to stop?",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "How soon should a Leader Neighbor tell her Trainer of a stroke or a death?",
+"why": "Each event starts something: closer follow-up, a check by the nurse, a visit of sympathy.",
+"opts": [
+{
+"t": "The same day",
+"ok": true
+},
+{
+"t": "At the end of the quarter",
+"ok": false
+},
+{
+"t": "When the Trainer asks",
+"ok": false
+},
+{
+"t": "After the funeral rites are complete, however long",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "A person had signs of a stroke four days ago, and feels well now. How does the Register treat the visit?",
+"why": "Signs that pass are a warning. A full stroke often follows within days.",
+"opts": [
+{
+"t": "As an emergency: the person goes to the health facility today",
+"ok": true
+},
+{
+"t": "As a normal visit",
+"ok": false
+},
+{
+"t": "As a refusal",
+"ok": false
+},
+{
+"t": "As a move",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "Whose events are counted?",
+"why": "Visitors were never in the denominator. Residents are counted wherever they are when the event happens.",
+"opts": [
+{
+"t": "People on the register who live in the area, wherever the event takes place",
+"ok": true
+},
+{
+"t": "Anyone who is in the area on the day",
+"ok": false
+},
+{
+"t": "Only people who die at home",
+"ok": false
+},
+{
+"t": "Only people under treatment",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "Which of these is a reason why events are missed?",
+"why": "Shame, place, the visit schedule, movement and gaps in the program all push toward too few events on the record.",
+"opts": [
+{
+"t": "The family left the area after a death and took the news with it",
+"ok": true
+},
+{
+"t": "Too many people report each event",
+"ok": false
+},
+{
+"t": "The tablet records events by itself",
+"ok": false
+},
+{
+"t": "The clinic reports every event twice",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "Why does it matter that missed events nearly always mean too few on the record?",
+"why": "This is why completeness needs rigor and supervision.",
+"opts": [
+{
+"t": "A program that misses strokes and deaths will seem to be preventing them when it is not",
+"ok": true
+},
+{
+"t": "It does not matter",
+"ok": false
+},
+{
+"t": "Too few events make the budget smaller",
+"ok": false
+},
+{
+"t": "It makes the census wrong",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "A person aged 60 on the register has had no contact for six months. What should the supervisor do?",
+"why": "The list of people not seen finds moves and deaths that nobody recorded.",
+"opts": [
+{
+"t": "Ask the Leader Neighbor about that person by name: refused, missed, moved or died?",
+"ok": true
+},
+{
+"t": "Remove the person from the register",
+"ok": false
+},
+{
+"t": "Assume the person is well",
+"ok": false
+},
+{
+"t": "Wait for the next census",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "What does the program at SEARCH in India do to check its records?",
+"why": "By comparing two systems, SEARCH estimates that it captures 97 of every 100 events.",
+"opts": [
+{
+"t": "Separate staff visit households and ask about the past six months, and the two lists are compared",
+"ok": true
+},
+{
+"t": "It records only deaths in hospital",
+"ok": false
+},
+{
+"t": "It asks the funder to count",
+"ok": false
+},
+{
+"t": "It repeats the census each month",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "A second look finds 10 deaths, of which 8 were already recorded. What does this show?",
+"why": "Eight of ten is good. Find out why the other two were missed.",
+"opts": [
+{
+"t": "The routine system is catching most deaths, though not all",
+"ok": true
+},
+{
+"t": "The routine system is useless",
+"ok": false
+},
+{
+"t": "The second look made mistakes",
+"ok": false
+},
+{
+"t": "Deaths have risen",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "What is a verbal autopsy?",
+"why": "It involves no examination. It is a conversation.",
+"opts": [
+{
+"t": "An interview with the family after a death, to learn the likely cause and what happened on the way to care",
+"ok": true
+},
+{
+"t": "A medical examination of the body",
+"ok": false
+},
+{
+"t": "A court hearing",
+"ok": false
+},
+{
+"t": "A form filled in by the hospital",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "What does this course call the two parts of what a review looks for?",
+"why": "The long road is the care cascade for one person. The short road is the four delays.",
+"opts": [
+{
+"t": "The long road, in the months before, and the short road, on the day",
+"ok": true
+},
+{
+"t": "The high road and the low road",
+"ok": false
+},
+{
+"t": "The census and the survey",
+"ok": false
+},
+{
+"t": "The numerator and the denominator",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "What is a review never for?",
+"why": "It does not ask who was at fault. Families and workers must both be able to trust that.",
+"opts": [
+{
+"t": "Blame",
+"ok": true
+},
+{
+"t": "Learning",
+"ok": false
+},
+{
+"t": "Acting",
+"ok": false
+},
+{
+"t": "Listening",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "Is the review interview in this lesson a tool of the Ghana project?",
+"why": "The lesson says so at the start. It adapts the manual's verbal autopsy to this work.",
+"opts": [
+{
+"t": "No. It is this course's proposal, for each project to decide on with clinical advice",
+"ok": true
+},
+{
+"t": "Yes. It is in the Register",
+"ok": false
+},
+{
+"t": "Yes. It is required by law",
+"ok": false
+},
+{
+"t": "Yes. It is done at the census",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "Why review every such event and not a selection?",
+"why": "The hardest stories often have the most to teach.",
+"opts": [
+{
+"t": "A selection gives a false picture, the numbers are small, and every family is treated alike",
+"ok": true
+},
+{
+"t": "To fill the nurses' time",
+"ok": false
+},
+{
+"t": "Because the funder counts them",
+"ok": false
+},
+{
+"t": "There is no reason",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "What should the nurse do before visiting the family?",
+"why": "A census-based project already knows much of the long road. Go to learn what the record cannot show.",
+"opts": [
+{
+"t": "Read the person's record from the beginning and write down the dates",
+"ok": true
+},
+{
+"t": "Ask the neighbors what they think",
+"ok": false
+},
+{
+"t": "Decide who was at fault",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "When does the manual say the interview after a death should be held?",
+"why": "Not in the first days of mourning, and not so late that details are lost. Local custom decides the day.",
+"opts": [
+{
+"t": "Between one week and one month after the death",
+"ok": true
+},
+{
+"t": "On the day of the death",
+"ok": false
+},
+{
+"t": "After one year",
+"ok": false
+},
+{
+"t": "At the funeral",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "Why does this course suggest that the family's own Leader Neighbor should not ask the questions alone?",
+"why": "The manual recommends a trained person without ongoing contact with the family.",
+"opts": [
+{
+"t": "The story nearly always touches her own visits, and a family may hold back with someone it sees every month",
+"ok": true
+},
+{
+"t": "She cannot write",
+"ok": false
+},
+{
+"t": "She is too busy",
+"ok": false
+},
+{
+"t": "The family does not know her",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "How should the conversation begin, after the family agrees?",
+"why": "Let the family tell it in their own way first. Write their words.",
+"opts": [
+{
+"t": "With one open question, and then listening without interrupting",
+"ok": true
+},
+{
+"t": "With the list of dates, read aloud",
+"ok": false
+},
+{
+"t": "With advice about salt",
+"ok": false
+},
+{
+"t": "With the question \"why did you wait?\"",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "order",
+"comp": [
+"13.7"
+],
+"q": "Put the four delays in order.",
+"why": "At each point, write the day and the hour. The gaps between the times are the delays.",
+"steps": [
+"Recognizing that the problem needs care",
+"Deciding to seek care",
+"Reaching a hospital",
+"Receiving care there"
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "A family says: \"The same weakness came last week and went away after an hour.\" Why does this matter?",
+"why": "Write the day. A full stroke often follows such signs within days.",
+"opts": [
+{
+"t": "Signs of a stroke that pass are a warning, and that day was the first chance to seek care",
+"ok": true
+},
+{
+"t": "It does not matter, because it passed",
+"ok": false
+},
+{
+"t": "It shows that the family is careless",
+"ok": false
+},
+{
+"t": "It shows that it was not a stroke",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "In three of five reviews, the person had stopped medicine when it ran out. What should the review meeting do?",
+"why": "One story shows a gap. Several show a pattern. A pattern calls for an action.",
+"opts": [
+{
+"t": "Agree one or two actions on supply, cost and the follow-up of referrals, each with a person and a date",
+"ok": true
+},
+{
+"t": "Conclude that people are careless",
+"ok": false
+},
+{
+"t": "Hold five more reviews before acting",
+"ok": false
+},
+{
+"t": "Stop referring people",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "Who should sit at the quarterly review meeting besides the project's own staff?",
+"why": "Part of every story takes place at the clinic. Bring findings, not accusations.",
+"opts": [
+{
+"t": "Someone from the clinic",
+"ok": true
+},
+{
+"t": "The families concerned",
+"ok": false
+},
+{
+"t": "The funder only",
+"ok": false
+},
+{
+"t": "Nobody",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+}
+]
