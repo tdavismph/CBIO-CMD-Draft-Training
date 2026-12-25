@@ -1,5 +1,687 @@
 [
 {
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "Which home do you visit every month?",
+"why": "You visit every month where a person is in care, or needs to be checked again, or is pregnant. Other homes are visited about three times a year.",
+"opts": [
+{
+"t": "A home where a person has high blood pressure or diabetes",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Every home on your list",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "No home",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "You find a raised reading at a home you visit three times a year. What happens?",
+"why": "A raised reading needs a second check. The home moves to your monthly list.",
+"opts": [
+{
+"t": "The tablet moves the home to your monthly list",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Nothing changes",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "The family leaves the project",
+"ok": false,
+"icon": "road"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "What is step one of every visit?",
+"why": "Warning signs come before everything else.",
+"opts": [
+{
+"t": "Greet, and ask about warning signs",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Talk about salt",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Ask to see the medicine",
+"ok": false,
+"icon": "clinic"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "How should a person sit for the blood pressure check?",
+"why": "The way a person sits changes the number. Do it the same way every time.",
+"opts": [
+{
+"t": "Rested, back supported, feet flat, not talking",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Standing, just after walking",
+"ok": false,
+"icon": "road"
+},
+{
+"t": "Any way, while telling you a story",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "A woman says she takes her medicine most days. What do you record?",
+"why": "Most days is not every day. Then ask which medicine is missed, and why.",
+"opts": [
+{
+"t": "Not every day",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Every day",
+"ok": false,
+"icon": "check"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "What do you do first with a counselling page?",
+"why": "Ask, listen, and then share.",
+"opts": [
+{
+"t": "Ask the question at the top, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Read all the messages aloud",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Give the tablet to the person",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "The son's wife cooks for the whole home. Who should be in the talk about salt?",
+"why": "Bring in the person who decides what goes into the pot.",
+"opts": [
+{
+"t": "The person and the son's wife",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "Only the person",
+"ok": false,
+"icon": "person"
+},
+{
+"t": "The neighbors",
+"ok": false,
+"icon": "houses"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.7"
+],
+"q": "A person asks you to say which medicine to stop. What do you do?",
+"why": "You are not a nurse. You never advise starting, stopping or changing a medicine.",
+"opts": [
+{
+"t": "Say that the clinic decides, and help plan a visit there",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Choose one to stop",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Say to stop them all",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a warning sign?",
+"why": "A face that drops on one side is a sign of a stroke.",
+"opts": [
+{
+"t": "The face drops on one side",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "A small headache after a long day",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Being tired in the evening",
+"ok": false,
+"icon": "person"
+}
+],
+"lesson": "m14-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a warning sign from the heart?",
+"why": "Chest pain and trouble breathing are signs from the heart.",
+"opts": [
+{
+"t": "Chest pain",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Feeling hungry",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "A sore knee for many years",
+"ok": false,
+"icon": "house"
+}
+],
+"lesson": "m14-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A person has a warning sign now. When do they go to the health facility?",
+"why": "A warning sign means today.",
+"opts": [
+{
+"t": "Today",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Next week",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Only if it gets worse",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m14-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A person has a warning sign, and the blood pressure reading is normal. What decides?",
+"why": "The sign decides. The person goes today.",
+"opts": [
+{
+"t": "The warning sign",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "The reading",
+"ok": false,
+"icon": "check"
+}
+],
+"lesson": "m14-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "What does the tablet do when you record a warning sign?",
+"why": "Nothing must delay the person. There is no lesson today.",
+"opts": [
+{
+"t": "It shows a red card and hides the other questions",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "It opens a lesson on salt",
+"ok": false,
+"icon": "book"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m14-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A reading is 184 over 112. There is no warning sign. What follows?",
+"why": "A very high reading is referred promptly.",
+"opts": [
+{
+"t": "The clinic within days, and you tell your Promoter today",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "A check again in four months",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m14-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "After you refer a person, when is your work finished?",
+"why": "Follow it to the end. The person stays on your Today list until the clinic has seen them.",
+"opts": [
+{
+"t": "When the clinic has seen the person",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "When you save the visit",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m14-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Do you ever tell a person to take an extra tablet?",
+"why": "You do not treat. You check, you refer, and you encourage.",
+"opts": [
+{
+"t": "No, never",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes, when the reading is high",
+"ok": false,
+"icon": "check"
+}
+],
+"lesson": "m14-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which tab shows whom to visit?",
+"why": "Today is the first tab. Its cards are in the order to visit.",
+"opts": [
+{
+"t": "Today",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Map",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Counselling pages",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m14-c3",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "What are the three numbers at the top of the Today list?",
+"why": "Priority comes first, then monthly visits, then screening visits.",
+"opts": [
+{
+"t": "Priority, monthly visits left, and screening visits due",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Money, hours and days",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Men, women and children",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m14-c3",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which of these is a Priority card?",
+"why": "An open referral is Priority. So is a high reading to check again within 7 days.",
+"opts": [
+{
+"t": "A person sent to the clinic who has not yet been seen there",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "A home where everyone was normal last time",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Next month's lesson",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m14-c3",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A first reading was 164 over 102 in a person never told of high blood pressure. When is the next check?",
+"why": "A high first reading is checked again within 7 days, by you or your Promoter.",
+"opts": [
+{
+"t": "Within 7 days",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "In four months",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m14-c3",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "Where do you start on your list?",
+"why": "The list is already in order. Priority is at the top.",
+"opts": [
+{
+"t": "At the top",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "At the bottom",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "At the home nearest to you",
+"ok": false,
+"icon": "houses"
+}
+],
+"lesson": "m14-c3",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "When is it best to make your monthly visits?",
+"why": "Then you have time to go back for people who were out.",
+"opts": [
+{
+"t": "Early in the month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "On the last day",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m14-c3",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "The Promoter's answer about a medicine is on your list. What do you do?",
+"why": "The person is waiting to know when the medicine will come, or where to find it.",
+"opts": [
+{
+"t": "Take the answer to the person",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Keep it to yourself",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Wait for the group lesson",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m14-c3",
+"paths": [
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "Whose blood pressure do you also check?",
+"why": "You are on the list too. Use My own check.",
+"opts": [
+{
+"t": "Your own",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "Nobody else's",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m14-c3",
+"paths": [
+"L"
+]
+},
+{
 "type": "blank",
 "comp": [
 "14.1"

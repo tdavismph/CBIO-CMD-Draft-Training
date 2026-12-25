@@ -146,9 +146,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 |---|---|---|---|---|
 | m14-l1 | The routine home visit system: monthly visits and screening visits | M N | checked | none |
 | m14-l2 | Priority contact: raised readings, referrals and missed medicine | M N | checked | none |
-| m14-c1 | The steps of a home visit | T L | not started | none |
-| m14-c2 | Warning signs and referral | T L | not started | none |
-| m14-c3 | Your Today list in the Register | L | not started | none |
+| m14-c1 | The steps of a home visit | T L | checked | none |
+| m14-c2 | Warning signs and referral | T L | checked | none |
+| m14-c3 | Your Today list in the Register | L | checked | none |
 
 ### Module 15: Care Groups (Level 2)
 

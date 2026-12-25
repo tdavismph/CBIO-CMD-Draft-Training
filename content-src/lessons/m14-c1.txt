@@ -1,0 +1,189 @@
+comps: 14.1, 14.2, 14.6, 14.7
+source: CBIO+ CMD Register Training, lessons 2.2 "A screening visit from start to finish", 2.4c "Asking permission, and when a person wants visits to stop", 2.5 "Visiting a person on treatment" and 2.7 "Counselling pages": the five steps of the visit form; the four answers on permission; two readings; the medicine questions; a question to ask first on each counselling page; small actions; a Leader Neighbor never advises starting, stopping or changing a medicine.
+source: CBIO CMD flipcharts, Lesson A, "Your Work as a Leader Neighbor" (draft of November 2026): Ask, Check, Encourage, Refer; she is not a nurse.
+source: Ghana work plan and narrative, version 8: monthly visits and screening visits; the Trainer goes with Leader Neighbors on home visits to observe and coach.
+source: Lesson m14-l1 of this course.
+unverified: The wording of each step for volunteers was written for this lesson. The Register's own words on the tablet come first.
+unverified: The example of the son's wife who cooks with seasoning cubes is invented.
+unverified: The three "what if" answers were written for this lesson.
+
+== intro | Welcome
+V: icon | guide
+C: The steps of a home visit.
+N: Hello again. I am your guide.
+Today is about the most important part of your work: the home visit.
+Every visit has five steps. The tablet shows them in order. Today you will learn each step, and why it comes where it does.
+This lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters). A Trainer goes with her Leader Neighbors on some visits, to watch and to help.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: What comes first?
+N: First, try a question. It is fine to get it wrong.
+You arrive for a visit. What do you ask about first? Tap one answer.
+The first answer is: salt in the food. The second answer is: warning signs, such as chest pain or a weak arm.
+MCQ[14.2]: You arrive for a visit. What do you ask about first?
++ {warning} Warning signs, such as chest pain or a weak arm
+- {talk} Salt in the food
+! Warning signs come first. If the person has one, they need the health facility today. Everything else can wait.
+
+== teach | Your visits
+V: icon | calendar ; houses
+C: Some homes every month. Others three times a year.
+N: You have about 26 households. You do not visit them all in the same way.
+Some you visit every month. These are homes where a person has high blood pressure or diabetes, or has had a stroke or a heart attack. They are also homes where a person had a raised reading and needs to be checked again. And homes where a woman is pregnant.
+The other homes you visit about three times a year. At these visits you check the blood pressure of every adult aged 35 or older.
+The tablet keeps the two lists for you. If you find a raised reading at a home you visit three times a year, the tablet moves that home to your monthly list.
+
+== teach | Before the first visit: ask
+V: icon | handshake ; talk
+C: May I visit you? Wait for the answer.
+N: The first time you visit a person, you ask permission. The tablet shows you the words.
+You say who you work with. You say what the visits are. You say that the person may say no.
+There are four answers. Yes, to visits and to group meetings. Group meetings only. Not now. Or no.
+Record the answer the person gives. Do not press for a yes.
+Each person answers for themselves. A husband does not answer for his wife.
+One thing does not wait for permission. If the person has a warning sign, help at once.
+
+== teach | Step one: greet, and ask about warning signs
+V: icon | warning ; listen
+C: Have you had any of these?
+N: Step one. Greet the person. Then ask about warning signs.
+Say: right now, or at any time since I last came, have you had any of these? Read each sign from the tablet. Do not skip any.
+A sign that came and went still counts. Touch it.
+If the person has none, touch None of these.
+Your next lesson is all about the warning signs and what you do.
+
+== teach | Step two: questions, and the blood pressure
+V: icon | heart ; check
+C: Rest. Sit well. Two readings.
+N: Step two. Ask the questions the tablet shows. Has a health worker told you that you have high blood pressure? Diabetes?
+Record what the person says, even if it is new to you.
+Then check the blood pressure. The person sits and rests for five minutes. The back is supported. The feet are flat. The legs are not crossed. The arm is bare, at the level of the heart. Nobody talks.
+Take two readings, one or two minutes apart. Type both. The upper number goes in the upper box.
+Sometimes the tablet asks for a third reading. Take it.
+The tablet shows the average and what it means. Tell the person the numbers.
+
+== practice | Check what you heard
+V: icon | question
+C: How many readings?
+N: Here is a question.
+How many times do you take the blood pressure at a visit? Tap one answer.
+The first answer is: one time. The second answer is: two times, and a third if the tablet asks.
+MCQ[14.2]: How many times do you take the blood pressure at a visit?
++ {check} Two times, and a third if the tablet asks
+- {cross} One time
+! Two readings, one or two minutes apart. The tablet works out the average.
+
+== teach | Step three: medicine, and last time's promise
+V: icon | clinic ; talk
+C: Every day? May I see it? How did it go?
+N: Step three is for a person who has high blood pressure or diabetes.
+Ask: are you taking your medicine every day? Most days is not every day. If the answer is no, ask which medicine is missed, and why.
+Ask: may I see the medicine?
+Ask if the health insurance card is active.
+Listen. Do not scold. People have reasons. I forget. I feel well. It is finished.
+Then ask about last time. At the last visit, the person chose one small thing to do. Ask: how did it go?
+Remember this rule. You are not a nurse. You never tell a person to start a medicine, to stop a medicine, or to take more or less. That is for the clinic.
+
+== teach | Step four: ask, listen, share
+V: icon | listen ; book
+C: Ask first. Listen. Then share.
+N: Step four. The tablet opens a page that fits what you found today. It may be about a raised reading. Or about a medicine that is forgotten. Or about salt.
+Each page has a question at the top. Ask the question first. Then listen to the whole answer.
+Only then share the short messages on the page.
+Start with praise. Find something the person already does well, and say so.
+Ask who should be part of the talk. If the son's wife does the cooking, the talk about salt is with her too.
+Do not give a long lesson. One page is enough.
+
+== teach | Step five: one or two small actions
+V: icon | check ; handshake
+C: The person chooses.
+N: Step five. The person chooses one or two small actions from the page.
+Small means small. One seasoning cube in the soup, not two. A walk to the junction and back each morning. The tablets beside the sleeping mat, so they are seen on waking.
+The person chooses. You do not choose for them. An action that a person chose is an action they will try.
+Touch the action in the tablet. Then touch Save the visit.
+Say when you will come again. Next month, you will ask how it went.
+
+== practice | Check what you heard
+V: icon | question
+C: Should I take two tablets?
+N: Here are two questions.
+A man says: my head aches today. Should I take two tablets? What do you say? Tap one answer.
+The first answer is: yes, take two. The second answer is: that is for the clinic to decide. Take it as they told you.
+MCQ[14.7]: A man asks: should I take two tablets today? What do you say?
++ {clinic} That is for the clinic to decide. Take it as they told you
+- {cross} Yes, take two
+! You never tell a person to change a medicine. And ask him about the headache. A severe headache is a warning sign.
+MCQ[14.6]: Who chooses the small action at the end of the visit?
++ {person} The person
+- {volunteer} You
+- {group} Your Trainer
+! The person chooses. Then they are more likely to do it.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if the person is not at home? || Ask the family when the person is at home. Come back at that time. The household stays on your list until everyone who is due has been seen.
+W: What if the person says the same small action failed again? || Do not scold. Ask what made it hard. Choose a smaller step together. Ask who in the home could help.
+W: What if your Trainer comes with you on a visit? || Do the visit as you always do. She is there to help you, not to catch you. Afterward she will tell you what went well and one thing to practise.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[14.1]: Which home do you visit every month?
++ {heart} A home where a person has high blood pressure or diabetes
+- {houses} Every home on your list
+- {cross} No home
+! You visit every month where a person is in care, or needs to be checked again, or is pregnant. Other homes are visited about three times a year.
+
+MCQ[14.1]: You find a raised reading at a home you visit three times a year. What happens?
++ {calendar} The tablet moves the home to your monthly list
+- {cross} Nothing changes
+- {road} The family leaves the project
+! A raised reading needs a second check. The home moves to your monthly list.
+
+MCQ[14.2]: What is step one of every visit?
++ {warning} Greet, and ask about warning signs
+- {talk} Talk about salt
+- {clinic} Ask to see the medicine
+! Warning signs come before everything else.
+
+MCQ[14.2]: How should a person sit for the blood pressure check?
++ {check} Rested, back supported, feet flat, not talking
+- {road} Standing, just after walking
+- {talk} Any way, while telling you a story
+! The way a person sits changes the number. Do it the same way every time.
+
+MCQ[14.2]: A woman says she takes her medicine most days. What do you record?
++ {cross} Not every day
+- {check} Every day
+! Most days is not every day. Then ask which medicine is missed, and why.
+
+MCQ[14.6]: What do you do first with a counselling page?
++ {listen} Ask the question at the top, and listen
+- {talk} Read all the messages aloud
+- {book} Give the tablet to the person
+! Ask, listen, and then share.
+
+MCQ[14.6]: The son's wife cooks for the whole home. Who should be in the talk about salt?
++ {family} The person and the son's wife
+- {person} Only the person
+- {houses} The neighbors
+! Bring in the person who decides what goes into the pot.
+
+MCQ[14.7]: A person asks you to say which medicine to stop. What do you do?
++ {clinic} Say that the clinic decides, and help plan a visit there
+- {cross} Choose one to stop
+- {sun} Say to stop them all
+! You are not a nurse. You never advise starting, stopping or changing a medicine.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember the five steps. One, greet and ask about warning signs. Two, questions and blood pressure. Three, medicine and last time's promise. Four, ask, listen, share. Five, one or two small actions.
+You can practise a whole visit in the Register Training. Ask your Trainer to show you.

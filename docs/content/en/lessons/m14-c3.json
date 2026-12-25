@@ -1,0 +1,502 @@
+{
+"id": "m14-c3",
+"comps": [
+"14.3",
+"14.4"
+],
+"sources": [
+"CBIO+ CMD Register Training, lessons 2.1 \"The Today list\", 2.6 \"Following up a referral\", 2.12 \"My results\" and 2.4f \"My own check\": the group lesson card; the three numbers (Priority, Monthly visits left, Screening visits due); the kinds of Priority card (an open referral, a high reading to check again within 7 days, an answer about a medicine to pass on); the order of the list; a card stays until every member who is due has been visited; the Leader Neighbor's own check.",
+"CMD Register, build 0.64 (README): the order of the Today list; tablets send their records when they connect, about twice a month, through the Trainer's router; the Register asks the user to find a connection or to call when something urgent has not been sent.",
+"Lesson m14-l2 of this course."
+],
+"unverified": [
+"The advice on planning a round (priority first, then homes that are close together, then the hour when people are in) was written for this lesson.",
+"The lesson describes \"My results\" in one sentence from the title and summary boxes named in the Register's notes. The page itself was not opened in this run.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Your Today list.",
+"nar": "Hello again. I am your guide.\nYou have about 26 households. Some need you this week. Some can wait a month. How do you know whom to see first?\nThe tablet helps you. It has a list called Today. In this lesson you will learn to read it, and to plan your round.\nThis lesson is for Leader Neighbors (Care Group Volunteers).\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "You have time for one visit. Whom do you see?",
+"why": "The person with an open referral comes first. The other household can wait a few days.",
+"opts": [
+{
+"t": "The person who was sent to the clinic and has not gone",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "The household where everyone was normal last time",
+"ok": false,
+"icon": "houses"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who first?",
+"nar": "First, try a question. It is fine to get it wrong.\nYou have time for one visit this evening. One person was sent to the clinic last week with a very high reading, and has not gone. Another household is due for its check, and everyone there was normal last time. Whom do you see? Tap one answer.\nThe first answer is: the person who was sent to the clinic. The second answer is: the household where everyone was normal."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Open the list",
+"visual": {
+"type": "icon",
+"args": [
+"phone ; calendar"
+]
+},
+"cap": "Today is the first tab.",
+"nar": "Touch the tab called Today. It is the first tab.\nAt the top is a card for this month's group lesson. It shows where your group meets and when. A button opens the flipchart for the lesson.\nUnder it are three numbers.\nPriority. These are the people who need you first.\nMonthly visits left. These are the monthly visits you still have to make this month.\nScreening visits due. These are the homes whose check, three times a year, is now due.\nUnder the numbers are your households, one card for each. They are already in the right order. Start at the top."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Priority cards",
+"visual": {
+"type": "icon",
+"args": [
+"warning ; clinic"
+]
+},
+"cap": "Priority: see these first.",
+"nar": "A Priority card means: see this person first. There are several kinds.\nAn open referral. The person was sent to the clinic and the clinic has not yet seen them. The card has a button: Record follow-up.\nA high reading to check again within 7 days. This is a person, never told of high blood pressure, whose first reading was 160 over 100 or more. Your Promoter (nurse supervisor) has this person on her list too. Whoever reaches the person first takes the reading.\nAn answer about a medicine. A person told you the clinic had no medicine. Your Promoter asked at the dispensary. Now the card carries her answer, and you take it to the person.\nA person who is not taking their medicine, or whose reading was high last time, is also put near the top."
+},
+{
+"id": "s05",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "What does a Priority card mean?",
+"why": "Priority means first. It may be an open referral, a high reading to check again, or an answer to pass on.",
+"opts": [
+{
+"t": "See this person first",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "This person has left the project",
+"ok": false,
+"icon": "road"
+},
+{
+"t": "This visit can wait",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What does Priority mean?",
+"nar": "Here is a question.\nWhat does a Priority card mean? Tap one answer.\nThe first answer is: see this person first. The second answer is: this person has left the project. The third answer is: this visit can wait."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Monthly and screening visits",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; houses"
+]
+},
+"cap": "Then the monthly visits. Then the screening visits.",
+"nar": "After the Priority cards come your other monthly visits.\nTry to make the monthly visits early in the month. Then you have time to come back for people who were out.\nAfter them come the screening visits that are due. A screening visit is the check for homes where nobody is in care. You check every adult aged 35 or older.\nA card stays on your list until you have seen every person in the home who is due. If you saw the wife and the husband was at work, the card stays. Its last line shows his name. Go back for him."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Plan your round",
+"visual": {
+"type": "icon",
+"args": [
+"road ; sun"
+]
+},
+"cap": "Priority first. Then homes that are close. At the right hour.",
+"nar": "Before you set out, plan your round. Think of three things.\nFirst, who is Priority? Those homes come first, even if they are not the closest.\nSecond, which homes are close together? Use the Map tab. Visit homes that are near each other on the same round.\nThird, when are people at home? A man who works all day is seen in the evening or on his day of rest. Write the best hour in your mind for each home.\nDo not try to do everything in one day. A good visit takes time. It is better to do three visits well than six in a hurry.\nCharge your tablet the night before. Check that the blood pressure machine has batteries."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Your own check, and your results",
+"visual": {
+"type": "icon",
+"args": [
+"volunteer ; heart"
+]
+},
+"cap": "You are on the list too.",
+"nar": "Two more things are on your tablet.\nYour own check. You are an adult in your Neighbor Group, so you are in the tablet too. Your own card has a button: My own check. You check your own blood pressure and answer the questions. If your reading is raised, the same rules apply to you. A Leader Neighbor who looks after her own health is believed by her neighbors.\nYour results. There is a page that shows your own work in numbers: how many of your adults have been checked, and how many of the people on treatment are under control. Look at it once a month. It is yours."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Sending your records",
+"visual": {
+"type": "icon",
+"args": [
+"phone ; group"
+]
+},
+"cap": "Your tablet sends when it connects.",
+"nar": "Your tablet keeps your visits even with no signal.\nIt sends them when it connects. This happens at the Care Group meeting, through your Trainer's small router. So bring your tablet, charged, to every meeting.\nSometimes the tablet tells you that something urgent has not been sent. A referral, for example. Then do not wait for the meeting. Find a connection, or call your Trainer or your Promoter and tell them."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "You saw the wife. The husband was at work. What does your list show?",
+"why": "The card stays until every person who is due has been seen. Go back for him at an hour when he is home.",
+"opts": [
+{
+"t": "The card stays, with his name on it",
+"ok": true,
+"icon": "person"
+},
+{
+"t": "The card is gone",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "The tablet says that an urgent referral has not been sent. What do you do?",
+"why": "An urgent referral must reach the clinic. Do not wait.",
+"opts": [
+{
+"t": "Find a connection, or call your Trainer or Promoter now",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Wait for the meeting in two weeks",
+"ok": false,
+"icon": "calendar"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The wife was seen. The husband was out.",
+"nar": "Here are two questions.\nYou visited a monthly home. You saw the wife. The husband was at work. What does your list show? Tap one answer.\nThe first answer is: the card is gone. The second answer is: the card stays, with his name on it."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if your list is too long to finish?",
+"a": "Do the Priority cards first, then the monthly visits. Tell your Trainer early, not at the end of the month. She can help you, or ask for your group to be made smaller."
+},
+{
+"q": "What if the tablet is broken or lost?",
+"a": "Tell your Trainer the same day. Your records that were already sent are safe. Until you have a tablet again, keep seeing your Priority people and tell your Trainer what you find."
+},
+{
+"q": "What if a person asks to stop the visits?",
+"a": "Respect it. The tablet has a way to record this. Tell them they can change their mind at any time, and that you will always help if they have a warning sign."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which tab shows whom to visit?",
+"why": "Today is the first tab. Its cards are in the order to visit.",
+"opts": [
+{
+"t": "Today",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Map",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Counselling pages",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "What are the three numbers at the top of the Today list?",
+"why": "Priority comes first, then monthly visits, then screening visits.",
+"opts": [
+{
+"t": "Priority, monthly visits left, and screening visits due",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Money, hours and days",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Men, women and children",
+"ok": false,
+"icon": "group"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which of these is a Priority card?",
+"why": "An open referral is Priority. So is a high reading to check again within 7 days.",
+"opts": [
+{
+"t": "A person sent to the clinic who has not yet been seen there",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "A home where everyone was normal last time",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Next month's lesson",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A first reading was 164 over 102 in a person never told of high blood pressure. When is the next check?",
+"why": "A high first reading is checked again within 7 days, by you or your Promoter.",
+"opts": [
+{
+"t": "Within 7 days",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "In four months",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "Where do you start on your list?",
+"why": "The list is already in order. Priority is at the top.",
+"opts": [
+{
+"t": "At the top",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "At the bottom",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "At the home nearest to you",
+"ok": false,
+"icon": "houses"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "When is it best to make your monthly visits?",
+"why": "Then you have time to go back for people who were out.",
+"opts": [
+{
+"t": "Early in the month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "On the last day",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "The Promoter's answer about a medicine is on your list. What do you do?",
+"why": "The person is waiting to know when the medicine will come, or where to find it.",
+"opts": [
+{
+"t": "Take the answer to the person",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Keep it to yourself",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Wait for the group lesson",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "Whose blood pressure do you also check?",
+"why": "You are on the list too. Use My own check.",
+"opts": [
+{
+"t": "Your own",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "Nobody else's",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember. Open Today. Start at the top. Priority first, then monthly visits, then screening visits. A card stays until everyone who is due has been seen. Bring your tablet to every meeting.\nYou can practise this in the Register Training, in the lesson called The Today list."
+}
+],
+"module": 14,
+"title": "Your Today list in the Register",
+"paths": [
+"L"
+],
+"kind": "chw",
+"words": 976
+}

@@ -1,0 +1,182 @@
+comps: 14.5
+source: CBIO+ CMD Register Training, lessons 2.3 "A raised reading", 2.4 "Danger signs and very high readings", 2.4b "Warning signs since the last visit" and 2.6 "Following up a referral": the list of warning signs; a sign present now is an emergency whatever the reading; stroke signs that passed in the last 7 days are an emergency; 180 over 110 or more is a prompt referral; one raised reading in pregnancy is referred; the red emergency card; the follow-up of an open referral; a Leader Neighbor cannot close a referral.
+source: CMD Register, build 0.64 (README): the household emergency plan page; the rules are working rules of December 2026, not yet reviewed by clinical staff in Ghana.
+source: Lesson m14-l2 of this course.
+unverified: Every rule in this lesson is the CMD Register's working rule and has not had clinical review. For clinical review.
+unverified: The advice for a person with diabetes who is sweating, shaking or confused (give something sweet at once and call the Promoter) is the course's wording. The Ghana skills list gives the first response to low blood sugar to the Promoter. For clinical review.
+unverified: The questions for a household emergency plan (where, how, who goes, who pays) were written for this lesson. The Register has its own page.
+unverified: The three "what if" answers were written for this lesson.
+
+== intro | Welcome
+V: icon | guide
+C: Warning signs and referral.
+N: Hello again. I am your guide.
+This lesson can save a life.
+Some signs mean that a person needs the health facility today. They are called warning signs. Today you will learn them. You will learn what to do when you find one. And you will learn how to help a person who has been sent to the clinic.
+This lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Chest pain. The reading is normal.
+N: First, try a question. It is fine to get it wrong.
+A man tells you he has a heavy pain in his chest. You check his blood pressure. It is normal. What do you do? Tap one answer.
+The first answer is: nothing, because the reading is normal. The second answer is: help him get to the health facility today.
+MCQ[14.5]: A man has a heavy pain in his chest. His reading is normal. What do you do?
++ {clinic} Help him get to the health facility today
+- {cross} Nothing, because the reading is normal
+! Chest pain is a warning sign. The sign decides, not the reading. He goes today.
+
+== teach | Signs of a stroke
+V: icon | warning ; person
+C: Weak side. Face drops. Cannot speak. Sight changes. Confused.
+N: A stroke is damage to the brain. It comes suddenly. Learn its signs.
+One side of the body is weak or numb. An arm, a leg, or both.
+The face drops on one side.
+The person has trouble speaking. The words are wrong, or do not come.
+The sight changes suddenly.
+The person is confused.
+If you see any one of these, or the person tells you of one, it is an emergency.
+
+== teach | Three more signs
+V: icon | heart ; warning
+C: Severe headache. Chest pain. Hard to breathe.
+N: There are three more warning signs.
+A severe headache. Not a small headache. A very bad one.
+Chest pain.
+Trouble breathing.
+Chest pain and trouble breathing are signs from the heart.
+That makes eight warning signs. Five for a stroke. Then a severe headache, chest pain, and trouble breathing.
+One more thing, for a person who takes medicine for diabetes. If the person is sweating, shaking or confused, the sugar may be too low. Give something sweet at once, and call your Promoter (nurse supervisor).
+
+== teach | It passed. Does it count?
+V: icon | calendar ; warning
+C: A sign that came and went still counts.
+N: Sometimes a person says: my arm went weak last week. After an hour it passed. I am fine now.
+This still counts. It counts very much.
+A stroke sign that comes and goes is a warning. A full stroke often follows in a few days.
+So you ask about now, and about any time since your last visit.
+If the person had a sign, touch it in the tablet. The tablet asks: is it happening now? When did it begin? Has a health worker seen you about it?
+Answer what the person tells you. The tablet then shows what to do. If a stroke sign passed in the last seven days and nobody has seen the person about it, the person goes to the health facility today.
+
+== practice | Check what you heard
+V: icon | question
+C: Her words would not come. Then it passed.
+N: Here is a question.
+A woman says: on Thursday my words would not come out. After a short time it passed. I feel well. Today is Saturday. What do you do? Tap one answer.
+The first answer is: nothing, because it passed. The second answer is: touch the sign in the tablet, and help her go to the health facility today.
+MCQ[14.5]: A woman's words would not come out on Thursday. It passed. Today is Saturday and she feels well. What do you do?
++ {clinic} Touch the sign in the tablet, and help her go to the health facility today
+- {cross} Nothing, because it passed
+! A stroke sign that passed in the last seven days is an emergency. A full stroke may follow.
+
+== teach | What you do
+V: icon | road ; phone
+C: Stop. Say it plainly. Help them go. Call.
+N: You have found a warning sign. Here is what you do.
+Stop the visit. The tablet shows a red card: Emergency. It hides the other questions. There is no lesson today.
+Say it plainly. This is a warning sign. You need to go to the health facility today.
+Help them go. Ask four things. Which facility? How will you get there? Who will go with you? Who has money for the fare and the card?
+Call your Promoter. If you cannot reach her, call your Trainer.
+Save the visit in the tablet.
+Go back the same day or the next. Ask: did you go? What happened?
+You do not give medicine. You do not tell the person to take an extra tablet.
+
+== teach | A very high reading
+V: icon | heart ; clinic
+C: 180 over 110 or more: clinic within days.
+N: Sometimes there is no warning sign, but the reading is very high. Very high means 180 or more for the upper number, or 110 or more for the lower number.
+The tablet says: refer promptly. The person needs to be seen at the clinic within days. Tell your Promoter today.
+A pregnant woman is different. For her, any raised reading means the clinic now. One reading is enough.
+For other people, a reading that is raised but not very high is checked again on another day. You learned this in your last lesson. The tablet tells you when.
+
+== teach | After you refer: follow it
+V: icon | clinic ; calendar
+C: Have you been? What stopped you? What shall we do?
+N: When you save the visit, the tablet sends the referral to the clinic.
+Your work is not finished. The person stays at the top of your Today list until the clinic has seen them.
+Each time you meet, ask three things. Have you been to the clinic? If not, what stopped you? What shall we do about it?
+Listen. Do not scold. The reason may be the fare. Or fear. Or no time off work.
+Record the reason. Agree on one thing. A day to go. A person to go with them. In the Ghana project, members of the congregation can go with a person to the clinic.
+You cannot close a referral. The clinic closes it when they see the person. If the person will not go, tell your Trainer.
+
+== practice | Check what you heard
+V: icon | question
+C: He has not gone. No money for the fare.
+N: Here are two questions.
+A man was referred two weeks ago. He has not gone. He says he has no money for the fare. What do you do? Tap one answer.
+The first answer is: scold him. The second answer is: record the reason, and agree on a way for him to go.
+MCQ[14.5]: A man was referred two weeks ago and has not gone. He has no money for the fare. What do you do?
++ {handshake} Record the reason, and agree on a way for him to go
+- {cross} Scold him
+! Listen, record the reason, and agree on an action. Tell your Trainer. The project needs to know why people do not go.
+MCQ[14.5]: A pregnant woman has a raised reading. She feels well. What happens?
++ {clinic} She is referred to the clinic now
+- {calendar} You check again next month
+! In pregnancy, one raised reading is enough to refer.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if the person will not go to the health facility? || Ask why, and listen. Try to solve it: someone to go with them, the fare, another hour. Call your Promoter while you are still in the home. Come back soon. Do not close the door.
+W: What if you are not sure it is a warning sign? || Call your Promoter or your Trainer. If you cannot reach them, treat it as a warning sign. It is better to go for nothing than to stay home with a stroke.
+W: What if the clinic sends the person home without seeing them? || Note the day and the time. Tell your Promoter. Check on the person again the same day. If the sign is still there, help them go again.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[14.5]: Which of these is a warning sign?
++ {warning} The face drops on one side
+- {sun} A small headache after a long day
+- {person} Being tired in the evening
+! A face that drops on one side is a sign of a stroke.
+
+MCQ[14.5]: Which of these is a warning sign from the heart?
++ {heart} Chest pain
+- {talk} Feeling hungry
+- {house} A sore knee for many years
+! Chest pain and trouble breathing are signs from the heart.
+
+MCQ[14.5]: A person has a warning sign now. When do they go to the health facility?
++ {clinic} Today
+- {calendar} Next week
+- {cross} Only if it gets worse
+! A warning sign means today.
+
+MCQ[14.5]: A person has a warning sign, and the blood pressure reading is normal. What decides?
++ {warning} The warning sign
+- {check} The reading
+! The sign decides. The person goes today.
+
+MCQ[14.5]: What does the tablet do when you record a warning sign?
++ {warning} It shows a red card and hides the other questions
+- {book} It opens a lesson on salt
+- {cross} Nothing
+! Nothing must delay the person. There is no lesson today.
+
+MCQ[14.5]: A reading is 184 over 112. There is no warning sign. What follows?
++ {clinic} The clinic within days, and you tell your Promoter today
+- {calendar} A check again in four months
+- {cross} Nothing
+! A very high reading is referred promptly.
+
+MCQ[14.5]: After you refer a person, when is your work finished?
++ {check} When the clinic has seen the person
+- {cross} When you save the visit
+! Follow it to the end. The person stays on your Today list until the clinic has seen them.
+
+MCQ[14.5]: Do you ever tell a person to take an extra tablet?
++ {cross} No, never
+- {check} Yes, when the reading is high
+! You do not treat. You check, you refer, and you encourage.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember the eight warning signs. Weak on one side. The face drops. Trouble speaking. Sight changes. Confused. A severe headache. Chest pain. Trouble breathing.
+Remember what to do. Stop. Say it plainly. Help them go. Call your Promoter. Go back and ask.
+Your Trainer or your Promoter has a page with the warning signs. Ask for it, and keep it with your tablet.

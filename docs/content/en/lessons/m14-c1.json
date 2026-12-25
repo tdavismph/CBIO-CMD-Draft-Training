@@ -1,0 +1,527 @@
+{
+"id": "m14-c1",
+"comps": [
+"14.1",
+"14.2",
+"14.6",
+"14.7"
+],
+"sources": [
+"CBIO+ CMD Register Training, lessons 2.2 \"A screening visit from start to finish\", 2.4c \"Asking permission, and when a person wants visits to stop\", 2.5 \"Visiting a person on treatment\" and 2.7 \"Counselling pages\": the five steps of the visit form; the four answers on permission; two readings; the medicine questions; a question to ask first on each counselling page; small actions; a Leader Neighbor never advises starting, stopping or changing a medicine.",
+"CBIO CMD flipcharts, Lesson A, \"Your Work as a Leader Neighbor\" (draft of November 2026): Ask, Check, Encourage, Refer; she is not a nurse.",
+"Ghana work plan and narrative, version 8: monthly visits and screening visits; the Trainer goes with Leader Neighbors on home visits to observe and coach.",
+"Lesson m14-l1 of this course."
+],
+"unverified": [
+"The wording of each step for volunteers was written for this lesson. The Register's own words on the tablet come first.",
+"The example of the son's wife who cooks with seasoning cubes is invented.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "The steps of a home visit.",
+"nar": "Hello again. I am your guide.\nToday is about the most important part of your work: the home visit.\nEvery visit has five steps. The tablet shows them in order. Today you will learn each step, and why it comes where it does.\nThis lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters). A Trainer goes with her Leader Neighbors on some visits, to watch and to help.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "You arrive for a visit. What do you ask about first?",
+"why": "Warning signs come first. If the person has one, they need the health facility today. Everything else can wait.",
+"opts": [
+{
+"t": "Warning signs, such as chest pain or a weak arm",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Salt in the food",
+"ok": false,
+"icon": "talk"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What comes first?",
+"nar": "First, try a question. It is fine to get it wrong.\nYou arrive for a visit. What do you ask about first? Tap one answer.\nThe first answer is: salt in the food. The second answer is: warning signs, such as chest pain or a weak arm."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Your visits",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; houses"
+]
+},
+"cap": "Some homes every month. Others three times a year.",
+"nar": "You have about 26 households. You do not visit them all in the same way.\nSome you visit every month. These are homes where a person has high blood pressure or diabetes, or has had a stroke or a heart attack. They are also homes where a person had a raised reading and needs to be checked again. And homes where a woman is pregnant.\nThe other homes you visit about three times a year. At these visits you check the blood pressure of every adult aged 35 or older.\nThe tablet keeps the two lists for you. If you find a raised reading at a home you visit three times a year, the tablet moves that home to your monthly list."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Before the first visit: ask",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; talk"
+]
+},
+"cap": "May I visit you? Wait for the answer.",
+"nar": "The first time you visit a person, you ask permission. The tablet shows you the words.\nYou say who you work with. You say what the visits are. You say that the person may say no.\nThere are four answers. Yes, to visits and to group meetings. Group meetings only. Not now. Or no.\nRecord the answer the person gives. Do not press for a yes.\nEach person answers for themselves. A husband does not answer for his wife.\nOne thing does not wait for permission. If the person has a warning sign, help at once."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Step one: greet, and ask about warning signs",
+"visual": {
+"type": "icon",
+"args": [
+"warning ; listen"
+]
+},
+"cap": "Have you had any of these?",
+"nar": "Step one. Greet the person. Then ask about warning signs.\nSay: right now, or at any time since I last came, have you had any of these? Read each sign from the tablet. Do not skip any.\nA sign that came and went still counts. Touch it.\nIf the person has none, touch None of these.\nYour next lesson is all about the warning signs and what you do."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Step two: questions, and the blood pressure",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; check"
+]
+},
+"cap": "Rest. Sit well. Two readings.",
+"nar": "Step two. Ask the questions the tablet shows. Has a health worker told you that you have high blood pressure? Diabetes?\nRecord what the person says, even if it is new to you.\nThen check the blood pressure. The person sits and rests for five minutes. The back is supported. The feet are flat. The legs are not crossed. The arm is bare, at the level of the heart. Nobody talks.\nTake two readings, one or two minutes apart. Type both. The upper number goes in the upper box.\nSometimes the tablet asks for a third reading. Take it.\nThe tablet shows the average and what it means. Tell the person the numbers."
+},
+{
+"id": "s07",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "How many times do you take the blood pressure at a visit?",
+"why": "Two readings, one or two minutes apart. The tablet works out the average.",
+"opts": [
+{
+"t": "Two times, and a third if the tablet asks",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "One time",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "How many readings?",
+"nar": "Here is a question.\nHow many times do you take the blood pressure at a visit? Tap one answer.\nThe first answer is: one time. The second answer is: two times, and a third if the tablet asks."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Step three: medicine, and last time's promise",
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; talk"
+]
+},
+"cap": "Every day? May I see it? How did it go?",
+"nar": "Step three is for a person who has high blood pressure or diabetes.\nAsk: are you taking your medicine every day? Most days is not every day. If the answer is no, ask which medicine is missed, and why.\nAsk: may I see the medicine?\nAsk if the health insurance card is active.\nListen. Do not scold. People have reasons. I forget. I feel well. It is finished.\nThen ask about last time. At the last visit, the person chose one small thing to do. Ask: how did it go?\nRemember this rule. You are not a nurse. You never tell a person to start a medicine, to stop a medicine, or to take more or less. That is for the clinic."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Step four: ask, listen, share",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; book"
+]
+},
+"cap": "Ask first. Listen. Then share.",
+"nar": "Step four. The tablet opens a page that fits what you found today. It may be about a raised reading. Or about a medicine that is forgotten. Or about salt.\nEach page has a question at the top. Ask the question first. Then listen to the whole answer.\nOnly then share the short messages on the page.\nStart with praise. Find something the person already does well, and say so.\nAsk who should be part of the talk. If the son's wife does the cooking, the talk about salt is with her too.\nDo not give a long lesson. One page is enough."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "Step five: one or two small actions",
+"visual": {
+"type": "icon",
+"args": [
+"check ; handshake"
+]
+},
+"cap": "The person chooses.",
+"nar": "Step five. The person chooses one or two small actions from the page.\nSmall means small. One seasoning cube in the soup, not two. A walk to the junction and back each morning. The tablets beside the sleeping mat, so they are seen on waking.\nThe person chooses. You do not choose for them. An action that a person chose is an action they will try.\nTouch the action in the tablet. Then touch Save the visit.\nSay when you will come again. Next month, you will ask how it went."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.7"
+],
+"q": "A man asks: should I take two tablets today? What do you say?",
+"why": "You never tell a person to change a medicine. And ask him about the headache. A severe headache is a warning sign.",
+"opts": [
+{
+"t": "That is for the clinic to decide. Take it as they told you",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Yes, take two",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "Who chooses the small action at the end of the visit?",
+"why": "The person chooses. Then they are more likely to do it.",
+"opts": [
+{
+"t": "The person",
+"ok": true,
+"icon": "person"
+},
+{
+"t": "You",
+"ok": false,
+"icon": "volunteer"
+},
+{
+"t": "Your Trainer",
+"ok": false,
+"icon": "group"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Should I take two tablets?",
+"nar": "Here are two questions.\nA man says: my head aches today. Should I take two tablets? What do you say? Tap one answer.\nThe first answer is: yes, take two. The second answer is: that is for the clinic to decide. Take it as they told you."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the person is not at home?",
+"a": "Ask the family when the person is at home. Come back at that time. The household stays on your list until everyone who is due has been seen."
+},
+{
+"q": "What if the person says the same small action failed again?",
+"a": "Do not scold. Ask what made it hard. Choose a smaller step together. Ask who in the home could help."
+},
+{
+"q": "What if your Trainer comes with you on a visit?",
+"a": "Do the visit as you always do. She is there to help you, not to catch you. Afterward she will tell you what went well and one thing to practise."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "Which home do you visit every month?",
+"why": "You visit every month where a person is in care, or needs to be checked again, or is pregnant. Other homes are visited about three times a year.",
+"opts": [
+{
+"t": "A home where a person has high blood pressure or diabetes",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Every home on your list",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "No home",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "You find a raised reading at a home you visit three times a year. What happens?",
+"why": "A raised reading needs a second check. The home moves to your monthly list.",
+"opts": [
+{
+"t": "The tablet moves the home to your monthly list",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Nothing changes",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "The family leaves the project",
+"ok": false,
+"icon": "road"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "What is step one of every visit?",
+"why": "Warning signs come before everything else.",
+"opts": [
+{
+"t": "Greet, and ask about warning signs",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Talk about salt",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Ask to see the medicine",
+"ok": false,
+"icon": "clinic"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "How should a person sit for the blood pressure check?",
+"why": "The way a person sits changes the number. Do it the same way every time.",
+"opts": [
+{
+"t": "Rested, back supported, feet flat, not talking",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Standing, just after walking",
+"ok": false,
+"icon": "road"
+},
+{
+"t": "Any way, while telling you a story",
+"ok": false,
+"icon": "talk"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "A woman says she takes her medicine most days. What do you record?",
+"why": "Most days is not every day. Then ask which medicine is missed, and why.",
+"opts": [
+{
+"t": "Not every day",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Every day",
+"ok": false,
+"icon": "check"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "What do you do first with a counselling page?",
+"why": "Ask, listen, and then share.",
+"opts": [
+{
+"t": "Ask the question at the top, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Read all the messages aloud",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Give the tablet to the person",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "The son's wife cooks for the whole home. Who should be in the talk about salt?",
+"why": "Bring in the person who decides what goes into the pot.",
+"opts": [
+{
+"t": "The person and the son's wife",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "Only the person",
+"ok": false,
+"icon": "person"
+},
+{
+"t": "The neighbors",
+"ok": false,
+"icon": "houses"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.7"
+],
+"q": "A person asks you to say which medicine to stop. What do you do?",
+"why": "You are not a nurse. You never advise starting, stopping or changing a medicine.",
+"opts": [
+{
+"t": "Say that the clinic decides, and help plan a visit there",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Choose one to stop",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Say to stop them all",
+"ok": false,
+"icon": "sun"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember the five steps. One, greet and ask about warning signs. Two, questions and blood pressure. Three, medicine and last time's promise. Four, ask, listen, share. Five, one or two small actions.\nYou can practise a whole visit in the Register Training. Ask your Trainer to show you."
+}
+],
+"module": 14,
+"title": "The steps of a home visit",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1027
+}

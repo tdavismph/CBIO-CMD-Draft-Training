@@ -879,7 +879,11 @@
 "L"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1027,
+"audio": [],
+"bankModule": 14
 },
 {
 "id": "m14-c2",
@@ -889,7 +893,11 @@
 "L"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1005,
+"audio": [],
+"bankModule": 14
 },
 {
 "id": "m14-c3",
@@ -898,7 +906,11 @@
 "L"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 13,
+"words": 976,
+"audio": [],
+"bankModule": 14
 }
 ]
 },
@@ -2372,5 +2384,5 @@
 ]
 }
 },
-"version": "58790dabf9"
+"version": "cae5103316"
 }

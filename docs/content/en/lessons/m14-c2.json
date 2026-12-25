@@ -1,0 +1,496 @@
+{
+"id": "m14-c2",
+"comps": [
+"14.5"
+],
+"sources": [
+"CBIO+ CMD Register Training, lessons 2.3 \"A raised reading\", 2.4 \"Danger signs and very high readings\", 2.4b \"Warning signs since the last visit\" and 2.6 \"Following up a referral\": the list of warning signs; a sign present now is an emergency whatever the reading; stroke signs that passed in the last 7 days are an emergency; 180 over 110 or more is a prompt referral; one raised reading in pregnancy is referred; the red emergency card; the follow-up of an open referral; a Leader Neighbor cannot close a referral.",
+"CMD Register, build 0.64 (README): the household emergency plan page; the rules are working rules of December 2026, not yet reviewed by clinical staff in Ghana.",
+"Lesson m14-l2 of this course."
+],
+"unverified": [
+"Every rule in this lesson is the CMD Register's working rule and has not had clinical review. For clinical review.",
+"The advice for a person with diabetes who is sweating, shaking or confused (give something sweet at once and call the Promoter) is the course's wording. The Ghana skills list gives the first response to low blood sugar to the Promoter. For clinical review.",
+"The questions for a household emergency plan (where, how, who goes, who pays) were written for this lesson. The Register has its own page.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Warning signs and referral.",
+"nar": "Hello again. I am your guide.\nThis lesson can save a life.\nSome signs mean that a person needs the health facility today. They are called warning signs. Today you will learn them. You will learn what to do when you find one. And you will learn how to help a person who has been sent to the clinic.\nThis lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A man has a heavy pain in his chest. His reading is normal. What do you do?",
+"why": "Chest pain is a warning sign. The sign decides, not the reading. He goes today.",
+"opts": [
+{
+"t": "Help him get to the health facility today",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Nothing, because the reading is normal",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Chest pain. The reading is normal.",
+"nar": "First, try a question. It is fine to get it wrong.\nA man tells you he has a heavy pain in his chest. You check his blood pressure. It is normal. What do you do? Tap one answer.\nThe first answer is: nothing, because the reading is normal. The second answer is: help him get to the health facility today."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Signs of a stroke",
+"visual": {
+"type": "icon",
+"args": [
+"warning ; person"
+]
+},
+"cap": "Weak side. Face drops. Cannot speak. Sight changes. Confused.",
+"nar": "A stroke is damage to the brain. It comes suddenly. Learn its signs.\nOne side of the body is weak or numb. An arm, a leg, or both.\nThe face drops on one side.\nThe person has trouble speaking. The words are wrong, or do not come.\nThe sight changes suddenly.\nThe person is confused.\nIf you see any one of these, or the person tells you of one, it is an emergency."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Three more signs",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; warning"
+]
+},
+"cap": "Severe headache. Chest pain. Hard to breathe.",
+"nar": "There are three more warning signs.\nA severe headache. Not a small headache. A very bad one.\nChest pain.\nTrouble breathing.\nChest pain and trouble breathing are signs from the heart.\nThat makes eight warning signs. Five for a stroke. Then a severe headache, chest pain, and trouble breathing.\nOne more thing, for a person who takes medicine for diabetes. If the person is sweating, shaking or confused, the sugar may be too low. Give something sweet at once, and call your Promoter (nurse supervisor)."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "It passed. Does it count?",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; warning"
+]
+},
+"cap": "A sign that came and went still counts.",
+"nar": "Sometimes a person says: my arm went weak last week. After an hour it passed. I am fine now.\nThis still counts. It counts very much.\nA stroke sign that comes and goes is a warning. A full stroke often follows in a few days.\nSo you ask about now, and about any time since your last visit.\nIf the person had a sign, touch it in the tablet. The tablet asks: is it happening now? When did it begin? Has a health worker seen you about it?\nAnswer what the person tells you. The tablet then shows what to do. If a stroke sign passed in the last seven days and nobody has seen the person about it, the person goes to the health facility today."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A woman's words would not come out on Thursday. It passed. Today is Saturday and she feels well. What do you do?",
+"why": "A stroke sign that passed in the last seven days is an emergency. A full stroke may follow.",
+"opts": [
+{
+"t": "Touch the sign in the tablet, and help her go to the health facility today",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Nothing, because it passed",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Her words would not come. Then it passed.",
+"nar": "Here is a question.\nA woman says: on Thursday my words would not come out. After a short time it passed. I feel well. Today is Saturday. What do you do? Tap one answer.\nThe first answer is: nothing, because it passed. The second answer is: touch the sign in the tablet, and help her go to the health facility today."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "What you do",
+"visual": {
+"type": "icon",
+"args": [
+"road ; phone"
+]
+},
+"cap": "Stop. Say it plainly. Help them go. Call.",
+"nar": "You have found a warning sign. Here is what you do.\nStop the visit. The tablet shows a red card: Emergency. It hides the other questions. There is no lesson today.\nSay it plainly. This is a warning sign. You need to go to the health facility today.\nHelp them go. Ask four things. Which facility? How will you get there? Who will go with you? Who has money for the fare and the card?\nCall your Promoter. If you cannot reach her, call your Trainer.\nSave the visit in the tablet.\nGo back the same day or the next. Ask: did you go? What happened?\nYou do not give medicine. You do not tell the person to take an extra tablet."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "A very high reading",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; clinic"
+]
+},
+"cap": "180 over 110 or more: clinic within days.",
+"nar": "Sometimes there is no warning sign, but the reading is very high. Very high means 180 or more for the upper number, or 110 or more for the lower number.\nThe tablet says: refer promptly. The person needs to be seen at the clinic within days. Tell your Promoter today.\nA pregnant woman is different. For her, any raised reading means the clinic now. One reading is enough.\nFor other people, a reading that is raised but not very high is checked again on another day. You learned this in your last lesson. The tablet tells you when."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "After you refer: follow it",
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; calendar"
+]
+},
+"cap": "Have you been? What stopped you? What shall we do?",
+"nar": "When you save the visit, the tablet sends the referral to the clinic.\nYour work is not finished. The person stays at the top of your Today list until the clinic has seen them.\nEach time you meet, ask three things. Have you been to the clinic? If not, what stopped you? What shall we do about it?\nListen. Do not scold. The reason may be the fare. Or fear. Or no time off work.\nRecord the reason. Agree on one thing. A day to go. A person to go with them. In the Ghana project, members of the congregation can go with a person to the clinic.\nYou cannot close a referral. The clinic closes it when they see the person. If the person will not go, tell your Trainer."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A man was referred two weeks ago and has not gone. He has no money for the fare. What do you do?",
+"why": "Listen, record the reason, and agree on an action. Tell your Trainer. The project needs to know why people do not go.",
+"opts": [
+{
+"t": "Record the reason, and agree on a way for him to go",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Scold him",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A pregnant woman has a raised reading. She feels well. What happens?",
+"why": "In pregnancy, one raised reading is enough to refer.",
+"opts": [
+{
+"t": "She is referred to the clinic now",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "You check again next month",
+"ok": false,
+"icon": "calendar"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "He has not gone. No money for the fare.",
+"nar": "Here are two questions.\nA man was referred two weeks ago. He has not gone. He says he has no money for the fare. What do you do? Tap one answer.\nThe first answer is: scold him. The second answer is: record the reason, and agree on a way for him to go."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the person will not go to the health facility?",
+"a": "Ask why, and listen. Try to solve it: someone to go with them, the fare, another hour. Call your Promoter while you are still in the home. Come back soon. Do not close the door."
+},
+{
+"q": "What if you are not sure it is a warning sign?",
+"a": "Call your Promoter or your Trainer. If you cannot reach them, treat it as a warning sign. It is better to go for nothing than to stay home with a stroke."
+},
+{
+"q": "What if the clinic sends the person home without seeing them?",
+"a": "Note the day and the time. Tell your Promoter. Check on the person again the same day. If the sign is still there, help them go again."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a warning sign?",
+"why": "A face that drops on one side is a sign of a stroke.",
+"opts": [
+{
+"t": "The face drops on one side",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "A small headache after a long day",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Being tired in the evening",
+"ok": false,
+"icon": "person"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a warning sign from the heart?",
+"why": "Chest pain and trouble breathing are signs from the heart.",
+"opts": [
+{
+"t": "Chest pain",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Feeling hungry",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "A sore knee for many years",
+"ok": false,
+"icon": "house"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A person has a warning sign now. When do they go to the health facility?",
+"why": "A warning sign means today.",
+"opts": [
+{
+"t": "Today",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Next week",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Only if it gets worse",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A person has a warning sign, and the blood pressure reading is normal. What decides?",
+"why": "The sign decides. The person goes today.",
+"opts": [
+{
+"t": "The warning sign",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "The reading",
+"ok": false,
+"icon": "check"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "What does the tablet do when you record a warning sign?",
+"why": "Nothing must delay the person. There is no lesson today.",
+"opts": [
+{
+"t": "It shows a red card and hides the other questions",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "It opens a lesson on salt",
+"ok": false,
+"icon": "book"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A reading is 184 over 112. There is no warning sign. What follows?",
+"why": "A very high reading is referred promptly.",
+"opts": [
+{
+"t": "The clinic within days, and you tell your Promoter today",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "A check again in four months",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "After you refer a person, when is your work finished?",
+"why": "Follow it to the end. The person stays on your Today list until the clinic has seen them.",
+"opts": [
+{
+"t": "When the clinic has seen the person",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "When you save the visit",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Do you ever tell a person to take an extra tablet?",
+"why": "You do not treat. You check, you refer, and you encourage.",
+"opts": [
+{
+"t": "No, never",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes, when the reading is high",
+"ok": false,
+"icon": "check"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember the eight warning signs. Weak on one side. The face drops. Trouble speaking. Sight changes. Confused. A severe headache. Chest pain. Trouble breathing.\nRemember what to do. Stop. Say it plainly. Help them go. Call your Promoter. Go back and ask.\nYour Trainer or your Promoter has a page with the warning signs. Ask for it, and keep it with your tablet."
+}
+],
+"module": 14,
+"title": "Warning signs and referral",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1005
+}
