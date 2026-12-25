@@ -1909,5 +1909,393 @@
 "M",
 "N"
 ]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A checklist has 36 yes and 12 no. What is the score?",
+"why": "36 / 48 = 75 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A group lesson checklist has 32 yes, 4 no and 6 that did not apply. What is the score, to the nearest whole number?",
+"why": "32 / 36 = 89 percent. The steps that did not apply are left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 89.0,
+"tol": 0.6,
+"unit": "percent"
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A Care Group has 8 Leader Neighbors. 6 scored 70 percent or more at their last observation. What percentage is that?",
+"why": "6 / 8 = 75 percent.",
+"fields": [
+{
+"label": "Leader Neighbors at target",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.9"
+],
+"q": "What score does the Care Groups manual ask each worker to reach?",
+"why": "The Register sets its target at 70 percent for Leader Neighbors and 80 percent for Trainers.",
+"fields": [
+{
+"pre": "",
+"post": "percent or more.",
+"ans": [
+"80"
+],
+"why": ""
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Who observes the Leader Neighbors?",
+"why": "At a home visit and at a group lesson, each at least once in six months.",
+"opts": [
+{
+"t": "The Trainer who leads their Care Group",
+"ok": true
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "The funder's own officer",
+"ok": false
+},
+{
+"t": "No one. They are volunteers",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Who observes a Trainer leading her Care Group meeting?",
+"why": "With the group session checklist, at least every three months.",
+"opts": [
+{
+"t": "The Promoter",
+"ok": true
+},
+{
+"t": "Another Trainer",
+"ok": false
+},
+{
+"t": "A Leader Neighbor",
+"ok": false
+},
+{
+"t": "The clinic's pharmacist",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What does the observer do during a visit?",
+"why": "Feedback comes afterward, in private.",
+"opts": [
+{
+"t": "Sits to one side, answers the checklist, and does not interrupt unless someone's safety is at risk",
+"ok": true
+},
+{
+"t": "Corrects each mistake kindly, as soon as it happens",
+"ok": false
+},
+{
+"t": "Takes over the visit if the Leader Neighbor loses her place",
+"ok": false
+},
+{
+"t": "Talks quietly with the family about the Leader Neighbor",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.9"
+],
+"q": "How does feedback begin?",
+"why": "Then her own view, then each step answered no, then one agreed next step.",
+"fields": [
+{
+"pre": "With what went",
+"post": ", point by point.",
+"ans": [
+"well | right"
+],
+"why": ""
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Five of seven Leader Neighbors in a Care Group did not take the blood pressure properly. What should the Promoter look at?",
+"why": "When nearly everyone misses the same step, the cause lies in how it was taught. The group's readings are also in doubt.",
+"opts": [
+{
+"t": "How the Trainer takes a blood pressure herself, and how the skill was taught",
+"ok": true
+},
+{
+"t": "The attitude of each of the five, and whether they should be replaced",
+"ok": false
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "Nothing. One step does not matter if the total score is high",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "One Leader Neighbor scores 45 percent. The other six in her group score above 80. What fits?",
+"why": "One low score among good ones is a matter for one person.",
+"opts": [
+{
+"t": "Coaching for her, and a quiet question about what is making the work hard",
+"ok": true
+},
+{
+"t": "Training the whole group again on everything, so that she is not singled out",
+"ok": false
+},
+{
+"t": "Changing the checklist, since a score as low as that shows the form is too hard",
+"ok": false
+},
+{
+"t": "Asking her Neighbor Group to choose another in her place at once",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A Leader Neighbor scores 92 percent, and one of the steps answered no is \"asked about each warning sign\". What should her Trainer conclude?",
+"why": "A high score can hide one serious miss. Read the steps, not only the total.",
+"opts": [
+{
+"t": "The score is good, and this one step must be put right before anything else",
+"ok": true
+},
+{
+"t": "Nothing needs to change, since she is well above the target",
+"ok": false
+},
+{
+"t": "The checklist is wrong to count that step",
+"ok": false
+},
+{
+"t": "She should be observed again in six months, as usual",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A Leader Neighbor has one low score, on a day when her child was ill. What should the Trainer conclude?",
+"why": "Look at two or three observations before drawing a conclusion.",
+"opts": [
+{
+"t": "Nothing yet. One score is one day. Observe again",
+"ok": true
+},
+{
+"t": "That her neighbors should choose another",
+"ok": false
+},
+{
+"t": "That she is not able to make a visit",
+"ok": false
+},
+{
+"t": "That the checklist is too hard for her",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What does the Trainer decide before giving feedback?",
+"why": "Plan the feedback from the checklist.",
+"opts": [
+{
+"t": "Which positives to name, which steps answered no matter most, and what next step she hopes the Leader Neighbor will choose",
+"ok": true
+},
+{
+"t": "How to make the Leader Neighbor feel the weight of each mistake, so that she will not repeat any of them",
+"ok": false
+},
+{
+"t": "Whether to tell the neighbors and the leaders the score",
+"ok": false
+},
+{
+"t": "Nothing. She reads the form aloud from top to bottom and gives the score at the end",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "How is a step answered when it did not arise in the visit, for example when no blood pressure check was due?",
+"why": "The score counts only the steps answered yes or no.",
+"opts": [
+{
+"t": "Not applicable, which leaves it out of the score",
+"ok": true
+},
+{
+"t": "Yes, to be kind",
+"ok": false
+},
+{
+"t": "No, since it was not done",
+"ok": false
+},
+{
+"t": "It is left empty, and the checklist is not saved",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
 }
 ]

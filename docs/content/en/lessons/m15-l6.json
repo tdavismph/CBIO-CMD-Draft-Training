@@ -1,0 +1,828 @@
+{
+"id": "m15-l6",
+"comps": [
+"15.9"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 11 (supportive supervision; who supervises whom and how often), Lesson 12 with Handout 5 (the quality improvement and verification checklist; observing without interrupting; the steps of feedback) and Lesson 13 (scoring; the goal of 80 percent; how often to observe; using scores across workers).",
+"CMD Register, build 0.64, and the CMD Register Training, lessons 3.3, 3.4 and 4.3: the home visit checklist (50 steps: 23 written for this project and 27 standard steps on methods, discussion and summary) and the group session checklist (42 standard steps); answers Yes, No and Not applicable; the score; the ratings from 1 to 10; targets of 70 percent for Leader Neighbors and 80 percent for Trainers; Leader Neighbors observed on both checklists every six months and Trainers on the group checklist every three months; a repeat observation four weeks after a score below target; the tables \"Steps most often not done\" and \"Workers who need the most support\"; a Leader Neighbor's own scores under My results.",
+"Ghana work plan of 14 December 2026: the Trainer goes with two to four Leader Neighbors between meetings, and with every Leader Neighbor on her first visits; the Promoter supervises the Trainers.",
+"Lessons m17-l1 and m17-l2 of this course, which teach supportive supervision and checklist scoring in full."
+],
+"unverified": [
+"The manual was read through a reading tool, in parts and in paraphrase. To check: each worker should reach 80 percent; workers under 80 percent are observed more often; a volunteer is observed at least once every six months.",
+"The Register sets a target of 70 percent for Leader Neighbors, below the manual's 80. The reason is not stated in the Register. This lesson reports both figures. For review by the project lead.",
+"The steps of the home visit checklist written for the project follow the Register's working rules for blood pressure and referral, which have not had clinical review.",
+"Two rules in this lesson are the course's own and are not in the manual or the Register: that an observer steps in when a warning sign is about to be missed or harmful advice given, and that a Leader Neighbor who did not ask about warning signs should not visit alone until she has been observed again. For review by the project lead and a clinician.",
+"All scores and tables in the practice and the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Who observes whom in a Care Group program",
+"The two checklists in the Register",
+"Scoring, and planning the feedback",
+"Reading scores across a Care Group"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. This lesson is about quality.\nA Care Group program multiplies. One lesson passes through a Promoter (nurse supervisor), a Leader Neighbor Trainer (Care Group Promoter) and a Leader Neighbor (Care Group Volunteer) before it reaches a household. At each step something can be lost. In this work a blood pressure reading can be lost as well, if the arm is not at the right height or the person is talking. Supervision is how you find out what arrives at the end.\nModule 17 teaches supportive supervision and the quality checklist in full. This lesson applies them to Care Groups: who observes whom, what the two checklists contain, how to score them and plan the feedback, and how to read the scores of a whole group.\nKeep paper and a pencil beside you.",
+"links": [
+{
+"t": "Open the CMD Register Training",
+"u": "https://tdavismph.github.io/CMD-Register-Training/"
+}
+]
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A Leader Neighbor misses two steps at a home visit. When should her Trainer say so?",
+"why": "The observer does not interrupt. Correcting a Leader Neighbor in front of her neighbors costs her their respect. One exception follows in this lesson.",
+"opts": [
+{
+"t": "Afterward, in private, after first saying what went well",
+"ok": true
+},
+{
+"t": "At once, in front of the family",
+"ok": false
+},
+{
+"t": "At the next Care Group meeting, in front of the group",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA Trainer watches one of her Leader Neighbors at a home visit. The Leader Neighbor takes the blood pressure while the man is talking, and does not ask what makes it hard to take his medicine. When should the Trainer say so?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Who observes whom",
+"points": [
+"Two to four Leader Neighbors are coached in each off-week",
+"Its purpose: to encourage, to monitor, to improve"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Coordinator supports the Promoters ; Promoter observes Trainers leading Care Group meetings ; Trainer observes Leader Neighbors at home visits and group lessons ; Each observation ends with feedback"
+]
+},
+"table": [
+[
+"Who",
+"Observes",
+"How often, in the Ghana design"
+],
+[
+"Trainer",
+"Each Leader Neighbor at a home visit",
+"At her first visits, then at least every six months"
+],
+[
+"Trainer",
+"Each Leader Neighbor teaching her group lesson",
+"At least every six months"
+],
+[
+"Promoter",
+"Each Trainer leading a Care Group meeting",
+"At least every three months"
+],
+[
+"Anyone below target",
+"",
+"Again after four weeks"
+]
+],
+"nar": "In a Care Group program, each level is observed at work by the level above.\nThe Trainer observes her Leader Neighbors. In the first month of visits she goes with every one of them on her first visits. After that, in the weeks between Care Group meetings, she goes out with two to four of them. With about seven Leader Neighbors, each is coached about once a month. At least once in six months, each is observed with a scored checklist at a home visit, and once teaching her group lesson.\nThe Promoter observes each Trainer leading a Care Group meeting, with a scored checklist at least every three months. She can also observe a Leader Neighbor.\nAnyone who scores below the target is observed again after four weeks. The Register reminds the supervisor.\nThe tool is the quality improvement and verification checklist, or QIVC. It is a list of the things a good visit or meeting contains, each answered yes or no.\nFor volunteers it is the main formal tool of supervision. Even with a stipend, a Leader Neighbor is a neighbor who gives a few hours a week. The checklist's three purposes fit that well: to encourage, to monitor, and to improve.\nThe manual gives somewhat different figures for how often to observe, and each program sets its own. What matters is that every worker is observed at work, with the checklist, on a schedule that someone follows."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The two checklists",
+"points": [
+"Home visit: 50 steps. Group lesson: 42 steps",
+"Each step can be seen or heard",
+"The supervisor answers on her tablet while she watches"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"The home visit checklist: steps written for this project",
+"Examples"
+],
+[
+"Start of the visit (3 steps)",
+"Greeted the family. Asked who may stay before speaking about readings"
+],
+[
+"Checks (14 steps)",
+"Asked about each warning sign. Took blood pressure properly. Stayed within her role"
+],
+[
+"Counselling (4 steps)",
+"Asked the page's question and listened before giving messages. Asked about the last commitment"
+],
+[
+"Last steps (2 steps)",
+"Checked the other adults who were due. Said when the next visit and lesson are"
+]
+],
+"nar": "The Register holds two checklists.\nThe first is for a home visit. It has fifty steps. Twenty-three were written for this project, and the table shows their four groups. Did she ask about each warning sign before tapping an answer? Was the blood pressure taken properly: seated, back supported, feet flat, bare arm at heart level, five minutes of rest, no talking? Did she enter each reading exactly as the machine showed it? Did she stay within her role: no diagnosis, no advice on doses, no telling anyone to stop a medicine? Did she ask the counselling page's question and listen, before giving the messages?\nThe other twenty-seven are standard steps used in Care Group programs in many countries. They are about method. Did she use words the person could understand? Did she ask about current practice? Did she ask what would make the advice difficult to follow?\nThe second checklist is for a group session. It has forty-two standard steps, from the seating to the commitments. The Trainer uses it when she watches a Leader Neighbor teach her Neighbor Group. The Promoter uses the same one when she watches a Trainer lead a Care Group meeting.\nEach step is something the observer can see or hear. None asks for an opinion, such as \"was she a good teacher\". At the end there are three or four ratings from one to ten: whether the messages were correct, whether they were relevant, and the visit overall.\nThe observer sits to one side. She does not interrupt, correct or add to the lesson. She answers each step as it happens.\nThere is one exception. If a Leader Neighbor is about to miss a warning sign, or to give advice that could harm, the observer steps in, quietly and at once. A person's safety comes before the observation."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Scoring",
+"points": [
+"Steps that did not apply are left out",
+"Targets in the Register: 70 percent for Leader Neighbors, 80 percent for Trainers",
+"The manual's goal: 80 percent or more for every worker"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Number of \"yes\", divided by \"yes\" plus \"no\", times 100"
+]
+},
+"table": [
+[
+"A home visit checklist of 50 steps",
+""
+],
+[
+"Yes",
+"36"
+],
+[
+"No",
+"9"
+],
+[
+"Not applicable",
+"5"
+],
+[
+"Score",
+"36 / (36 + 9) = 80 percent"
+]
+],
+"info": [
+{
+"t": "Where the targets come from",
+"a": "The Care Groups manual (TOPS, 2014, Lesson 13) asks each worker to reach 80 percent or more, and asks that 80 of every 100 checklists in a quarter reach that level. The CMD Register, build 0.64, sets its targets at 70 percent for Leader Neighbors and 80 percent for Trainers, and asks for a repeat observation four weeks after a score below target. A program can change these."
+}
+],
+"nar": "The score is worked out as in Module 17.\nCount the steps answered yes. Divide by the steps answered yes plus the steps answered no. Multiply by a hundred.\nSteps that did not apply are left out. If no blood pressure check was due, the steps on taking it do not count for or against her. Many steps of the home visit checklist begin with \"if\" for this reason.\nIn the example, thirty-six yes, nine no, five that did not apply. Thirty-six divided by forty-five is eighty percent. The Register works this out and shows it on the Save button.\nThe manual asks every worker to reach eighty percent or more. The Register sets the target at seventy for Leader Neighbors and eighty for Trainers.\nTwo cautions about the number.\nThe score is for the Leader Neighbor's benefit first. She can see her own scores on her tablet, under My results. Go through it with her, with the reason for each step.\nAnd one score is one day. A Leader Neighbor who was unwell, or whose visit was cut short, may score low once. Look at two or three observations before you draw a conclusion.\nA third caution belongs to this work. A high score can hide one serious miss. A Leader Neighbor who does forty-six steps and does not ask about warning signs has scored well and made the visit unsafe. Read the steps, not only the total."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Planning the feedback",
+"points": [
+"More praise than correction",
+"Each \"no\" is discussed",
+"One agreed next step"
+],
+"visual": {
+"type": "steps",
+"args": [
+"In private, soon after ; Begin with what went well, point by point ; Ask her how she thought it went ; Take each \"no\" in turn: show the correct way, and find a solution together ; She says what she will work on ; End with the positives, and the score"
+]
+},
+"nar": "A score without feedback teaches nothing. The manual sets out how to give it, and Module 17 practises it. Here is the plan in six steps.\nMeet in private, soon after the observation. On the path home is fine. In front of the family is not.\nBegin with what went well, point by point. Be specific. \"You waited the full five minutes before the reading, and you asked his daughter to sit with us.\"\nAsk her how she thought it went. Often she names the weak point herself, and it is easier to hear from her own mouth.\nThen take each step answered no, one at a time. Say what you saw. Show the correct way. For a step on blood pressure, show it with the machine, on her own arm. Ask what would help. The manual advises several positives for each point to improve.\nAsk her to say what she will work on before the next observation. One or two things.\nEnd by going back over the positives, and share the score.\nBefore you begin, plan it. Look at the checklist and decide three things. Which positives will I name first? Which steps answered no matter most? What one next step do I hope she will choose?\nIn this work the steps do not all weigh the same. Warning signs, the method of the reading and the limits of her role come first, since a mistake there can harm someone. Seating and voice can wait for another day.\nA Leader Neighbor who leaves the conversation feeling smaller will not work better. One who leaves knowing what she does well, and one thing to try, usually will."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Reading scores across a Care Group",
+"points": [
+"One low score: coach that Leader Neighbor",
+"The same step missed by most: look at how it was taught",
+"Low scores under one Trainer: support the Trainer"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Leader Neighbor",
+"Score",
+"Asked about warning signs",
+"Blood pressure taken properly",
+"Asked what makes it difficult"
+],
+[
+"A",
+"90",
+"Yes",
+"Yes",
+"Yes"
+],
+[
+"B",
+"88",
+"Yes",
+"Yes",
+"No"
+],
+[
+"C",
+"80",
+"Yes",
+"No",
+"No"
+],
+[
+"D",
+"76",
+"Yes",
+"No",
+"No"
+],
+[
+"E",
+"72",
+"Yes",
+"No",
+"No"
+],
+[
+"F",
+"52",
+"No",
+"No",
+"No"
+]
+],
+"nar": "One checklist helps one Leader Neighbor. Many checklists, side by side, show where the program is weak.\nLook at the table. Six Leader Neighbors of one Care Group, observed at home visits over six months.\nRead the scores first. Five are at seventy or above. One is below.\nThen read down each column. Almost everyone asked about warning signs. Good. Only two took the blood pressure properly. Only one asked what makes the advice difficult.\nWhat does that tell you? When one Leader Neighbor scores low on most steps, like F, she needs coaching, and perhaps there is something in her life that makes the work hard just now. Because she missed the warning signs, she should not visit alone until she has been observed again.\nWhen nearly every Leader Neighbor misses the same step, the fault is not theirs. Either the Trainer does not do it well herself, or the training did not make it clear. Here the Promoter should watch the Trainer take a blood pressure, and plan a practice session for the whole Care Group. The readings from this group are also in doubt, and the coordinator should know that when reading its results.\nAnd when the Leader Neighbors of one Trainer score lower than those of the others, the support should go to that Trainer.\nThe Register does this reading for you. On the Promoter's Quality page, one table lists the steps most often not done, and another lists the workers who need the most support. The next lesson shows the reports."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: score the checklists",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "First: 40 yes, 6 no, 4 not applicable. Second: 30 yes, 15 no, 5 not applicable. Third: 44 yes, 4 no, 2 not applicable.",
+"why": "40 / 46 = 87. 30 / 45 = 67. 44 / 48 = 92. Steps that did not apply are left out.",
+"fields": [
+{
+"label": "First score",
+"ans": 87.0,
+"tol": 0.6,
+"unit": "percent"
+},
+{
+"label": "Second score",
+"ans": 67.0,
+"tol": 0.6,
+"unit": "percent"
+},
+{
+"label": "Third score",
+"ans": 92.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Which of the three should be observed again after four weeks?",
+"why": "The Register's target for a Leader Neighbor is 70 percent. A score below it brings a repeat observation.",
+"opts": [
+{
+"t": "The second, at 67 percent",
+"ok": true
+},
+{
+"t": "The third, at 92 percent",
+"ok": false
+},
+{
+"t": "All three, every week",
+"ok": false
+},
+{
+"t": "None of them",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A Promoter has 28 Leader Neighbors in her four Care Groups. At their latest home visit checklist, 21 reached 70 percent or more. What percentage is that?",
+"why": "21 / 28 = 75 percent. Seven need a repeat observation.",
+"fields": [
+{
+"label": "Leader Neighbors at target",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"nar": "A Trainer observed three Leader Neighbors at home visits. Work out each score, to the nearest whole number."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: plan the feedback",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"15.9"
+],
+"q": "Feedback on the path home",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You have left the house. You walk back with her.",
+"who": "The Leader Neighbor",
+"say": "\"How was it? I was nervous with you there.\"",
+"ch": [
+[
+"\"The family was glad to see you. You explained his reading so that he understood it, and you brought his daughter into the talk. How did it feel to you?\"",
+"well"
+],
+[
+"\"Seventy-eight percent. You missed three things.\"",
+"score"
+]
+]
+},
+"score": {
+"id": "score",
+"end": "bad",
+"title": "She hears only the number",
+"text": "She walks the rest of the way in silence. At the next Care Group meeting she is absent."
+},
+"well": {
+"id": "well",
+"ctx": "She says she thought it went well, but that she felt hurried at the reading.",
+"who": "The Leader Neighbor",
+"say": "\"He kept talking while the cuff was on. I did not like to stop him.\"",
+"ch": [
+[
+"\"It is hard to ask an elder to be quiet. But talking can push the reading up, and he could be referred for nothing. What could you say before you start? Let us try it now, on my arm. There were two smaller things as well. Which would you like to work on first?\"",
+"good"
+],
+[
+"\"Yes. And two other things. Next time do all fifty steps, please. Goodbye.\"",
+"list"
+]
+]
+},
+"list": {
+"id": "list",
+"end": "bad",
+"title": "A list, and no help",
+"text": "She knows what was missing and not how to do it. At the next observation the man is talking through the reading again."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "The step that matters most, practised at once",
+"text": "She tries the words: \"Uncle, for these few minutes we both sit quietly, so that the machine tells the truth.\" She practises on your arm. She chooses to work on the last commitment as well. You tell her the score, name again what she did well, and agree to come with her again next month."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"nar": "You are a Trainer. You observed a Leader Neighbor at a home visit. She scored 78 percent. She took the reading while the man was talking, did not ask what would make the advice difficult, and did not ask about his last commitment. The family was glad to see her, and she explained the reading in plain words. Choose how you begin."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a Leader Neighbor is upset at being observed?",
+"a": "Explain the purpose before the first observation, to the whole Care Group: every Leader Neighbor and every Trainer is observed, to help her. Let the group read the checklist. A Leader Neighbor can see her own scores on her tablet."
+},
+{
+"q": "What if a Trainer gives every Leader Neighbor 100 percent?",
+"a": "The scores are of no use to anyone. The Promoter observes a visit alongside the Trainer. Each answers the checklist, and they compare step by step."
+},
+{
+"q": "What if the Trainer has no time to go with two to four Leader Neighbors in her off-week?",
+"a": "Then she has too many other tasks, or her hours are too few. Raise it with the Promoter and the coordinator. Observation is part of the work, not an extra."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A checklist has 36 yes and 12 no. What is the score?",
+"why": "36 / 48 = 75 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A group lesson checklist has 32 yes, 4 no and 6 that did not apply. What is the score, to the nearest whole number?",
+"why": "32 / 36 = 89 percent. The steps that did not apply are left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 89.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A Care Group has 8 Leader Neighbors. 6 scored 70 percent or more at their last observation. What percentage is that?",
+"why": "6 / 8 = 75 percent.",
+"fields": [
+{
+"label": "Leader Neighbors at target",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.9"
+],
+"q": "What score does the Care Groups manual ask each worker to reach?",
+"why": "The Register sets its target at 70 percent for Leader Neighbors and 80 percent for Trainers.",
+"fields": [
+{
+"pre": "",
+"post": "percent or more.",
+"ans": [
+"80"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Who observes the Leader Neighbors?",
+"why": "At a home visit and at a group lesson, each at least once in six months.",
+"opts": [
+{
+"t": "The Trainer who leads their Care Group",
+"ok": true
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "The funder's own officer",
+"ok": false
+},
+{
+"t": "No one. They are volunteers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Who observes a Trainer leading her Care Group meeting?",
+"why": "With the group session checklist, at least every three months.",
+"opts": [
+{
+"t": "The Promoter",
+"ok": true
+},
+{
+"t": "Another Trainer",
+"ok": false
+},
+{
+"t": "A Leader Neighbor",
+"ok": false
+},
+{
+"t": "The clinic's pharmacist",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What does the observer do during a visit?",
+"why": "Feedback comes afterward, in private.",
+"opts": [
+{
+"t": "Sits to one side, answers the checklist, and does not interrupt unless someone's safety is at risk",
+"ok": true
+},
+{
+"t": "Corrects each mistake kindly, as soon as it happens",
+"ok": false
+},
+{
+"t": "Takes over the visit if the Leader Neighbor loses her place",
+"ok": false
+},
+{
+"t": "Talks quietly with the family about the Leader Neighbor",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.9"
+],
+"q": "How does feedback begin?",
+"why": "Then her own view, then each step answered no, then one agreed next step.",
+"fields": [
+{
+"pre": "With what went",
+"post": ", point by point.",
+"ans": [
+"well | right"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Five of seven Leader Neighbors in a Care Group did not take the blood pressure properly. What should the Promoter look at?",
+"why": "When nearly everyone misses the same step, the cause lies in how it was taught. The group's readings are also in doubt.",
+"opts": [
+{
+"t": "How the Trainer takes a blood pressure herself, and how the skill was taught",
+"ok": true
+},
+{
+"t": "The attitude of each of the five, and whether they should be replaced",
+"ok": false
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "Nothing. One step does not matter if the total score is high",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "One Leader Neighbor scores 45 percent. The other six in her group score above 80. What fits?",
+"why": "One low score among good ones is a matter for one person.",
+"opts": [
+{
+"t": "Coaching for her, and a quiet question about what is making the work hard",
+"ok": true
+},
+{
+"t": "Training the whole group again on everything, so that she is not singled out",
+"ok": false
+},
+{
+"t": "Changing the checklist, since a score as low as that shows the form is too hard",
+"ok": false
+},
+{
+"t": "Asking her Neighbor Group to choose another in her place at once",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A Leader Neighbor scores 92 percent, and one of the steps answered no is \"asked about each warning sign\". What should her Trainer conclude?",
+"why": "A high score can hide one serious miss. Read the steps, not only the total.",
+"opts": [
+{
+"t": "The score is good, and this one step must be put right before anything else",
+"ok": true
+},
+{
+"t": "Nothing needs to change, since she is well above the target",
+"ok": false
+},
+{
+"t": "The checklist is wrong to count that step",
+"ok": false
+},
+{
+"t": "She should be observed again in six months, as usual",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A Leader Neighbor has one low score, on a day when her child was ill. What should the Trainer conclude?",
+"why": "Look at two or three observations before drawing a conclusion.",
+"opts": [
+{
+"t": "Nothing yet. One score is one day. Observe again",
+"ok": true
+},
+{
+"t": "That her neighbors should choose another",
+"ok": false
+},
+{
+"t": "That she is not able to make a visit",
+"ok": false
+},
+{
+"t": "That the checklist is too hard for her",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What does the Trainer decide before giving feedback?",
+"why": "Plan the feedback from the checklist.",
+"opts": [
+{
+"t": "Which positives to name, which steps answered no matter most, and what next step she hopes the Leader Neighbor will choose",
+"ok": true
+},
+{
+"t": "How to make the Leader Neighbor feel the weight of each mistake, so that she will not repeat any of them",
+"ok": false
+},
+{
+"t": "Whether to tell the neighbors and the leaders the score",
+"ok": false
+},
+{
+"t": "Nothing. She reads the form aloud from top to bottom and gives the score at the end",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "How is a step answered when it did not arise in the visit, for example when no blood pressure check was due?",
+"why": "The score counts only the steps answered yes or no.",
+"opts": [
+{
+"t": "Not applicable, which leaves it out of the score",
+"ok": true
+},
+{
+"t": "Yes, to be kind",
+"ok": false
+},
+{
+"t": "No, since it was not done",
+"ok": false
+},
+{
+"t": "It is left empty, and the checklist is not saved",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 15 has the groups of steps in the two checklists, the way to score them, and the six steps of feedback.\nIn the next lesson you will read the records and reports of a Care Group."
+}
+],
+"module": 15,
+"title": "Supervision and quality checklists",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1630
+}
