@@ -158,7 +158,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 |---|---|---|---|---|
 | m15-l1 | What a Care Group is, and the Care Group criteria | M N | checked | none |
 | m15-l2 | Forming Neighbor Groups and Care Groups | M N | checked | none |
-| m15-l3 | Roles, and what keeps volunteers motivated | M N | not started | none |
+| m15-l3 | Roles, and what keeps volunteers motivated | M N | checked | none |
 | m15-l4 | Lesson design, Care Group meetings and Neighbor Group meetings | M N | not started | none |
 | m15-l5 | Home visits by Leader Neighbors | M N | not started | none |
 | m15-l6 | Supervision and quality checklists | M N | not started | none |

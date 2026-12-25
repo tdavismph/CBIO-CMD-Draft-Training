@@ -686,5 +686,392 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "About how much time should a Leader Neighbor's work take in the Ghana plan?",
+"why": "The manual's volunteers work three or four hours. Dr. Perry says that at eight hours or more it is right to pay.",
+"opts": [
+{
+"t": "Six hours a week or less",
+"ok": true
+},
+{
+"t": "Twenty hours a week",
+"ok": false
+},
+{
+"t": "One hour a month",
+"ok": false
+},
+{
+"t": "Every morning of the week",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which of these is a Leader Neighbor's task?",
+"why": "She checks, counsels, refers and records. She does not test blood or advise on medicine.",
+"opts": [
+{
+"t": "Measuring blood pressure and recording it",
+"ok": true
+},
+{
+"t": "Testing blood sugar with a finger-prick",
+"ok": false
+},
+{
+"t": "Deciding which medicine a person should take",
+"ok": false
+},
+{
+"t": "Writing the lessons that the Care Group will learn",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Who leads the Care Group meeting?",
+"why": "She teaches the lesson, has the Leader Neighbors practise, and goes through the open referrals with them.",
+"opts": [
+{
+"t": "The Trainer, called the promoter in the manual",
+"ok": true
+},
+{
+"t": "A Leader Neighbor, chosen by lot",
+"ok": false
+},
+{
+"t": "The coordinator",
+"ok": false
+},
+{
+"t": "A member of the health committee",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.6"
+],
+"q": "Who teaches each new lesson to the Trainers?",
+"why": "The lesson passes down the cascade: Promoter, Trainer, Leader Neighbor, household.",
+"fields": [
+{
+"pre": "The",
+"post": ".",
+"ans": [
+"Promoter | nurse | Promoters"
+],
+"why": ""
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.6"
+],
+"q": "Which three feelings keep volunteers at work, according to the manual?",
+"why": "A program can provide each of these, or neglect it.",
+"fields": [
+{
+"pre": "Connected,",
+"post": "and effective.",
+"ans": [
+"valued"
+],
+"why": ""
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which of these is one of the manual's reasons for not paying Care Group volunteers?",
+"why": "The four reasons: the work is small, payment cannot be kept up, paying some divides neighbors, and what is given freely is trusted.",
+"opts": [
+{
+"t": "Payment cannot be kept up after a project ends",
+"ok": true
+},
+{
+"t": "Volunteers have not been trained",
+"ok": false
+},
+{
+"t": "Paying a volunteer is against the law in most countries",
+"ok": false
+},
+{
+"t": "Paid staff object to it",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Why does the Ghana project pay its Leader Neighbors a modest stipend?",
+"why": "They measure blood pressure, use a tablet and follow referrals, for up to six hours a week.",
+"opts": [
+{
+"t": "Their work is heavier and more clinical than in other Care Group programs",
+"ok": true
+},
+{
+"t": "Because the manual requires it",
+"ok": false
+},
+{
+"t": "Because volunteers refused to work without it",
+"ok": false
+},
+{
+"t": "To replace the Trainers",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "How does the Ghana project test whether the work can last?",
+"why": "The stipend falls to a level that local sources might keep paying.",
+"opts": [
+{
+"t": "It lowers the stipend in the last months and watches whether the visits continue",
+"ok": true
+},
+{
+"t": "It stops all visits for a month",
+"ok": false
+},
+{
+"t": "It asks the volunteers to pay a fee",
+"ok": false
+},
+{
+"t": "It does not test this",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which form of recognition passes the manual's test?",
+"why": "Free or very cheap, for the group, and able to go on for years.",
+"opts": [
+{
+"t": "A certificate given each year at a community celebration",
+"ok": true
+},
+{
+"t": "A motorbike each year for the best volunteer",
+"ok": false
+},
+{
+"t": "A cash prize each month for the best group",
+"ok": false
+},
+{
+"t": "A trip abroad for one volunteer in each area",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "How does a program help Leader Neighbors feel effective?",
+"why": "People keep doing what they can see is working.",
+"opts": [
+{
+"t": "It shows them their results: their own figures, their checklist scores and stories of people helped",
+"ok": true
+},
+{
+"t": "It keeps the data from them, so that low figures do not discourage",
+"ok": false
+},
+{
+"t": "It tells them at each meeting to work harder",
+"ok": false
+},
+{
+"t": "It compares their results with those of the nurses each month",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Why should a Leader Neighbor practise the behaviors herself and check her own blood pressure?",
+"why": "Example persuades more than instruction.",
+"opts": [
+{
+"t": "A person who has done it is convinced, and is believed by her neighbors",
+"ok": true
+},
+{
+"t": "So that her own household can be counted twice",
+"ok": false
+},
+{
+"t": "Because supervisors inspect her kitchen",
+"ok": false
+},
+{
+"t": "It is not important",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "A Leader Neighbor's hours have grown to ten a week. What should the program do?",
+"why": "The program has broken its side of the agreement. Make the work the agreed size again.",
+"opts": [
+{
+"t": "Reduce her tasks to what was agreed",
+"ok": true
+},
+{
+"t": "Thank her for the extra effort",
+"ok": false
+},
+{
+"t": "Add a supervisor to check her hours",
+"ok": false
+},
+{
+"t": "Replace her",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which is the better kind of recognition?",
+"why": "Prizes for a few make the others ask why not them.",
+"opts": [
+{
+"t": "Of the whole Care Group",
+"ok": true
+},
+{
+"t": "Of one \"best\" volunteer, with a prize",
+"ok": false
+},
+{
+"t": "Of the Trainer only",
+"ok": false
+},
+{
+"t": "None at all",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
 }
 ]

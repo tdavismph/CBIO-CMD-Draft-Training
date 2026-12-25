@@ -1,0 +1,238 @@
+comps: 15.6
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 6 with Handouts 1 and 2 (roles and responsibilities of the volunteer, promoter, supervisor and coordinator) and Lesson 7 with Handout 3 (what motivates volunteers; low-cost recognition; incentives to avoid). Lesson 3, Handout 3 (volunteers try the behaviors first).
+source: CBIO Lecture Transcripts, Lecture 10, 10:35 to 20:35 and 29:45 to 45:12 (Henry Perry, Alma Dominguez, Ann Carubo, Tom Davis): what volunteers gain; women who had not left their homes; volunteers caring for one another; not overworking volunteers; why volunteers are not paid; an attempt to pay volunteers that failed. Lecture 04, 23:45: three to four hours a week.
+source: Ghana project narrative, version 8, work plan of 14 December 2026, skills-by-cadre note and answers to questions on the Ghana design: the Leader Neighbor (elected, a modest stipend, a tablet, a badge and T-shirt, a yearly gift, public recognition; six hours a week or less; about 26 households); the Trainer (a stipended community worker; one Care Group of about seven Leader Neighbors; meetings twice a month; coaching visits in the alternate week; a little over 20 hours a month); the Promoter (a nurse, Community Health Officer; trains and supervises the Trainers, checks again the highest readings, does the finger-prick tests, manages referrals; meets the Trainers monthly); a part-time field coordinator; the reasons given for a stipend (the work is heavier and more clinical); the lower stipend in the last three months and the stipend after the project to test whether work continues; congregations asked to carry recognition afterwards.
+source: CMD Register, build 0.64: "My results" for a Leader Neighbor; "My own check".
+unverified: The manual was read through a reading tool, in parts and in paraphrase. The lists of duties are the manual's guidelines, shortened. The manual says each program writes its own job descriptions.
+unverified: The three motivators (feeling connected, valued and effective) are attributed in the manual to McCurley and Lynch. The original was not read.
+unverified: The statement that one project tried paying volunteers and closed the scheme is as told by Tom Davis in Lecture 10.
+unverified: The section on pay sets the manual's reasons against paying volunteers beside Ghana's decision to pay a modest stipend. The Ghana reasons are from the narrative. The list of what to watch (hours, expectations, what neighbors say, what happens when the stipend falls) is the course's own. Stipend amounts are left out of this public course. For review by the project lead.
+unverified: The cases in the practice are invented.
+
+== intro | Welcome back
+V: icon | guide
+* Who does what
+* Pay: what the manual says, and what Ghana does
+* What keeps volunteers at work: connected, valued, effective
+* Recognition that can be kept up
+N: Welcome back. You have the numbers and the groups. This lesson is about the people.
+First, each role: the Leader Neighbor (Care Group Volunteer), the Leader Neighbor Trainer (Care Group Promoter) who leads the Care Group, the Promoter (nurse supervisor) and the coordinator. What does each one do, and to whom does each answer?
+Then pay. The Care Groups manual says that volunteers are not paid, and gives its reasons. The Ghana project pays its Leader Neighbors a modest stipend, and gives its reasons. You should understand both.
+Last, the question every coordinator asks. Why would a person do this work for years? Money is a small part of the answer. There are three things that keep volunteers at work, and each of them is something a program can provide or neglect.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A program wants to thank its volunteers. It has a small budget. Which choice is most likely to keep volunteers at work over three years?
+MCQ[15.6]: Which is most likely to keep volunteers at work over three years?
++ A Trainer who knows each volunteer by name, praises specific things she did, and shows the group its results
+- A cash payment to every volunteer, made once, at the end of her first year of work
+- An expensive gift each year for the one volunteer with the best results in the group
+- A rule that a volunteer who stops must return her materials and name her replacement
+! Feeling known, valued and effective lasts. A payment that cannot be repeated disappoints, and a prize for one sets the others against her.
+
+== teach | The Leader Neighbor
+V: icon | volunteer
+| The Leader Neighbor | |
+| Is | An adult of the Neighbor Group, aged 35 or older, chosen by the neighbors |
+| Serves | The households of her own Neighbor Group, about 26 in Ghana |
+| Each month | Attends two Care Group meetings, teaches the month's lesson to the people in care and their families, and makes her home visits |
+| At a visit | Asks about warning signs, measures blood pressure, asks about medicine, counsels, refers |
+| Reports | Readings, referrals, and events such as a stroke, a death or a move |
+| Also | Practises the behaviors, and checks her own blood pressure |
+* Six hours a week or less, in the Ghana plan
+* She is not a nurse: no diagnosis, no blood tests, no advice on medicine
+N: The Leader Neighbor is an adult of her own Neighbor Group, chosen by her neighbors.
+Each month she does four things. She attends the two meetings of her Care Group. She teaches the month's lesson to the people in care in her group and to their families. She makes her home visits: every month where someone is in care or at risk, and about three times a year elsewhere. And she records what she finds: readings, referrals, and events.
+She also practises the behaviors herself. The manual tells of a project in Guatemala where a practice only took hold after a paid worker had tried it herself and become convinced. A Leader Neighbor who has cut the salt in her own pot, and who checks her own blood pressure, is believed.
+In the Ghana plan all of this should come to six hours a week or less. Dr. Perry puts a line at about eight hours: at eight hours or more, he says, it is right to pay. The manual's own volunteers work three or four.
+Keep the role within its limits. A Leader Neighbor is not a nurse. She does not diagnose. She does not test blood. She never advises anyone to start, stop or change a medicine. When a program adds task after task because the volunteers are there, the hours grow, and the volunteers leave or ask for more pay.
+The people she serves are not staff of any kind. They are the people the program exists for.
+
+== teach | The Trainer, the Promoter and the coordinator
+V: cascade | Coordinator: plans, trains, reports ; Promoters: nurses, 3 or 4 Trainers each ; Trainers: one Care Group each ; Leader Neighbors ; Households
+| Role | Main duties |
+| Trainer | Leads her Care Group's two meetings a month. Goes with Leader Neighbors on home visits, watches and coaches them. Goes through every open referral with them. Reports to her Promoter each month |
+| Promoter | A nurse. Teaches each new lesson to the Trainers and supervises them. Checks again the highest readings. Tests blood sugar. Manages referrals with the clinic |
+| Coordinator | Plans. Arranges training. Supports the Promoters. Reports results. Often also the Administrator of the Register |
+N: Above the Leader Neighbor are three roles.
+The Trainer leads the Care Group. In the manual this worker is called the promoter. Twice a month she meets her Leader Neighbors. At the first meeting she teaches the month's lesson and has each of them practise it. At the second they go through every open referral and the problems of the month. In the weeks between, she goes out with two to four of her Leader Neighbors, watches a home visit or a group lesson, and coaches. In Ghana she is a stipended community worker with one Care Group of about seven Leader Neighbors, and her work comes to a little over twenty hours a month.
+The Promoter is a nurse. She is responsible for a set of Trainers, three or four in Ghana and four to six in the manual. She teaches them each new lesson before they teach it. She observes them leading their groups. She also does the clinical work that a volunteer may not do: she checks again the highest readings, tests blood sugar at the group meetings, and manages the link with the clinic.
+The coordinator plans the work, arranges training, supports the Promoters and reports results. In a small project one part-time coordinator may also hold the Register's Administrator role.
+The manual offers its list of duties as guidelines. Each program writes its own job descriptions.
+Notice the direction of support. Each level exists to make the level below it succeed. The households are at the bottom of the diagram, and they are the point of it.
+
+== teach | Pay: the manual, and Ghana
+V: compare | The manual: volunteers are not paid: The work is small enough to be given freely; Payment cannot be kept up after a project; Paying some sets neighbors against them; What is given freely is trusted || Ghana: a modest stipend: The work is heavier and more clinical; Blood pressure, a tablet, referrals to follow; Up to six hours a week; The stipend is lowered at the end, to see what can last
+* Know the manual's four reasons
+* Know why Ghana decided otherwise
+* Watch what the criteria warn about
+N: Should volunteers be paid? The manual's answer for a Care Group program is no. It gives four reasons.
+The work is small. Ten or twelve neighbors, a meeting every two weeks, three or four hours a week. It is help that a person can give alongside her own life.
+Payment cannot be kept up. A project ends. A district health office cannot pay two hundred volunteers. Volunteers who were never paid can go on. In Mozambique, most were still visiting years after the projects closed.
+Payment divides. Tom Davis describes one project that tried paying volunteers. Jealousy and suspicion grew among the people they served, and the scheme was closed.
+And what is given freely is trusted. A neighbor who visits because she cares is heard differently from one who is paid to come.
+The Ghana project decided otherwise, and says why. Its Leader Neighbors do more than the manual's volunteers. They measure blood pressure, record on a tablet, and follow each referral to its end, for up to six hours a week. The project judged that work of this weight should carry a modest stipend.
+It also knows the risk, and tests it. In the last three months the stipend is lowered to a level that local sources might keep paying, and it continues for a short time after the project ends, to see whether the visits go on. The congregations are asked to carry recognition afterward.
+Which is right? Nobody yet knows for this kind of work. What a coordinator can do is watch four things. The hours: do they stay under the limit? Expectations: is the stipend understood as support for a task, with an end date that everyone knows? The neighbors: is the Leader Neighbor still seen as one of them? And the end: what happens to the visits when the stipend falls?
+One duty holds under either answer. If the work grows beyond what was agreed, the program has broken its side of the agreement. The answer then is to make the work smaller, not to ask for more goodwill.
+
+== teach | What keeps volunteers at work
+V: steps | Connected: she belongs to a group that meets, laughs and helps one another ; Valued: staff know her name, and thank her for specific things ; Effective: she sees that her work changes something
+| Feeling | What the program does |
+| Connected | Regular meetings that are enjoyable. Time for Leader Neighbors to share successes and troubles |
+| Valued | The Trainer knows each by name and visits her. Praise for a specific act, in front of others |
+| Effective | Scores from checklists and results from the records, shown to the group |
+N: The manual names three things that keep volunteers at work. They hold whether or not there is a stipend. A stipend that arrives each month does not make anyone feel known.
+The first is feeling connected. A Leader Neighbor belongs to a Care Group that meets twice a month. Its members share what worked and what did not, and they come to care for one another. In Guatemala, a colleague recalls that many women had hardly left their homes before the groups began. The meeting became a place of their own.
+The second is feeling valued. The Trainer knows each Leader Neighbor by name. She visits her. She praises a specific thing: not "good work", but "you waited for his son's wife to join before you spoke about salt, and that changed the visit".
+The third is feeling effective. People keep doing what they can see is working. Show Leader Neighbors their results. The Register gives each one a page of her own figures: how many of her adults have been checked, and how many of the people on treatment are under control. Tell the stories too: the man whose warning signs were caught on a Saturday, and who was seen the same day.
+There is a fourth gain, which the program does not give and should not spoil. Volunteers gain standing. In one study, every volunteer asked said she had gained the respect of other women, and most said the same of their husbands and community leaders.
+
+== teach | Recognition that can be kept up
+V: compare | Can be kept up: A certificate each year, A celebration with the community, Care Group of the month, A badge or a bag for her materials, A visit from a respected guest || Leads to trouble: Costly gifts, Prizes for a few, Payments that rise each year, Anything nobody could continue
+* Free, or very cheap
+* For the group more than for one person
+* Something that could go on after the project
+N: How should a program thank its volunteers? The manual gives a simple test. Could this go on for years, at almost no cost?
+Things that pass the test. A certificate each year, given at a celebration in front of the community. Naming a Care Group of the month. Asking Leader Neighbors to tell their successes at a meeting of leaders. A visit from a respected guest: a district health officer, a pastor or an imam, a chief. Tools for the work: a bag, a badge that shows who she is. In Ghana each Leader Neighbor receives a badge and a T-shirt, a yearly gift, and recognition in public.
+Things that fail it. Costly gifts. Prizes for a few individuals, which make the others ask why not them. Payments that grow each year. The manual calls costly rewards a trap: once given, they are expected, and the program cannot stop.
+Prefer recognition of the whole group to rewards for one person.
+Listen as well. A program that asks its volunteers what troubles them, and acts on it, is showing respect of the most practical kind.
+And link them to the health service. A Leader Neighbor whom the clinic's nurse greets by name, and whose referrals are taken seriously, knows that her work counts.
+
+== practice | Practice: who does what?
+V: icon | question
+N: Match each duty to the role.
+MATCH[15.6]: Match each duty to the role.
+Teaches the month's lesson to the people in care in her own Neighbor Group => Leader Neighbor
+Leads the Care Group meeting twice a month => Trainer
+Teaches each new lesson to the Trainers, and tests blood sugar => Promoter
+Plans the program and arranges training => Coordinator
+! Each level supports the one below it.
+MCQ[15.6]: A program asks its Leader Neighbors also to weigh every adult monthly, sell soap, and gather data for a survey. Their hours rise to twelve a week. What is likely to happen?
++ Leader Neighbors leave, or ask for more pay, because the work has grown beyond what was agreed
+- They become more motivated, because they are trusted with more
+- Nothing changes, because the tasks are spread through the month
+- Coverage of home visits rises, because they are at each home more often
+! Keep the role inside its limits. If the work grows, make it smaller again.
+MCQ[15.6]: Which praise is most likely to make a Leader Neighbor feel valued?
++ "You asked his son's wife to sit with us, and she agreed to try one cube. That was well done."
+- "Good work, everyone. You are all doing very well, and I am proud of this group."
+- "You are our best Leader Neighbor. The others should watch you and copy what you do."
+- "Here is your score for the quarter. It is higher than the group's average."
+! Specific praise for a real act. Comparing volunteers sets them against one another.
+
+== practice | Practice: a request for more pay
+V: scene | caregroup
+N: You are a Promoter. At a Care Group meeting a Leader Neighbor speaks for the others. Choose what you say.
+SCEN[15.6]: "The stipend is too small"
+# start: The group has worked well for eight months. Lately two Leader Neighbors have missed meetings. :: A Leader Neighbor :: "The work has grown. The stipend has not. We think it should be raised."
+> "Thank you for saying it plainly. Tell me first how much time the work is taking now, and what has become hard." -> listen
+> "That is not possible. You agreed to the stipend at the start." -> refuse
+# refuse (bad): The meeting ends in silence :: Nothing has been learned about what changed. Three more Leader Neighbors stop coming the following month.
+# listen: They tell you that for two months each of them has been asked to list every adult's weight for a visiting researcher, and that meetings now last three hours. It comes to about ten hours a week. :: The Leader Neighbor :: "So you see. It is a different job now."
+> "You are right that it has grown beyond what was agreed. I will take the weighing lists back to the coordinator, and meetings will return to two hours. I cannot promise a higher stipend, and I will not promise what I cannot keep. I would also like the district officer to come and present your certificates in front of the community." -> good
+> "I will ask the office to double the stipend for the rest of the year." -> cash
+# cash (bad): A promise that cannot be kept :: The budget has no room. The request is refused two months later, after everyone has been told to expect it. Trust in the Promoter falls, and the extra work is still there.
+# good (good): The work is made the agreed size again :: The extra task goes back to paid staff. Meetings return to two hours. At the ceremony the district officer thanks each Leader Neighbor by name and tells the community how many adults were checked this year. The two who had been missing return.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if another organization nearby pays its volunteers more? || Explain openly how your work is set up: its hours, its stipend and how long it lasts. Meet the other organization and the health office to agree a common approach if you can. Do not start a bidding contest.
+W: What if a Leader Neighbor's husband or wife objects to the work? || Visit the family with the Trainer, and a leader if that helps. Explain the work and its hours. Invite families to the yearly celebration. Respect at home is one of the things volunteers report gaining.
+W: What if a Leader Neighbor wants to stop? || Thank her, in front of her Care Group. Ask what led to it, since the answer may show a problem. Then ask her Neighbor Group to choose another.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[15.6]: About how much time should a Leader Neighbor's work take in the Ghana plan?
++ Six hours a week or less
+- Twenty hours a week
+- One hour a month
+- Every morning of the week
+! The manual's volunteers work three or four hours. Dr. Perry says that at eight hours or more it is right to pay.
+
+MCQ[15.6]: Which of these is a Leader Neighbor's task?
++ Measuring blood pressure and recording it
+- Testing blood sugar with a finger-prick
+- Deciding which medicine a person should take
+- Writing the lessons that the Care Group will learn
+! She checks, counsels, refers and records. She does not test blood or advise on medicine.
+
+MCQ[15.6]: Who leads the Care Group meeting?
++ The Trainer, called the promoter in the manual
+- A Leader Neighbor, chosen by lot
+- The coordinator
+- A member of the health committee
+! She teaches the lesson, has the Leader Neighbors practise, and goes through the open referrals with them.
+
+BLANK[15.6]: Who teaches each new lesson to the Trainers?
+? The ___. = Promoter | nurse | Promoters
+! The lesson passes down the cascade: Promoter, Trainer, Leader Neighbor, household.
+
+BLANK[15.6]: Which three feelings keep volunteers at work, according to the manual?
+? Connected, ___ and effective. = valued
+! A program can provide each of these, or neglect it.
+
+MCQ[15.6]: Which of these is one of the manual's reasons for not paying Care Group volunteers?
++ Payment cannot be kept up after a project ends
+- Volunteers have not been trained
+- Paying a volunteer is against the law in most countries
+- Paid staff object to it
+! The four reasons: the work is small, payment cannot be kept up, paying some divides neighbors, and what is given freely is trusted.
+
+MCQ[15.6]: Why does the Ghana project pay its Leader Neighbors a modest stipend?
++ Their work is heavier and more clinical than in other Care Group programs
+- Because the manual requires it
+- Because volunteers refused to work without it
+- To replace the Trainers
+! They measure blood pressure, use a tablet and follow referrals, for up to six hours a week.
+
+MCQ[15.6]: How does the Ghana project test whether the work can last?
++ It lowers the stipend in the last months and watches whether the visits continue
+- It stops all visits for a month
+- It asks the volunteers to pay a fee
+- It does not test this
+! The stipend falls to a level that local sources might keep paying.
+
+MCQ[15.6]: Which form of recognition passes the manual's test?
++ A certificate given each year at a community celebration
+- A motorbike each year for the best volunteer
+- A cash prize each month for the best group
+- A trip abroad for one volunteer in each area
+! Free or very cheap, for the group, and able to go on for years.
+
+MCQ[15.6]: How does a program help Leader Neighbors feel effective?
++ It shows them their results: their own figures, their checklist scores and stories of people helped
+- It keeps the data from them, so that low figures do not discourage
+- It tells them at each meeting to work harder
+- It compares their results with those of the nurses each month
+! People keep doing what they can see is working.
+
+MCQ[15.6]: Why should a Leader Neighbor practise the behaviors herself and check her own blood pressure?
++ A person who has done it is convinced, and is believed by her neighbors
+- So that her own household can be counted twice
+- Because supervisors inspect her kitchen
+- It is not important
+! Example persuades more than instruction.
+
+MCQ[15.6]: A Leader Neighbor's hours have grown to ten a week. What should the program do?
++ Reduce her tasks to what was agreed
+- Thank her for the extra effort
+- Add a supervisor to check her hours
+- Replace her
+! The program has broken its side of the agreement. Make the work the agreed size again.
+
+MCQ[15.6]: Which is the better kind of recognition?
++ Of the whole Care Group
+- Of one "best" volunteer, with a prize
+- Of the Trainer only
+- None at all
+! Prizes for a few make the others ask why not them.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has a summary of each role, the two views on pay, and a list of ways to recognize volunteers.
+In the next lesson you will look inside a Care Group meeting, step by step.
