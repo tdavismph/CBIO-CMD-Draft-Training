@@ -420,7 +420,7 @@
 "kind": "std",
 "built": true,
 "slides": 14,
-"words": 1932,
+"words": 1981,
 "audio": [],
 "bankModule": 7
 },
@@ -462,7 +462,7 @@
 "kind": "chw",
 "built": true,
 "slides": 14,
-"words": 1037,
+"words": 1050,
 "audio": [],
 "bankModule": 7
 },
@@ -514,7 +514,7 @@
 "kind": "data",
 "built": true,
 "slides": 15,
-"words": 2079,
+"words": 2205,
 "audio": [],
 "bankModule": 8
 },
@@ -540,7 +540,7 @@
 "kind": "data",
 "built": true,
 "slides": 15,
-"words": 2142,
+"words": 2183,
 "audio": [],
 "bankModule": 8
 }
@@ -2364,5 +2364,5 @@
 ]
 }
 },
-"version": "208c0978a5"
+"version": "d9d2e7c69a"
 }

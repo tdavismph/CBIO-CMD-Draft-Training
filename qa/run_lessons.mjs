@@ -65,6 +65,7 @@ for (const id of ids) {
       if (wrong && firstCheck) { firstCheck = false; const failShown = await page.$('.fb.fail'); if (!failShown) { ok = false; note += ' red reveal not shown after wrong answers;'; } await page.click('#again'); await page.waitForTimeout(100); for (const box of await page.$$('#acts .act')) { const q = (await (await box.$('h3')).innerText()).trim(); await answer(page, box, acts.find(x => x.q === q), false); } await page.waitForSelector('#again'); }
     }
     if (s.whatif) { for (const d of await page.$$('.whatif details summary')) await d.click(); }
+    if (s.info) { for (const d of await page.$$('.infonote details summary')) await d.click(); }
     if (i === main.length - 1 && L.slides.some(x => x.sec === 'faith')) { await page.click('#fbtn'); if (!(await page.$('#fbody .subs'))) { ok = false; note += ' faith content not revealed;'; } }
     await page.click('#nx');
   }

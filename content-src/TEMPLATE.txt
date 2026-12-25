@@ -69,5 +69,6 @@ N: Text shown only after the learner presses "See Faith content".
 // = Model answer                                                   | value | value |
 // - Rubric line
 // CHW answer buttons may carry a picture: + {house} Every home
+// An "i" note that opens when touched (for a citation or a method): I: label || text
 // Visuals (V:): icon | name ; steps | a ; b ; c ; cycle | a ; b ; c ; cascade | a ; b ; c ; bars | label=number ; label=number | unit ;
 //               compare | Left title: a, b || Right title: c, d ; formula | text ; scene | name

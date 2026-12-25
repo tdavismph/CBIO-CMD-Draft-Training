@@ -6,6 +6,7 @@ source: CMD Register, build 0.64: Reports, section 3, "Blood pressure change and
 source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8: turning a rate into the number of people expected; comparing later figures with the baseline.
 unverified: All figures in the worked examples and practice are invented for teaching.
 unverified: The share of first raised readings that are still raised on a second day (the lesson uses two in three for planning) is an assumption made for the exercise. No source gives it. The lesson tells the learner to replace it with the project's own figure after the first weeks. For clinical review.
+unverified: The description of the Register's calculation of modelled events averted was read from the Register's source (build 0.64, `src/ui.js` and `src/data.js`). The yearly rates it uses (1.5 major cardiovascular events and 2.0 deaths for every 100 people with high blood pressure) are the Register's planning assumptions. The project lead has confirmed (25 December 2026) that the project is content to report modelled events, with the citation shown.
 unverified: The explanation that people chosen because of a high reading tend to have a lower reading next time even without treatment (regression to the mean), and that readings fall as people get used to being measured, is general teaching in epidemiology. The wording and the advice on how to guard against it are the course's own. For review by an epidemiologist.
 unverified: The number of new appointments a clinic can take each week must come from the clinic. The figures used are invented.
 unverified: The lesson's estimate of households on monthly lists assumes one household for each person counted, which overstates a little where two such people share a household.
@@ -94,7 +95,7 @@ Two cautions. First, the 480 will grow. As the 225 unmeasured adults are measure
 Second, read the last line again. Even if every target is met, 185 of at least 480 people will be under control. That is fewer than four in ten. Control among all people with high blood pressure is the hardest test, as lesson 1 said. Report it beside the target.
 
 == teach | What the baseline lets you say
-V: compare | You can say: Where the community stood at the start; How many people the project found; How the cascade changed in this area; Whether the targets were met || You cannot say from this alone: That the project caused all of the change; That strokes or deaths fell; That another area would change the same way
+V: compare | You can say: Where the community stood at the start; How many people the project found; How the cascade changed in this area; Whether the targets were met || You cannot say from this alone: That the project caused all of the change; That counted strokes or deaths fell (they can be modelled); That another area would change the same way
 * A baseline describes. It does not prove a cause
 * Say what changed, and say what else was happening
 * Module 2 taught the three questions to ask
@@ -103,8 +104,9 @@ You can say where the community stood at the start. No one could say that before
 You can say how many people the project found, how many reached care, and how the cascade changed in this area.
 You can say whether the targets were met.
 What you cannot say, from a before and an after alone, is that the project caused all of the change. Other things happen in two years. A radio campaign on salt may run. The clinic may get a new doctor. Health insurance may begin to cover a medicine. Module 2 taught you to ask what else was happening and what national surveys show for the same years.
-You cannot say that strokes or deaths fell. Lesson 1 explained why. The Register does give a figure called modelled events averted. It takes the average fall in blood pressure among people on treatment and applies the results of large trials to it. Its own note says it is a calculation, not a count of real events. Present it in those words, with its range, and never as strokes counted.
+You cannot say that strokes or deaths were counted and found to fall. Lesson 1 explained why. What you can do is model them, and the project does. The Register gives a figure called modelled events averted. It takes the average fall in the upper blood pressure reading among people on treatment and applies the results of large trials to it. This is a sound and usual way to express what a fall in blood pressure is worth. Present it as what it is: an estimate from a model, with its range. Touch the i on this slide to see how the calculation is done and where its figures come from.
 And you cannot promise that another area would change in the same way. You can say that it worked here, under these conditions, and describe them.
+I: How the modelled events averted are calculated || Source: Ettehad D, Emdin CA, Kiran A, and others. Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. Lancet 2016;387:957-967. That review of 123 trials found that each fall of 10 mmHg in the upper (systolic) reading lowers the risk of a major cardiovascular event (stroke, heart attack or heart failure) by about 20 percent (relative risk 0.80, range 0.77 to 0.83) and the risk of death by about 13 percent (relative risk 0.87, range 0.84 to 0.91). The CMD Register (build 0.64) applies these figures as follows. It takes the people on treatment who have two readings at least two months apart. It works out the average fall in their upper reading, from the first reading on the register to the latest. It adds up the years each of them has been on treatment during the project. Events averted = person-years x the yearly rate expected with no fall in pressure x (1 - relative risk raised to the power of the fall divided by 10). The low and high ends of the range use the ends of the trial's range. The yearly rates expected with no fall in pressure are set in the Register's Settings at 1.5 major cardiovascular events and 2.0 deaths for every 100 people with high blood pressure. These two rates are planning assumptions and are not Ghanaian data. Replace them when a local source is agreed, and state the rates used whenever the figure is reported.
 
 == teach | Three traps in comparing readings
 V: steps | People picked for a high reading tend to read lower next time, treated or not ; Readings fall as people get used to being measured ; A different measurer or method changes the number
@@ -175,11 +177,11 @@ MCQ[8.7]: A draft says: "Among the 180 people with a first raised reading, the a
 - The upper number should not be averaged
 ! This is the first trap. Use the second reading as the starting point, and judge the project by the cascade for the whole population.
 MCQ[8.7]: The Register's report shows "modelled major cardiovascular events averted: 6 (3 to 9)". How should a coordinator present this?
-+ As an estimate calculated from the fall in blood pressure and the results of large trials, with its range, and not as a count of events
++ As an estimate from a model, calculated from the fall in blood pressure and the results of large trials, with its range and its source
 - As six strokes that the project counted and prevented
 - As proof that deaths fell in the area
 - It should be hidden from the community
-! The Register's own note says it is a calculation, not a count of real events.
+! Modelling is a sound way to express what a fall in blood pressure is worth. Say that it is a model, give the range, and cite the source.
 
 == whatif | What if?
 V: icon | warning

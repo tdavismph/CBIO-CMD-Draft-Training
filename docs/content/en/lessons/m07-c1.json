@@ -158,7 +158,7 @@
 ]
 },
 "cap": "Your list is in the tablet.",
-"nar": "Your households are in the tablet. Touch the tab called Households.\nEach household has a house number, and the name of the head of the household.\nYou can find a household in three ways. By the name. By the house number. Or by touching its square on the map.\nWhen you open a household, you see the people who live there. You see the words the census team wrote to help find the door. For example: blue gate opposite the tailor, second door on the right.\nSome of your households you will visit every month. The others you will visit about three times a year, to check blood pressure. Module 14 teaches this."
+"nar": "Your households are in the tablet. Touch the tab called Households.\nEach household has a house number, and the name of the head of the household. The number is only in the tablet. Nothing is written on the house.\nYou can find a household in three ways. By the name. By the house number. Or by touching its square on the map.\nWhen you open a household, you see the people who live there. You see the words the census team wrote to help find the door. For example: blue gate opposite the tailor, second door on the right.\nSome of your households you will visit every month. The others you will visit about three times a year, to check blood pressure. Module 14 teaches this."
 },
 {
 "id": "s08",
@@ -248,8 +248,8 @@
 "a": "Respect their answer. Greet them as a neighbor. Do not press them. Tell your Trainer. Some families change their mind when they see the work, and they may ask you later."
 },
 {
-"q": "What if a neighbor asks why her house has a number?",
-"a": "Say that every home in the area has one. It helps the health volunteers find each home. It is not for taxes or rent. It does not show anything about anyone's health."
+"q": "What if a neighbor asks how you know where every home is?",
+"a": "Say that the census team went to every door, with the leaders' agreement, and recorded where each home is. Nothing is painted or posted on any house. The record helps the health volunteers find each home. It is not for taxes or rent. It does not show anything about anyone's health."
 },
 {
 "q": "What if a person on your list was not measured at the census?",
@@ -502,5 +502,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1037
+"words": 1050
 }

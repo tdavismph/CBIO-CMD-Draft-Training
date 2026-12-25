@@ -3,7 +3,7 @@ source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 
 source: Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B (the order of numbering: clockwise round a block from the south; a zigzag from south to north and west to east where houses are scattered).
 source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 5 (the numbering of promoters, Care Groups and volunteers).
 source: CMD Register, build 0.64, and CBIO+ CMD Register Training, lessons E.1 to E.3 (a location and a description of the place for every door; the eight choices under "What did you find?"; who may answer for a household), 1.3 (finding a household by name or house number), 5.5 and 5.6 (Neighbor Groups and Care Group areas are numbered).
-unverified: The CMD Register gives each household a house number and records its location and a description in words. Whether the Ghana project will also paint or post a number on each house is not stated in any document seen. The lesson teaches the manual's practice and says that a project using the Register may decide either way. For review.
+source: Project lead, 25 December 2026: the Ghana project will not paint or post numbers on houses. Each household has a GPS coordinate and a description of where it is, and the house number exists only in the Register.
 unverified: The suggested rules for the cases a city presents (rooms let to tenants, kiosks and shops where people sleep, a locked room, new rooms added to a compound) were written for this lesson. The manual lists such cases and gives a rule only for several families in one building.
 unverified: The household test is the manual's (those who share food from the same pot). The examples sorted in the practice were written for this lesson.
 
@@ -15,7 +15,7 @@ V: icon | guide
 * What counts as one household
 N: In the last lesson you learned what the map is for, what it shows, and how it is drawn with the community.
 A map shows where the houses are. To record a household, find it again next month, and be sure it was not counted twice, each household needs a name of its own. In many places houses have no usable address. So the program gives each one a number.
-In this lesson you will learn why households are numbered and in what order. You will learn how a number is put on a house, and why permission is asked first. You will meet the cases that cause trouble, such as several households behind one gate. And you will learn how the CMD Register identifies a household with a number, a location and a few words.
+In this lesson you will learn why households are numbered and in what order. You will learn how a number is put on a house in projects that mark houses, and why permission is asked first. The Ghana project does not mark houses, and you will see what it does in their place. You will meet the cases that cause trouble, such as several households behind one gate. And you will learn how the CMD Register identifies a household with a number, a location and a few words.
 Ghana is the example, and it is a crowded city area. If your project is in villages, the same rules apply and some of the hard cases will be different.
 
 == try | Try it first
@@ -60,13 +60,13 @@ When a tablet records a location for each door, the order matters less for findi
 V: icon | house ; handshake
 * Ask permission first, at every house
 * Mark it where it can be seen and will last
-* A project that uses a tablet decides whether to mark houses at all
+* Ghana marks no houses: a location and a description do the work
 N: How is the number put on the house?
 First, ask. The manual is plain: always seek informed consent and permission to number the house. Informed consent means that the family agrees after it has understood what is being done and why. Explain that the number helps the health volunteers find the home, that every house in the area is getting one, and that the leaders have agreed. Say that it has nothing to do with taxes, rent or the police.
 If a family refuses, do not mark the house. Keep the number on the map and in the record, and note that the house itself is not marked.
 Second, mark it clearly. The manual describes paint with a stencil, or a small plate, in a place that can be seen and will last.
 Think about what a visible number says to the neighbors. In this project a number must mean only one thing: this household has been listed, like every other. It must never show that someone inside has a condition. Number every door, or none.
-A project that records each house's location on a tablet may decide not to mark houses at all. The location and the description do the work of the painted number. A visible number can still help. A family can tell a new volunteer "we are number 212", and a volunteer can check that she is at the right door. Decide with the leaders, and do the same everywhere.
+The Ghana project marks no houses at all. It does not paint or post numbers. Each household has a location recorded at its door and a description in words, and these do the work of the painted number. The house number exists only in the Register, where workers use it to find a household's record. Nothing on the building shows that the census came. A project that works on paper, or in an area where the tablet's location is poor, may still need a visible number. Decide with the leaders, and do the same everywhere.
 
 == teach | One house, one household?
 V: icon | family ; house

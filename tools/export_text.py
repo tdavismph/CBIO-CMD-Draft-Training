@@ -75,6 +75,8 @@ def lesson(lid, title, paths):
             o += act(a, i)
         for w in s.get("whatif", []):
             o += ["**What if:** %s" % w["q"], "", w["a"], ""]
+        for w in s.get("info", []):
+            o += ["**Note (i):** %s" % w["t"], "", w["a"], ""]
     return o
 
 

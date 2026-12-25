@@ -71,7 +71,7 @@ A Trainer has several Neighbor Groups. Together they are her Care Group area.
 V: icon | register ; house
 C: Your list is in the tablet.
 N: Your households are in the tablet. Touch the tab called Households.
-Each household has a house number, and the name of the head of the household.
+Each household has a house number, and the name of the head of the household. The number is only in the tablet. Nothing is written on the house.
 You can find a household in three ways. By the name. By the house number. Or by touching its square on the map.
 When you open a household, you see the people who live there. You see the words the census team wrote to help find the door. For example: blue gate opposite the tailor, second door on the right.
 Some of your households you will visit every month. The others you will visit about three times a year, to check blood pressure. Module 14 teaches this.
@@ -119,7 +119,7 @@ V: icon | warning
 C: Three things that can happen.
 N: Here are three things that can happen. Tap each one to hear what to do.
 W: What if a family said no at the census? || Respect their answer. Greet them as a neighbor. Do not press them. Tell your Trainer. Some families change their mind when they see the work, and they may ask you later.
-W: What if a neighbor asks why her house has a number? || Say that every home in the area has one. It helps the health volunteers find each home. It is not for taxes or rent. It does not show anything about anyone's health.
+W: What if a neighbor asks how you know where every home is? || Say that the census team went to every door, with the leaders' agreement, and recorded where each home is. Nothing is painted or posted on any house. The record helps the health volunteers find each home. It is not for taxes or rent. It does not show anything about anyone's health.
 W: What if a person on your list was not measured at the census? || That is common. Many people were at work. You will check their blood pressure at your first visit, if they agree.
 
 == check | Check what you know

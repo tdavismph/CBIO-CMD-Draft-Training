@@ -290,6 +290,12 @@ def parse_lesson(path):
             if len(p) != 2:
                 raise SrcError("%s %s: W: needs 'question || answer'" % (lid, slide["id"]))
             slide["whatif"].append({"q": p[0].strip(), "a": p[1].strip()})
+        elif s.startswith("I:"):
+            flush()
+            p = s[2:].split("||")
+            if len(p) != 2:
+                raise SrcError("%s %s: I: needs 'label || text'" % (lid, slide["id"]))
+            slide.setdefault("info", []).append({"t": p[0].strip(), "a": p[1].strip()})
         elif s.startswith("|"):
             flush()
             slide.setdefault("table", []).append([c.strip() for c in s.strip("|").split("|")])

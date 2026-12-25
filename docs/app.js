@@ -476,6 +476,7 @@ async function viewLesson(id, at) {
     } else if ($('#tts')) $('#tts').onclick = () => say(s.nar);
     const host = $('#acts');
     if (s.whatif) { host.appendChild(el('div', 'whatif', s.whatif.map(w => `<details><summary>${esc(w.q)}</summary><p>${esc(w.a)}</p></details>`).join(''))); if (chw) $$('.whatif details', host).forEach((d, k) => d.addEventListener('toggle', () => { if (d.open) say(s.whatif[k].q + ' ' + s.whatif[k].a); })); }
+    if (s.info) host.appendChild(el('div', 'infonote', s.info.map(w => `<details><summary><span class="ibtn" aria-hidden="true">i</span>${esc(w.t)}</summary><p>${esc(w.a)}</p></details>`).join('')));
     if (s.links) host.appendChild(el('div', 'row', s.links.map(l => `<a class="btn" style="text-decoration:none;color:#fff;padding:12px 18px;border-radius:10px" target="_blank" rel="noopener" href="${esc(l.u)}">${esc(l.t)}</a>`).join('')));
     if (s.sec === 'check' && s.acts) drawCheck(host, s);
     else (s.acts || []).filter(forRole).forEach((a, k) => host.appendChild(renderAct(a, r => { if (r.done) { st.pts[s.id + '_' + k] = [r.pts, r.max]; save(); } }, { chw, key: id + s.id + k })));

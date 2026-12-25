@@ -83,12 +83,12 @@ MCQ[7.2]: A census pair enters a compound with five doors. Behind two doors live
 - Two households: the owner's family and "the tenants"
 ! People who share food from the same pot are one household. The family is one, and each tenant is one. Every door is recorded, including the store.
 
-MCQ[7.2]: A family does not want a number painted on its wall. "People will think we are sick," the father says. What does the pair do?
+MCQ[7.2]: A project in another country paints a number beside each door. A family does not want one. "People will think we are sick," the father says. What does the team do?
 + Explain that every home gets a number and that it shows nothing about health; if he still says no, leave the wall unmarked and keep the number in the record
 - Paint it anyway, since the leaders agreed
 - Leave the household out of the census
 - Paint numbers only on the homes of people with high blood pressure, so that he can see the difference
-! Permission is asked at every house. A number must never show who has a condition. Number every door, or none.
+! Permission is asked at every house. A number must never show who has a condition. Number every door, or none. The Ghana project marks no houses: a location and a description do the work.
 
 MCQ[7.2]: In a crowded compound, the tablet records one location for several households. What makes it possible to find the right door later?
 + The description of the place in words, such as "blue gate opposite the tailor, second door on the right"
