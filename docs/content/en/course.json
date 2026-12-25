@@ -1131,7 +1131,7 @@
 3,
 4
 ],
-"built": false
+"built": true
 },
 "ut2": {
 "title": "Unit test: starting up (budget, community entry, mapping and census)",
@@ -2244,5 +2244,5 @@
 ]
 }
 },
-"version": "90ccb210f0"
+"version": "7d17b5756a"
 }

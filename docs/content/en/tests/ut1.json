@@ -1,0 +1,600 @@
+{
+"id": "ut1",
+"title": "Level 1 unit test: introduction to CBIO+",
+"draw": 10,
+"items": [
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "A clinic report says: \"Our staff saw 9,600 patients with high blood pressure or diabetes this year. Medicine was in stock all year. Patient satisfaction was high.\" A visitor asks how many adults in the area have never had their blood pressure measured, and how many patients have stopped coming. Nobody knows. What does this tell you about the program?",
+"why": "A program that uses the CBIO method knows every household and every adult in its area. Counting patients seen is useful, but it cannot show who was missed or who dropped out.",
+"opts": [
+{
+"t": "It waits for patients: it counts the services it gives, but it does not know the whole population or who is missing from care",
+"ok": true
+},
+{
+"t": "It is a CBIO+ program: it has trained staff, and it reports each year on the services they give",
+"ok": false
+},
+{
+"t": "It is a CBIO+ program: high patient satisfaction and medicine in stock are the impact measures that the method asks for",
+"ok": false
+},
+{
+"t": "It is a failing program: 9,600 patients in a year is too few, whatever else it counts",
+"ok": false
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"1.7"
+],
+"q": "A manager lists what her program does. Sort each item: does it belong to the CBIO method, or is it common to most programs for high blood pressure?",
+"why": "The census, checks for everyone and a plan built from local data are what make a program census-based and impact-oriented. Treating those who come, counting services and training are found in most programs.",
+"cats": [
+"Belongs to the CBIO method",
+"Common to most programs"
+],
+"items": [
+[
+"A census of every household, kept up to date",
+0
+],
+[
+"A blood pressure check offered to every adult aged 35 or older, at home",
+0
+],
+[
+"A plan that is changed each year from local data and what the community says",
+0
+],
+[
+"Treatment of people with high blood pressure who come to the clinic",
+1
+],
+[
+"A monthly count of the patients seen",
+1
+],
+[
+"Training for health workers",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Your program measured every adult at the census and again at the end. Among adults with high blood pressure, control rose from 12 to 42 percent in two years. In the same years, a national campaign on salt ran on radio, and national surveys showed control rising from 12 to 18 percent. How should your report describe the result?",
+"why": "The area rose by 30 points and the country by 6. Part of the rise would have happened anyway. A fair report gives the rise, compares it with the national trend, names the other cause, and shows the changes in services that could explain the rest.",
+"opts": [
+{
+"t": "Control rose by 30 points, far faster than the national rise. The campaign may explain part of it. Changes in treatment and habits in our area are consistent with the program explaining more",
+"ok": true
+},
+{
+"t": "The program raised control by 30 points in two years. Measuring every adult proves that the rise was the program's work",
+"ok": false
+},
+{
+"t": "Control rose across the whole country in the same years. The rise was therefore caused by the campaign, and the program had no effect",
+"ok": false
+},
+{
+"t": "Control rose, but nothing can be said about why. No statement about the program can be made until a randomized trial is done",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "A program reports that strokes in its area fell from 6 in one year to 2 in the next, among about 1,400 adults aged 35 or older. The director wants to announce that strokes fell by two thirds. What do you advise?",
+"why": "With so few events, the count can change a great deal from year to year by chance. Each event is still reviewed, and the count is followed over a longer period before a trend is claimed.",
+"opts": [
+{
+"t": "Do not announce a fraction. The numbers are too small for one year to show a trend. Report the events, review each one, and follow the count over several years",
+"ok": true
+},
+{
+"t": "Announce it. A fall from 6 to 2 is a fall of two thirds, and every stroke was recorded, so the figure is exact and can be trusted",
+"ok": false
+},
+{
+"t": "Announce the fraction to funders only. Give the community and the health service the numbers without the fraction",
+"ok": false
+},
+{
+"t": "Stop recording strokes. With so few adults the numbers will always be too small to be of any use to the program",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "A report says: \"The 150 people we referred had an average upper reading of 165. Four months later their average was 152. Our home visits lowered blood pressure by 13 points.\" What is the main weakness?",
+"why": "This is regression to the mean. A fair result follows all adults with high blood pressure, or compares with a group picked in the same way.",
+"opts": [
+{
+"t": "The group was picked for high readings, so its average would be lower on a second measurement even with no program",
+"ok": true
+},
+{
+"t": "Four months is too long between two readings",
+"ok": false
+},
+{
+"t": "The upper reading cannot be averaged across people",
+"ok": false
+},
+{
+"t": "One hundred and fifty people are too many to follow",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "Your board asks why the project spends effort on a census and a register when a screening day every month would be simpler. Which answer uses the evidence best?",
+"paths": [
+"M"
+],
+"why": "Coverage needs a known population. Only a list of everyone shows who was missed and what happened to those found. The census does take effort, and the answer should not pretend it is free.",
+"opts": [
+{
+"t": "A census shows what share of all adults we have measured and who is missing, and the register lets us follow each person until treatment and control. A screening day cannot show these",
+"ok": true
+},
+{
+"t": "A census is required by every funder and by the health service, so the project has no choice in the matter",
+"ok": false
+},
+{
+"t": "Screening days never find anyone with high blood pressure, so they are of no use",
+"ok": false
+},
+{
+"t": "The census costs the project nothing, because volunteers do it in their free time",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "A partner argues against reporting a stroke rate from a new project of 4,500 people that will run for 18 months. Which part of the partner's argument is sound?",
+"paths": [
+"M"
+],
+"why": "The argument about small numbers and a short period is sound. A small project can still record and review every event to learn from it, and report its care cascade, without claiming a change in rates.",
+"opts": [
+{
+"t": "In so small a population and so short a time, a change in the rate of strokes may be impossible to show",
+"ok": true
+},
+{
+"t": "Strokes should not be recorded in any project, because families find the questions upsetting",
+"ok": false
+},
+{
+"t": "Strokes can only be counted by national surveys, which have the trained staff that a project lacks",
+"ok": false
+},
+{
+"t": "Recording strokes means that the project is doing research and not service, which funders will not accept",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.2"
+],
+"q": "An organization has a grant of 18 months to work with market traders who sleep in the city during the week and return to villages across three regions at weekends. It asks whether to use CBIO+. What do you advise?",
+"paths": [
+"M"
+],
+"why": "CBIO+ needs a defined and fairly stable population and a long commitment, or a clear plan for who carries the work on. This case has neither.",
+"opts": [
+{
+"t": "CBIO+ fits badly here: the time is short and the population cannot be defined by where it lives. Suggest a different approach, or a settled area and a longer commitment",
+"ok": true
+},
+{
+"t": "CBIO+ fits well here: traders are busy and seldom reach clinics, and the method was designed for people who are hard to reach",
+"ok": false
+},
+{
+"t": "CBIO+ fits well here, on one condition: the census must be repeated every week, so that the register follows the traders as they move",
+"ok": false
+},
+{
+"t": "CBIO+ fits well here, on one condition: the volunteers must be paid, so that they can travel with the traders",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.2"
+],
+"q": "A church health program has worked for twelve years in a settled, poor part of a city. Its clinic treats high blood pressure and has medicine. It has secure funds for six more years, and the district health office wants to work with it. A small survey suggests that most adults with high blood pressure there do not know it. Does CBIO+ fit?",
+"paths": [
+"M"
+],
+"why": "All four conditions are met, there is a working clinic, and many people are being missed. That is where the approach fits best.",
+"opts": [
+{
+"t": "Yes. The population is defined and stable, the commitment is long, funding is secure, a clinic can treat, and the health service is involved",
+"ok": true
+},
+{
+"t": "No. City people move too often for any census, whatever the local facts are",
+"ok": false
+},
+{
+"t": "No. CBIO+ is meant for places with no clinic, and here a clinic already treats high blood pressure",
+"ok": false
+},
+{
+"t": "Only if the program first builds a hospital, so that the people found by the census have somewhere to be referred",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.2"
+],
+"q": "A donor offers funds to measure the blood pressure of every adult in a rural district. The only health center has had no blood pressure medicine for six months. What do you advise?",
+"paths": [
+"M"
+],
+"why": "A project that finds people must be able to link them to treatment. The clinic is assessed before the census.",
+"opts": [
+{
+"t": "Solve the supply of medicine first, or as part of the project. Finding people who cannot be treated harms them and harms trust",
+"ok": true
+},
+{
+"t": "Go ahead. Knowing one's blood pressure is useful even with no treatment",
+"ok": false
+},
+{
+"t": "Go ahead, and train volunteers to advise people which tablets to buy in the market",
+"ok": false
+},
+{
+"t": "Refuse all work in the district for good",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "A district health officer tells you: \"Volunteers should not be measuring blood pressure. They are not nurses.\" Which reply is best?",
+"paths": [
+"M"
+],
+"why": "The answer to this objection is evidence from trials, a clear limit on what volunteers do, and supervision. The concern is fair and deserves a full answer.",
+"opts": [
+{
+"t": "In trials, community workers with short training measured reliably. In our design they only measure, counsel and refer; they never diagnose or advise on medicine; nurses do all blood tests; and supervisors check the technique with a checklist",
+"ok": true
+},
+{
+"t": "Volunteers are as good as nurses, so the difference does not matter",
+"ok": false
+},
+{
+"t": "You are right. We will ask the volunteers to guess who looks unwell and send those people to the clinic",
+"ok": false
+},
+{
+"t": "The donor has already approved the design, so the question is closed",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.5"
+],
+"q": "Six months after the start, you visit a Leader Neighbor Trainer. She says her Leader Neighbors spend more time tapping the tablet than talking with families. She has not seen her Promoter for two months. Nobody in her Care Group knows how many of their referred neighbors reached the clinic. Which warning signs do you see, and what comes first?",
+"paths": [
+"M"
+],
+"why": "Staff should spend the least time collecting data and the most time using it. No supervision and no use of results are warning signs for the manager, not faults of the volunteers.",
+"opts": [
+{
+"t": "Data collected and not used, and weak supervision. Restart the monthly meetings with the Promoter, and go through the referral list and the group's own results at every Care Group meeting",
+"ok": true
+},
+{
+"t": "No warning signs. Careful recording shows a strong project, and the results will be looked at when the project ends",
+"ok": false
+},
+{
+"t": "Leader Neighbors who hide behind their tablets. Warn them, and replace those whose visits do not improve within a month",
+"ok": false
+},
+{
+"t": "Too little data reaching the office. Add a paper form for each visit, so that the office has more figures",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "An organization has run Care Groups well for six years. It has funding for 18 months only, with a chance of more later. It wants to add work on high blood pressure with the CBIO method. Which sequence fits best, and what does it give up?",
+"paths": [
+"M"
+],
+"why": "With short, uncertain funding and a team that knows Care Groups, starting with Care Groups reaches people soonest. The trade-off is that households outside the groups are not listed and there is no baseline for the whole population.",
+"opts": [
+{
+"t": "Care Groups first, with each volunteer listing and measuring her households at the start. It reaches households quickly with what the team knows. It gives up the full census and baseline, so it acts without the whole picture until those are added",
+"ok": true
+},
+{
+"t": "Foundation first. Spend the first year on the census and the community diagnosis, and begin home visits in the last six months. It gives up nothing, because the data will be complete",
+"ok": false
+},
+{
+"t": "All together, with no mentor. With short funding everything must start in the first month. It gives up nothing",
+"ok": false
+},
+{
+"t": "None of the three. The CBIO method cannot be added to Care Groups that are already running",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A team new to both CBIO and Care Groups plans a census that will measure every adult in March. It plans to form Care Groups and begin home visits in March of the following year. What is the main risk?",
+"paths": [
+"M"
+],
+"why": "High blood pressure needs treatment for life. Keep the gap between finding people and supporting them at home as short as possible.",
+"opts": [
+{
+"t": "People found with raised readings are referred and then left without support at home for a year, and many will stop treatment",
+"ok": true
+},
+{
+"t": "The census will be out of date after one month",
+"ok": false
+},
+{
+"t": "The clinic will have too few patients during the year",
+"ok": false
+},
+{
+"t": "The team will forget how to use the tablets",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A project plans to start its census next Monday. The clinic has not yet been visited, and nobody there knows about the project. What should the coordinator do?",
+"paths": [
+"M"
+],
+"why": "The first readings will find people who need a clinic at once. The link to the clinic comes before the first measurement, in every sequence.",
+"opts": [
+{
+"t": "Hold the census until there is at least a place to send urgent cases and a named person at the clinic",
+"ok": true
+},
+{
+"t": "Start the census, and tell people with very high readings to wait for news",
+"ok": false
+},
+{
+"t": "Start the census, and let the enumerators give out tablets to urgent cases",
+"ok": false
+},
+{
+"t": "Cancel the project",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "A project area has 7,200 people, with 3.6 people in each household. One Leader Neighbor serves 25 households. A Care Group has 8 Leader Neighbors and one Trainer. Work out the structure. Round up at each step.",
+"why": "7,200 / 3.6 = 2,000 households. 2,000 / 25 = 80 Leader Neighbors. 80 / 8 = 10 Care Groups, with one Trainer each.",
+"fields": [
+{
+"label": "Households",
+"ans": 2000.0,
+"tol": 0.5,
+"unit": "households"
+},
+{
+"label": "Leader Neighbors",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "Leader Neighbors"
+},
+{
+"label": "Trainers",
+"ans": 10.0,
+"tol": 0.5,
+"unit": "Trainers"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "After the census, a Leader Neighbor has 13 households on her monthly list and 16 screening households, each visited 3 times a year. How many home visits does she make each month?",
+"why": "16 x 3 = 48 screening visits a year, or 4 a month. 13 + 4 = 17 home visits a month.",
+"fields": [
+{
+"label": "Screening visits each month",
+"ans": 4.0,
+"tol": 0.5,
+"unit": "visits"
+},
+{
+"label": "Home visits each month in all",
+"ans": 17.0,
+"tol": 0.5,
+"unit": "visits"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "Your plan gives each Leader Neighbor 26 households. In one part of the area, homes are spread along a road so that a Leader Neighbor would need an hour and a half to walk to her furthest household. What do you change?",
+"why": "The number of households is not the only test. The furthest home should be about 45 minutes' walk away. Where homes are scattered, each Leader Neighbor serves fewer households.",
+"opts": [
+{
+"t": "Choose more Leader Neighbors in that part, each serving fewer households within about 45 minutes' walk",
+"ok": true
+},
+{
+"t": "Nothing. Twenty-six households is the planning figure, so the plan is sound",
+"ok": false
+},
+{
+"t": "Keep 26 households, and ask her to visit the furthest homes every second month",
+"ok": false
+},
+{
+"t": "Leave that part out of the project area, and tell its families to come to the clinic",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "After the census, one Neighbor Group has 22 households with a person in care or at risk. What is the best plan?",
+"why": "Every household that needs a monthly visit must get one, and a monthly list above 15 is too long for one volunteer. The structure is adjusted.",
+"opts": [
+{
+"t": "Redraw the groups, adding a Leader Neighbor if needed, so that no monthly list is longer than 15",
+"ok": true
+},
+{
+"t": "Visit each of the 22 every second month",
+"ok": false
+},
+{
+"t": "Move 7 households to the screening list until the others improve",
+"ok": false
+},
+{
+"t": "Ask the Trainer to visit the extra 7 households herself every month, for good",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "A project wants every person with diabetes to have a finger-prick test at home each month. It plans to give this task to Leader Neighbors, who have had two days of training. The country's rules say only nurses may take blood. What do you advise?",
+"paths": [
+"M"
+],
+"why": "Each role has a scope of practice. A project works within the country's rules, and plans its nurse time to match.",
+"opts": [
+{
+"t": "Keep blood tests with the nurses, as the rules require, and plan the testing around what the nurses can do. Leader Neighbors can ask about signs of high and low sugar and refer",
+"ok": true
+},
+{
+"t": "Give the task to the Leader Neighbors. They live closest and can reach each home",
+"ok": false
+},
+{
+"t": "Give the task to community leaders. They are respected, and families will accept it from them",
+"ok": false
+},
+{
+"t": "Ignore the rule for the length of the project",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "In a town project, volunteers will each lead a monthly group lesson, visit 14 households a month, measure blood pressure, use a tablet and follow referrals. The work is expected to take eight to ten hours a week. How should the role be treated?",
+"paths": [
+"M"
+],
+"why": "When work reaches eight hours a week or more, it is appropriate to pay. If the project cannot pay, it should make the job small enough to fit a few hours a week.",
+"opts": [
+{
+"t": "As paid work, with a stipend or salary, or the task should be made smaller",
+"ok": true
+},
+{
+"t": "As volunteer work, because the workers were chosen as volunteers and agreed to it",
+"ok": false
+},
+{
+"t": "As volunteer work, because people in towns have more free time than farmers do",
+"ok": false
+},
+{
+"t": "As work for the Promoter, who can visit all the households herself",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 1 to 4. Each question is a short case from the field. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}

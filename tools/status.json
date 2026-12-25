@@ -1,6 +1,6 @@
 {
  "step1": {
-  "status": "in progress"
+  "status": "done"
  },
  "m01-l1": {
   "status": "checked"
@@ -37,5 +37,11 @@
  },
  "m04-c1": {
   "status": "checked"
+ },
+ "ut1": {
+  "status": "checked"
+ },
+ "step3": {
+  "status": "done"
  }
 }

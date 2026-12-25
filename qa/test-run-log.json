@@ -1,0 +1,42 @@
+[
+ {
+  "id": "ut1",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut1",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 9,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut1",
+  "role": "M",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 10,
+  "best": 50,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut1",
+  "role": "N",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 9,
+  "best": 65,
+  "note": "",
+  "date": "2026-12-25"
+ }
+]

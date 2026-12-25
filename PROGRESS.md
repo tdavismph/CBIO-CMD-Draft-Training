@@ -8,9 +8,9 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 
 | Step | Status | Note |
 |---|---|---|
-| Step 1. Course shell with four role paths, pushed for GitHub Pages | in progress |  |
+| Step 1. Course shell with four role paths, pushed for GitHub Pages | done |  |
 | Step 2. Course definition, style sheet, glossary, competency framework | not started |  |
-| Step 3. Level 1 lessons (Modules 1 to 4) | not started |  |
+| Step 3. Level 1 lessons (Modules 1 to 4) | done |  |
 | Step 4. Level 2 lessons | not started |  |
 | Step 5. Level 3 lessons (Modules 11 and 12) | not started |  |
 | Step 6. Unit tests, final assessment and printed materials | not started |  |
@@ -51,7 +51,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 ### Module 4: Staffing (Level 1)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut1: not started.
+Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut1: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
