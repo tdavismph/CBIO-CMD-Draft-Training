@@ -1221,5 +1221,415 @@
 "M",
 "N"
 ]
+},
+{
+"type": "calc",
+"comp": [
+"16.5"
+],
+"q": "Of 150 routine referrals, 90 were seen within 14 days. What percentage were seen in time?",
+"why": "90 / 150 = 60 percent.",
+"fields": [
+{
+"label": "Seen in time",
+"ans": 60.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.5"
+],
+"q": "Of 20 prompt referrals, 13 were seen within 7 days. What percentage were seen in time?",
+"why": "13 / 20 = 65 percent.",
+"fields": [
+{
+"label": "Seen in time",
+"ans": 65.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"16.5"
+],
+"q": "Match each kind of referral to what \"seen in time\" means.",
+"why": "One day, seven days, fourteen days.",
+"pairs": [
+[
+"Emergency",
+"The same day"
+],
+[
+"Prompt",
+"Within 7 days"
+],
+[
+"Routine",
+"Within 14 days"
+]
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What closes a referral as seen at the facility?",
+"why": "Until then the referral stays open and someone is answerable for it.",
+"opts": [
+{
+"t": "The clinic's entry in the Register, when it is saved",
+"ok": true
+},
+{
+"t": "The Leader Neighbor's word that the person went",
+"ok": false
+},
+{
+"t": "The passing of thirty days since the referral",
+"ok": false
+},
+{
+"t": "The person's signature on the slip",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What does the clinic record that the Leader Neighbor needs at home?",
+"why": "With these she can ask about each medicine by name and remind the person of the review.",
+"opts": [
+{
+"t": "The diagnosis, the medicines given and the date of the next review",
+"ok": true
+},
+{
+"t": "The names of the other people in the queue",
+"ok": false
+},
+{
+"t": "The clinician's private notes on the family",
+"ok": false
+},
+{
+"t": "The price the insurance paid for the visit",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Which case makes an emergency referral?",
+"why": "A warning sign makes an emergency whatever the reading.",
+"opts": [
+{
+"t": "A drooping face this morning, with a blood pressure of 138 over 84",
+"ok": true
+},
+{
+"t": "A blood pressure of 150 over 95 on one day, with no warning sign",
+"ok": false
+},
+{
+"t": "A blood pressure of 150 over 95 in a person seen at the clinic last week",
+"ok": false
+},
+{
+"t": "A missed review date, with no warning sign",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Which step most often decides whether a routine referral is used?",
+"why": "\"Thursday morning, with your daughter\" is used far more often than \"you should go\".",
+"opts": [
+{
+"t": "Arranging the visit before leaving the house: when, how, and with whom",
+"ok": true
+},
+{
+"t": "Printing the slip on coloured paper",
+"ok": false
+},
+{
+"t": "Telling the person three times that it is serious",
+"ok": false
+},
+{
+"t": "Recording the referral on the tablet",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A person seen at the clinic twelve days ago has a raised reading at a home visit, with no warning sign. What does the tablet show?",
+"why": "The clinic already has the matter in hand. A warning sign would still make an emergency.",
+"opts": [
+{
+"t": "No new referral, since the person was seen in the last 30 days",
+"ok": true
+},
+{
+"t": "An emergency referral, the same day",
+"ok": false
+},
+{
+"t": "A prompt referral, within seven days",
+"ok": false
+},
+{
+"t": "A routine referral, within fourteen days",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Who may close a referral as declined or as seen elsewhere?",
+"why": "A Leader Neighbor records follow-up. Closing takes a second person.",
+"opts": [
+{
+"t": "A Trainer or a Promoter",
+"ok": true
+},
+{
+"t": "The Leader Neighbor",
+"ok": false
+},
+{
+"t": "The person's family",
+"ok": false
+},
+{
+"t": "Anyone with a tablet",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A referral was closed as declined. Next month the person has chest pain. What happens?",
+"why": "Declining stops routine referrals for a time. It never stops an emergency.",
+"opts": [
+{
+"t": "A new emergency referral is made",
+"ok": true
+},
+{
+"t": "Nothing, since the person declined",
+"ok": false
+},
+{
+"t": "A routine referral is made in a few weeks",
+"ok": false
+},
+{
+"t": "The Leader Neighbor waits for the Trainer's permission",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Why might a result take two weeks to reach the Leader Neighbor?",
+"why": "Urgent news goes by phone, through the Promoter.",
+"opts": [
+{
+"t": "Her tablet receives it only when it connects, usually at a Care Group meeting",
+"ok": true
+},
+{
+"t": "The clinic waits two weeks before recording any visit",
+"ok": false
+},
+{
+"t": "Results are sent by post",
+"ok": false
+},
+{
+"t": "The Promoter must approve each result first",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "When are the open referrals of a Care Group gone through together?",
+"why": "The Trainer opens the list, and each open referral gets a follow-up.",
+"opts": [
+{
+"t": "At the second Care Group meeting of each month",
+"ok": true
+},
+{
+"t": "Once a year, at the recognition event",
+"ok": false
+},
+{
+"t": "Only when the funder asks",
+"ok": false
+},
+{
+"t": "Never. Each Leader Neighbor keeps her own",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In a report, 78 of 120 routine referrals were seen and 54 were seen in time. What does the difference show?",
+"why": "\"Seen\" and \"seen in time\" are different questions. Ask what delays people.",
+"opts": [
+{
+"t": "People are reaching the clinic, and many of them late",
+"ok": true
+},
+{
+"t": "The Register has counted some people twice",
+"ok": false
+},
+{
+"t": "The clinic is treating people who were not referred",
+"ok": false
+},
+{
+"t": "Nothing. The two figures always differ",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What should a project know before the first home visit, for emergencies?",
+"why": "The nearest clinic may not be the right place. Each household in care should also have its own plan.",
+"opts": [
+{
+"t": "Which facility can receive a stroke or a heart attack, by day and by night",
+"ok": true
+},
+{
+"t": "The home address of every clinician",
+"ok": false
+},
+{
+"t": "The price of an ambulance in another city",
+"ok": false
+},
+{
+"t": "Nothing. Emergencies cannot be planned for",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
 }
 ]

@@ -1,0 +1,880 @@
+{
+"id": "m16-l4",
+"comps": [
+"16.5"
+],
+"sources": [
+"CMD Register, build 0.64, and the CMD Register Training, lessons 2.5, 2.6, 3.5, 4.4, C.1 and C.2: when the tablet shows an emergency, a prompt or a routine referral; the referral slip; follow-up entries (whether the person has gone, the reasons, the action agreed); the Today list; who may close a referral, and as what; the Clinic entry (blood pressure, laboratory test, diagnosis, medicines, next review date), which closes the referral; the Patients list in order of review date; \"tablet last connected\"; Reports, section 5 (referred, seen, seen in time, seen elsewhere, declined, still open, and the reasons for not going), with \"in time\" meaning 1 day for an emergency, 7 days for a prompt referral and 14 for a routine one.",
+"Ghana work plan of 14 December 2026, project narrative, version 8, and answers to questions on the design: routine referrals paced into appointment times agreed with the clinic; members of congregations who go with referred adults; every open referral gone through at the second Care Group meeting of the month; no new routine referral for a person seen at a facility in the last 30 days; medicine out of stock is a task for the Promoter and not a referral.",
+"Lessons m13-l3 (the delays on the day of a stroke), m14-l2 (warning signs, what follows each reading, following a referral to its end) and m16-l1 of this course."
+],
+"unverified": [
+"Every threshold and rule here is the CMD Register's working rule of December 2026. Clinical staff in Ghana have not yet reviewed them, and another country's protocol may differ.",
+"How the Register classes a referral for a pregnant woman with a raised reading below 160 over 110 (prompt or routine) was not confirmed. The lesson says only that she is referred on a single raised reading.",
+"The advice on planning for emergencies (knowing which facility can receive a stroke at night, and an emergency plan for each household in care) is the course's own. The Ghana documents name the clinic and do not describe the emergency route. For the project lead and the clinic to settle.",
+"The report in the practice and its figures are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Three kinds of referral, and when each must be seen",
+"The path from the home to the clinic and back",
+"What to do when the person has not gone",
+"Reading the referrals report"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In Module 14 you saw a referral from the side of the Leader Neighbor (Care Group Volunteer): what makes the tablet show one, and how she follows it. In this lesson you look at the whole path, as the person who must make it work.\nA referral has two halves. The first carries a person from the home to the clinic. The second carries the result back to the home: what was found, what was prescribed, and when to return. If the second half is missing, the Leader Neighbor is supporting a treatment she knows nothing about.\nYou will learn the three kinds of referral and how soon each must be seen, each step of the path and who is responsible for it, what happens when a person does not go, and how to read the report that shows whether the path is working.",
+"links": [
+{
+"t": "Open the CMD Register Training",
+"u": "https://tdavismph.github.io/CMD-Register-Training/"
+}
+]
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A man says he went to the clinic last week. His referral still shows as open. What is the most likely explanation?",
+"why": "A referral closes when the clinic records the visit. A Leader Neighbor cannot close one. She records that he went, and the clinic is asked to check its records.",
+"opts": [
+{
+"t": "The clinic has not yet recorded his visit, or the tablets have not connected since",
+"ok": true
+},
+{
+"t": "He is lying, and should be reported to his Trainer",
+"ok": false
+},
+{
+"t": "The Register closes a referral only after a year",
+"ok": false
+},
+{
+"t": "The Leader Neighbor forgot to close it herself",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA man was referred three weeks ago. He tells his Leader Neighbor that he went to the clinic last week and was given tablets. The Register still shows his referral as open. What is the most likely explanation?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Three kinds of referral",
+"points": [
+"The tablet decides the kind, from what is recorded",
+"A pregnant woman is referred on a single raised reading",
+"Emergencies and prompt referrals are never paced"
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning ; clinic"
+]
+},
+"table": [
+[
+"Kind",
+"When the tablet shows it",
+"Seen in time means"
+],
+[
+"Emergency",
+"Any warning sign. A very high blood sugar, or a raised one with a danger sign. A very low blood sugar",
+"The same day"
+],
+[
+"Prompt",
+"180 over 110 or more, with no warning sign",
+"Within 7 days"
+],
+[
+"Routine",
+"Raised on two separate days in a person never diagnosed. A diagnosed person who is not taking medicine, or whose reading is still raised",
+"Within 14 days"
+]
+],
+"nar": "The Register sorts referrals into three kinds. The Leader Neighbor does not choose. The tablet decides from what she has recorded, and tells her what to say.\nAn emergency. Any warning sign makes one, whatever the blood pressure: a severe headache, chest pain, breathlessness, a sudden change in sight, weakness or numbness on one side, a drooping face, trouble speaking, confusion. So does a very high blood sugar, or a raised one with a danger sign, or a very low one. The person goes the same day.\nA prompt referral. A reading of 180 over 110 or more, with no warning sign. The person should be seen within days. The Register counts seven days as in time.\nA routine referral. A person who has never been diagnosed and whose blood pressure is raised on two separate days. A person with a diagnosis who is not taking medicine, or whose reading is still raised. A second raised blood sugar, which goes for a laboratory test. Fourteen days counts as in time.\nA pregnant woman is referred on a single raised reading, and the same day at 160 over 110 or more.\nTwo cases make no referral, and you should know why. A person who was seen at a facility in the last thirty days is not referred again for a raised reading, since the clinic already has the matter in hand. And a person who has no medicine because the clinic was out of stock is not referred back to the same empty shelf. That becomes a task for the Promoter (nurse supervisor), as the next lesson shows."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "From the home to the clinic",
+"points": [
+"Explain, give the slip, help arrange",
+"The visit is planned before she leaves the house",
+"Routine referrals go into times agreed with the clinic"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"The tablet shows the referral ; The Leader Neighbor explains it and gives the slip ; Together they arrange the visit: when, how, with whom ; A companion goes along if wanted ; The person is seen at the clinic"
+]
+},
+"nar": "Follow the first half of the path.\nThe tablet shows the referral and its kind. The Leader Neighbor explains it in plain words: what the reading was, why the clinic should look, and how soon.\nShe gives the referral slip. The clinic can find the person in the Register by name, so the slip is for the person: it says where to go and why.\nThen she helps arrange the visit. This step is where most referrals succeed or fail. When will you go? How will you get there? Is your insurance card active? Who will go with you? A referral that ends with \"you should go to the clinic\" is often never used. One that ends with \"Thursday morning, with your daughter\" usually is.\nIn the Ghana design, a member of a congregation can go with a person who has no one. Such a companion knows the clinic, waits with the person, and makes a first visit far easier.\nRoutine referrals are placed into times agreed with the clinic, as you saw in the last lesson, so that the clinic is not overwhelmed. Emergencies and prompt referrals are never held back.\nFor an emergency, the Leader Neighbor stops the visit, sees that the person leaves for the facility, and phones her Promoter. Counselling waits."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "From the clinic back to the home",
+"points": [
+"The clinic's entry closes the referral",
+"A result of \"not confirmed\" is a result too",
+"The result reaches her when her tablet connects"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"The clinic opens the person in the Register ; Records the blood pressure, any test, the diagnosis, the medicines and the review date ; Saving closes the referral ; The Leader Neighbor's tablet receives the result when it connects ; The household moves to monthly visits"
+]
+},
+"table": [
+[
+"The clinic records",
+"Why the Leader Neighbor needs it"
+],
+[
+"Diagnosis confirmed, or not",
+"She knows whether the person is now in care"
+],
+[
+"Medicines given",
+"At each visit she asks about each one by name"
+],
+[
+"Next review date",
+"She reminds the person, and sees when it is missed"
+]
+],
+"nar": "Now the second half, which is the one most systems lack.\nAt the clinic, a member of staff opens the person in the same Register and makes a clinic entry. It records the blood pressure measured there, any laboratory test, whether high blood pressure or diabetes is confirmed, the medicines given, and the date of the next review.\nSaving that entry closes the referral.\nThe next time the Leader Neighbor's tablet connects, she sees the result. If the diagnosis is confirmed, the person joins those in care and the household moves to monthly visits. If the clinician decides that it is not high blood pressure, that is a result too. The person goes back to the screening schedule.\nLook at the table. Each thing the clinic records has a use in the home. With the list of medicines, the Leader Neighbor can ask about each one by name at every visit. With the review date, she can remind the person, and the clinic's own list shows who is overdue.\nOne limit must be understood by both sides. Tablets connect about twice a month, at Care Group meetings. A person may arrive at the clinic before the referral has reached the clinic's screen, and a result may take two weeks to reach the home. The Register shows the clinic when each Leader Neighbor's tablet last connected. Urgent news, in either direction, goes by phone through the Promoter."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "When the person has not gone",
+"points": [
+"A referral stays open until someone answers for it",
+"A Leader Neighbor cannot close one",
+"Declining stops routine referrals for a time. It never stops an emergency"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Ask at each contact: have you been to the facility? ; If not: ask why, and listen without scolding ; Record the reason and the action agreed ; Go through every open referral at the second Care Group meeting ; Close only when the clinic records the visit, or the person declines or was seen elsewhere"
+]
+},
+"table": [
+[
+"Answer recorded",
+"What follows"
+],
+[
+"Not yet gone",
+"The reason, and an action: a return visit, a companion"
+],
+[
+"Went, but the clinic has not recorded it",
+"The clinic is asked to check its records"
+],
+[
+"Decided not to go",
+"A Trainer or Promoter may close it as declined"
+],
+[
+"Seen at another facility",
+"A Trainer or Promoter may close it as seen elsewhere"
+]
+],
+"nar": "A referral stays open until the clinic records the visit. Until then, someone is answerable for it.\nAn urgent referral goes to the top of the Leader Neighbor's Today list at once. A routine one appears there when it is more than two weeks old. At each contact she asks: have you been to the facility?\nIf not, she asks why, listens without scolding, and records the reason from the list you met in lesson 1. Then she and the person agree an action: she will come back on a set day, or a companion will be found.\nAt the second Care Group meeting of each month, the Leader Neighbor Trainer (Care Group Promoter) opens the list of referrals and goes through every open one with her Leader Neighbors.\nSome referrals end without a clinic entry. The person may decide not to go. The person may have been seen at another facility. A Leader Neighbor cannot close a referral for either reason. A Trainer or a Promoter can, as declined or as seen elsewhere. This is a safeguard: it takes a second person to say that a referral is finished.\nAfter a referral is closed as declined, a raised reading makes no new routine referral for some weeks, unless the person says he or she is now willing. The right to refuse is respected. A warning sign always makes a new emergency referral, whatever was declined before."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Emergencies need a plan made beforehand",
+"points": [
+"The nearest clinic may not be the right place",
+"A plan made in calm days saves hours",
+"The project asks afterward what happened"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Know which facility can receive a stroke or a heart attack, by day and by night ; Each household in care agrees how it would get there, who goes, and whose money ; The Leader Neighbor phones the Promoter ; The Promoter warns the facility ; The household is visited again within days"
+]
+},
+"nar": "An emergency referral is different in kind. There is no time to arrange anything, so the arranging must already be done.\nThe project should know, before the first home visit, where a person with a stroke or a heart attack should go. The neighborhood clinic may not be the right place. Which facility receives such cases? Is it open at night? How long does the journey take, and by what means?\nEach household with a person in care should have its own answer, agreed on a calm day. Which facility? What transport, at two in the morning? Who goes along? Whose money is used? The Leader Neighbor can raise this at an early visit.\nWhen a warning sign appears at a visit, the Leader Neighbor stops, sees that the person leaves, and phones the Promoter. The Promoter can warn the facility that the person is coming.\nRemember two rules from Module 14. A warning sign makes an emergency whatever the reading. And signs of a stroke that came and passed within the last seven days are still an emergency.\nAfterward, the household is visited again within days. What happened? Was the person seen? How long did each step take? You met this review in Module 13. What it shows about the journey and the reception belongs in the next conversation with the clinic."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Reading the referrals report",
+"points": [
+"Read each kind separately",
+"\"Seen\" and \"seen in time\" are different questions",
+"The reasons are counted beneath the table"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Seen in time, divided by referred, times 100"
+]
+},
+"table": [
+[
+"January to March",
+"Emergency",
+"Prompt",
+"Routine"
+],
+[
+"Referred",
+"6",
+"14",
+"120"
+],
+[
+"Seen",
+"6",
+"11",
+"78"
+],
+[
+"Seen in time",
+"5",
+"8",
+"54"
+],
+[
+"Seen elsewhere",
+"0",
+"1",
+"6"
+],
+[
+"Declined",
+"0",
+"0",
+"9"
+],
+[
+"Still open",
+"0",
+"2",
+"27"
+]
+],
+"nar": "The Register's report on referrals counts, for each kind, the people referred, those seen at the facility, those seen in time, those seen elsewhere, those who declined, and those still open.\nRead the table, one column at a time. Three things to ask of each kind.\nHow many were seen? For routine referrals, 78 of 120: sixty-five percent.\nHow many were seen in time? 54 of 120: forty-five percent within fourteen days. People are arriving, and many arrive late.\nWhat happened to the others? Six were seen elsewhere, nine declined, and twenty-seven are still open. Those twenty-seven are people with a raised blood pressure on two days whom nobody has yet treated.\nNow the urgent kinds. All six emergencies were seen, and five on the same day. Ask about the sixth. Of fourteen prompt referrals, eight were seen within seven days and two are still open. A reading of 180 over 110 that is still waiting is the most serious line on this page.\nUnder the table the report adds up the reasons recorded for not going. If transport leads, think of companions and of where the clinic's sessions are held. If the insurance card leads, speak with the congregations. If long waits lead, the conversation is with the clinic.\nTake this page to the clinic every month. It is the clinic's result as much as the project's."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: which kind of referral?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"16.5"
+],
+"q": "Sort each case: emergency, prompt, routine, or no referral.",
+"why": "A warning sign makes an emergency at any reading. A person seen in the last 30 days is not referred again for a raised reading. Medicine out of stock is a task for the Promoter.",
+"cats": [
+"Emergency: the same day",
+"Prompt: within days",
+"Routine",
+"No referral"
+],
+"items": [
+[
+"A woman with a reading of 150 over 92 says her speech was slurred this morning",
+0
+],
+[
+"A man's blood sugar is very low and he is sweating and confused",
+0
+],
+[
+"A man with no warning sign reads 186 over 114",
+1
+],
+[
+"A woman never diagnosed reads 152 over 94 today, and read 148 over 96 two weeks ago",
+2
+],
+[
+"A man with a diagnosis says he stopped his tablets two months ago because he felt well",
+2
+],
+[
+"A woman reads 146 over 92, and was seen at the clinic for her blood pressure twelve days ago",
+3
+],
+[
+"A man has no tablets because the clinic's dispensary had none",
+3
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A woman says she will not go to the clinic, and gives her reasons. Who may close her referral as declined?",
+"why": "It takes a second person to say that a referral is finished. A warning sign later still makes a new emergency referral.",
+"opts": [
+{
+"t": "Her Leader Neighbor's Trainer, or a Promoter",
+"ok": true
+},
+{
+"t": "Her Leader Neighbor, at the same visit",
+"ok": false
+},
+{
+"t": "The woman herself, on the tablet",
+"ok": false
+},
+{
+"t": "Nobody. It must stay open for ever",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each case by what the tablet will show."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: read the report",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"16.5"
+],
+"q": "What percentage of routine referrals were seen, and what percentage were seen in time?",
+"why": "60 / 80 = 75 percent seen. 36 / 80 = 45 percent seen within 14 days.",
+"fields": [
+{
+"label": "Routine referrals seen",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+},
+{
+"label": "Routine referrals seen in time",
+"ans": 45.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.5"
+],
+"q": "What percentage of prompt referrals were seen in time?",
+"why": "5 / 10 = 50 percent within 7 days.",
+"fields": [
+{
+"label": "Prompt referrals seen in time",
+"ans": 50.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Which line of this report should the Promoter act on first?",
+"why": "Find that person today. Then ask why half the prompt referrals took more than seven days.",
+"opts": [
+{
+"t": "The one prompt referral still open: a very high reading that nobody has yet treated",
+"ok": true
+},
+{
+"t": "The four emergencies, all of which were seen the same day",
+"ok": false
+},
+{
+"t": "The 60 routine referrals that were seen",
+"ok": false
+},
+{
+"t": "None. Three quarters of routine referrals were seen",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"April to June",
+"Emergency",
+"Prompt",
+"Routine"
+],
+[
+"Referred",
+"4",
+"10",
+"80"
+],
+[
+"Seen",
+"4",
+"9",
+"60"
+],
+[
+"Seen in time",
+"4",
+"5",
+"36"
+],
+[
+"Still open",
+"0",
+"1",
+"12"
+]
+],
+"nar": "Here is part of a referrals report. Work out the figures and answer the question."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a person arrives at the clinic and the clinic cannot find the referral?",
+"a": "The Leader Neighbor's tablet may not have connected yet. The clinic sees when it last did. The clinic treats the person on what it finds, makes its own entry, and the two records meet when the tablet connects. The slip tells the clinic why the person came."
+},
+{
+"q": "What if many referrals are closed as declined by one Trainer?",
+"a": "Look closer. People there may have a strong reason, such as a clinic they distrust. Or referrals may be closed to tidy the list. The Promoter visits a few of those people and asks."
+},
+{
+"q": "What if a person was seen and nothing has come back after three weeks?",
+"a": "The Leader Neighbor records \"went, but the clinic has not recorded it\". The Promoter asks the clinic to check its records. If this happens often, the clinic's staff may need time, a tablet at the right desk, or a short training on the clinic entry."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"16.5"
+],
+"q": "Of 150 routine referrals, 90 were seen within 14 days. What percentage were seen in time?",
+"why": "90 / 150 = 60 percent.",
+"fields": [
+{
+"label": "Seen in time",
+"ans": 60.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.5"
+],
+"q": "Of 20 prompt referrals, 13 were seen within 7 days. What percentage were seen in time?",
+"why": "13 / 20 = 65 percent.",
+"fields": [
+{
+"label": "Seen in time",
+"ans": 65.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"16.5"
+],
+"q": "Match each kind of referral to what \"seen in time\" means.",
+"why": "One day, seven days, fourteen days.",
+"pairs": [
+[
+"Emergency",
+"The same day"
+],
+[
+"Prompt",
+"Within 7 days"
+],
+[
+"Routine",
+"Within 14 days"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What closes a referral as seen at the facility?",
+"why": "Until then the referral stays open and someone is answerable for it.",
+"opts": [
+{
+"t": "The clinic's entry in the Register, when it is saved",
+"ok": true
+},
+{
+"t": "The Leader Neighbor's word that the person went",
+"ok": false
+},
+{
+"t": "The passing of thirty days since the referral",
+"ok": false
+},
+{
+"t": "The person's signature on the slip",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What does the clinic record that the Leader Neighbor needs at home?",
+"why": "With these she can ask about each medicine by name and remind the person of the review.",
+"opts": [
+{
+"t": "The diagnosis, the medicines given and the date of the next review",
+"ok": true
+},
+{
+"t": "The names of the other people in the queue",
+"ok": false
+},
+{
+"t": "The clinician's private notes on the family",
+"ok": false
+},
+{
+"t": "The price the insurance paid for the visit",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Which case makes an emergency referral?",
+"why": "A warning sign makes an emergency whatever the reading.",
+"opts": [
+{
+"t": "A drooping face this morning, with a blood pressure of 138 over 84",
+"ok": true
+},
+{
+"t": "A blood pressure of 150 over 95 on one day, with no warning sign",
+"ok": false
+},
+{
+"t": "A blood pressure of 150 over 95 in a person seen at the clinic last week",
+"ok": false
+},
+{
+"t": "A missed review date, with no warning sign",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Which step most often decides whether a routine referral is used?",
+"why": "\"Thursday morning, with your daughter\" is used far more often than \"you should go\".",
+"opts": [
+{
+"t": "Arranging the visit before leaving the house: when, how, and with whom",
+"ok": true
+},
+{
+"t": "Printing the slip on coloured paper",
+"ok": false
+},
+{
+"t": "Telling the person three times that it is serious",
+"ok": false
+},
+{
+"t": "Recording the referral on the tablet",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A person seen at the clinic twelve days ago has a raised reading at a home visit, with no warning sign. What does the tablet show?",
+"why": "The clinic already has the matter in hand. A warning sign would still make an emergency.",
+"opts": [
+{
+"t": "No new referral, since the person was seen in the last 30 days",
+"ok": true
+},
+{
+"t": "An emergency referral, the same day",
+"ok": false
+},
+{
+"t": "A prompt referral, within seven days",
+"ok": false
+},
+{
+"t": "A routine referral, within fourteen days",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Who may close a referral as declined or as seen elsewhere?",
+"why": "A Leader Neighbor records follow-up. Closing takes a second person.",
+"opts": [
+{
+"t": "A Trainer or a Promoter",
+"ok": true
+},
+{
+"t": "The Leader Neighbor",
+"ok": false
+},
+{
+"t": "The person's family",
+"ok": false
+},
+{
+"t": "Anyone with a tablet",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A referral was closed as declined. Next month the person has chest pain. What happens?",
+"why": "Declining stops routine referrals for a time. It never stops an emergency.",
+"opts": [
+{
+"t": "A new emergency referral is made",
+"ok": true
+},
+{
+"t": "Nothing, since the person declined",
+"ok": false
+},
+{
+"t": "A routine referral is made in a few weeks",
+"ok": false
+},
+{
+"t": "The Leader Neighbor waits for the Trainer's permission",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Why might a result take two weeks to reach the Leader Neighbor?",
+"why": "Urgent news goes by phone, through the Promoter.",
+"opts": [
+{
+"t": "Her tablet receives it only when it connects, usually at a Care Group meeting",
+"ok": true
+},
+{
+"t": "The clinic waits two weeks before recording any visit",
+"ok": false
+},
+{
+"t": "Results are sent by post",
+"ok": false
+},
+{
+"t": "The Promoter must approve each result first",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "When are the open referrals of a Care Group gone through together?",
+"why": "The Trainer opens the list, and each open referral gets a follow-up.",
+"opts": [
+{
+"t": "At the second Care Group meeting of each month",
+"ok": true
+},
+{
+"t": "Once a year, at the recognition event",
+"ok": false
+},
+{
+"t": "Only when the funder asks",
+"ok": false
+},
+{
+"t": "Never. Each Leader Neighbor keeps her own",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In a report, 78 of 120 routine referrals were seen and 54 were seen in time. What does the difference show?",
+"why": "\"Seen\" and \"seen in time\" are different questions. Ask what delays people.",
+"opts": [
+{
+"t": "People are reaching the clinic, and many of them late",
+"ok": true
+},
+{
+"t": "The Register has counted some people twice",
+"ok": false
+},
+{
+"t": "The clinic is treating people who were not referred",
+"ok": false
+},
+{
+"t": "Nothing. The two figures always differ",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What should a project know before the first home visit, for emergencies?",
+"why": "The nearest clinic may not be the right place. Each household in care should also have its own plan.",
+"opts": [
+{
+"t": "Which facility can receive a stroke or a heart attack, by day and by night",
+"ok": true
+},
+{
+"t": "The home address of every clinician",
+"ok": false
+},
+{
+"t": "The price of an ambulance in another city",
+"ok": false
+},
+{
+"t": "Nothing. Emergencies cannot be planned for",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 16 has the three kinds of referral, the steps of the path in both directions, and the questions for a household's emergency plan.\nIn the last lesson of this module you will look at blood sugar testing, the supply of medicine, and a plan made with the clinic."
+}
+],
+"module": 16,
+"title": "The referral pathway: emergency, prompt and routine referrals",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1683
+}
