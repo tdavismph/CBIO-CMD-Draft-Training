@@ -2,6 +2,351 @@
 {
 "type": "mcq",
 "comp": [
+"16.6"
+],
+"q": "Why do many people with high blood pressure not go to the clinic?",
+"why": "High blood pressure is often not felt. Cost, distance and time are real reasons.",
+"opts": [
+{
+"t": "They often feel well, and going costs time and money",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "They are lazy",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "The clinic is always closed",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "When a person has not gone to the clinic, what do you do first?",
+"why": "Ask and listen. Then record the reason and agree one thing to do.",
+"opts": [
+{
+"t": "Ask why, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Scold the person",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Stop visiting that house",
+"ok": false,
+"icon": "house"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "Which is a plan for a clinic visit?",
+"why": "A day, a way to get there, and someone to go along.",
+"opts": [
+{
+"t": "Thursday morning, with your daughter",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "You should go some time",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "Which four things do you ask when you plan a visit?",
+"why": "Which day? How? With whom? Is the insurance card active?",
+"opts": [
+{
+"t": "Which day, how you will get there, who goes with you, and the card",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "How much you earn, and what you ate today",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Which medicine you want, and how much",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "You see a warning sign during a visit. What do you do?",
+"why": "A warning sign cannot wait. The teaching can.",
+"opts": [
+{
+"t": "Stop, see that the person goes now, and phone",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Plan a visit for next week",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Finish the teaching first",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "When is a referral finished?",
+"why": "Until the clinic records the visit, keep asking.",
+"opts": [
+{
+"t": "When the clinic has seen the person",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "When you have given the slip",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "When the person says \"I will go\"",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "Who can close a referral when a person has decided not to go?",
+"why": "A Leader Neighbor records follow-up. It takes a second person to say a referral is finished.",
+"opts": [
+{
+"t": "The Trainer or the Promoter",
+"ok": true,
+"icon": "leader"
+},
+{
+"t": "The Leader Neighbor, alone",
+"ok": false,
+"icon": "volunteer"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "Why do you record the reason a person did not go?",
+"why": "Your record speaks for your neighbors.",
+"opts": [
+{
+"t": "All the reasons are added up, so the project and the clinic can act",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "So the person can be punished",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "So the person pays a fine",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A person asks whether to take less of a medicine. What do you say?",
+"why": "You never tell a person to change a medicine. That is for the clinic.",
+"opts": [
+{
+"t": "Please ask at the clinic",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Yes, take half",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "Stop it for a week",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A person on insulin says the clinic had none. How soon must the Promoter know?",
+"why": "For insulin, the same day. Your tablet tells you how soon for each medicine.",
+"opts": [
+{
+"t": "The same day, so you phone your Trainer",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "At next month's meeting",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "When the rains end",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "What do you do at each monthly visit to a person in care?",
+"why": "Remind the review day. Ask about each medicine. Listen for \"the clinic had none\".",
+"opts": [
+{
+"t": "Say the review day, and ask about each medicine by name",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Ask for payment",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Tell the person which medicines to stop",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "At which meeting are the open referrals gone through, one by one?",
+"why": "The Trainer opens the list, and asks about every open referral.",
+"opts": [
+{
+"t": "The second Care Group meeting of each month",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "A meeting at the chief's house, once a year",
+"ok": false,
+"icon": "house"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
 "16.1"
 ],
 "q": "Which of these is a harm of long-standing high blood pressure?",

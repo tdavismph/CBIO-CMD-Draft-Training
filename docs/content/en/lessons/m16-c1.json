@@ -1,0 +1,632 @@
+{
+"id": "m16-c1",
+"comps": [
+"16.6",
+"16.9"
+],
+"sources": [
+"CMD Register, build 0.64, and the CMD Register Training, lessons 2.5 and 2.6 (a referral, and following up a referral: the person stays on the Today list under Priority with the button Record follow-up; at each contact the Leader Neighbor asks whether the person has been to the facility, asks why if not, listens without scolding and agrees an action; a Leader Neighbor cannot close a referral), lesson 3.5 (the Trainer goes through the open referrals at the Care Group meeting) and lesson 4.7 (a medicine out of stock is reported to the Promoter; how soon; the answer comes back to the Leader Neighbor's Today list).",
+"Ghana work plan of 14 December 2026 and project narrative, version 8: a member of a congregation can go with a person to the clinic; referrals are reviewed at Care Group meetings; the clinic's entry returns the diagnosis, the medicines and the next review date.",
+"Lessons m14-c1, m16-l1, m16-l2 and m16-l4 of this course."
+],
+"unverified": [
+"The four questions for planning a clinic visit (which day, how you will get there, who goes with you, is your card active) were worded for this lesson. They follow lesson m16-l4.",
+"The words suggested for speaking with a person who has not gone, and with a person who feels well and has stopped going for review, are the course's own. For review by the project lead and by clinical staff.",
+"Competency 16.9 is a field skill, shown at home visits observed with the Register's checklist. The questions here test knowledge only."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Help each person reach the clinic, and keep going.",
+"nar": "Hello again. I am your guide.\nThis lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).\nYou measure blood pressure. You teach. But you do not give medicine. Medicine comes from the clinic.\nSo one part of your work matters very much. When your tablet says that a person should go to the clinic, you help that person to get there. And when a person is in care, you help that person to keep going back.\nMany people are told to go, and do not go. Many begin their medicine, and stop. In this lesson you learn what to do about both.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A woman has not gone to the clinic. What do you say first?",
+"why": "Ask, and listen. When you know the reason, you can help. Scolding closes the door.",
+"opts": [
+{
+"t": "What made it hard to go?",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "I told you to go",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "She has not gone. What do you say first?",
+"nar": "First, try a question. It is fine to get it wrong.\nThree weeks ago you told a woman to go to the clinic. Today she says she has not gone. What do you say first? Tap one answer.\nThe first answer is: what made it hard to go? The second answer is: I told you to go."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why people do not go",
+"visual": {
+"type": "icon",
+"args": [
+"money ; road ; heart"
+]
+},
+"cap": "No money. Too far. No time. Feels well. Afraid.",
+"nar": "People have reasons for not going. Here are the ones you will hear most.\nIt costs money. The clinic is far, or there is no transport. There is no time: a day at the clinic is a day without selling or farming. The insurance card is not active.\nSome people say: I feel well. That is true. High blood pressure is often not felt at all. It can harm the heart and the brain while the person feels strong.\nSome people are afraid. They are afraid of what the clinic will find. Or someone at the clinic once spoke to them harshly.\nSome prefer herbs or prayer. For some, a husband or a relative does not agree.\nNone of these reasons makes a person bad or foolish. They are real. Your work is to find the reason, and then to look for a way around it, together."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "When your tablet says: refer",
+"visual": {
+"type": "steps",
+"args": [
+"Explain why ; Give the slip ; Plan the visit together"
+]
+},
+"cap": "Explain. Give the slip. Plan the visit.",
+"nar": "When your tablet shows a referral, do three things.\nOne. Explain. Say what the reading was. Say that the clinic should check it, and how soon. Use simple words. Do not say \"you have high blood pressure\". Only the clinic can say that.\nTwo. Give the referral slip. It tells the person where to go and why.\nThree. Plan the visit together. This is the step that matters most. Ask four questions.\nWhich day will you go?\nHow will you get there?\nWho will go with you?\nIs your insurance card active?\n\"You should go to the clinic\" is easily forgotten. \"Thursday morning, with your daughter\" is a plan.\nIf the person has no one to go with, tell your Trainer. In this project, a member of a congregation can go along. That person knows the clinic and waits with your neighbor."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "A warning sign: go now",
+"visual": {
+"type": "icon",
+"args": [
+"warning ; clinic ; phone"
+]
+},
+"cap": "Stop. The person goes now. Phone.",
+"nar": "Some referrals cannot wait.\nYou learned the warning signs. A face that drops on one side. An arm that is weak. Speech that is not clear. Strong pain in the chest. Hard breathing.\nIf you see a warning sign, or your tablet shows an emergency, stop the visit. Do not go on to the teaching.\nSee that the person leaves for the facility now. Help the family to find transport.\nThen phone. In the Register, the nurse who supervises your Trainer is called the Promoter (nurse supervisor). Phone her, or phone your Trainer. She can tell the facility that the person is coming.\nOn a calm day, long before any emergency, ask each household in care: if someone fell very sick at night, where would you go, and how? A family that has an answer loses less time."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "You have explained the referral and given the slip. What next?",
+"why": "Plan it together: which day, how, with whom, and the card. Medicine is for the clinic to decide.",
+"opts": [
+{
+"t": "Plan the day and the way together",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Say goodbye and leave",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "Tell her which medicine to buy",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A man's speech becomes unclear and one arm is weak. What do you do?",
+"why": "These are warning signs. Stop the visit. He goes now. Then phone.",
+"opts": [
+{
+"t": "Stop, see that he goes now, and phone",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Finish the lesson, then tell him to go tomorrow",
+"ok": false,
+"icon": "book"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Two questions.",
+"nar": "Here are two questions.\nYour tablet shows a referral that is not urgent. You have explained it and given the slip. What do you do next? Tap one answer.\nThe first answer is: plan the day and the way together. The second answer is: say goodbye and leave. The third answer is: tell her which medicine to buy.\nThe second question. During a visit, a man's speech becomes unclear and one arm is weak. What do you do?\nThe first answer is: finish the lesson, then tell him to go tomorrow. The second answer is: stop, see that he goes now, and phone."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Ask again, every time",
+"visual": {
+"type": "icon",
+"args": [
+"question ; listen ; handshake"
+]
+},
+"cap": "Have you been? If not: why? Then agree one thing.",
+"nar": "A referral is not finished when you give the slip. It is finished when the clinic has seen the person.\nUntil then, the person's card stays near the top of your Today list, with the button Record follow-up.\nEach time you meet the person, ask: have you been to the facility?\nIf the answer is no, ask why. Listen. Do not scold.\nThen touch Record follow-up. Touch the reason the person gave. And agree one thing that will be done. You will come back on a set day. Or someone will go along. Record that too.\nWhy record the reason? Your reasons are added to those of all the other Leader Neighbors. If many people say \"transport\", the project and the clinic can look for an answer. Your record speaks for your neighbors.\nA person may say: I will not go. That is the person's right. Do not argue, and do not stop visiting. Tell your Trainer. You cannot close a referral yourself. Only your Trainer or the Promoter can.\nIf the person went to the clinic, but your tablet still shows the referral, tell your Trainer. The clinic will check its record."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Staying in care",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; heart ; clinic"
+]
+},
+"cap": "Remind the day. Ask about each medicine. Out of stock is not her fault.",
+"nar": "When the clinic has seen the person, your tablet receives the answer the next time it connects. It shows the medicines the clinic gave, and the day of the next review.\nNow your work is to help the person stay in care. Do three things at each monthly visit.\nOne. Say the day of the next review, and ask how the person will get there.\nTwo. Ask about each medicine by name. Are you taking this one every day? If not, ask why, and record the reason. Do not scold. Never tell a person to change a medicine or to take less. Say: please ask at the clinic.\nThree. Listen for these words: the clinic had none. If the medicine was out of stock, the person did nothing wrong. Record that reason. Your tablet sends it to the Promoter, who asks at the clinic. The tablet tells you how soon she must know. For insulin, it is the same day, so phone your Trainer. When the answer comes, it appears on your Today list. Pass it on to the person.\nMany people stop when they feel well. Say this: the medicine is the reason your pressure is good. It works only on the days you take it. Please keep taking it, and keep your review day."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "At the Care Group meeting",
+"visual": {
+"type": "icon",
+"args": [
+"group ; register ; phone"
+]
+},
+"cap": "Go through every open referral together.",
+"nar": "You are not alone with this work.\nAt the second Care Group meeting of each month, the Trainer opens the list of referrals. Together, the Trainer and the Leader Neighbors go through every referral that is still open.\nFor each one, the Trainer asks: has the person gone? If not, what is the reason? What will we try next?\nOther Leader Neighbors may have an idea. One knows a driver. One has a neighbor who went last week and can tell how it was.\nTrainers, this is your part. Do not let the list be skipped when the meeting runs late. Ask about every open referral, and praise each Leader Neighbor who kept asking. If the same reason comes up many times, tell the Promoter. And if a person has truly decided not to go, or was seen at another facility, you may close the referral with that answer.\nUrgent news does not wait for a meeting. It goes by phone, the same day."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A woman has no tablets because the clinic had none. What do you do?",
+"why": "She did nothing wrong. Record the reason. The Promoter asks at the clinic, and the answer comes back to you.",
+"opts": [
+{
+"t": "Record that reason, so the Promoter can ask at the clinic",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Tell her to take her husband's tablets",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Tell her she should have tried harder",
+"ok": false,
+"icon": "warning"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A man in care feels well and wants to stop his medicine. What do you say?",
+"why": "High blood pressure is often not felt. The medicine works only on the days it is taken. Ask him to speak with the clinic before he changes anything.",
+"opts": [
+{
+"t": "The medicine is why your pressure is good. Please keep taking it",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Yes, stop if you feel well",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Two more questions.",
+"nar": "Here are two more questions.\nA woman in care says she has taken no tablets this week, because the clinic had none. What do you do? Tap one answer.\nThe first answer is: record that reason, so the Promoter can ask at the clinic. The second answer is: tell her to take her husband's tablets. The third answer is: tell her she should have tried harder.\nThe second question. A man in care feels well. He says he will stop his medicine. What do you say?\nThe first answer is: the medicine is the reason your pressure is good, so please keep taking it. The second answer is: yes, stop if you feel well."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a person says someone at the clinic was rude?",
+"a": "Listen, and say you are sorry it happened. Do not argue, and do not blame the clinic's staff in front of others. Tell your Trainer what was said. The Promoter takes such things to the clinic. Offer to find someone to go along next time."
+},
+{
+"q": "What if a husband or a relative does not want the person to go?",
+"a": "Ask, with respect, to speak with that relative too. Explain the reading and what the clinic can do. If the family has a faith leader it trusts, your Trainer can ask that leader to help."
+},
+{
+"q": "What if a person prefers herbs or prayer?",
+"a": "Do not mock either. Say: many people pray, and also take the clinic's medicine. Ask the person to tell the clinic about any herbs, and not to stop the clinic's medicine."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "Why do many people with high blood pressure not go to the clinic?",
+"why": "High blood pressure is often not felt. Cost, distance and time are real reasons.",
+"opts": [
+{
+"t": "They often feel well, and going costs time and money",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "They are lazy",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "The clinic is always closed",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "When a person has not gone to the clinic, what do you do first?",
+"why": "Ask and listen. Then record the reason and agree one thing to do.",
+"opts": [
+{
+"t": "Ask why, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Scold the person",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Stop visiting that house",
+"ok": false,
+"icon": "house"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "Which is a plan for a clinic visit?",
+"why": "A day, a way to get there, and someone to go along.",
+"opts": [
+{
+"t": "Thursday morning, with your daughter",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "You should go some time",
+"ok": false,
+"icon": "talk"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "Which four things do you ask when you plan a visit?",
+"why": "Which day? How? With whom? Is the insurance card active?",
+"opts": [
+{
+"t": "Which day, how you will get there, who goes with you, and the card",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "How much you earn, and what you ate today",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Which medicine you want, and how much",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "You see a warning sign during a visit. What do you do?",
+"why": "A warning sign cannot wait. The teaching can.",
+"opts": [
+{
+"t": "Stop, see that the person goes now, and phone",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Plan a visit for next week",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Finish the teaching first",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "When is a referral finished?",
+"why": "Until the clinic records the visit, keep asking.",
+"opts": [
+{
+"t": "When the clinic has seen the person",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "When you have given the slip",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "When the person says \"I will go\"",
+"ok": false,
+"icon": "talk"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "Who can close a referral when a person has decided not to go?",
+"why": "A Leader Neighbor records follow-up. It takes a second person to say a referral is finished.",
+"opts": [
+{
+"t": "The Trainer or the Promoter",
+"ok": true,
+"icon": "leader"
+},
+{
+"t": "The Leader Neighbor, alone",
+"ok": false,
+"icon": "volunteer"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "Why do you record the reason a person did not go?",
+"why": "Your record speaks for your neighbors.",
+"opts": [
+{
+"t": "All the reasons are added up, so the project and the clinic can act",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "So the person can be punished",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "So the person pays a fine",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A person asks whether to take less of a medicine. What do you say?",
+"why": "You never tell a person to change a medicine. That is for the clinic.",
+"opts": [
+{
+"t": "Please ask at the clinic",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Yes, take half",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "Stop it for a week",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A person on insulin says the clinic had none. How soon must the Promoter know?",
+"why": "For insulin, the same day. Your tablet tells you how soon for each medicine.",
+"opts": [
+{
+"t": "The same day, so you phone your Trainer",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "At next month's meeting",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "When the rains end",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "What do you do at each monthly visit to a person in care?",
+"why": "Remind the review day. Ask about each medicine. Listen for \"the clinic had none\".",
+"opts": [
+{
+"t": "Say the review day, and ask about each medicine by name",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Ask for payment",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Tell the person which medicines to stop",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "At which meeting are the open referrals gone through, one by one?",
+"why": "The Trainer opens the list, and asks about every open referral.",
+"opts": [
+{
+"t": "The second Care Group meeting of each month",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "A meeting at the chief's house, once a year",
+"ok": false,
+"icon": "house"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now four questions. Tap your answers. You need three correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "Explain. Plan. Ask again. Keep the review day.",
+"nar": "Well done. You have finished this lesson.\nRemember four things. Explain why. Plan the visit together. Ask again every time, and listen. Help each person to keep the review day and the medicine.\nYour job aid has the four questions for planning a visit, and the warning signs.\nThis is the end of Module 16 for you."
+}
+],
+"module": 16,
+"title": "Helping each person reach the clinic and stay in care",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1473
+}

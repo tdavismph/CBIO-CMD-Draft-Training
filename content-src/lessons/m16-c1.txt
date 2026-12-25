@@ -1,0 +1,220 @@
+comps: 16.6, 16.9
+source: CMD Register, build 0.64, and the CMD Register Training, lessons 2.5 and 2.6 (a referral, and following up a referral: the person stays on the Today list under Priority with the button Record follow-up; at each contact the Leader Neighbor asks whether the person has been to the facility, asks why if not, listens without scolding and agrees an action; a Leader Neighbor cannot close a referral), lesson 3.5 (the Trainer goes through the open referrals at the Care Group meeting) and lesson 4.7 (a medicine out of stock is reported to the Promoter; how soon; the answer comes back to the Leader Neighbor's Today list).
+source: Ghana work plan of 14 December 2026 and project narrative, version 8: a member of a congregation can go with a person to the clinic; referrals are reviewed at Care Group meetings; the clinic's entry returns the diagnosis, the medicines and the next review date.
+source: Lessons m14-c1, m16-l1, m16-l2 and m16-l4 of this course.
+unverified: The four questions for planning a clinic visit (which day, how you will get there, who goes with you, is your card active) were worded for this lesson. They follow lesson m16-l4.
+unverified: The words suggested for speaking with a person who has not gone, and with a person who feels well and has stopped going for review, are the course's own. For review by the project lead and by clinical staff.
+unverified: Competency 16.9 is a field skill, shown at home visits observed with the Register's checklist. The questions here test knowledge only.
+
+== intro | Welcome
+V: icon | guide
+C: Help each person reach the clinic, and keep going.
+N: Hello again. I am your guide.
+This lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).
+You measure blood pressure. You teach. But you do not give medicine. Medicine comes from the clinic.
+So one part of your work matters very much. When your tablet says that a person should go to the clinic, you help that person to get there. And when a person is in care, you help that person to keep going back.
+Many people are told to go, and do not go. Many begin their medicine, and stop. In this lesson you learn what to do about both.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: She has not gone. What do you say first?
+N: First, try a question. It is fine to get it wrong.
+Three weeks ago you told a woman to go to the clinic. Today she says she has not gone. What do you say first? Tap one answer.
+The first answer is: what made it hard to go? The second answer is: I told you to go.
+MCQ[16.9]: A woman has not gone to the clinic. What do you say first?
++ {listen} What made it hard to go?
+- {cross} I told you to go
+! Ask, and listen. When you know the reason, you can help. Scolding closes the door.
+
+== teach | Why people do not go
+V: icon | money ; road ; heart
+C: No money. Too far. No time. Feels well. Afraid.
+N: People have reasons for not going. Here are the ones you will hear most.
+It costs money. The clinic is far, or there is no transport. There is no time: a day at the clinic is a day without selling or farming. The insurance card is not active.
+Some people say: I feel well. That is true. High blood pressure is often not felt at all. It can harm the heart and the brain while the person feels strong.
+Some people are afraid. They are afraid of what the clinic will find. Or someone at the clinic once spoke to them harshly.
+Some prefer herbs or prayer. For some, a husband or a relative does not agree.
+None of these reasons makes a person bad or foolish. They are real. Your work is to find the reason, and then to look for a way around it, together.
+
+== teach | When your tablet says: refer
+V: steps | Explain why ; Give the slip ; Plan the visit together
+C: Explain. Give the slip. Plan the visit.
+N: When your tablet shows a referral, do three things.
+One. Explain. Say what the reading was. Say that the clinic should check it, and how soon. Use simple words. Do not say "you have high blood pressure". Only the clinic can say that.
+Two. Give the referral slip. It tells the person where to go and why.
+Three. Plan the visit together. This is the step that matters most. Ask four questions.
+Which day will you go?
+How will you get there?
+Who will go with you?
+Is your insurance card active?
+"You should go to the clinic" is easily forgotten. "Thursday morning, with your daughter" is a plan.
+If the person has no one to go with, tell your Trainer. In this project, a member of a congregation can go along. That person knows the clinic and waits with your neighbor.
+
+== teach | A warning sign: go now
+V: icon | warning ; clinic ; phone
+C: Stop. The person goes now. Phone.
+N: Some referrals cannot wait.
+You learned the warning signs. A face that drops on one side. An arm that is weak. Speech that is not clear. Strong pain in the chest. Hard breathing.
+If you see a warning sign, or your tablet shows an emergency, stop the visit. Do not go on to the teaching.
+See that the person leaves for the facility now. Help the family to find transport.
+Then phone. In the Register, the nurse who supervises your Trainer is called the Promoter (nurse supervisor). Phone her, or phone your Trainer. She can tell the facility that the person is coming.
+On a calm day, long before any emergency, ask each household in care: if someone fell very sick at night, where would you go, and how? A family that has an answer loses less time.
+
+== practice | Check what you heard
+V: icon | question
+C: Two questions.
+N: Here are two questions.
+Your tablet shows a referral that is not urgent. You have explained it and given the slip. What do you do next? Tap one answer.
+The first answer is: plan the day and the way together. The second answer is: say goodbye and leave. The third answer is: tell her which medicine to buy.
+The second question. During a visit, a man's speech becomes unclear and one arm is weak. What do you do?
+The first answer is: finish the lesson, then tell him to go tomorrow. The second answer is: stop, see that he goes now, and phone.
+MCQ[16.9]: You have explained the referral and given the slip. What next?
++ {calendar} Plan the day and the way together
+- {house} Say goodbye and leave
+- {cross} Tell her which medicine to buy
+! Plan it together: which day, how, with whom, and the card. Medicine is for the clinic to decide.
+MCQ[16.9]: A man's speech becomes unclear and one arm is weak. What do you do?
++ {warning} Stop, see that he goes now, and phone
+- {book} Finish the lesson, then tell him to go tomorrow
+! These are warning signs. Stop the visit. He goes now. Then phone.
+
+== teach | Ask again, every time
+V: icon | question ; listen ; handshake
+C: Have you been? If not: why? Then agree one thing.
+N: A referral is not finished when you give the slip. It is finished when the clinic has seen the person.
+Until then, the person's card stays near the top of your Today list, with the button Record follow-up.
+Each time you meet the person, ask: have you been to the facility?
+If the answer is no, ask why. Listen. Do not scold.
+Then touch Record follow-up. Touch the reason the person gave. And agree one thing that will be done. You will come back on a set day. Or someone will go along. Record that too.
+Why record the reason? Your reasons are added to those of all the other Leader Neighbors. If many people say "transport", the project and the clinic can look for an answer. Your record speaks for your neighbors.
+A person may say: I will not go. That is the person's right. Do not argue, and do not stop visiting. Tell your Trainer. You cannot close a referral yourself. Only your Trainer or the Promoter can.
+If the person went to the clinic, but your tablet still shows the referral, tell your Trainer. The clinic will check its record.
+
+== teach | Staying in care
+V: icon | calendar ; heart ; clinic
+C: Remind the day. Ask about each medicine. Out of stock is not her fault.
+N: When the clinic has seen the person, your tablet receives the answer the next time it connects. It shows the medicines the clinic gave, and the day of the next review.
+Now your work is to help the person stay in care. Do three things at each monthly visit.
+One. Say the day of the next review, and ask how the person will get there.
+Two. Ask about each medicine by name. Are you taking this one every day? If not, ask why, and record the reason. Do not scold. Never tell a person to change a medicine or to take less. Say: please ask at the clinic.
+Three. Listen for these words: the clinic had none. If the medicine was out of stock, the person did nothing wrong. Record that reason. Your tablet sends it to the Promoter, who asks at the clinic. The tablet tells you how soon she must know. For insulin, it is the same day, so phone your Trainer. When the answer comes, it appears on your Today list. Pass it on to the person.
+Many people stop when they feel well. Say this: the medicine is the reason your pressure is good. It works only on the days you take it. Please keep taking it, and keep your review day.
+
+== teach | At the Care Group meeting
+V: icon | group ; register ; phone
+C: Go through every open referral together.
+N: You are not alone with this work.
+At the second Care Group meeting of each month, the Trainer opens the list of referrals. Together, the Trainer and the Leader Neighbors go through every referral that is still open.
+For each one, the Trainer asks: has the person gone? If not, what is the reason? What will we try next?
+Other Leader Neighbors may have an idea. One knows a driver. One has a neighbor who went last week and can tell how it was.
+Trainers, this is your part. Do not let the list be skipped when the meeting runs late. Ask about every open referral, and praise each Leader Neighbor who kept asking. If the same reason comes up many times, tell the Promoter. And if a person has truly decided not to go, or was seen at another facility, you may close the referral with that answer.
+Urgent news does not wait for a meeting. It goes by phone, the same day.
+
+== practice | Check what you heard
+V: icon | question
+C: Two more questions.
+N: Here are two more questions.
+A woman in care says she has taken no tablets this week, because the clinic had none. What do you do? Tap one answer.
+The first answer is: record that reason, so the Promoter can ask at the clinic. The second answer is: tell her to take her husband's tablets. The third answer is: tell her she should have tried harder.
+The second question. A man in care feels well. He says he will stop his medicine. What do you say?
+The first answer is: the medicine is the reason your pressure is good, so please keep taking it. The second answer is: yes, stop if you feel well.
+MCQ[16.6]: A woman has no tablets because the clinic had none. What do you do?
++ {register} Record that reason, so the Promoter can ask at the clinic
+- {cross} Tell her to take her husband's tablets
+- {warning} Tell her she should have tried harder
+! She did nothing wrong. Record the reason. The Promoter asks at the clinic, and the answer comes back to you.
+MCQ[16.9]: A man in care feels well and wants to stop his medicine. What do you say?
++ {heart} The medicine is why your pressure is good. Please keep taking it
+- {cross} Yes, stop if you feel well
+! High blood pressure is often not felt. The medicine works only on the days it is taken. Ask him to speak with the clinic before he changes anything.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a person says someone at the clinic was rude? || Listen, and say you are sorry it happened. Do not argue, and do not blame the clinic's staff in front of others. Tell your Trainer what was said. The Promoter takes such things to the clinic. Offer to find someone to go along next time.
+W: What if a husband or a relative does not want the person to go? || Ask, with respect, to speak with that relative too. Explain the reading and what the clinic can do. If the family has a faith leader it trusts, your Trainer can ask that leader to help.
+W: What if a person prefers herbs or prayer? || Do not mock either. Say: many people pray, and also take the clinic's medicine. Ask the person to tell the clinic about any herbs, and not to stop the clinic's medicine.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now four questions. Tap your answers. You need three correct to pass.
+MCQ[16.6]: Why do many people with high blood pressure not go to the clinic?
++ {heart} They often feel well, and going costs time and money
+- {cross} They are lazy
+- {sun} The clinic is always closed
+! High blood pressure is often not felt. Cost, distance and time are real reasons.
+
+MCQ[16.9]: When a person has not gone to the clinic, what do you do first?
++ {listen} Ask why, and listen
+- {cross} Scold the person
+- {house} Stop visiting that house
+! Ask and listen. Then record the reason and agree one thing to do.
+
+MCQ[16.9]: Which is a plan for a clinic visit?
++ {calendar} Thursday morning, with your daughter
+- {talk} You should go some time
+! A day, a way to get there, and someone to go along.
+
+MCQ[16.9]: Which four things do you ask when you plan a visit?
++ {calendar} Which day, how you will get there, who goes with you, and the card
+- {money} How much you earn, and what you ate today
+- {book} Which medicine you want, and how much
+! Which day? How? With whom? Is the insurance card active?
+
+MCQ[16.9]: You see a warning sign during a visit. What do you do?
++ {warning} Stop, see that the person goes now, and phone
+- {calendar} Plan a visit for next week
+- {book} Finish the teaching first
+! A warning sign cannot wait. The teaching can.
+
+MCQ[16.9]: When is a referral finished?
++ {clinic} When the clinic has seen the person
+- {clipboard} When you have given the slip
+- {talk} When the person says "I will go"
+! Until the clinic records the visit, keep asking.
+
+MCQ[16.9]: Who can close a referral when a person has decided not to go?
++ {leader} The Trainer or the Promoter
+- {volunteer} The Leader Neighbor, alone
+! A Leader Neighbor records follow-up. It takes a second person to say a referral is finished.
+
+MCQ[16.6]: Why do you record the reason a person did not go?
++ {group} All the reasons are added up, so the project and the clinic can act
+- {cross} So the person can be punished
+- {money} So the person pays a fine
+! Your record speaks for your neighbors.
+
+MCQ[16.9]: A person asks whether to take less of a medicine. What do you say?
++ {clinic} Please ask at the clinic
+- {check} Yes, take half
+- {cross} Stop it for a week
+! You never tell a person to change a medicine. That is for the clinic.
+
+MCQ[16.6]: A person on insulin says the clinic had none. How soon must the Promoter know?
++ {phone} The same day, so you phone your Trainer
+- {calendar} At next month's meeting
+- {sun} When the rains end
+! For insulin, the same day. Your tablet tells you how soon for each medicine.
+
+MCQ[16.9]: What do you do at each monthly visit to a person in care?
++ {calendar} Say the review day, and ask about each medicine by name
+- {money} Ask for payment
+- {cross} Tell the person which medicines to stop
+! Remind the review day. Ask about each medicine. Listen for "the clinic had none".
+
+MCQ[16.9]: At which meeting are the open referrals gone through, one by one?
++ {group} The second Care Group meeting of each month
+- {house} A meeting at the chief's house, once a year
+! The Trainer opens the list, and asks about every open referral.
+
+== jobaid | Well done
+V: icon | book
+C: Explain. Plan. Ask again. Keep the review day.
+N: Well done. You have finished this lesson.
+Remember four things. Explain why. Plan the visit together. Ask again every time, and listen. Help each person to keep the review day and the medicine.
+Your job aid has the four questions for planning a visit, and the warning signs.
+This is the end of Module 16 for you.
