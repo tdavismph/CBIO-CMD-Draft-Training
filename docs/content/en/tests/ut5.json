@@ -1,0 +1,738 @@
+{
+"id": "ut5",
+"title": "Unit test: quality, data review and sustainability",
+"draw": 10,
+"items": [
+{
+"type": "calc",
+"comp": [
+"17.2"
+],
+"q": "A Trainer accompanies four Leader Neighbors once this month and three of them twice, at 1.5 hours for each visit. Her two Care Group meetings take 3 hours each with preparation. How many hours does the month need?",
+"why": "4 + 3 x 2 = 10 visits. 10 x 1.5 = 15 hours. 15 + 6 = 21 hours.",
+"fields": [
+{
+"label": "Hours needed",
+"ans": 21.0,
+"tol": 0.1,
+"unit": "hours"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "That Trainer gives about 20 hours a month, and the plan needs 21 before anything unplanned. What should she do?",
+"why": "A plan that cannot be kept will not be kept. The Promoter can accompany one or two herself, or pair a weaker Leader Neighbor with a stronger one.",
+"opts": [
+{
+"t": "Tell her Promoter before the month begins, and agree who helps or what waits",
+"ok": true
+},
+{
+"t": "Shorten each accompanied visit to a few minutes",
+"ok": false
+},
+{
+"t": "Drop the Leader Neighbor who lives farthest away",
+"ok": false
+},
+{
+"t": "Record the visits as made, and catch up later",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "A Promoter has time to observe one more Leader Neighbor this month. Which one should she choose?",
+"why": "Support goes first where the need is greatest: low scores, and signs that the work is falling behind.",
+"opts": [
+{
+"t": "One who scored 58 percent last month and whose tablet has not connected for three weeks",
+"ok": true
+},
+{
+"t": "One who scored 94 percent and lives beside the clinic",
+"ok": false
+},
+{
+"t": "One who asked to be observed because she enjoys it",
+"ok": false
+},
+{
+"t": "One chosen by lot, to be fair to all",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A home visit checklist has 30 steps answered yes, 10 answered no and 10 that did not apply. What is the score?",
+"why": "30 / (30 + 10) = 0.75. The ten that did not apply are left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A group lesson checklist has 42 steps. 29 are answered yes, 7 no and 6 did not apply. What is the score, to the nearest whole number?",
+"why": "29 / (29 + 7) = 29 / 36 = 0.806, or 81 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 81.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "A Leader Neighbor scores 90 percent. Among her four steps answered \"no\" is \"asked about each warning sign\". What does her Trainer do?",
+"why": "A high score can hide one serious miss. Read the steps, not only the total.",
+"opts": [
+{
+"t": "Coaches that step the same day, since it protects people, and observes her again soon",
+"ok": true
+},
+{
+"t": "Nothing, since 90 percent is far above the target",
+"ok": false
+},
+{
+"t": "Lowers the score by hand to below the target",
+"ok": false
+},
+{
+"t": "Reports her to the coordinator for removal",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "A Trainer has observed a visit that scored 64 percent. Which opening to the feedback follows the lesson?",
+"why": "In private, the same day, beginning with what she did well, point by point. When the score is below target, speak of the steps.",
+"opts": [
+{
+"t": "In private: \"You asked his wife to join us, and you waited the full five minutes\"",
+"ok": true
+},
+{
+"t": "At the door: \"You scored 64. That is below target\"",
+"ok": false
+},
+{
+"t": "In private: \"Let me read you the twelve steps you missed\"",
+"ok": false
+},
+{
+"t": "At the next Care Group meeting: \"Let us all learn from her mistakes\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.5"
+],
+"q": "In one Care Group, six of seven Leader Neighbors did not ask about the last commitment. In another, one of seven did not. What follows?",
+"why": "A gap shared by most workers is a gap in training. A gap in one worker calls for coaching.",
+"opts": [
+{
+"t": "The first group needs the step taught again. In the second, one person needs coaching",
+"ok": true
+},
+{
+"t": "Both groups need new Leader Neighbors",
+"ok": false
+},
+{
+"t": "The step should be removed from the checklist",
+"ok": false
+},
+{
+"t": "Nothing, since it is not a safety step",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.5"
+],
+"q": "A Trainer's seven Leader Neighbors score 91, 84, 77, 72, 70, 66 and 52 percent. The target is 70. What percentage of the checklists reached the target? Give a whole number.",
+"why": "Five of seven are at 70 or more. 5 / 7 = 0.714, or 71 percent.",
+"fields": [
+{
+"label": "At or above target",
+"ans": 71.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "A project reviews 12 strokes. Seven were in people who had a raised reading at the census that was never checked again. What is the clearest finding?",
+"why": "Read the largest number and say it in plain words. The action will be about second readings.",
+"opts": [
+{
+"t": "Most were lost before referral, at the second reading",
+"ok": true
+},
+{
+"t": "Most were lost at the clinic, after treatment began",
+"ok": false
+},
+{
+"t": "The medicines in use are not working",
+"ok": false
+},
+{
+"t": "Twelve events are too few for any finding",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "In a table of 15 events, one is in a person on treatment whose blood pressure was under control. How should the team read it?",
+"why": "One such event is not a failure of the program.",
+"opts": [
+{
+"t": "Treatment lowers the chance of a stroke and does not remove it",
+"ok": true
+},
+{
+"t": "The Leader Neighbor must have recorded false readings",
+"ok": false
+},
+{
+"t": "The clinic's medicine is of poor quality",
+"ok": false
+},
+{
+"t": "The review should be stopped",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "A review finds that in five of eight strokes the family saw the signs in the evening and set out the next morning. Which action fits?",
+"why": "The road was blocked at home, in recognising and deciding. The action must fit the blockage.",
+"opts": [
+{
+"t": "Teach the signs to whole households, and agree each household's emergency plan",
+"ok": true
+},
+{
+"t": "Ask the clinic to change the medicine it gives",
+"ok": false
+},
+{
+"t": "Put a notice at the hospital gate",
+"ok": false
+},
+{
+"t": "Tell the Leader Neighbors to visit more quickly",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "A review meeting ends with four recommendations and no names or dates. What is missing?",
+"why": "Recommendations that no one is named to carry out are wishes.",
+"opts": [
+{
+"t": "A plan: who will do each thing, by when, and how it will be checked",
+"ok": true
+},
+{
+"t": "A longer list of recommendations",
+"ok": false
+},
+{
+"t": "The names of the families concerned",
+"ok": false
+},
+{
+"t": "A vote on who was at fault",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "A Care Group is at target on adults measured and on daily medicine. On \"found by the project, now on treatment\" it is at 45 percent, against 72 percent for the others. Where should the team look?",
+"why": "One weak cell in an otherwise strong column is a particular obstacle.",
+"opts": [
+{
+"t": "At the clinic that Care Group uses, and the way to it",
+"ok": true
+},
+{
+"t": "At the effort of its Leader Neighbors",
+"ok": false
+},
+{
+"t": "At the census of its area",
+"ok": false
+},
+{
+"t": "At the targets, which must be too high",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "Control stands at 57 percent, above its target of 55. Last quarter it was 66. What does the team do?",
+"why": "Direction matters as well as level.",
+"opts": [
+{
+"t": "Finds out why it is falling",
+"ok": true
+},
+{
+"t": "Celebrates, since the target is met",
+"ok": false
+},
+{
+"t": "Raises the target to 66",
+"ok": false
+},
+{
+"t": "Stops reporting it",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"18.4"
+],
+"q": "In one Care Group, 27 of 45 people on treatment for three months or more have a reading below 140 over 90. What is the percentage under control?",
+"why": "27 / 45 = 0.6. Times 100 = 60 percent.",
+"fields": [
+{
+"label": "Under control",
+"ans": 60.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "One Leader Neighbor has 5 of 10 people under control, and another has 6 of 10. What can be said?",
+"why": "With about ten people, one person changes the percentage by ten points.",
+"opts": [
+{
+"t": "Nothing much. One person makes the difference",
+"ok": true
+},
+{
+"t": "The second is clearly the better worker",
+"ok": false
+},
+{
+"t": "The first should be observed every week",
+"ok": false
+},
+{
+"t": "The second should train the first",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"18.5"
+],
+"q": "A project has 800 people with high blood pressure. The planning assumption is 1.5 strokes and heart attacks a year for every 100 such people. How many events would be expected in a year?",
+"paths": [
+"M"
+],
+"why": "800 / 100 x 1.5 = 12.",
+"fields": [
+{
+"label": "Expected events",
+"ans": 12.0,
+"tol": 0.0,
+"unit": "events"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "A project recorded 11 strokes in its first year and 8 in its second. What may it report?",
+"paths": [
+"M"
+],
+"why": "Three events fewer can be chance. Show the cascade and a modelled estimate alongside.",
+"opts": [
+{
+"t": "The counts, with the note that the numbers are too small to show a change",
+"ok": true
+},
+{
+"t": "A fall of 27 percent in strokes",
+"ok": false
+},
+{
+"t": "Proof that the project prevents strokes",
+"ok": false
+},
+{
+"t": "Only the second year's figure",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "Recorded strokes rise from 3 in the first half-year to 7 in the second. Leader Neighbors began asking about events at every visit in month five. What is the most likely explanation?",
+"paths": [
+"M"
+],
+"why": "A rise at the start may be good news about recording.",
+"opts": [
+{
+"t": "More events are being found as recording improves",
+"ok": true
+},
+{
+"t": "The home visits are causing harm",
+"ok": false
+},
+{
+"t": "The medicines have lost their strength",
+"ok": false
+},
+{
+"t": "The census missed half the adults",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "A district's nurses have supervised the project's Trainers from the first month. The district has no budget for blood pressure machines. Which part can it most easily take over?",
+"paths": [
+"M"
+],
+"why": "A task that fits existing duties, and that the staff already do with the project.",
+"opts": [
+{
+"t": "The nurses' monthly meeting with the Trainers",
+"ok": true
+},
+{
+"t": "Buying a new machine for every Leader Neighbor each year",
+"ok": false
+},
+{
+"t": "A yearly census by hired enumerators",
+"ok": false
+},
+{
+"t": "A new cadre of paid home visitors",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "Monthly home visits to all 400 people in care are more than anyone can keep up after the project. What does the lesson advise?",
+"paths": [
+"M"
+],
+"why": "A lighter program that lasts is better than a full one that stops.",
+"opts": [
+{
+"t": "A lighter schedule agreed with a clinician, with more contact for those not yet controlled",
+"ok": true
+},
+{
+"t": "Stopping all visits on the last day",
+"ok": false
+},
+{
+"t": "Keeping the full schedule on paper, though no one will carry it out",
+"ok": false
+},
+{
+"t": "Asking the people in care to pay the Leader Neighbors",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "With three months left, a coordinator visits the district for the first time to ask it to take over the program. What went wrong?",
+"paths": [
+"M"
+],
+"why": "What is done together goes on. What is handed over on the last day does not.",
+"opts": [
+{
+"t": "Handover should have begun in the first months, in the first agreement",
+"ok": true
+},
+{
+"t": "The request should have been made by letter",
+"ok": false
+},
+{
+"t": "The district should have come to the project",
+"ok": false
+},
+{
+"t": "Nothing. Three months is the usual time",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "A pastor who hosts the project's support group asks for a list of members of his congregation with diabetes, so that he can pray for them. What does the coordinator answer?",
+"paths": [
+"M"
+],
+"why": "Partners help generously and are still not told who has which condition.",
+"opts": [
+{
+"t": "That conditions are private. He may invite all who wish to come forward themselves",
+"ok": true
+},
+{
+"t": "She gives him the list, since he is a partner",
+"ok": false
+},
+{
+"t": "She gives him the list for his own congregation only",
+"ok": false
+},
+{
+"t": "She tells him to ask the Leader Neighbors",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "A funder asks for a story with a photograph of a woman whose blood pressure is now controlled. What is needed first?",
+"paths": [
+"M"
+],
+"why": "Anything that names or could identify a person needs that person's agreement, and she may say no.",
+"opts": [
+{
+"t": "Her clear agreement, freely given, knowing where it will appear",
+"ok": true
+},
+{
+"t": "Nothing, since the story is a happy one",
+"ok": false
+},
+{
+"t": "The agreement of her Leader Neighbor",
+"ok": false
+},
+{
+"t": "The agreement of the clinic",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "In the Register, the average reading of people on treatment fell by 12 points in a year. What caution belongs beside this figure?",
+"paths": [
+"M"
+],
+"why": "Part of the fall is real evidence and part is this drift. The survey of a random sample is the fairer test.",
+"opts": [
+{
+"t": "People chosen for a high reading tend to read lower next time, whatever is done",
+"ok": true
+},
+{
+"t": "Readings cannot fall by that much",
+"ok": false
+},
+{
+"t": "The figure should be doubled, since some people were missed",
+"ok": false
+},
+{
+"t": "No caution is needed",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "The endline survey used a shorter questionnaire and a different age range from the baseline. What follows?",
+"paths": [
+"M"
+],
+"why": "Same questions, same ages, same method.",
+"opts": [
+{
+"t": "Differences between the two may come from the measuring, and must be reported with that limit",
+"ok": true
+},
+{
+"t": "The comparison is stronger, since the endline was quicker",
+"ok": false
+},
+{
+"t": "The baseline figures should be changed to match",
+"ok": false
+},
+{
+"t": "Nothing. Surveys are always comparable",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Control rose from 10 to 26 percent in the survey, with ranges that do not overlap. There was no comparison area. Which statement is honest?",
+"paths": [
+"M"
+],
+"why": "Say what you measured, how, and what else could explain it.",
+"opts": [
+{
+"t": "\"The rise is very likely real and consistent with the program's work. It does not prove cause\"",
+"ok": true
+},
+{
+"t": "\"The program caused a rise of 16 points in control\"",
+"ok": false
+},
+{
+"t": "\"Nothing can be concluded without a comparison area\"",
+"ok": false
+},
+{
+"t": "\"Control would have risen anyway\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "The share of people who add salt at the table did not change. The board wants it left out of the report. What does the coordinator do?",
+"paths": [
+"M"
+],
+"why": "An evaluation that hides its failures teaches no one, and is soon doubted.",
+"opts": [
+{
+"t": "Keeps it in, with the likely reason",
+"ok": true
+},
+{
+"t": "Leaves it out, since it weakens the report",
+"ok": false
+},
+{
+"t": "Reports it as a small improvement",
+"ok": false
+},
+{
+"t": "Removes the question from the baseline too",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 17, 18 and 19. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}
