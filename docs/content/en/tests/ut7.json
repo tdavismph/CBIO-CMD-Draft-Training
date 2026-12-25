@@ -1,0 +1,748 @@
+{
+"id": "ut7",
+"title": "Unit test: working with the clinic",
+"draw": 10,
+"items": [
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "A man aged 52 had a raised reading at the census. Nobody returned for a second reading, and he was never referred. At which of the six places was he lost?",
+"why": "One raised reading is not a diagnosis. Without a second reading, nothing follows.",
+"opts": [
+{
+"t": "Measured once, never confirmed",
+"ok": true
+},
+{
+"t": "Never measured at all",
+"ok": false
+},
+{
+"t": "Referred, and never arrived at the clinic",
+"ok": false
+},
+{
+"t": "Started on treatment, then stopped",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "A woman takes her tablets every day and keeps every review. After a year her blood pressure is still 162 over 98, and her dose has never changed. Who can act on this?",
+"why": "On treatment and not controlled is the sixth place. It belongs to the clinic. The community team can make sure the review happens.",
+"opts": [
+{
+"t": "The clinician, at her next review",
+"ok": true
+},
+{
+"t": "Her Leader Neighbor, by changing the dose",
+"ok": false
+},
+{
+"t": "Her family, by reminding her more often",
+"ok": false
+},
+{
+"t": "Nobody, since she is already on treatment",
+"ok": false
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"16.1"
+],
+"q": "Sort each loss by who can act on it first.",
+"why": "The community team can act on four of the six places. Two belong to the clinic, which is why the project must work with it.",
+"cats": [
+"The community team",
+"The clinic"
+],
+"items": [
+[
+"A referred person never arrived",
+0
+],
+[
+"An adult was away on census day",
+0
+],
+[
+"A person stopped tablets because he felt well",
+0
+],
+[
+"A person waited four hours and left unseen",
+1
+],
+[
+"A dose was never reviewed",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A project's first quarter shows 90 routine referrals, of which 38 were seen. The reasons recorded most often are \"long waits\" and \"no time\". What do these reasons point to?",
+"why": "Several reasons are the clinic's to remove. A person who knows why the visit matters still cannot give up a day's income each month.",
+"opts": [
+{
+"t": "Something the clinic and the project can change together, such as a fixed session",
+"ok": true
+},
+{
+"t": "A lack of knowledge, to be met with more teaching at home",
+"ok": false
+},
+{
+"t": "Laziness among the people referred",
+"ok": false
+},
+{
+"t": "An error in the Register's list of reasons",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A man's face drooped on one side at six in the morning. The family waited to see if it would pass, then waited for his brother to come and decide. He reached the hospital at three in the afternoon. Where was most of the time lost?",
+"why": "The first two delays. This is why families learn the warning signs and make an emergency plan on a calm day.",
+"opts": [
+{
+"t": "At home, in recognising the sign and deciding to go",
+"ok": true
+},
+{
+"t": "On the road, in reaching the facility",
+"ok": false
+},
+{
+"t": "At the hospital, in receiving care",
+"ok": false
+},
+{
+"t": "At the clinic, in writing the referral",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "Which of these reasons for not taking medicine has nothing to do with what the person knows or wants?",
+"why": "Out of stock is the health service's to put right. The Register reports it to the Promoter and makes no referral.",
+"opts": [
+{
+"t": "The facility did not have it",
+"ok": true
+},
+{
+"t": "I feel well",
+"ok": false
+},
+{
+"t": "I use herbs instead",
+"ok": false
+},
+{
+"t": "I forget",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "At a clinic, a nurse calls out each person's reading across the waiting room, and tells one woman loudly that she is \"careless\" for missing tablets. Which components of respectful care are broken?",
+"why": "Readings are told in private, and a missed tablet is something to understand. People treated this way often do not come back.",
+"opts": [
+{
+"t": "Privacy, and respect without scolding",
+"ok": true
+},
+{
+"t": "Family included, and plain words",
+"ok": false
+},
+{
+"t": "A say in the plan, and customs respected",
+"ok": false
+},
+{
+"t": "None, since the readings were correct",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "A project wants to know whether people referred to the clinic are treated with respect. Which source tells it most?",
+"why": "Ask the people who went: how long they waited, whether the reading was explained, how they were spoken to.",
+"opts": [
+{
+"t": "The people themselves, asked by pulse survey and at home visits",
+"ok": true
+},
+{
+"t": "The clinic's monthly report of attendance",
+"ok": false
+},
+{
+"t": "The number of tablets issued",
+"ok": false
+},
+{
+"t": "The opinion of the project coordinator",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "A man tells his Leader Neighbor that he does not want his blood pressure measured again. What does respectful care require?",
+"why": "A say in the plan includes the right to refuse. A warning sign would still be acted on.",
+"opts": [
+{
+"t": "His refusal is accepted, and visits continue if he agrees to them",
+"ok": true
+},
+{
+"t": "He is measured anyway, for his own good",
+"ok": false
+},
+{
+"t": "His household is removed from the Register",
+"ok": false
+},
+{
+"t": "His family is asked to persuade him",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "During an assessment, the in-charge says: \"We usually have all the blood pressure medicines.\" What should the assessor do?",
+"why": "Ask about today, not about what is usual, and see for yourself.",
+"opts": [
+{
+"t": "Go to the shelf, count today's stock, and ask about the last three months",
+"ok": true
+},
+{
+"t": "Record \"all medicines available\"",
+"ok": false
+},
+{
+"t": "Ask the district office instead",
+"ok": false
+},
+{
+"t": "Leave medicines out of the assessment",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "A clinic has one blood pressure machine, with one cuff of standard size. Why does this matter?",
+"why": "Cuffs in more than one size are part of the equipment to check. The project's line for clinic support could pay for one.",
+"opts": [
+{
+"t": "A cuff that is too small reads too high on a large arm",
+"ok": true
+},
+{
+"t": "A standard cuff reads too low on every arm",
+"ok": false
+},
+{
+"t": "Cuff size matters only for children",
+"ok": false
+},
+{
+"t": "It does not matter if the machine is new",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A review visit takes 5 hours with the journey. A person in care has 12 review visits a year. How many working days of 8 hours is that in a year?",
+"why": "5 x 12 = 60 hours. 60 / 8 = 7.5 working days.",
+"fields": [
+{
+"label": "Working days",
+"ans": 7.5,
+"tol": 0.1,
+"unit": "days"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A project expects to measure 2,000 adults. It expects 35 percent to have raised blood pressure, and 60 percent of those not to be in care yet. How many people should the clinic expect to be referred?",
+"why": "2,000 x 0.35 = 700. 700 x 0.60 = 420.",
+"fields": [
+{
+"label": "People to refer",
+"ans": 420.0,
+"tol": 1.0,
+"unit": "people"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A project expects 360 new routine referrals and agrees with the clinic to spread them over 12 weeks. How many is that each week?",
+"why": "360 / 12 = 30 a week. Emergencies and prompt referrals are never spread out.",
+"fields": [
+{
+"label": "Referrals each week",
+"ans": 30.0,
+"tol": 0.0,
+"unit": "a week"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "An assessment finds that the clinic's medicines for high blood pressure are often out of stock. Who should fill this gap?",
+"why": "Some gaps belong to the health service. The project should not carry what must last after it ends, unless it is agreed who takes over.",
+"opts": [
+{
+"t": "The health service and its supply chain, with the project reporting each gap",
+"ok": true
+},
+{
+"t": "The project, by buying the medicines for as long as it lasts",
+"ok": false
+},
+{
+"t": "The Leader Neighbors, by sharing tablets between households",
+"ok": false
+},
+{
+"t": "The families, by going to a private pharmacy",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"16.5"
+],
+"q": "Match each kind of referral to the limit for \"seen in time\".",
+"why": "These are the Register's working limits. A project elsewhere may set others with its clinic.",
+"pairs": [
+[
+"Emergency",
+"1 day"
+],
+[
+"Prompt",
+"7 days"
+],
+[
+"Routine",
+"14 days"
+]
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.5"
+],
+"q": "In a quarter, 150 routine referrals were made. 96 were seen, and 60 of those within 14 days. What percentage of all routine referrals were seen in time?",
+"why": "60 / 150 = 40 percent. 96 / 150 = 64 percent were seen at all.",
+"fields": [
+{
+"label": "Seen in time",
+"ans": 40.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.5"
+],
+"q": "In a quarter, 20 prompt referrals were made. 16 were seen, 11 of them within 7 days. One person was seen elsewhere and one declined. How many are still open?",
+"why": "20 - 16 seen - 1 seen elsewhere - 1 declined = 2 still open. Someone must answer for each.",
+"fields": [
+{
+"label": "Still open",
+"ans": 2.0,
+"tol": 0.0,
+"unit": "referrals"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A woman went to the clinic last week, but the referral still shows as open on her Leader Neighbor's tablet after it has connected. What should happen?",
+"why": "Only the clinic's entry closes a referral as seen. A Leader Neighbor cannot close one.",
+"opts": [
+{
+"t": "The clinic is asked to check its records and make the clinic entry",
+"ok": true
+},
+{
+"t": "The Leader Neighbor closes the referral herself",
+"ok": false
+},
+{
+"t": "The woman is referred a second time",
+"ok": false
+},
+{
+"t": "The referral is left open until it expires",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A man has firmly decided not to go to the clinic. Who may close his referral as declined, and what still applies afterward?",
+"why": "It takes a second person to say that a referral is finished. Declining stops routine referrals for a time, and never an emergency.",
+"opts": [
+{
+"t": "A Trainer or Promoter. A warning sign would still make an emergency referral",
+"ok": true
+},
+{
+"t": "The Leader Neighbor. Nothing more is done for him",
+"ok": false
+},
+{
+"t": "The clinic. He is taken off the visit list",
+"ok": false
+},
+{
+"t": "Nobody. It stays open for good",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A Leader Neighbor explains a routine referral and gives the slip. What makes it most likely that the person will go?",
+"why": "A referral that ends with \"Thursday morning, with your daughter\" is usually used.",
+"opts": [
+{
+"t": "Arranging the visit together: the day, the transport, a companion, the card",
+"ok": true
+},
+{
+"t": "Repeating three times that the reading is dangerous",
+"ok": false
+},
+{
+"t": "Telling the person that the Promoter will be angry",
+"ok": false
+},
+{
+"t": "Leaving a second slip with a neighbor",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A widow has a prompt referral and nobody to go with her. She has never been to this clinic. What does the Ghana design offer?",
+"why": "A companion who knows the clinic makes a first visit far easier.",
+"opts": [
+{
+"t": "A member of a congregation who goes with her and waits with her",
+"ok": true
+},
+{
+"t": "A payment to cover her lost income",
+"ok": false
+},
+{
+"t": "A home visit by the clinic's doctor",
+"ok": false
+},
+{
+"t": "A delay until a relative returns",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "At a Neighbor Group meeting, a woman's finger-prick result, not fasting, is 12.6. She feels well. What follows?",
+"why": "Not fasting, 11.1 or more is raised. One raised result is not a diagnosis, so it is repeated fasting.",
+"opts": [
+{
+"t": "A second test, fasting, at a weekly morning session",
+"ok": true
+},
+{
+"t": "A same-day referral to the hospital",
+"ok": false
+},
+{
+"t": "A diagnosis of diabetes, told to the group",
+"ok": false
+},
+{
+"t": "No action until next year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "A man's finger-prick result is 21.4. What follows?",
+"why": "18.0 or more is referred the same day.",
+"opts": [
+{
+"t": "He is referred the same day",
+"ok": true
+},
+{
+"t": "He returns for a fasting test next week",
+"ok": false
+},
+{
+"t": "He is given sugar at once",
+"ok": false
+},
+{
+"t": "He is told to eat less and come back in a month",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "A country's rules allow trained volunteers to do finger-prick tests. What should a project there keep from the Ghana design?",
+"why": "Ghana is the example. The cadre may differ elsewhere. The reasoning stays the same.",
+"opts": [
+{
+"t": "The test goes to the people, in trained hands, with safe disposal of sharps",
+"ok": true
+},
+{
+"t": "Only nurses may ever test, whatever the rules say",
+"ok": false
+},
+{
+"t": "Testing is done only at the district hospital",
+"ok": false
+},
+{
+"t": "Testing is left out of the project",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.7"
+],
+"q": "A project has 54 Neighbor Groups. Its Promoters hold 3 blood sugar sessions a week, one group at each. How many weeks until every group has had a session?",
+"why": "54 / 3 = 18 weeks.",
+"fields": [
+{
+"label": "Weeks",
+"ans": 18.0,
+"tol": 0.5,
+"unit": "weeks"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.7"
+],
+"q": "A project will test 1,500 adults and expects 8 percent to need a repeat test. How many strips are needed, before any spare?",
+"why": "1,500 + 120 = 1,620 strips.",
+"fields": [
+{
+"label": "Strips needed",
+"ans": 1620.0,
+"tol": 1.0,
+"unit": "strips"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "On Tuesday a Leader Neighbor records that a man on insulin has none, because the dispensary had none. By when must the Promoter ask at the dispensary?",
+"why": "The same day for insulin. If the tablet cannot connect, the Leader Neighbor phones her Trainer, who phones the Promoter.",
+"opts": [
+{
+"t": "Tuesday, the same day",
+"ok": true
+},
+{
+"t": "Thursday, within two days",
+"ok": false
+},
+{
+"t": "Friday, within three days",
+"ok": false
+},
+{
+"t": "The next monthly meeting",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "The out of stock table shows 5 reports for one blood pressure medicine in April and 1 report each for two others. What does the Promoter do?",
+"why": "Three or more reports for one medicine in a month are raised with the person in charge. She never suggests another medicine.",
+"opts": [
+{
+"t": "Raises the first medicine with the person in charge of the facility",
+"ok": true
+},
+{
+"t": "Raises all three medicines with the district director",
+"ok": false
+},
+{
+"t": "Waits for a second month of figures",
+"ok": false
+},
+{
+"t": "Advises the five people to switch medicine",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "A clinic in-charge agrees to meet the Promoter each month. Which set of pages serves that meeting best?",
+"why": "Four pages, the same each month, ending with two or three actions and a name beside each.",
+"opts": [
+{
+"t": "The referrals report, the out of stock table, overdue reviews, and what people say",
+"ok": true
+},
+{
+"t": "Each Leader Neighbor's checklist scores and stipend record",
+"ok": false
+},
+{
+"t": "The full list of every household in the census",
+"ok": false
+},
+{
+"t": "The project's budget and its spending to date",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "The district health office asks the project for monthly figures. What does the project send?",
+"why": "Totals only. Individual records stay in the Register.",
+"opts": [
+{
+"t": "Totals, such as adults measured, raised readings, and referrals made and completed",
+"ok": true
+},
+{
+"t": "The Register's full records, with names and readings",
+"ok": false
+},
+{
+"t": "Nothing, since the data belong to the project",
+"ok": false
+},
+{
+"t": "Only the figures that look good",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Module 16, on working with the clinic. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}

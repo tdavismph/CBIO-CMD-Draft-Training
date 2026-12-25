@@ -1,0 +1,207 @@
+title: Unit test 7: Working with the clinic
+draw: 10
+comps: 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8
+source: The lessons of Module 16 and the sources listed in them. Every case in this test was written for the course.
+unverified: The cases and their figures are invented. The keyed answers apply what the lessons teach. The limits for a referral "seen in time" (1, 7 and 14 days), the blood sugar values and the times for asking about a medicine out of stock are the CMD Register's working rules of December 2026, for clinical review. The answers on respectful care (16.3), on assessing a clinic (16.4) and on the monthly meeting with the clinic (16.8) rest in part on reasoning written for the course.
+
+== intro | Unit test 7
+N: This test covers Module 16, on working with the clinic. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases.
+
+== check | Cases
+N: Read each case and choose or work out the best answer.
+MCQ[16.1]: A man aged 52 had a raised reading at the census. Nobody returned for a second reading, and he was never referred. At which of the six places was he lost?
++ Measured once, never confirmed
+- Never measured at all
+- Referred, and never arrived at the clinic
+- Started on treatment, then stopped
+! One raised reading is not a diagnosis. Without a second reading, nothing follows.
+
+MCQ[16.1]: A woman takes her tablets every day and keeps every review. After a year her blood pressure is still 162 over 98, and her dose has never changed. Who can act on this?
++ The clinician, at her next review
+- Her Leader Neighbor, by changing the dose
+- Her family, by reminding her more often
+- Nobody, since she is already on treatment
+! On treatment and not controlled is the sixth place. It belongs to the clinic. The community team can make sure the review happens.
+
+SORT[16.1]: Sort each loss by who can act on it first.
+@ The community team | The clinic
+A: A referred person never arrived
+A: An adult was away on census day
+A: A person stopped tablets because he felt well
+B: A person waited four hours and left unseen
+B: A dose was never reviewed
+! The community team can act on four of the six places. Two belong to the clinic, which is why the project must work with it.
+
+MCQ[16.2]: A project's first quarter shows 90 routine referrals, of which 38 were seen. The reasons recorded most often are "long waits" and "no time". What do these reasons point to?
++ Something the clinic and the project can change together, such as a fixed session
+- A lack of knowledge, to be met with more teaching at home
+- Laziness among the people referred
+- An error in the Register's list of reasons
+! Several reasons are the clinic's to remove. A person who knows why the visit matters still cannot give up a day's income each month.
+
+MCQ[16.2]: A man's face drooped on one side at six in the morning. The family waited to see if it would pass, then waited for his brother to come and decide. He reached the hospital at three in the afternoon. Where was most of the time lost?
++ At home, in recognising the sign and deciding to go
+- On the road, in reaching the facility
+- At the hospital, in receiving care
+- At the clinic, in writing the referral
+! The first two delays. This is why families learn the warning signs and make an emergency plan on a calm day.
+
+MCQ[16.2]: Which of these reasons for not taking medicine has nothing to do with what the person knows or wants?
++ The facility did not have it
+- I feel well
+- I use herbs instead
+- I forget
+! Out of stock is the health service's to put right. The Register reports it to the Promoter and makes no referral.
+
+MCQ[16.3]: At a clinic, a nurse calls out each person's reading across the waiting room, and tells one woman loudly that she is "careless" for missing tablets. Which components of respectful care are broken?
++ Privacy, and respect without scolding
+- Family included, and plain words
+- A say in the plan, and customs respected
+- None, since the readings were correct
+! Readings are told in private, and a missed tablet is something to understand. People treated this way often do not come back.
+
+MCQ[16.3]: A project wants to know whether people referred to the clinic are treated with respect. Which source tells it most?
++ The people themselves, asked by pulse survey and at home visits
+- The clinic's monthly report of attendance
+- The number of tablets issued
+- The opinion of the project coordinator
+! Ask the people who went: how long they waited, whether the reading was explained, how they were spoken to.
+
+MCQ[16.3]: A man tells his Leader Neighbor that he does not want his blood pressure measured again. What does respectful care require?
++ His refusal is accepted, and visits continue if he agrees to them
+- He is measured anyway, for his own good
+- His household is removed from the Register
+- His family is asked to persuade him
+! A say in the plan includes the right to refuse. A warning sign would still be acted on.
+
+MCQ[16.4]: During an assessment, the in-charge says: "We usually have all the blood pressure medicines." What should the assessor do?
++ Go to the shelf, count today's stock, and ask about the last three months
+- Record "all medicines available"
+- Ask the district office instead
+- Leave medicines out of the assessment
+! Ask about today, not about what is usual, and see for yourself.
+
+MCQ[16.4]: A clinic has one blood pressure machine, with one cuff of standard size. Why does this matter?
++ A cuff that is too small reads too high on a large arm
+- A standard cuff reads too low on every arm
+- Cuff size matters only for children
+- It does not matter if the machine is new
+! Cuffs in more than one size are part of the equipment to check. The project's line for clinic support could pay for one.
+
+CALC[16.4]: A review visit takes 5 hours with the journey. A person in care has 12 review visits a year. How many working days of 8 hours is that in a year?
+? Working days = 7.5 ~ 0.1 | days
+! 5 x 12 = 60 hours. 60 / 8 = 7.5 working days.
+
+CALC[16.4]: A project expects to measure 2,000 adults. It expects 35 percent to have raised blood pressure, and 60 percent of those not to be in care yet. How many people should the clinic expect to be referred?
+? People to refer = 420 ~ 1 | people
+! 2,000 x 0.35 = 700. 700 x 0.60 = 420.
+
+CALC[16.4]: A project expects 360 new routine referrals and agrees with the clinic to spread them over 12 weeks. How many is that each week?
+? Referrals each week = 30 ~ 0 | a week
+! 360 / 12 = 30 a week. Emergencies and prompt referrals are never spread out.
+
+MCQ[16.4]: An assessment finds that the clinic's medicines for high blood pressure are often out of stock. Who should fill this gap?
++ The health service and its supply chain, with the project reporting each gap
+- The project, by buying the medicines for as long as it lasts
+- The Leader Neighbors, by sharing tablets between households
+- The families, by going to a private pharmacy
+! Some gaps belong to the health service. The project should not carry what must last after it ends, unless it is agreed who takes over.
+
+MATCH[16.5]: Match each kind of referral to the limit for "seen in time".
+Emergency => 1 day
+Prompt => 7 days
+Routine => 14 days
+! These are the Register's working limits. A project elsewhere may set others with its clinic.
+
+CALC[16.5]: In a quarter, 150 routine referrals were made. 96 were seen, and 60 of those within 14 days. What percentage of all routine referrals were seen in time?
+? Seen in time = 40 ~ 0.5 | percent
+! 60 / 150 = 40 percent. 96 / 150 = 64 percent were seen at all.
+
+CALC[16.5]: In a quarter, 20 prompt referrals were made. 16 were seen, 11 of them within 7 days. One person was seen elsewhere and one declined. How many are still open?
+? Still open = 2 ~ 0 | referrals
+! 20 - 16 seen - 1 seen elsewhere - 1 declined = 2 still open. Someone must answer for each.
+
+MCQ[16.5]: A woman went to the clinic last week, but the referral still shows as open on her Leader Neighbor's tablet after it has connected. What should happen?
++ The clinic is asked to check its records and make the clinic entry
+- The Leader Neighbor closes the referral herself
+- The woman is referred a second time
+- The referral is left open until it expires
+! Only the clinic's entry closes a referral as seen. A Leader Neighbor cannot close one.
+
+MCQ[16.5]: A man has firmly decided not to go to the clinic. Who may close his referral as declined, and what still applies afterward?
++ A Trainer or Promoter. A warning sign would still make an emergency referral
+- The Leader Neighbor. Nothing more is done for him
+- The clinic. He is taken off the visit list
+- Nobody. It stays open for good
+! It takes a second person to say that a referral is finished. Declining stops routine referrals for a time, and never an emergency.
+
+MCQ[16.6]: A Leader Neighbor explains a routine referral and gives the slip. What makes it most likely that the person will go?
++ Arranging the visit together: the day, the transport, a companion, the card
+- Repeating three times that the reading is dangerous
+- Telling the person that the Promoter will be angry
+- Leaving a second slip with a neighbor
+! A referral that ends with "Thursday morning, with your daughter" is usually used.
+
+MCQ[16.6]: A widow has a prompt referral and nobody to go with her. She has never been to this clinic. What does the Ghana design offer?
++ A member of a congregation who goes with her and waits with her
+- A payment to cover her lost income
+- A home visit by the clinic's doctor
+- A delay until a relative returns
+! A companion who knows the clinic makes a first visit far easier.
+
+MCQ[16.7]: At a Neighbor Group meeting, a woman's finger-prick result, not fasting, is 12.6. She feels well. What follows?
++ A second test, fasting, at a weekly morning session
+- A same-day referral to the hospital
+- A diagnosis of diabetes, told to the group
+- No action until next year
+! Not fasting, 11.1 or more is raised. One raised result is not a diagnosis, so it is repeated fasting.
+
+MCQ[16.7]: A man's finger-prick result is 21.4. What follows?
++ He is referred the same day
+- He returns for a fasting test next week
+- He is given sugar at once
+- He is told to eat less and come back in a month
+! 18.0 or more is referred the same day.
+
+MCQ[16.7]: A country's rules allow trained volunteers to do finger-prick tests. What should a project there keep from the Ghana design?
++ The test goes to the people, in trained hands, with safe disposal of sharps
+- Only nurses may ever test, whatever the rules say
+- Testing is done only at the district hospital
+- Testing is left out of the project
+! Ghana is the example. The cadre may differ elsewhere. The reasoning stays the same.
+
+CALC[16.7]: A project has 54 Neighbor Groups. Its Promoters hold 3 blood sugar sessions a week, one group at each. How many weeks until every group has had a session?
+? Weeks = 18 ~ 0.5 | weeks
+! 54 / 3 = 18 weeks.
+
+CALC[16.7]: A project will test 1,500 adults and expects 8 percent to need a repeat test. How many strips are needed, before any spare?
+? Strips needed = 1620 ~ 1 | strips
+! 1,500 + 120 = 1,620 strips.
+
+MCQ[16.8]: On Tuesday a Leader Neighbor records that a man on insulin has none, because the dispensary had none. By when must the Promoter ask at the dispensary?
++ Tuesday, the same day
+- Thursday, within two days
+- Friday, within three days
+- The next monthly meeting
+! The same day for insulin. If the tablet cannot connect, the Leader Neighbor phones her Trainer, who phones the Promoter.
+
+MCQ[16.8]: The out of stock table shows 5 reports for one blood pressure medicine in April and 1 report each for two others. What does the Promoter do?
++ Raises the first medicine with the person in charge of the facility
+- Raises all three medicines with the district director
+- Waits for a second month of figures
+- Advises the five people to switch medicine
+! Three or more reports for one medicine in a month are raised with the person in charge. She never suggests another medicine.
+
+MCQ[16.8]: A clinic in-charge agrees to meet the Promoter each month. Which set of pages serves that meeting best?
++ The referrals report, the out of stock table, overdue reviews, and what people say
+- Each Leader Neighbor's checklist scores and stipend record
+- The full list of every household in the census
+- The project's budget and its spending to date
+! Four pages, the same each month, ending with two or three actions and a name beside each.
+
+MCQ[16.8]: The district health office asks the project for monthly figures. What does the project send?
++ Totals, such as adults measured, raised readings, and referrals made and completed
+- The Register's full records, with names and readings
+- Nothing, since the data belong to the project
+- Only the figures that look good
+! Totals only. Individual records stay in the Register.
