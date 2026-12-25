@@ -1547,6 +1547,106 @@
 "file": "jobaid-m20.html",
 "title": "Job aid, Module 20: Final assessment and certificate",
 "kind": "jobaid"
+},
+{
+"file": "study-m01.html",
+"title": "Team study guide, Module 1: What CBIO+ is",
+"kind": "study"
+},
+{
+"file": "study-m02.html",
+"title": "Team study guide, Module 2: The evidence",
+"kind": "study"
+},
+{
+"file": "study-m03.html",
+"title": "Team study guide, Module 3: Fit, needs and phasing",
+"kind": "study"
+},
+{
+"file": "study-m04.html",
+"title": "Team study guide, Module 4: Staffing",
+"kind": "study"
+},
+{
+"file": "study-m05.html",
+"title": "Team study guide, Module 5: Budgeting",
+"kind": "study"
+},
+{
+"file": "study-m06.html",
+"title": "Team study guide, Module 6: Community entry",
+"kind": "study"
+},
+{
+"file": "study-m07.html",
+"title": "Team study guide, Module 7: Mapping and census",
+"kind": "study"
+},
+{
+"file": "study-m08.html",
+"title": "Team study guide, Module 8: Baseline",
+"kind": "study"
+},
+{
+"file": "study-m09.html",
+"title": "Team study guide, Module 9: Interventions and plan",
+"kind": "study"
+},
+{
+"file": "study-m10.html",
+"title": "Team study guide, Module 10: KPC survey",
+"kind": "study"
+},
+{
+"file": "study-m11.html",
+"title": "Team study guide, Module 11: Barrier Analysis",
+"kind": "study"
+},
+{
+"file": "study-m12.html",
+"title": "Team study guide, Module 12: Positive Deviance Inquiry",
+"kind": "study"
+},
+{
+"file": "study-m13.html",
+"title": "Team study guide, Module 13: Events",
+"kind": "study"
+},
+{
+"file": "study-m14.html",
+"title": "Team study guide, Module 14: Home visits",
+"kind": "study"
+},
+{
+"file": "study-m15.html",
+"title": "Team study guide, Module 15: Care Groups",
+"kind": "study"
+},
+{
+"file": "study-m16.html",
+"title": "Team study guide, Module 16: Working with the clinic",
+"kind": "study"
+},
+{
+"file": "study-m17.html",
+"title": "Team study guide, Module 17: Supervision",
+"kind": "study"
+},
+{
+"file": "study-m18.html",
+"title": "Team study guide, Module 18: Data review",
+"kind": "study"
+},
+{
+"file": "study-m19.html",
+"title": "Team study guide, Module 19: Sustainability",
+"kind": "study"
+},
+{
+"file": "study-m20.html",
+"title": "Team study guide, Module 20: Final assessment",
+"kind": "study"
 }
 ],
 "ui": {
@@ -2617,5 +2717,5 @@
 ]
 }
 },
-"version": "4753bcb732"
+"version": "d2f6ca5ded"
 }
