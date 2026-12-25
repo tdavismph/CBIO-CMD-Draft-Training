@@ -434,7 +434,7 @@
 "kind": "std",
 "built": true,
 "slides": 15,
-"words": 2584,
+"words": 2608,
 "audio": [],
 "bankModule": 7
 },
@@ -2328,5 +2328,5 @@
 ]
 }
 },
-"version": "0d52a0a8f2"
+"version": "7fec7d65c2"
 }

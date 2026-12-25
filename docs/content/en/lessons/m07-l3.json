@@ -13,12 +13,12 @@
 "CBIO+ CMD Register Training, lessons E.1 to E.4 (the pair; the eight choices under \"What did you find?\"; who may answer; the words read before the interview; Yes, Census only or No; the questions; the measurements; the words read after a reading; call-backs; refusals).",
 "CMD Register, build 0.64 (README): thresholds used at the census (raised at 140/90 or more; a nurse re-checks 160/100 or more; 180/110 or more, a warning sign, or a raised reading in pregnancy leads to a referral).",
 "CBIO Lecture Transcripts, Lecture 05, 34:15 (KIKOP, Kenya): families who move in and out; Henry Perry's advice to register newcomers after six months.",
-"World Health Organization, Hypertension fact sheet (25 September 2025): an estimated 44% of adults with hypertension are unaware that they have the condition."
+"World Health Organization, Hypertension fact sheet (25 September 2025): an estimated 44% of adults with hypertension are unaware that they have the condition.",
+"CMD Register, build 0.64, census form (the help text under \"This person's answer\"): Yes means questions and measurements now, and the project may contact the person later; Census only means questions and measurements now, and no contact afterwards; No means nothing is recorded but the name."
 ],
 "unverified": [
 "The statement that poor technique can change a blood pressure reading by ten points or more is general clinical teaching and is not taken from a project source. For clinical review.",
 "The comparison of a census that only lists people with one that also measures them was reasoned for this lesson. No source compares them. The estimate of minutes for each adult measured is the course's own and is not from the Ghana documents. For review.",
-"The lesson says that an adult who answers \"Census only\" is listed and is not measured or visited afterwards. The Register Training names the three answers and does not spell out what \"Census only\" does. For review against the Register.",
 "The six-month rule for newcomers is advice given to one project in Kenya. The manual says each project sets its own rule from how much people move.",
 "The age of 35 is Ghana's choice. The lesson says other projects may choose another age, which is the course's own statement.",
 "The scenario on choosing a scope is invented.",
@@ -185,7 +185,7 @@
 "Record the place, and what you found at the door ; Greet, and read the words on the page ; Ask whether the household agrees ; List the household ; Ask each adult aged 35 or older whether they will take part ; Ask the questions and measure ; Read the words about the result ; Check, thank, and save"
 ]
 },
-"nar": "Here is the interview in eight steps, as a Ghana pair does it. One person asks and measures. The other types.\nOne. Before knocking, record the location and describe the place. Then record what you found at the door.\nTwo. Greet the family and introduce yourselves. The Register shows the words to say. They explain who the pair works with, what will be asked and measured, and that the family may say no. Read them as they are written. Every household then hears the same thing.\nThree. Ask whether the household agrees. Only an adult aged 18 or older who lives there can answer for the household. A visitor cannot. A child is never asked.\nFour. List the household: its head, every adult who lives there, the insurance card, and the number of children.\nFive. Ask each adult aged 35 or older, \"Would you agree to take part?\" There are three answers. Yes. Census only, which means the person is listed and is not measured. Or No. One person's answer does not bind another. A husband cannot agree or refuse for his wife.\nSix. Ask the questions and take the measurements.\nSeven. Tell the person the result. The Register shows the average and the words to say. Read them as written.\nEight. Check the page before you leave, thank the family, and save. Say what happens next: that volunteers from the community will be chosen and will visit.\nAgreement is recorded at the census and asked again at the first home visit. A person may change the answer at any time."
+"nar": "Here is the interview in eight steps, as a Ghana pair does it. One person asks and measures. The other types.\nOne. Before knocking, record the location and describe the place. Then record what you found at the door.\nTwo. Greet the family and introduce yourselves. The Register shows the words to say. They explain who the pair works with, what will be asked and measured, and that the family may say no. Read them as they are written. Every household then hears the same thing.\nThree. Ask whether the household agrees. Only an adult aged 18 or older who lives there can answer for the household. A visitor cannot. A child is never asked.\nFour. List the household: its head, every adult who lives there, the insurance card, and the number of children.\nFive. Ask each adult aged 35 or older, \"Would you agree to take part?\" There are three answers. Yes: the questions and measurements are done now, and the project may visit the person later. Census only: the questions and measurements are done now, and the person is not contacted afterwards. No: nothing is recorded but the name. One person's answer does not bind another. A husband cannot agree or refuse for his wife.\nSix. Ask the questions and take the measurements.\nSeven. Tell the person the result. The Register shows the average and the words to say. Read them as written.\nEight. Check the page before you leave, thank the family, and save. Say what happens next: that volunteers from the community will be chosen and will visit.\nAgreement is recorded at the census and asked again at the first home visit. A person may change the answer at any time."
 },
 {
 "id": "s09",
@@ -700,5 +700,5 @@
 "N"
 ],
 "kind": "std",
-"words": 2584
+"words": 2608
 }

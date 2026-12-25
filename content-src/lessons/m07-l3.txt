@@ -8,7 +8,7 @@ source: CBIO Lecture Transcripts, Lecture 05, 34:15 (KIKOP, Kenya): families who
 source: World Health Organization, Hypertension fact sheet (25 September 2025): an estimated 44% of adults with hypertension are unaware that they have the condition.
 unverified: The statement that poor technique can change a blood pressure reading by ten points or more is general clinical teaching and is not taken from a project source. For clinical review.
 unverified: The comparison of a census that only lists people with one that also measures them was reasoned for this lesson. No source compares them. The estimate of minutes for each adult measured is the course's own and is not from the Ghana documents. For review.
-unverified: The lesson says that an adult who answers "Census only" is listed and is not measured or visited afterwards. The Register Training names the three answers and does not spell out what "Census only" does. For review against the Register.
+source: CMD Register, build 0.64, census form (the help text under "This person's answer"): Yes means questions and measurements now, and the project may contact the person later; Census only means questions and measurements now, and no contact afterwards; No means nothing is recorded but the name.
 unverified: The six-month rule for newcomers is advice given to one project in Kenya. The manual says each project sets its own rule from how much people move.
 unverified: The age of 35 is Ghana's choice. The lesson says other projects may choose another age, which is the course's own statement.
 unverified: The scenario on choosing a scope is invented.
@@ -113,7 +113,7 @@ One. Before knocking, record the location and describe the place. Then record wh
 Two. Greet the family and introduce yourselves. The Register shows the words to say. They explain who the pair works with, what will be asked and measured, and that the family may say no. Read them as they are written. Every household then hears the same thing.
 Three. Ask whether the household agrees. Only an adult aged 18 or older who lives there can answer for the household. A visitor cannot. A child is never asked.
 Four. List the household: its head, every adult who lives there, the insurance card, and the number of children.
-Five. Ask each adult aged 35 or older, "Would you agree to take part?" There are three answers. Yes. Census only, which means the person is listed and is not measured. Or No. One person's answer does not bind another. A husband cannot agree or refuse for his wife.
+Five. Ask each adult aged 35 or older, "Would you agree to take part?" There are three answers. Yes: the questions and measurements are done now, and the project may visit the person later. Census only: the questions and measurements are done now, and the person is not contacted afterwards. No: nothing is recorded but the name. One person's answer does not bind another. A husband cannot agree or refuse for his wife.
 Six. Ask the questions and take the measurements.
 Seven. Tell the person the result. The Register shows the average and the words to say. Read them as written.
 Eight. Check the page before you leave, thank the family, and save. Say what happens next: that volunteers from the community will be chosen and will visit.
