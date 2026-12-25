@@ -1449,6 +1449,11 @@
 },
 "print": [
 {
+"file": "checklists.html",
+"title": "Supervised practice checklists",
+"kind": "checklists"
+},
+{
 "file": "jobaid-m01.html",
 "title": "Job aid, Module 1: What CBIO+ is and how it differs from other community health approaches",
 "kind": "jobaid"
@@ -1547,6 +1552,36 @@
 "file": "jobaid-m20.html",
 "title": "Job aid, Module 20: Final assessment and certificate",
 "kind": "jobaid"
+},
+{
+"file": "roleplay-1-first-community-meeting.html",
+"title": "Role-play kit 1: The first meeting with community leaders",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-2-census-interview.html",
+"title": "Role-play kit 2: A census interview, with a raised reading",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-3-home-visit.html",
+"title": "Role-play kit 3: A monthly home visit",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-4-review-conversation.html",
+"title": "Role-play kit 4: The review conversation after a stroke or a death",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-5-group-lesson.html",
+"title": "Role-play kit 5: A group lesson in eight steps",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-6-supervision-feedback.html",
+"title": "Role-play kit 6: Feedback after an observation",
+"kind": "roleplay"
 },
 {
 "file": "study-m01.html",
@@ -2717,5 +2752,5 @@
 ]
 }
 },
-"version": "d2f6ca5ded"
+"version": "6aa55b1bd2"
 }
