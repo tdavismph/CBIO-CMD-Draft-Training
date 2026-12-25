@@ -1719,6 +1719,14 @@
 "roleLd": "You visit your neighbors at home and lead your Neighbor Group lesson. Your lessons are short. You listen and tap. You do not need to type.",
 "cpCredit": "Picture from the CMD Register counselling pages"
 },
+"values": {
+"id": "values",
+"title": "Optional lesson: the values behind CBIO+",
+"built": true,
+"slides": 12,
+"audio": [],
+"pics": []
+},
 "checklists": [
 {
 "id": "A",
@@ -2508,5 +2516,5 @@
 ]
 }
 },
-"version": "c6e32d76bb"
+"version": "4288c14d75"
 }

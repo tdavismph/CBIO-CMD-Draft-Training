@@ -1,0 +1,262 @@
+{
+"id": "values",
+"comps": [],
+"sources": [
+"Davis TP Jr. The Values Behind CBIO+ (essay, 8 December 2026; project document): the seven values; what they ask of a practitioner; the belief that preventable deaths of children and mothers will end; the faith section; the essay's own list of points to verify.",
+"CBIO Lecture Transcripts, as cited in the essay: Lecture 01 (Henry Perry: the meaning of \"census\" and \"impact-oriented\"; partnership of trust; epidemiological and community priorities), Lecture 03 (Ari Johnson: the moral mandate of health care), Lecture 05 (humility; project data that differed from official records), Lecture 08 (few programs measure deaths; reaching every home limits capture of benefits by the better-off), Lecture 09 (principles to adapt; caution about cause).",
+"Figures on child deaths as given in the essay from the United Nations Inter-agency Group for Child Mortality Estimation, Levels and Trends in Child Mortality, Report 2025. World Health Organization fact sheet on hypertension, 25 September 2025, as used in Module 16: 44 percent of adults with high blood pressure do not know it, and just over one in five have it under control."
+],
+"unverified": [
+"The essay was written about the deaths of children and mothers. This lesson applies its seven values to a program for high blood pressure and diabetes. Every such application was written for this course and is not in the essay: the examples under each value, the reading of value two for a project too small to show a fall in deaths, and the statement under value seven of what a team in this work may reasonably believe. For review by Tom Davis, who wrote the essay.",
+"This lesson shortens the essay. It leaves out the essay's sections on forecasts about artificial intelligence, on the Believe in Zero campaign, and on the Moon landing, and most of its figures. Whether to include them, and the lesson itself, are for CBIO-IGH to decide.",
+"The world figures on child deaths (about 13.0 million deaths of children under five in 1990 and 4.9 million in 2024) are taken from the essay and were not checked against the report.",
+"The essay's own notes say that the results reported by lecture speakers have not been checked against published papers. This lesson states none of them as figures.",
+"Faith content. The essay quotes Isaiah 65:20 and names the King James Version, but the wording it gives is that of a modern translation. This lesson gives the verse in paraphrase and does not quote it. A reviewer should choose the translation and the wording. The reading of the passage is the one the essay presents as held by many Christians, and the essay asks for it to be reviewed.",
+"The questions for reflection were written for this lesson. Nothing in this lesson is scored."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"An optional lesson. Nothing here is scored",
+"Why a method needs stated values",
+"Seven values",
+"What they ask of you"
+],
+"visual": {
+"type": "icon",
+"args": [
+"heart"
+]
+},
+"nar": "Welcome. This lesson is optional, and nothing in it is scored.\nCBIO plus is usually taught as a set of procedures: a census of every household, a schedule of home visits, a record of every serious event, a review of each one, Care Groups, a working link with the clinic. Each one takes staff time. Each one can be cut when a budget tightens.\nPrograms keep them when the people who run the program hold the convictions that produced them. A coordinator who believes that the adults who never come to the clinic are the program's responsibility will protect the census. A coordinator who sees the census as a donor's requirement will let it lapse.\nThis lesson states those convictions. It follows an essay by Tom Davis, which names seven values built into the method. The essay was written about the survival of children and mothers. This lesson applies each value to the work of this course, and says so where it goes beyond the essay."
+},
+{
+"id": "s02",
+"sec": "teach",
+"title": "Value one: every household counts",
+"points": [
+"Most services count the people who arrive",
+"The census makes a program answerable for everyone",
+"The people hardest to reach count first"
+],
+"visual": {
+"type": "icon",
+"args": [
+"houses ; map"
+]
+},
+"nar": "The first value is that every household counts, and the people hardest to reach count first.\nMost health services count the people who arrive. A clinic knows how many people it treated for high blood pressure. It does not know how many adults in its area have never been measured, or how many began treatment and stopped.\nIn the lecture series, Dr. Ari Johnson calls this a passive mandate. The system treats its responsibility as beginning when a patient walks through the door. He argues that this fails the very patients a program should care about most.\nThe census turns this around. Before services begin, the program visits and lists every household in a defined area. From that day it is answerable for a known population. Every adult missing from the readings can be seen as a gap.\nDr. Perry has kept the word \"census\" in the name for this reason. To him it means that the program involves every household.\nThis matters a great deal for a condition that gives no sign. Nearly half the adults in the world who have high blood pressure do not know it. A program that serves those who come will never meet them. And risk gathers among those least likely to seek care: the man who leaves for work before dawn, the widow who lives alone, the household that distrusts the clinic.\nSo fairness in CBIO plus is something you can check. Which adults have not been measured? Which households were not visited last month?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Value two: measure what matters, and report what you find",
+"points": [
+"Activities are necessary, and they are not enough",
+"Count who is found, treated and under control",
+"Record every stroke and every death, and look at each one"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; register"
+]
+},
+"nar": "The second value is to measure what matters, and to report what you find.\n\"Impact-oriented\" commits a program to measure the health of a defined population, and to find out whether it has improved. The essay puts deaths at the center, because where many children and mothers die, the question is whether the program is reducing those deaths. Dr. Perry says that in nearly fifty years of work he has seen few programs go beyond counting services to measure deaths seriously.\nIn this work the same value takes a particular form. The harm that matters is stroke, heart attack, kidney failure, blindness, the loss of a limb, and early death. A project of a few thousand people, over a year or two, will see too few of these to show a change, as you learned in Module 18.\nSo the program measures what comes before them, in the whole population: how many adults have been measured, how many who have a condition know it, how many are on treatment, how many are under control. And it still records every stroke and every death, and examines each one with the family. That is how it learns where people are being lost.\nThe same value asks for honesty about what the numbers show. A fall in blood pressure among people on treatment does not by itself prove that the program caused it. An estimate of events averted is an estimate.\nAnd measurement serves the workers. A Leader Neighbor (Care Group Volunteer) who can say that eight of her twelve neighbors in care are now under control has evidence that her visits matter."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Value three: seek change that is large and lasts",
+"points": [
+"Not a small gain that fades when funding ends",
+"The whole path, from finding to control",
+"Change lodged in people who stay"
+],
+"visual": {
+"type": "icon",
+"args": [
+"down ; family"
+]
+},
+"nar": "The third value is to seek a change that is large and that lasts.\nA program can aim at two kinds of result. One is a small gain: a figure rises a little during the grant and drifts back afterward. The other is a change in the level itself, large enough that a community's experience is different from what it was ten years before.\nCBIO plus aims at the second. Module 2 gave the evidence, from Bolivia, Guatemala, Mozambique and elsewhere. That evidence is about children and mothers. Module 2 also described trials in which community health workers lowered blood pressure. But CBIO plus as a whole is new to these conditions, and Ghana's project is among the first to try it. This course cannot promise the same result. It can say what a large and lasting change would look like here: most adults measured, most of those with a condition in care, most of those in care under control, year after year.\nThe essay gives reasons why such change tends to last, and they apply here.\nThe program addresses the whole path and not one step of it. A screening day finds people and leaves them. A clinic treats those who arrive. This approach finds, links, supports and follows.\nThe change is lodged in people who stay. Families who know the signs of a stroke. A neighbor who visits each month. Nurses who have accepted responsibility for a known population.\nAnd the program keeps measuring, so that a reversal is seen within months, while it can still be corrected.\nLasting change is not guaranteed, and for conditions that need treatment for life it is harder to secure, as Module 15 explained."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Value four: prevention and treatment in one system",
+"points": [
+"A prevented stroke produces no patient to count",
+"The readily preventable or treatable come first",
+"Staff are assigned to a population, and leave the facility"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; houses"
+]
+},
+"nar": "The fourth value is that prevention and treatment belong in one system, and that prevention deserves a larger share of that system's people and effort than it usually receives.\nHealth systems spend most of their staff time on people who arrive sick. Prevention receives less, because a prevented illness produces no patient to count. A stroke that did not happen appears in no register.\nCBIO plus does not set one against the other. Its working rule comes from Dr. John Wyon: a population's priorities are its most frequent, serious, and readily preventable or treatable conditions. High blood pressure is all of these at once. A person with a reading of 180 needs the clinic this week. The household needs less salt in the pot for the next twenty years.\nHome visits carry both kinds of work.\nThis is where CBIO plus differs from relying on volunteers alone. Care Groups by themselves change practices in the home at little cost. But they leave the health system as it was: the same staff in the same facilities, waiting for patients. CBIO plus changes the system too. In the Ghana design, nurses of the health service are assigned to a defined population, leave the facility to test and to supervise, and record in the same Register as the volunteers. The clinic knows who has been referred to it, and answers for whether they came.\nThe result is one arrangement, in which the household, the Leader Neighbor, the nurse and the clinic each have a part."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Value five: communities as partners",
+"points": [
+"A long partnership of trust",
+"The community's priorities shape the plan",
+"Professionals learn first"
+],
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; group"
+]
+},
+"nar": "The fifth value is that communities are partners, whose priorities shape the program.\nDr. Perry names the overarching goal of CBIO as a long-term partnership of trust between a health program and a community. He adds that this is hard for programs with outside funding, which is usually short and narrow.\nPartnership has a particular meaning in the method. Priorities come from two sources: what the data show, and what the community says matters most. The two lists often differ, and the team must plan for both. A community that asked for help with one thing and received only another has been told that its judgment does not count.\nThis asks something of professionals. Dr. Johnson says that those who want to reach the people health systems miss must learn first from patients and community members, who are the experts on the obstacles they face. A physician in Guatemala says that many who trained in medical schools lack humility, and that humility is what lets a team understand the people it serves.\nIn this course you have met that humility as method. The reasons people give for not going to the clinic are recorded and taken to the clinic. Neighbors choose their own Leader Neighbor. A person may say no to a visit. Faith leaders are asked for their help and not told what to preach.\nAnd partnership changes the people in it. People who serve as volunteers gain standing, and a voice in matters beyond health."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Value six: learn locally, adapt, and use resources with care",
+"points": [
+"Treat the community as a clinician treats a patient",
+"Principles stay. Procedures fit the place",
+"What is spent on a low priority is taken from a person at higher risk"
+],
+"visual": {
+"type": "cycle",
+"args": [
+"Diagnose ; Treat ; Examine again"
+]
+},
+"nar": "The sixth value is to learn from local evidence, to adapt, and to use resources with care.\nCBIO plus treats a community as a good clinician treats a patient. Diagnose first. Treat according to the diagnosis. Then examine again. Dr. Perry uses this comparison, and stresses that the treatment can change. In one program in Bolivia, when child deaths had fallen very low, the team made a new diagnosis and turned to other problems. A program for high blood pressure and diabetes is itself an example of that turn.\nBecause priorities come from local data, no two programs are the same. Dr. Perry calls CBIO a set of principles that guides the work and has to be adapted to local conditions. So being faithful to the method means keeping the principles: every household, measured outcomes, local priorities, partnership. The procedures are fitted to the place. This course has used Ghana's design as its example throughout. Another country may let volunteers test blood sugar, or visit on a different schedule, and still be faithful.\nCareful use of resources follows from the same reasoning. What a poor community has for health is limited. Staff time spent on a low priority is taken from a person at higher risk. This is why Ghana's design visits households with a person in care every month, and the others about three times a year. The Budget Calculator of Module 5 exists so that coordinators can see what a plan requires before they commit to it."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Value seven: persist",
+"points": [
+"Every result in the lectures took years",
+"Keep the visits and the reviews going when attention has moved on",
+"A disappointing figure is a problem to study, not a reason to stop"
+],
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; road"
+]
+},
+"nar": "The seventh value is to persist: through slow progress and setbacks, long enough to see the change through.\nEvery result described in the lectures took years. Dr. Perry recalls that when his team began routine home visits in Bolivia in the early 1980s, many people found the idea laughable, because of the staff time it needed. Its value has been shown over the forty years since.\nThe partnership of trust that he names as the goal cannot be built within one grant.\nIn practice, persisting means keeping the visits and the reviews going after the baseline, when donors' attention has moved on. It means going back to the person who turned away the first visit, when that person is ready. It means treating a disappointing figure as a problem to study, and not as a reason to stop.\nPersistence rests on a belief about where the work leads. The essay states its own plainly: the deaths of young children and mothers from preventable causes will end. And it gives grounds. In 1990 about thirteen million children died before the age of five. In 2024 the number was about five million, although more children were being born. That decline came from particular actions, delivered to households.\nWhat may a team in this work believe? This is the course's own answer. The medicines for high blood pressure are old, cheap and effective. Yet across the world, just over one adult in five who has it is under control. The gap between those two facts is not a gap in science. It is a gap in reaching people and staying with them, which is what this method is for. A community in which most people with high blood pressure are under control is possible, and some countries are far closer to it than others.\nIt will not come by itself. It will come household by household, for as long as someone keeps visiting."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "What these values ask of you",
+"points": [
+"Seven obligations that ordinary programs do not impose",
+"A team that believes the harm can be prevented works differently"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Accept responsibility for people you have not met ; Record every stroke and death, and look at each one ; Hold your program to a change in health ; Move effort toward prevention and the household, and keep treatment at hand ; Treat the community's priorities as binding ; Let local evidence overrule your assumptions ; Keep going"
+]
+},
+"nar": "What do these values ask of a person who takes up CBIO plus? The essay lists seven obligations that ordinary programs do not impose. Here they are, in the terms of this work.\nYou accept responsibility for people you have not met. Once the census is done, every adult in the area is yours, including those who never come to the clinic.\nYou agree to record every stroke and every death, and to look at each one. This is harder than counting readings. It means sitting with a grieving family, and then telling your own team where the system failed.\nYou hold your program to a change in health: people found, treated and under control. Visits and lessons are steps toward it.\nYou move staff time toward prevention and toward the household, and you keep treatment at hand for the person who needs it today.\nYou treat the community's priorities as binding on your plan, and you stay long enough to earn trust.\nYou let local evidence overrule your assumptions.\nAnd you keep going, when progress is slow, when a review shows a failure, and when the people who funded the start have moved on.\nThe essay also explains why belief matters. People attempt a hard task, and keep at it, when they believe it can be done. A team that sees stroke as the ordinary fate of people past fifty will not give its time to the hardest parts of the method. A team that believes most of that harm can be prevented will."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "For reflection",
+"whatif": [
+{
+"q": "Which of the seven values does your organization already hold most firmly?",
+"a": "Name one thing you do that shows it. A value is real when it can be seen in how staff spend their time."
+},
+{
+"q": "Which value would be the first to give way if your budget were cut by a third?",
+"a": "That is the one to speak about with your team and your board now, before the cut comes."
+},
+{
+"q": "Do you believe that most people with high blood pressure in the communities you serve could be under control?",
+"a": "Notice your honest answer. Then ask what would have to be true for it to happen there, and which of those things is within your reach."
+},
+{
+"q": "Who in your area is least likely to be reached by any service?",
+"a": "The first value says those people count first. What would it take to visit them on a schedule?"
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Here are four questions to think about, alone or with your team. They are not scored, and nothing you think or write is collected."
+},
+{
+"id": "s11",
+"sec": "jobaid",
+"title": "The seven values",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"table": [
+[
+"",
+"Value"
+],
+[
+"1",
+"Every household counts, and the people hardest to reach count first"
+],
+[
+"2",
+"Measure what matters, and report what you find"
+],
+[
+"3",
+"Seek a change that is large and lasts"
+],
+[
+"4",
+"Prevention and treatment in one system, with more for prevention"
+],
+[
+"5",
+"Communities are partners whose priorities shape the program"
+],
+[
+"6",
+"Learn from local evidence, adapt, and use resources with care"
+],
+[
+"7",
+"Persist"
+]
+],
+"nar": "These are the seven values. You may wish to keep the list where your team meets.\nThe essay behind this lesson, \"The Values Behind CBIO plus\", gives the full argument and its sources. In the essay, the second and third values speak of deaths and of survival. They are worded more broadly here.\nFor learners who wish it, there is a short section on faith below. It is optional, like all faith content in this course."
+},
+{
+"id": "s12",
+"sec": "faith",
+"title": "Faith content",
+"nar": "The essay behind this lesson includes a section for readers who are people of faith.\nIn the book of Isaiah, chapter 65, verse 20, the prophet describes a time when early death has ended. In plain words: no infant will live only a few days, no old person will fail to live out a full span of years, and a person who dies at a hundred will be thought to have died young.\nThe verse belongs to a passage, verses 17 to 25, that begins with God creating new heavens and a new earth, and goes on to describe ordinary life. People build houses and live in them. They plant vineyards and eat the fruit. They do not labor in vain.\nIn this picture people still die. The verse does not say that death is ended. It says that death no longer comes early. For that reason, the essay notes, many Christians read the passage as a promise about life on this earth. The book of Isaiah is also part of the Jewish scriptures, and many Jewish readers find in it the same picture of what God intends for children and for the old.\nThe essay applies this to the deaths of children. The verse speaks as plainly of the old: of people who live out their years. A stroke at fifty-five cuts those years short. For a person of faith, then, work that helps neighbors to live out a full span is work in the direction that God has said history will go. Those who pray that God's will be done on earth have reason to work toward it now.\nReaders of other faiths, and of none, reach the same hope by other roads. The lesson above gives the evidence that all can share."
+}
+],
+"title": "Optional lesson: the values behind CBIO+",
+"module": 1,
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2688
+}

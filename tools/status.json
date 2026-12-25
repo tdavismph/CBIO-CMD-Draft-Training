@@ -250,5 +250,18 @@
  },
  "m12-l1": {
   "status": "checked"
+ },
+ "values": {
+  "status": "checked"
+ },
+ "step4": {
+  "status": "done"
+ },
+ "step5": {
+  "status": "done"
+ },
+ "step6": {
+  "status": "in progress",
+  "note": "Unit tests 1 to 7 and the final assessment are built and checked. Printed materials are not yet written."
  }
 }
