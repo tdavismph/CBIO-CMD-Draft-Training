@@ -78,7 +78,7 @@ V: formula | Number of "yes", divided by "yes" plus "no", times 100
 * Targets in the Register: 70 percent for Leader Neighbors, 80 percent for Trainers
 * The manual's goal: 80 percent or more for every worker
 I: Where the targets come from || The Care Groups manual (TOPS, 2014, Lesson 13) asks each worker to reach 80 percent or more, and asks that 80 of every 100 checklists in a quarter reach that level. The CMD Register, build 0.64, sets its targets at 70 percent for Leader Neighbors and 80 percent for Trainers, and asks for a repeat observation four weeks after a score below target. A program can change these.
-N: The score is worked out as in Module 17.
+N: The score is simple arithmetic, and Module 17 gives more practice with it.
 Count the steps answered yes. Divide by the steps answered yes plus the steps answered no. Multiply by a hundred.
 Steps that did not apply are left out. If no blood pressure check was due, the steps on taking it do not count for or against her. Many steps of the home visit checklist begin with "if" for this reason.
 In the example, thirty-six yes, nine no, five that did not apply. Thirty-six divided by forty-five is eighty percent. The Register works this out and shows it on the Save button.
@@ -99,7 +99,7 @@ Begin with what went well, point by point. Be specific. "You waited the full fiv
 Ask her how she thought it went. Often she names the weak point herself, and it is easier to hear from her own mouth.
 Then take each step answered no, one at a time. Say what you saw. Show the correct way. For a step on blood pressure, show it with the machine, on her own arm. Ask what would help. The manual advises several positives for each point to improve.
 Ask her to say what she will work on before the next observation. One or two things.
-End by going back over the positives. Mention the score when it has reached the target. When it has not, speak of the steps, as you learned in Module 17.
+End by going back over the positives. Mention the score when it has reached the target. When it has not, speak of the steps. Module 17 returns to this.
 Before you begin, plan it. Look at the checklist and decide three things. Which positives will I name first? Which steps answered no matter most? What one next step do I hope she will choose?
 In this work the steps do not all weigh the same. Warning signs, the method of the reading and the limits of her role come first, since a mistake there can harm someone. Seating and voice can wait for another day.
 A Leader Neighbor who leaves the conversation feeling smaller will not work better. One who leaves knowing what she does well, and one thing to try, usually will.

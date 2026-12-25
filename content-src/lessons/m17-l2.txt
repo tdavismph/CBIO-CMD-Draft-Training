@@ -15,8 +15,8 @@ V: icon | guide
 * How to give feedback
 * How to use scores across a Care Group
 N: Welcome back. In the last lesson you saw what supportive supervision is, and you planned a month of it.
-The heart of supervision is watching the worker at work. This lesson gives you the tool for that. It is a checklist with a long name: the Quality Improvement and Verification Checklist. People call it the QIVC.
-You will learn what it is and how to use it while you watch. You will work out a score by hand. You will learn how to give feedback so that the worker leaves encouraged and clear about what to change. And you will use the scores of a whole Care Group to decide where training and support should go.
+The heart of supervision is watching the worker at work. The tool for that is the Quality Improvement and Verification Checklist, or QIVC. You met it in Module 15, in the form the Register gives it. This lesson goes back to the method behind any such checklist, and gives you practice.
+You will look again at what it is for and how to use it while you watch. You will work out a score by hand. You will learn how to give feedback so that the worker leaves encouraged and clear about what to change. And you will use the scores of a whole Care Group to decide where training and support should go.
 In this design the checklist is used most by Leader Neighbor Trainers (Care Group Promoters), who observe their Leader Neighbors (Care Group Volunteers). Promoters (nurse supervisors) use it to observe the Trainers. You will teach it to both.
 You will need paper and a pencil.
 
@@ -58,7 +58,7 @@ The second is about discussion. Did she ask what people do now? Did she ask what
 The third is about content. Was what she taught correct? Was it relevant?
 A checklist for a home visit adds the steps of the task itself. In this work those are the steps of Module 14. Did she ask about each warning sign? Was the blood pressure taken properly? Did she enter the reading exactly as the machine showed it? Did she stay within her role, with no diagnosis and no advice on doses?
 Notice what kind of steps these are. Each one can be seen or heard. "Was she a good visitor?" cannot be answered. "Did she let the person rest five minutes before the reading?" can.
-The Register's home visit checklist has fifty steps, and its group session checklist has forty-two. Module 15 looks at them more closely. Your project may use these, or write its own.
+The Register's home visit checklist has fifty steps, and its group session checklist has forty-two. Module 15 set them out. Your project may use these, or write its own.
 Whatever list you use, use the same one for every worker. Then the scores can be compared.
 
 == teach | How to observe

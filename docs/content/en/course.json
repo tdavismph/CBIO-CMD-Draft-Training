@@ -1008,7 +1008,7 @@
 "kind": "std",
 "built": true,
 "slides": 12,
-"words": 1649,
+"words": 1652,
 "audio": [],
 "bankModule": 15
 },
@@ -1022,7 +1022,7 @@
 "kind": "std",
 "built": true,
 "slides": 13,
-"words": 1857,
+"words": 1854,
 "audio": [],
 "bankModule": 15
 },
@@ -1204,7 +1204,7 @@
 "kind": "std",
 "built": true,
 "slides": 13,
-"words": 1889,
+"words": 1894,
 "audio": [],
 "bankModule": 17
 },
@@ -1218,7 +1218,7 @@
 "kind": "std",
 "built": true,
 "slides": 14,
-"words": 1963,
+"words": 1978,
 "audio": [],
 "bankModule": 17
 }
@@ -1248,7 +1248,7 @@
 "kind": "data",
 "built": true,
 "slides": 15,
-"words": 2216,
+"words": 2209,
 "audio": [],
 "bankModule": 18
 },
@@ -1302,7 +1302,7 @@
 "kind": "std",
 "built": true,
 "slides": 13,
-"words": 1844,
+"words": 1861,
 "audio": [],
 "bankModule": 19
 },
@@ -2480,5 +2480,5 @@
 ]
 }
 },
-"version": "70992b0ca7"
+"version": "735efd818c"
 }
