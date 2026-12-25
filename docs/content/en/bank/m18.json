@@ -447,5 +447,389 @@
 "M",
 "N"
 ]
+},
+{
+"type": "blank",
+"comp": [
+"18.4"
+],
+"q": "Which four questions does this lesson ask of every indicator?",
+"why": "Where it stands, which way it is moving, which Care Groups, and how many people.",
+"fields": [
+{
+"pre": "Level, direction,",
+"post": ", and the numbers behind it.",
+"ans": [
+"place"
+],
+"why": ""
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "An indicator stands at 74 percent, above its target of 70. Last quarter it was 85. What should the team do?",
+"why": "Direction matters as well as level.",
+"opts": [
+{
+"t": "Find out why it is falling, before it drops below target",
+"ok": true
+},
+{
+"t": "Nothing. It is still above the target",
+"ok": false
+},
+{
+"t": "Raise the target to 85, the best figure",
+"ok": false
+},
+{
+"t": "Stop measuring it, since it is met",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "A Leader Neighbor's figure for control moves from 50 to 58 percent in a month. She has twelve people in care. What does this mean?",
+"why": "With about twelve people, one person changes the percentage by about eight points.",
+"opts": [
+{
+"t": "One person changed. The difference is too small to mean anything",
+"ok": true
+},
+{
+"t": "A large improvement in a single month",
+"ok": false
+},
+{
+"t": "A recording error. Control cannot move so fast",
+"ok": false
+},
+{
+"t": "She has gained two new households this month",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "A Care Group is weak on one indicator only, people found who are now on treatment, and strong on all others. Where is the cause most likely to lie?",
+"why": "A weak column is a Care Group in trouble. One weak cell in a strong column is a particular obstacle.",
+"opts": [
+{
+"t": "In a particular obstacle, such as the clinic it uses or the way there",
+"ok": true
+},
+{
+"t": "In the effort of its Leader Neighbors",
+"ok": false
+},
+{
+"t": "In the census, which counted too many adults",
+"ok": false
+},
+{
+"t": "In the season, which affects every indicator alike",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "A Care Group is weak on adults measured, on daily medicine and on control. What should be looked at first?",
+"why": "Indicators that depend on visits fall together when visits fall behind.",
+"opts": [
+{
+"t": "Whether its home visits are being made: section 8, and the tablets",
+"ok": true
+},
+{
+"t": "Whether the clinic has changed its opening hours",
+"ok": false
+},
+{
+"t": "Whether the district has changed its report form",
+"ok": false
+},
+{
+"t": "Whether the targets were set too high for everyone",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "What does each row of the Register's reports give?",
+"why": "Reading the number and what it is out of guards against being misled by a percentage of a small group.",
+"opts": [
+{
+"t": "A number, what it is out of, the percentage and the target",
+"ok": true
+},
+{
+"t": "A percentage only",
+"ok": false
+},
+{
+"t": "The names of the people concerned",
+"ok": false
+},
+{
+"t": "The amount spent on that activity",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "order",
+"comp": [
+"18.4"
+],
+"q": "Put the five steps from a figure to an action in order.",
+"why": "A coordinator who orders people to try harder has skipped the second step.",
+"steps": [
+"Name the gap: which indicator, where, how many people",
+"Ask why: the records, the workers, the families",
+"Decide what will change",
+"Name who will do it, and by when",
+"Look again next period"
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "Why does the project set an independent survey beside the Register's figures?",
+"why": "Where the two disagree widely, find out why before trusting either.",
+"opts": [
+{
+"t": "The Register's figures are recorded by the workers themselves, and may be too kind",
+"ok": true
+},
+{
+"t": "The survey is cheaper than the Register",
+"ok": false
+},
+{
+"t": "The Register cannot count percentages",
+"ok": false
+},
+{
+"t": "The district requires two reports",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "How should results be told at a community meeting?",
+"why": "\"Of every ten people we found, six are now on medicine.\"",
+"opts": [
+{
+"t": "In plain words, a few at a time, with problems as well as successes",
+"ok": true
+},
+{
+"t": "As the full table, with every percentage",
+"ok": false
+},
+{
+"t": "Successes only, to keep people encouraged",
+"ok": false
+},
+{
+"t": "By reading out each household's result",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "What does the health service need that a community meeting does not?",
+"why": "Health officers will ask how each figure was counted.",
+"opts": [
+{
+"t": "The full table, with numerators, denominators and the method",
+"ok": true
+},
+{
+"t": "Only pictures, with no numbers",
+"ok": false
+},
+{
+"t": "The names of people who refused the clinic",
+"ok": false
+},
+{
+"t": "Nothing. It has its own figures",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "What goes to the district from the project's records each month, in the Ghana plan?",
+"why": "Adults screened, raised readings, referrals made and completed.",
+"opts": [
+{
+"t": "Totals that the district has agreed, never individual records",
+"ok": true
+},
+{
+"t": "Every person's readings, with names",
+"ok": false
+},
+{
+"t": "Each Leader Neighbor's checklist scores",
+"ok": false
+},
+{
+"t": "Nothing, until the project ends",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "A clinic often has no medicine. How is this best raised with the district?",
+"why": "\"Four people went a month without tablets\" is harder to dismiss than \"supplies are poor\".",
+"opts": [
+{
+"t": "With respect and with cases: how many people went without, and for how long",
+"ok": true
+},
+{
+"t": "As a complaint about the clinic's staff",
+"ok": false
+},
+{
+"t": "Not at all, since supply is not the project's business",
+"ok": false
+},
+{
+"t": "At a community meeting, with the district present, by surprise",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"18.6"
+],
+"q": "Match each meeting to how often it is held in this lesson's rhythm.",
+"why": "The meetings feed one another. What cannot be solved at one goes to the next.",
+"pairs": [
+[
+"A Care Group, with its Trainer",
+"Twice a month"
+],
+[
+"The Promoters with the Trainers",
+"Each month"
+],
+[
+"The review of events, then the community",
+"Each quarter"
+],
+[
+"The whole team, on every indicator",
+"Each year"
+]
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
 }
 ]

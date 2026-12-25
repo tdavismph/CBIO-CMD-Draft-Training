@@ -75,7 +75,7 @@ V: icon | chart
 * Read the totals first: down, then across
 * Find the largest numbers
 * State two findings in plain words
-N: Step one produces a table. This one uses invented figures for one year. The rows are the six places on the long road that you met in Module 16, with a last row for people whose blood pressure was under control. The columns are the kind of event.
+N: Step one produces a table. This one uses invented figures for one year. The rows are six places on the long road of Module 13, where a person can be lost between a first raised reading and control. A last row is for people whose blood pressure was under control. Module 16 returns to these six places. The columns are the kind of event.
 Here is how to read any such table.
 Read the totals first. Look along the bottom row. Twelve of the fourteen events were strokes.
 Then look down the last column. Five people had started treatment and stopped. Three had been referred and never arrived. Two had a raised reading that was never confirmed. Two were on treatment and not controlled.

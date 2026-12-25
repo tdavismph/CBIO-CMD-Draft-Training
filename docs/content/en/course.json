@@ -1248,7 +1248,7 @@
 "kind": "data",
 "built": true,
 "slides": 15,
-"words": 2200,
+"words": 2216,
 "audio": [],
 "bankModule": 18
 },
@@ -1260,7 +1260,11 @@
 "N"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1910,
+"audio": [],
+"bankModule": 18
 },
 {
 "id": "m18-c1",
@@ -2464,5 +2468,5 @@
 ]
 }
 },
-"version": "3d74abb3d2"
+"version": "0f57f4abae"
 }

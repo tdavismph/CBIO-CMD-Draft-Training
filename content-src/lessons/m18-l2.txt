@@ -1,0 +1,317 @@
+comps: 18.4, 18.6
+source: CMD Register, build 0.65, and the CMD Register Training, lessons 4.3, 4.4 and 4.5: the Reports page and its nine sections (hypertension from screening to control; diabetes from testing to control; blood pressure change; staying on treatment; referrals; habits and risk; events and deaths; work done; quality of work); each row gives a number, what it is out of, the percentage and the target; the Area box narrows a report to one Care Group; the page Care Groups compared (one bar for each Care Group, a black mark for the target, red when below target); the targets in Settings (95 percent screened; 70 percent aware, linked to care and taking medicine daily; 55 percent controlled); "Tablet last connected".
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Share the information" (pp. 67 to 69): monthly meetings of health workers; quarterly meetings of supervisors and facility staff, with a review of all referrals; quarterly community meetings and the table of decisions taken by communities. "Only collect what you use, and use what you collect."
+source: CBIO Lecture Transcripts, Lecture 05, 29:37 to 34:00, and Lecture 10 (KIKOP, Kenya): data that the Ministry of Health can verify for itself.
+source: Ghana work plan of 14 December 2026 and project narrative, version 8: the Promoters read the Register's reports with the Administrator and feed results back to the Care Groups; monthly totals only would go to the district (adults screened, raised readings, referrals made and completed), never individual records; the independent survey whose answers Leader Neighbors, Trainers and the clinic never receive.
+source: Lessons m08-l2 (the care cascade), m09-l2 (indicators), m10-l4 (reading survey results) and m14-l2 (who is being missed) of this course.
+unverified: The tables in this lesson are simplified, with invented figures. The Register's own screens differ and change often. The lesson teaches a way of reading that applies to any table of indicators by area.
+unverified: The four questions for reading an indicator (level, direction, place, numbers behind it) and the five steps from a figure to an action were written for this course.
+unverified: The table "A rhythm of review" fits the manual's four kinds of meeting to the Ghana roles (Care Group meetings twice a month; the Promoters' monthly meeting with the Trainers; a monthly meeting with the clinic, proposed in Module 16; a quarterly meeting that includes community leaders). The fitting is the course's own and is for the project lead to settle.
+unverified: The guidance on what to give the health service (full tables with numerators, denominators and method; totals in the district's own format; an invitation to check) draws on the Kenya example and the Ghana plan. It was written for this course. Countries use different health information systems.
+unverified: The advice never to show results for a single Neighbor Group at a community meeting, because conditions are private and the numbers are small, is the course's own.
+
+== intro | Welcome back
+V: icon | guide
+* The care cascade: who is being reached
+* Reading a table of indicators by Care Group
+* From a figure to an action
+* Sharing results with the community and the health service
+N: Welcome back. In the last lesson you reviewed deaths and serious events. They are the final measure, and they are few. A program cannot wait for them to learn whether it is working.
+The care cascade comes sooner. Every month the Register shows how many adults have been measured, how many people found by the project are now on treatment, how many take their medicine every day, and how many are under control. These figures move within weeks of a change in the work.
+This lesson teaches you to read a table of these indicators, to find the indicator and the Care Group that need action, and to move from a figure to a decision. Then it turns to sharing results, in plain terms, with the community and with the health service.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project's report shows that seventy-two percent of people on treatment say they take their medicine every day. The target is seventy percent. Is there anything more to look at?
+MCQ[18.4]: People taking their medicine every day stand at 72 percent, above the target of 70. Is there more to look at?
++ Yes. The figure for each Care Group, and the direction since last quarter
+- No. The target is met, so the team can move on
+- Only the budget line for medicines this year
+- Only whether next year's target should be raised
+! A figure for the whole project can hide a Care Group in trouble, and a figure above target can still be falling.
+
+== teach | What the reports show
+V: icon | chart ; register
+| Section of the Register's Reports | What it answers |
+| 1 and 2. From screening to control | How far along the cascade are people, for each condition? |
+| 3. Blood pressure change | Have readings fallen among people on treatment? |
+| 4. Staying on treatment | Who takes the medicine daily, and why not? |
+| 5. Referrals | Were referred people seen, and how soon? |
+| 6. Habits and risk | Salt, activity, tobacco, waist |
+| 7. Events and deaths | Strokes, heart attacks, deaths |
+| 8 and 9. Work done, and its quality | Visits, meetings, attendance, checklist scores |
+* Each row: the number, what it is out of, the percentage, the target
+* For the whole project, or for one Care Group
+* Only collect what you use, and use what you collect
+N: A program that keeps good records can produce a table of indicators at any time. Some people call this a dashboard, after the panel of dials in a vehicle.
+The CMD Register makes its reports from what workers record. The Reports page has nine sections, and the table shows what each one answers.
+Every row gives four things: a number, what it is out of, the percentage and, where there is one, the target. A box at the top narrows the whole page to one Care Group. A second page, Care Groups compared, shows one bar for each Care Group on each measure, with a mark for the target. A bar turns red when a Care Group is below it.
+A project on paper can build the same table by hand each quarter. It takes longer, and it can be done.
+Whatever the tool, the table has the same features. It shows each indicator for this period. It can be set beside an earlier period and the baseline. It breaks down by area. And it shows the numbers behind each percentage.
+The manual gives a rule for what goes into such a table. Only collect what you use, and use what you collect. If a figure is never looked at, stop gathering it.
+
+== teach | Four questions for any indicator
+V: steps | Level: where does it stand against the target? ; Direction: is it rising or falling? ; Place: which Care Groups are above, and which below? ; Numbers: how many people is this?
+| For the whole project | Last quarter | This quarter | Target |
+| Adults measured | 88 | 91 | 95 |
+| Found by the project, now on treatment | 66 | 64 | 70 |
+| Taking medicine every day | 72 | 71 | 70 |
+| On treatment, under control | 44 | 51 | 55 |
+* A good level can hide a falling trend
+* A good total can hide a weak Care Group
+* A percentage from twelve people moves eight points with one person
+N: Ask four questions of every indicator.
+Level. Where does it stand against the target, and against the baseline?
+Direction. Is it rising or falling since the last period? Look at the table, which has invented figures. Control stands at fifty-one, below its target, and it has risen seven points. Linkage to treatment stands at sixty-four, also below target, and it has fallen. The second needs attention first.
+Place. Which Care Groups are above, and which are below? You met this in Module 14, where a good total hid the people being missed.
+Numbers. How many people is this? You saw in Module 8 that small numbers move a lot. A Leader Neighbor (Care Group Volunteer) has about twelve people in care. One person changes her percentage by about eight points, so small differences between Leader Neighbors mean nothing. A Care Group has perhaps eighty people in care, which is steadier. Look at the count as well as the percentage.
+The four questions take a minute for each indicator. Asked in the same order every time, they keep a team from two common mistakes: celebrating a figure that is slipping, and alarming everyone over a difference that is chance.
+
+== teach | Reading a table by Care Group
+V: icon | chart
+| Indicator | Target | CG 1 | CG 2 | CG 3 | All |
+| Adults measured | 95 | 96 | 95 | 81 | 91 |
+| Found by the project, now on treatment | 70 | 74 | 48 | 70 | 64 |
+| Taking medicine every day | 70 | 78 | 75 | 60 | 71 |
+| On treatment, under control | 55 | 58 | 54 | 41 | 51 |
+* Read each row against its target
+* Then read down each column
+* A weak row is an indicator in trouble. A weak column is a Care Group in trouble
+N: Here is the same quarter by Care Group, for three of them. The figures are invented.
+Read across each row first.
+Adults measured. The total is ninety-one, below the target. Care Group 3 is at eighty-one.
+Found by the project and now on treatment. The total is sixty-four. Care Group 2 is at forty-eight.
+Taking medicine every day. The total is seventy-one. Care Group 3 is at sixty.
+Under control. Care Group 3 is at forty-one.
+Now read down each column. Care Group 1 is strong on every line. Care Group 2 is strong except on one. Care Group 3 is weak on three of the four.
+Two problems stand out, and they are of different kinds.
+Care Group 3 is weak on the indicators that depend on homes being visited: measuring, and support for daily medicine, with control falling behind as a result. That points to the visits themselves. Are its Leader Neighbors behind? Has its Leader Neighbor Trainer (Care Group Promoter) been ill? Have the tablets connected? Section 8 of the reports, on work done, will show.
+Care Group 2 is weak on one indicator only: people found by the project who are now on treatment. Its Leader Neighbors measure and visit as well as anyone. That points to something outside them: the clinic that Care Group 2 uses, or the way to it.
+A weak column is a Care Group in trouble. A weak cell in an otherwise strong column is a particular obstacle.
+
+== teach | From a figure to an action
+V: steps | 1. Name the gap: which indicator, where, how many people ; 2. Ask why: the records, the workers, the families ; 3. Decide what will change ; 4. Name who, and by when ; 5. Look again next period
+* The records give names as well as percentages
+* The workers usually know why
+* Do not decide in the office alone
+N: A figure does not say why. Five steps take you from a figure to an action.
+One. Name the gap. Which indicator, in which Care Group, and how many people? In Care Group 2, forty-eight percent of the people found by the project are on treatment. Of how many? If it is twelve of twenty-five, thirteen people were found and are not yet treated. The Register can list them.
+Two. Ask why. Begin with the records. The referrals report shows whether those thirteen were seen, and lists the reasons people gave for not going. Then ask the workers. The Trainer of Care Group 2 almost certainly knows. Then, where it is needed, ask some of the families.
+Three. Decide what will change. The action must fit the reason, as in the last lesson. If people say the clinic told them to come back another day, the action lies with the clinic. If they say the fare is too much, it may lie with the congregations, or with a day on which the nurse comes nearer.
+Four. Name who will do it, and by when.
+Five. Look again next period. Did the figure move?
+Two cautions.
+Do not decide in the office alone. A coordinator who reads forty-eight percent and orders the Leader Neighbors to try harder has skipped step two.
+And remember who made the records. "Taking medicine every day" is what a person told a neighbor who visits every month. People are kind to their visitors, and the figure may be too high. The readings were taken by the Leader Neighbors themselves. This is why the project also has an independent survey, whose answers the Leader Neighbors, the Trainers and the clinic never see, and why the clinic records its own reading at each review. Where the sources disagree widely, find out why before you trust any of them.
+
+== teach | A rhythm of review
+V: cycle | Twice a month: each Care Group ; Each month: Promoters and Trainers ; Each month: the clinic ; Each quarter: the team, the clinic and the community ; Each year: everyone
+| Meeting | Who | What |
+| Twice a month | A Trainer and her Leader Neighbors | Visits done and overdue, open referrals, any event, problems met |
+| Each month | The Promoters and the Trainers | Each Care Group's figures, checklist scores, next month's plan |
+| Each month | A Promoter and the clinic | Referrals, medicine out of stock, overdue reviews |
+| Each quarter | The team, the clinic, community leaders | The review of events. Results, problems, successes. Community solutions |
+| Each year | All staff and volunteers | Every objective and indicator. Next year's plan |
+N: Data are used in meetings. The 2005 manual sets out a rhythm: health workers meet their supervisors each month, supervisors meet the staff of the health facilities each quarter, the results then go to the community, and each year the whole team reviews every objective.
+The table fits that rhythm to the Ghana design.
+Twice a month, each Care Group meets. Besides the lesson, the Trainer and her Leader Neighbors go over the visits done and those overdue. At the second meeting they go through every open referral.
+Each month, the Promoters (nurse supervisors) meet the Trainers. They read each Care Group's figures and the checklist scores, and settle the month's plan. In the Ghana plan, the Promoters read the reports with the Administrator and carry the results back to the Care Groups.
+Each month, a Promoter sits down with the clinic. Module 16 sets out that hour.
+Each quarter, the team holds the review of events from the last lesson. Afterward the results go to the community. The manual asks for community leaders and members, local health staff, program staff and volunteers. The program reports its activities, its problems and its successes, and asks the community for its view and its solutions.
+Each year, the whole team holds the evaluation workshop from Module 9. It goes through every objective and indicator, and plans the next year.
+Notice how the meetings feed one another. A problem with referrals seen at a Care Group meeting goes to the Promoter's meeting with the clinic. What cannot be solved there goes to the community, or to the district.
+Leader Neighbors and Trainers also see their own figures. The Register shows each one her own results. Their lesson in this module is about that.
+
+== teach | Sharing results with the community
+V: icon | flipchart ; group
+* Plain words: "of every ten people we found, six are now on medicine"
+* A few results, with pictures
+* Problems as well as successes
+* Ask the community what it would do
+N: The manual treats sharing results with the community as part of the work, and gives guidance for it.
+Use plain words. Of every ten people we found with high blood pressure, six are now on medicine. Four are not yet. Six months ago it was three.
+Show a few results, with simple pictures. Update the community scoreboard from Module 9.
+Report problems as well as successes. A program that brings only good news is not believed for long.
+Then ask. The manual gives an example. If moving very sick patients is a problem, invite community members to suggest local solutions. Its table of decisions taken by communities shows what can come of this.
+Write down what each community decides, and bring it to the next meeting.
+Never show a figure that could identify a person. These are private conditions. In a small neighborhood, "one man here had a stroke" points to one household, and results for a single Neighbor Group of twenty-six households can do the same. Speak of totals for the whole area, or for a Care Group at the smallest. Ask a family's leave before any account is told.
+
+== teach | Sharing results with the health service
+V: icon | clinic ; handshake
+* The full table: numerators, denominators, and how they were counted
+* Totals in the district's own format
+* An invitation to check
+* Problems in facilities are raised with respect, and with cases
+N: The health service needs a different report.
+Give the full table, with numerators, denominators and the method. Health officers read figures every day and will ask how each was counted. Say which figures come from the Register and which from the survey.
+Give totals in the district's own format where you can. Ghana's clinics already report each month to the national health information system. The plan is to agree with the district which community totals it wants, such as adults screened, raised readings, and referrals made and completed. Individual records are never sent.
+Invite the health service to check. You heard in Module 6 what the project in Kenya did when officials doubted its figures. It took health service staff from door to door. Data that others can check are data that others will use.
+Raise problems in the facilities with respect, and with cases. "Four people on treatment went a month without tablets because the dispensary had none" is harder to dismiss than "supplies are poor".
+Share what works, too. A district office that sees control rising in your area may ask how it was done. That question is the beginning of handing the work over, which is the subject of Module 19.
+
+== practice | Practice: read the table
+V: icon | chart
+| Indicator | Target | North | South | East | All |
+| Adults measured | 95 | 96 | 78 | 95 | 90 |
+| Found by the project, now on treatment | 70 | 72 | 70 | 74 | 72 |
+| Taking medicine every day | 70 | 76 | 55 | 77 | 70 |
+| Referrals seen in time | 60 | 64 | 61 | 66 | 64 |
+N: Here is another project's table for one quarter, by Care Group, with invented figures. Read it and answer.
+MCQ[18.4]: Which Care Group needs action first?
++ South
+- North
+- East
+- None of them
+! South is far below target on adults measured and on daily medicine. The other two are at or above target on every line.
+MCQ[18.4]: South is weak on adults measured and on daily medicine, and at target on linkage and referrals. What does this pattern suggest?
++ Home visits in South are falling behind: look at the Trainer, the visits done, and the tablets
+- The clinic that South uses is turning people away: take it to the district
+- Families in South refuse the clinic: ask the leaders to speak at an assembly
+- The census in South is wrong: count the households again first
+! Both weak indicators depend on homes being visited. People who are referred do reach the clinic.
+CALC[18.4]: In South, 33 of 60 people on treatment say they take their medicine every day. What is the percentage?
+? Taking medicine every day, South = 55 ~ 0.5 | percent
+! 33 / 60 = 0.55. Times 100 = 55 percent. Twenty-seven people are not taking it every day, and each has a reason on record.
+MCQ[18.4]: "Taking medicine every day" comes from what people tell their Leader Neighbor. How should the team treat the figure?
++ As useful and possibly too kind. Set it beside the survey and the clinic's readings
+- As exact, since Leader Neighbors ask every month
+- As worthless, since people never tell the truth
+- As the clinic's figure, which the project cannot question
+! People are kind to their visitors. Where the sources disagree widely, find out why.
+
+== practice | Practice: sharing results
+V: icon | flipchart
+N: Three questions on sharing results.
+MCQ[18.6]: Which is the best way to tell a community meeting that 64 percent of people found with high blood pressure are now on treatment?
++ "Of every ten people we found, six are now on medicine. Four are not yet. We want to reach them."
+- "Linkage to care was 64 percent this quarter, against a target of 70 percent, a gap of 6 points."
+- "We did not reach the target. The figure was 64. We will work harder to reach 70 next time."
+- Hand out the printed table by Care Group, and ask the leaders to explain it afterward.
+! Plain words, the whole picture, and what comes next.
+MCQ[18.6]: At a community meeting, a leader asks which households in his neighborhood have high blood pressure, so that he can encourage them. What does the team answer?
++ That conditions are private. It gives totals for the area, and asks how leaders can encourage everyone
+- It gives him the list, since he means well
+- It gives the figures for his Neighbor Group only
+- It tells him to ask the Leader Neighbor in private
+! Never show a figure or a name that could identify a person. A leader can still encourage every adult to be measured and to keep going to the clinic.
+MCQ[18.6]: The district health officer doubts the project's figures. What is the best response?
++ Give the numerators, denominators and method, and invite district staff to check in the field
+- Insist that the figures are correct, since every household is visited
+- Stop sharing figures with the district until the doubt has passed
+- Change the project's figures to match the district's own records
+! Data that others can verify for themselves win trust.
+FLIP[18.1]: Recall Module 18. Say each answer aloud before you turn the card.
+What is the purpose of the review meeting? => To find what contributes to deaths and serious events, and to decide on actions => It ends with a work plan for corrective action.
+What is the first item at the next review? => What became of the last plan => A plan that nobody follows up changes nothing.
+Which four questions are asked of every indicator? => Level, direction, place, and the numbers behind it => With small numbers, one person can move a percentage a long way.
+What must never be shown at a community meeting? => A figure or an account that could identify a person => Report activities, problems and successes, for the whole area.
+POLL: How ready are you to lead a review of events and of the cascade with your team?
+- Not yet => Go through the five steps of the review meeting in lesson 1 again.
+- I could read the tables => Take one table. State two clear findings from it.
+- I could lead the meeting => Plan who should attend, and which reports the meeting will use.
+- I could turn findings into changes => For one finding, write the action, who owns it, and when it will be checked.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if every indicator is above target? || Look at direction and at each Care Group all the same. Then ask whether the targets are too low, and whether the records are too kind. Compare with the survey.
+W: What if a Care Group's control jumps from 40 to 75 percent in one quarter? || Be pleased, and check. Was there a real change, such as a fixed clinic day or a new supply of medicine? Or has the way of taking readings changed? Watch some readings, and compare with the clinic's.
+W: What if the community meeting is poorly attended? || Go to where people already gather: the market, places of worship, associations. Shorten the report. Ask leaders what day and hour suit people.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+BLANK[18.4]: Which four questions does this lesson ask of every indicator?
+? Level, direction, ___, and the numbers behind it. = place
+! Where it stands, which way it is moving, which Care Groups, and how many people.
+
+MCQ[18.4]: An indicator stands at 74 percent, above its target of 70. Last quarter it was 85. What should the team do?
++ Find out why it is falling, before it drops below target
+- Nothing. It is still above the target
+- Raise the target to 85, the best figure
+- Stop measuring it, since it is met
+! Direction matters as well as level.
+
+MCQ[18.4]: A Leader Neighbor's figure for control moves from 50 to 58 percent in a month. She has twelve people in care. What does this mean?
++ One person changed. The difference is too small to mean anything
+- A large improvement in a single month
+- A recording error. Control cannot move so fast
+- She has gained two new households this month
+! With about twelve people, one person changes the percentage by about eight points.
+
+MCQ[18.4]: A Care Group is weak on one indicator only, people found who are now on treatment, and strong on all others. Where is the cause most likely to lie?
++ In a particular obstacle, such as the clinic it uses or the way there
+- In the effort of its Leader Neighbors
+- In the census, which counted too many adults
+- In the season, which affects every indicator alike
+! A weak column is a Care Group in trouble. One weak cell in a strong column is a particular obstacle.
+
+MCQ[18.4]: A Care Group is weak on adults measured, on daily medicine and on control. What should be looked at first?
++ Whether its home visits are being made: section 8, and the tablets
+- Whether the clinic has changed its opening hours
+- Whether the district has changed its report form
+- Whether the targets were set too high for everyone
+! Indicators that depend on visits fall together when visits fall behind.
+
+MCQ[18.4]: What does each row of the Register's reports give?
++ A number, what it is out of, the percentage and the target
+- A percentage only
+- The names of the people concerned
+- The amount spent on that activity
+! Reading the number and what it is out of guards against being misled by a percentage of a small group.
+
+ORDER[18.4]: Put the five steps from a figure to an action in order.
+Name the gap: which indicator, where, how many people
+Ask why: the records, the workers, the families
+Decide what will change
+Name who will do it, and by when
+Look again next period
+! A coordinator who orders people to try harder has skipped the second step.
+
+MCQ[18.4]: Why does the project set an independent survey beside the Register's figures?
++ The Register's figures are recorded by the workers themselves, and may be too kind
+- The survey is cheaper than the Register
+- The Register cannot count percentages
+- The district requires two reports
+! Where the two disagree widely, find out why before trusting either.
+
+MCQ[18.6]: How should results be told at a community meeting?
++ In plain words, a few at a time, with problems as well as successes
+- As the full table, with every percentage
+- Successes only, to keep people encouraged
+- By reading out each household's result
+! "Of every ten people we found, six are now on medicine."
+
+MCQ[18.6]: What does the health service need that a community meeting does not?
++ The full table, with numerators, denominators and the method
+- Only pictures, with no numbers
+- The names of people who refused the clinic
+- Nothing. It has its own figures
+! Health officers will ask how each figure was counted.
+
+MCQ[18.6]: What goes to the district from the project's records each month, in the Ghana plan?
++ Totals that the district has agreed, never individual records
+- Every person's readings, with names
+- Each Leader Neighbor's checklist scores
+- Nothing, until the project ends
+! Adults screened, raised readings, referrals made and completed.
+
+MCQ[18.6]: A clinic often has no medicine. How is this best raised with the district?
++ With respect and with cases: how many people went without, and for how long
+- As a complaint about the clinic's staff
+- Not at all, since supply is not the project's business
+- At a community meeting, with the district present, by surprise
+! "Four people went a month without tablets" is harder to dismiss than "supplies are poor".
+
+MATCH[18.6]: Match each meeting to how often it is held in this lesson's rhythm.
+A Care Group, with its Trainer => Twice a month
+The Promoters with the Trainers => Each month
+The review of events, then the community => Each quarter
+The whole team, on every indicator => Each year
+! The meetings feed one another. What cannot be solved at one goes to the next.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 18 has the four questions for any indicator, the five steps from a figure to an action, the rhythm of review, and the rules for sharing results.
+Leader Neighbors and Trainers have their own short lesson in this module. For you, Module 19 follows: sustaining the work and handing it over.
