@@ -1,0 +1,784 @@
+{
+"id": "m08-l3",
+"comps": [
+"8.4",
+"8.6",
+"8.7"
+],
+"sources": [
+"Lessons m08-l1 and m08-l2 of this course (the cascade, the counting rule, the worked example) and lesson m02-l2 (what a comparison of before and after can and cannot show).",
+"Ghana project narrative, version 8, section 4.4: only people with a very high reading, warning symptoms, or a raised reading in pregnancy are referred at once; for others the raised reading is checked again at a later home visit, only those still raised are referred, and confirmed cases are booked into appointment slots at a rate the facility can absorb. Planning estimates of the numbers expected at each step. Targets of 95% screened, 70% aware, 70% linked to care, 55% controlled among those treated.",
+"Ghana work plan and skills-by-cadre note: the Promoter manages the referral link and paces new referrals; a Leader Neighbor has at most 15 households on the monthly list.",
+"CMD Register, build 0.64: Reports, section 3, \"Blood pressure change and modelled events averted\" (people on treatment with readings at least two months apart; average upper reading at the first reading on the register and at the latest; the fall; modelled major cardiovascular events averted, with a range; the Settings note that this \"is a calculation, not a count of real events\"). The calculation uses Ettehad and others, Lancet 2016;387:957-67.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8: turning a rate into the number of people expected; comparing later figures with the baseline."
+],
+"unverified": [
+"All figures in the worked examples and practice are invented for teaching.",
+"The share of first raised readings that are still raised on a second day (the lesson uses two in three for planning) is an assumption made for the exercise. No source gives it. The lesson tells the learner to replace it with the project's own figure after the first weeks. For clinical review.",
+"The explanation that people chosen because of a high reading tend to have a lower reading next time even without treatment (regression to the mean), and that readings fall as people get used to being measured, is general teaching in epidemiology. The wording and the advice on how to guard against it are the course's own. For review by an epidemiologist.",
+"The number of new appointments a clinic can take each week must come from the clinic. The figures used are invented.",
+"The lesson's estimate of households on monthly lists assumes one household for each person counted, which overstates a little where two such people share a household."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Last lesson: the baseline worked out by hand",
+"This lesson: put the baseline to use",
+"The work ahead, the load on the clinic, the targets as people",
+"What the baseline lets you say, and what it does not"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "In the last lesson you worked out a baseline by hand. A baseline that stays in a report has done nothing.\nThis lesson puts it to use in four ways. You will turn the baseline into the work ahead for the volunteers and nurses. You will work out what the clinic should expect, and how to pace referrals so that it is not overwhelmed. You will turn the targets into numbers of people. And you will learn what a comparison with the baseline can show at the end of a project, and where it can mislead.\nWe keep the invented area from the last lesson: 1,500 adults aged 35 or older listed, 1,200 measured, and 480 counted as having high blood pressure. Of the 480, 216 know and 144 take medicine. Of those on medicine, 48 are under control."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "300 people are to be referred. The clinic can take 20 new patients a week. How many weeks are needed?",
+"why": "300 / 20 = 15 weeks. Sent all at once, the clinic would be overwhelmed. People would wait for hours and go home unseen, and many would not come back. Referrals are paced to what the clinic can take, with urgent cases first.",
+"fields": [
+{
+"label": "Weeks",
+"ans": 15.0,
+"tol": 0.5,
+"unit": "weeks"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nAfter the census, 300 people are to be referred to a small clinic. The clinic's staff say they can take 20 new patients a week on top of their usual work.\nIf the project sends all 300 in the first week, what happens? And how long does it take if the project keeps to 20 a week?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why turn percentages into people",
+"points": [
+"\"40 percent\" does not tell a nurse how many people to expect",
+"Plans are made in people, visits and weeks",
+"Turn every target into a number of people"
+],
+"visual": {
+"type": "steps",
+"args": [
+"A percentage says how the community stands ; A count says how much work there is ; Volunteers, nurses and clinics plan with counts ; Targets are understood better as people"
+]
+},
+"nar": "The last lesson taught percentages. This one turns them back into people. Why both?\nA percentage says how the community stands. It lets you compare areas and years.\nA count says how much work there is. A clinic nurse cannot plan from \"40 percent\". She can plan from \"about 250 people in the next four months\". A Leader Neighbor Trainer (Care Group Promoter) cannot plan from \"30 percent treated\". She can plan from \"each of your Leader Neighbors (Care Group Volunteers) will have about ten households to visit every month\".\nThe same is true of targets. \"70 percent aware\" is hard to picture. \"120 more people found and told\" is a piece of work that can be shared out.\nSo keep both. Use percentages to judge. Use counts to plan."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Step one: the work for volunteers and nurses",
+"table": [
+[
+"Group at the census",
+"Number",
+"What happens next"
+],
+[
+"Raised reading, never told",
+"264",
+"Checked again on another day"
+],
+[
+"Told before, taking no medicine",
+"72",
+"Referred back to the clinic"
+],
+[
+"On medicine, not under control",
+"96",
+"Referred back to the clinic for review"
+],
+[
+"On medicine, under control",
+"48",
+"Visited every month, encouraged to continue"
+]
+],
+"nar": "Start with the 480 people counted as having high blood pressure, and sort them into four groups. Each group has its own next step. These are the Ghana project's rules, and they are marked for clinical review.\nThe largest group has a raised reading and has never been told: 480 less 216 is 264. Each of them is checked again on another day. A person with a first reading of 160 over 100 or more is checked by a Promoter (nurse supervisor) within seven days. The others are checked by their Leader Neighbor at a home visit. Only those whose reading is raised again are referred.\nThe second group was told before and takes no medicine: 216 less 144 is 72. They are already diagnosed. They are referred back to the clinic without waiting for a second reading.\nThe third group takes medicine and is not under control: 144 less 48 is 96. They are referred back so that the clinic can review their treatment.\nThe fourth group is under control: 48. They are visited every month and encouraged to continue.\nSo the first weeks bring 264 second readings. That is the surge the Ghana plan expects in its first two months. Share it out. If there are 56 Leader Neighbors, that is about five re-checks each, beside their first visits.\nApart from all of these, a few people will have been referred at the census itself: those with a reading of 180 over 110 or more, with a warning sign, or with a raised reading in pregnancy. They do not wait."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Step two: the load on the clinic",
+"points": [
+"Ask the clinic how many new patients it can take each week",
+"Urgent first, then the already diagnosed, then the newly confirmed",
+"Agree the pace in writing, and review it each month"
+],
+"visual": {
+"type": "formula",
+"args": [
+"People to refer, divided by new patients the clinic can take each week, gives the weeks needed"
+]
+},
+"nar": "Now the clinic. How many people will the project send, and how fast?\nCount the people expected. The 72 and the 96 are referred back: 168 people. Of the 264 who are checked again, some will be normal on the second day. Nobody knows the share in advance. For planning, suppose two in every three are still raised: 176 people. Replace this guess with your own figure after the first weeks.\nTogether, 168 and 176 make 344 people.\nNow ask the clinic one question. How many new patients can you take each week, on top of your usual work? Suppose the answer is 20. Then 344 divided by 20 is a little over 17. The referrals will take about 18 weeks, which is four months.\nThis sum changes the plan. It tells you that not everyone can be seen in the first month, and that the order matters.\nFirst come the urgent referrals, which are never held back. Then the people already diagnosed, because they need no second reading. Then the newly confirmed, as the second readings are done. In Ghana, confirmed cases are booked into appointment slots at a rate the clinic can absorb, and the Promoters manage the pace.\nRemember that the load does not end when the first visits are done. Every person who starts treatment comes back for review and for medicine. Ask the clinic how often. If 300 people are in care and each comes every two months, that is 150 visits a month, for as long as the clinic serves them. Ask also whether the dispensary can supply medicine for that number. Module 16 returns to both questions."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Step three: the monthly lists",
+"points": [
+"A household is visited monthly when a person in it is in care or at risk",
+"The limit is 15 monthly households for one Leader Neighbor",
+"Check each Neighbor Group, not only the average"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Households with a person in care or at risk, divided by Leader Neighbors, gives the average monthly list"
+]
+},
+"nar": "The baseline also tells you how heavy each volunteer's work will be.\nIn the Ghana design, a household is visited every month when a person in it is in care, or is at risk. At risk means one raised reading not yet confirmed, or a high score for the risk of diabetes. All other households are visited about three times a year.\nTake the invented area. Suppose it has 1,400 households and 56 Leader Neighbors. The 480 people counted as having high blood pressure live in about 430 households, because some households have two. Another 130 households have a person at risk of diabetes and nobody with high blood pressure. That makes 560 households to visit every month.\n560 divided by 56 is 10. The average Leader Neighbor has 10 monthly households. The Ghana plan expects 11 or 12, and sets a limit of 15.\nThe average is not enough. Look at each Neighbor Group. Older compounds have more adults with high blood pressure than blocks of rooms let to young workers. One Leader Neighbor may have 19 monthly households while her neighbor has 6. The groups were balanced by the number of adults aged 35 or older, which helps. It does not remove the difference.\nWhere a group is above the limit, act before the visits begin. The Trainer can give that Leader Neighbor more support. The Administrator can move a few households to the group next door. Do not leave one volunteer with a list she cannot finish. She will stop."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Targets as numbers of people",
+"table": [
+[
+"Target",
+"Out of",
+"Target as people",
+"At the baseline",
+"Still to do"
+],
+[
+"95 percent screened",
+"1,500 adults",
+"1,425",
+"1,200",
+"225 more to measure"
+],
+[
+"70 percent aware",
+"480 with high blood pressure",
+"336",
+"216",
+"120 more to find and tell"
+],
+[
+"70 percent linked to care",
+"480",
+"336",
+"144 on medicine",
+"192 more in care"
+],
+[
+"55 percent controlled, of those treated",
+"336 in care",
+"185",
+"48",
+"137 more under control"
+]
+],
+"nar": "Now turn the targets into people. The table uses the Ghana targets and the invented area.\nScreened: 95 percent of 1,500 adults is 1,425. The census measured 1,200. So 225 more adults must be measured. These are the people who were out or who said no. The volunteers reach them at the screening visits.\nAware: 70 percent of 480 is 336. Today 216 know. So 120 more must be found, confirmed and told.\nLinked to care: 70 percent of 480 is 336. At the census, 144 said they were taking medicine. That is the nearest figure the census gives. So about 192 more people need to be in care.\nControlled: if 336 people are in care, 55 percent of them is 185. Today 48 are under control. That is 137 more.\nTwo cautions. First, the 480 will grow. As the 225 unmeasured adults are measured, more people with high blood pressure will be found, and every target taken out of that number will grow with it. Work the table again after the first round of visits.\nSecond, read the last line again. Even if every target is met, 185 of at least 480 people will be under control. That is fewer than four in ten. Control among all people with high blood pressure is the hardest test, as lesson 1 said. Report it beside the target."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "What the baseline lets you say",
+"points": [
+"A baseline describes. It does not prove a cause",
+"Say what changed, and say what else was happening",
+"Module 2 taught the three questions to ask"
+],
+"visual": {
+"type": "compare",
+"args": [
+"You can say: Where the community stood at the start; How many people the project found; How the cascade changed in this area; Whether the targets were met",
+"",
+"You cannot say from this alone: That the project caused all of the change; That strokes or deaths fell; That another area would change the same way"
+]
+},
+"nar": "At the end of a project you will compare the cascade with the baseline. What can you honestly say?\nYou can say where the community stood at the start. No one could say that before.\nYou can say how many people the project found, how many reached care, and how the cascade changed in this area.\nYou can say whether the targets were met.\nWhat you cannot say, from a before and an after alone, is that the project caused all of the change. Other things happen in two years. A radio campaign on salt may run. The clinic may get a new doctor. Health insurance may begin to cover a medicine. Module 2 taught you to ask what else was happening and what national surveys show for the same years.\nYou cannot say that strokes or deaths fell. Lesson 1 explained why. The Register does give a figure called modelled events averted. It takes the average fall in blood pressure among people on treatment and applies the results of large trials to it. Its own note says it is a calculation, not a count of real events. Present it in those words, with its range, and never as strokes counted.\nAnd you cannot promise that another area would change in the same way. You can say that it worked here, under these conditions, and describe them."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Three traps in comparing readings",
+"points": [
+"Judge by the cascade for the whole population, not by the average fall among those picked",
+"Take the second reading, not the first, as the starting point for change",
+"Measure at the end as you measured at the start"
+],
+"visual": {
+"type": "steps",
+"args": [
+"People picked for a high reading tend to read lower next time, treated or not ; Readings fall as people get used to being measured ; A different measurer or method changes the number"
+]
+},
+"nar": "Three traps wait for anyone who compares blood pressure readings over time.\nThe first is the most important. Blood pressure moves up and down from day to day. People enter the project's monthly list because a reading was high. Some were caught on a high day. Next time their reading will tend to be lower, even if nothing was done. So the average reading of a group chosen for high readings always falls. If you report that fall as the project's effect, you claim too much.\nTwo habits guard against this. Take the second reading, on another day, as the starting point when you measure change, and not the reading that selected the person. And judge the project by the cascade for the whole population: of all the people counted as having high blood pressure, how many are under control now? That figure does not depend on who was picked.\nThe second trap is habit. A person measured for the first time by a stranger is often tense. By the sixth visit from a neighbor, the same person is calm. Readings fall a little for this reason alone.\nThe third trap is method. A different machine, a different cuff, or a measurer who does not wait five minutes will change the number.\nThe safeguard for both is to measure at the end in the same way as at the start. This is why Ghana repeats its survey at the end, with enumerators, the same questions and the same method. The Register sets the survey's figures beside those from the home-visit records. Where the two disagree, believe neither until you know why."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "When later figures are compared with the baseline",
+"points": [
+"Compare like with like",
+"Give both dates in full",
+"State the limits yourself, before anyone asks"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Same definitions ; Same method of measuring ; Same population: say who moved in and out ; Number, \"out of\" and percentage for both dates ; What else changed in the same years"
+]
+},
+"nar": "When you set a later figure beside the baseline, check five things.\nThe same definitions. If \"controlled\" meant below 140 over 90 at the start, it means that at the end.\nThe same method. Rested, seated, two readings, the same kind of machine.\nThe same population. In a city, people move. After two years, some of the adults at the baseline have left and others have come. Say how many. Say whether your later figure covers everyone who lives in the area now, or only those who were there at the start.\nThe number, the \"out of\" and the percentage, for both dates. Write \"48 of 480, or 10 percent, at the census of March; 213 of 560, or 38 percent, in the records of June two years later\".\nAnd what else changed in the same years.\nA report written this way is harder to attack and easier to believe. The limits that you state are part of the result. The district officer who reads \"we cannot say how much of this change we caused\" will trust the rest of the page more, not less."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: plan from a baseline",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "Sort the 300 people into the four groups.",
+"why": "300 - 120 = 180. 120 - 90 = 30. 90 - 30 = 60. And 30 are under control. The four groups add up to 300.",
+"fields": [
+{
+"label": "Raised reading, never told (to be checked again)",
+"ans": 180.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "Told before, taking no medicine (referred back)",
+"ans": 30.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "On medicine, not under control (referred back)",
+"ans": 60.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "On medicine, under control",
+"ans": 30.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "Suppose two in every three of the 180 are still raised on the second day. The clinic can take 15 new patients a week. Work out the load.",
+"why": "180 x 2 / 3 = 120. 120 + 30 + 60 = 210. 210 / 15 = 14 weeks.",
+"fields": [
+{
+"label": "Newly confirmed people to refer",
+"ans": 120.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "All people to refer (newly confirmed, plus the two groups referred back)",
+"ans": 210.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "Weeks needed at 15 a week",
+"ans": 14.0,
+"tol": 0.5,
+"unit": "weeks"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "Turn two targets into people for this area.",
+"why": "0.95 x 1,000 = 950, and 950 - 800 = 150. 0.70 x 300 = 210, and 210 - 120 = 90.",
+"fields": [
+{
+"label": "95 percent of 1,000 adults screened",
+"ans": 950.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "More adults still to measure",
+"ans": 150.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "70 percent of 300 aware",
+"ans": 210.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "More people to find and tell",
+"ans": 90.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"At the census",
+"Number"
+],
+[
+"Adults aged 35 or older listed",
+"1,000"
+],
+[
+"Measured",
+"800"
+],
+[
+"Counted as having high blood pressure",
+"300"
+],
+[
+"Of these: told by a health worker",
+"120"
+],
+[
+"Of these: taking medicine now",
+"90"
+],
+[
+"Of these: under control",
+"30"
+]
+],
+"nar": "Use this baseline to plan. The figures are invented."
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Practice: reporting the result",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "At the census, 30 of 300 people counted as having high blood pressure were under control. Two years later the records show 140 of 380. Which sentence should the report use?",
+"why": "The first gives the number, the \"out of\" and the percentage for both dates, and states the limit. The rise is 27 points, not 27 percent, and a before and after cannot prove the cause.",
+"opts": [
+{
+"t": "\"Control among adults counted as having high blood pressure rose from 30 of 300 (10 percent) at the census to 140 of 380 (37 percent) two years later. We cannot say how much of this change is due to the project.\"",
+"ok": true
+},
+{
+"t": "\"The project raised control by 27 percent.\"",
+"ok": false
+},
+{
+"t": "\"The project controlled the blood pressure of 140 people and prevented their strokes.\"",
+"ok": false
+},
+{
+"t": "\"Control is now 37 percent, the best in the district.\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "A draft says: \"Among the 180 people with a first raised reading, the average upper number fell from 156 at the census to 144 at their next visit, before any treatment. This shows that our counselling works.\" What is the main problem?",
+"why": "This is the first trap. Use the second reading as the starting point, and judge the project by the cascade for the whole population.",
+"opts": [
+{
+"t": "People picked for a high reading tend to read lower next time whatever is done, so the fall cannot be credited to counselling",
+"ok": true
+},
+{
+"t": "The fall is too small to matter",
+"ok": false
+},
+{
+"t": "Counselling is not part of the project",
+"ok": false
+},
+{
+"t": "The upper number should not be averaged",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "The Register's report shows \"modelled major cardiovascular events averted: 6 (3 to 9)\". How should a coordinator present this?",
+"why": "The Register's own note says it is a calculation, not a count of real events.",
+"opts": [
+{
+"t": "As an estimate calculated from the fall in blood pressure and the results of large trials, with its range, and not as a count of events",
+"ok": true
+},
+{
+"t": "As six strokes that the project counted and prevented",
+"ok": false
+},
+{
+"t": "As proof that deaths fell in the area",
+"ok": false
+},
+{
+"t": "It should be hidden from the community",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Two years have passed. Choose the best sentence for the report, then answer two questions."
+},
+{
+"id": "s13",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the clinic says it can take only five new patients a week?",
+"a": "Work out the weeks with the clinic and show the figure to the district. Agree what can be changed: an extra session a week, a nurse from another facility for three months, or a second facility for some people. Urgent referrals are never held back. Do not start measuring in new areas faster than people can be seen."
+},
+{
+"q": "What if many more second readings are normal than you expected?",
+"a": "That is good news, and it is information. Replace the planning figure with your own. The Register then decides, by the project's rules, whether each household stays on monthly visits or returns to screening visits. Check also that second readings are being taken by the method."
+},
+{
+"q": "What if the endline survey shows less control than the home-visit records?",
+"a": "Do not choose the figure you prefer. Look for the reason: different people, different measurers, or records that count a person as controlled on an old reading. Report both figures and what you found."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s14",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"8.4"
+],
+"q": "Why turn the baseline percentages into numbers of people?",
+"why": "Use percentages to judge and counts to plan.",
+"opts": [
+{
+"t": "Volunteers, nurses and clinics plan their work in people, visits and weeks",
+"ok": true
+},
+{
+"t": "Percentages are not allowed in reports",
+"ok": false
+},
+{
+"t": "Counts are easier to compare between areas",
+"ok": false
+},
+{
+"t": "Funders do not understand percentages",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "At a census, 400 people are counted as having high blood pressure. 160 have been told, and 100 take medicine. How many have a raised reading and have never been told?",
+"why": "400 - 160 = 240. Each is checked again on another day before any referral.",
+"fields": [
+{
+"label": "People to check again",
+"ans": 240.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "A project expects to refer 240 people. The clinic can take 12 new patients a week. How many weeks are needed?",
+"why": "240 / 12 = 20 weeks. Pace the referrals, urgent cases first.",
+"fields": [
+{
+"label": "Weeks",
+"ans": 20.0,
+"tol": 0.5,
+"unit": "weeks"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.4"
+],
+"q": "In what order are people sent to the clinic when referrals must be paced?",
+"why": "Urgent referrals are never held back. People already diagnosed need no second reading.",
+"opts": [
+{
+"t": "Urgent referrals at once; then people already diagnosed; then the newly confirmed",
+"ok": true
+},
+{
+"t": "In the order of house numbers",
+"ok": false
+},
+{
+"t": "Youngest first",
+"ok": false
+},
+{
+"t": "Those who ask most often first",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "An area has 520 households to visit every month and 40 Leader Neighbors. What is the average monthly list?",
+"why": "520 / 40 = 13. That is under the limit of 15 on average, so some groups will be over it. Check each group.",
+"fields": [
+{
+"label": "Monthly households for each Leader Neighbor",
+"ans": 13.0,
+"tol": 0.5,
+"unit": "households"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.4"
+],
+"q": "The average monthly list is 10 households, and one Leader Neighbor has 19. What should happen?",
+"why": "The limit applies to each Leader Neighbor. A list that cannot be finished ends with a volunteer who stops.",
+"opts": [
+{
+"t": "Act before visits begin: more support from her Trainer, or a few households moved to the group next door by the Administrator",
+"ok": true
+},
+{
+"t": "Nothing. The average is under the limit",
+"ok": false
+},
+{
+"t": "She should visit only the first 15 and ignore the rest",
+"ok": false
+},
+{
+"t": "She should be replaced",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.6"
+],
+"q": "The target is 70 percent aware. 500 people are counted as having high blood pressure, and 200 know. How many more must be found and told to reach the target?",
+"why": "0.70 x 500 = 350. 350 - 200 = 150.",
+"fields": [
+{
+"label": "More people to find and tell",
+"ans": 150.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "What can a comparison of the cascade before and after show by itself?",
+"why": "A baseline describes. To judge the cause, ask what else was happening and what national figures show.",
+"opts": [
+{
+"t": "How the cascade changed in this area, and whether the targets were met",
+"ok": true
+},
+{
+"t": "That the project caused all of the change",
+"ok": false
+},
+{
+"t": "That strokes and deaths fell",
+"ok": false
+},
+{
+"t": "That any other area would change in the same way",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Why should change in blood pressure be measured from a person's second reading and not from the reading that put them on the list?",
+"why": "Starting from the selecting reading makes every project look better than it is.",
+"opts": [
+{
+"t": "People picked for a high reading tend to read lower next time even with no treatment",
+"ok": true
+},
+{
+"t": "The first reading is always wrong",
+"ok": false
+},
+{
+"t": "The second reading is always higher",
+"ok": false
+},
+{
+"t": "The Register cannot store first readings",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Why does the Ghana project repeat its survey at the end with enumerators and the same method?",
+"why": "Readings by a familiar volunteer may be lower for that reason alone. The survey gives an independent figure to set beside the records.",
+"opts": [
+{
+"t": "So that the end is measured in the same way as the start, apart from the volunteers' own records",
+"ok": true
+},
+{
+"t": "Because volunteers cannot measure blood pressure",
+"ok": false
+},
+{
+"t": "Because the census must be done every year",
+"ok": false
+},
+{
+"t": "To give the enumerators more work",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Which line belongs in an honest final report?",
+"why": "Limits that you state yourself are part of the result, and they make the rest more credible.",
+"opts": [
+{
+"t": "\"We cannot say how much of this change is due to the project.\"",
+"ok": true
+},
+{
+"t": "\"No other factor could explain this change.\"",
+"ok": false
+},
+{
+"t": "\"The limits of this study are not worth listing.\"",
+"ok": false
+},
+{
+"t": "\"Control rose in every household.\"",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s15",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 8 has the four groups and their next steps, the formula for the load on the clinic, the table that turns targets into people, the three traps, and the five checks for comparing later figures with the baseline.\nYou have finished Module 8. In Module 9 you will use what the baseline shows to choose the first interventions, set indicators and write the plan."
+}
+],
+"module": 8,
+"title": "Using the baseline: expected numbers, clinic load and what it can show",
+"paths": [
+"M"
+],
+"kind": "data",
+"words": 2142
+}

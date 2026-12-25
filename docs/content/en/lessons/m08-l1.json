@@ -1,0 +1,740 @@
+{
+"id": "m08-l1",
+"comps": [
+"8.1",
+"8.2",
+"8.5"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 01 (Henry Perry): a program measures the health of its defined population at the start and again later; a project on another health problem chooses other measures, and high blood pressure is his example.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapters 5 and 8: the census as the source of baseline information on the whole population; the baseline as the point against which later measurements are compared.",
+"World Health Organization, Hypertension fact sheet (25 September 2025): of adults aged 30 to 79 with hypertension, an estimated 44% are unaware, 44% are diagnosed and treated, and 23% have it under control. WHO news release of 19 September 2023: hypertension defined for counting as blood pressure of 140/90 mmHg or higher, or taking medication for hypertension.",
+"Ghana project narrative, version 8, and CMD Register settings: targets of 95% screened, 70% aware, 70% linked to care, 70% taking medicine daily and 55% controlled; consent; the census reading as the first of two occasions.",
+"CBIO+ CMD Register Training, lesson 4.4 \"Reports\" (nine sections: hypertension from screening to control; diabetes from testing to control; blood pressure change; staying on treatment; referrals; habits and risk; events and deaths; work done; quality of work; each row gives a number, what it is out of, the percentage and the target) and lesson E.2 (the census questions).",
+"Lessons m01-l1, m02-l2 and m07-l3 of this course."
+],
+"unverified": [
+"This module replaces the maternal and child health course's module on a study of past child deaths. Its content was written for this course from the Ghana design and the Register. It has had no review by an epidemiologist or a clinician. For review.",
+"The lesson defines \"counted as having high blood pressure at the baseline\" as a raised average reading at the census, or taking medicine for high blood pressure now. This is the definition most surveys use. How the CMD Register's own report defines each row at the baseline was not confirmed line by line. For review against the Register.",
+"The lesson says that the census gives only the first steps of the diabetes cascade (people who say they have been told), and that the rest comes from the nurses' testing in the first months. This follows the Ghana design, in which no blood is tested at the census.",
+"The statement that one raised reading overstates the share of adults who have high blood pressure is general clinical teaching. No figure is given because none was taken from a source.",
+"The lesson says a small project should not expect to show a fall in strokes or deaths. This is the course's reasoning from the size of the Ghana project (about 1,365 adults aged 35 or older over 18 months). No calculation of statistical power was made.",
+"The scenarios are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Module 7: the census went to every door, and measured",
+"Module 8: what the census tells you about where the community stands",
+"This lesson: the baseline and the care cascade",
+"What the census can show at the start, and what it cannot"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 8. In Module 7 the census went to every door. In a project like Ghana's, it also measured the blood pressure of every adult aged 35 or older who agreed.\nThis module is for coordinators and managers. It has three lessons. This one explains what a baseline is and introduces the care cascade for high blood pressure and for diabetes. The second lesson teaches you to work out the baseline figures by hand. The third shows how to use them: to estimate the work ahead, to warn the clinic, and to say honestly what the project can and cannot show.\nIn Module 1 you met the care cascade in one slide. Here you will learn each step with care, because every later report in this course is built on it."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "A project reports \"150 people with blood pressure under control\" at the end. Its census found 400 adults with high blood pressure. What else must you know to judge the result?",
+"why": "Without the starting figure, 150 cannot be judged. If 40 were controlled at the start, control has risen from 10 to about 38 in every 100. If 140 were controlled at the start, almost nothing has changed. The starting figure is the baseline.",
+"opts": [
+{
+"t": "How many of the 400 had their blood pressure under control at the start",
+"ok": true
+},
+{
+"t": "Nothing. 150 is a large number",
+"ok": false
+},
+{
+"t": "How many tablets were bought",
+"ok": false
+},
+{
+"t": "How many home visits were made",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA project measures 1,000 adults at its census. Of these, 400 have high blood pressure. At the end of the project, a report says: \"We now have 150 people with their blood pressure under control.\"\nIs that good news?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What a baseline is for",
+"points": [
+"Measured before the work begins",
+"For the whole defined population, not for those who come",
+"Used at once for planning, and later for comparison"
+],
+"visual": {
+"type": "steps",
+"args": [
+"It shows where the community stands before the work ; It shows where people are being lost ; It sizes the work: how many people to find, refer and follow ; It gives the point against which every later figure is compared ; It gives the community and the clinic the facts"
+]
+},
+"nar": "A baseline is a measurement taken before the work begins. Later measurements are compared with it.\nA baseline does five jobs.\nIt shows where the community stands. How common is high blood pressure here? How many people know? How many are treated?\nIt shows where people are being lost. If most people with high blood pressure have never been told, the first task is to find them. If most have been told and few take medicine, the first task is different.\nIt sizes the work. The number of people with a raised reading tells you how many re-checks the volunteers and nurses will make, and how many referrals the clinic should expect.\nIt gives the point of comparison. In two years you will want to say that control rose. You can say it only if you measured control at the start, in the same way.\nAnd it gives the facts back to the people they belong to. Module 6 said that shared figures are believed. The baseline is the first set of figures you share.\nA census-based project has an advantage here. Most programs know only about the people who come to the clinic. You have asked at every door. Your baseline describes the whole population, including the people no clinic has ever seen."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The care cascade for high blood pressure",
+"points": [
+"Six numbers, each smaller than the one before",
+"People are lost at every step",
+"The baseline is the cascade on the day the census ends"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Adults aged 35 or older in the area ; Measured ; Counted as having high blood pressure ; Know it ; Taking medicine ; Under control"
+]
+},
+"nar": "The care cascade is a series of steps. At each step some people are lost.\nHere are the six numbers, as a census like Ghana's gives them.\nOne. The adults aged 35 or older who live in the area. This comes from the list of every household.\nTwo. Those who were measured. Some adults are out, and some say no.\nThree. Those counted as having high blood pressure. The next slide explains how they are counted.\nFour. Of those, the people who know. At the census, each adult is asked: has a health worker ever told you that you have high blood pressure?\nFive. Of those, the people who are taking medicine for it now.\nSix. Of those, the people whose blood pressure is under control. That means a reading below 140 over 90.\nThe World Health Organization makes the same count for the whole world. Of every 100 adults with high blood pressure, it estimates that 44 do not know, 44 are diagnosed and treated, and 23 have it under control. In many poor city neighborhoods the losses are greater.\nYour baseline is your own cascade, for your own area, on the day the census ends. Its losses show you where to work."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Who is counted as having high blood pressure",
+"points": [
+"A counting rule for the whole population",
+"It is not a diagnosis for any one person",
+"Say \"raised reading\" for the person, and \"counted as having high blood pressure\" for the group"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Counted at the baseline: A raised average reading at the census; Or taking medicine for high blood pressure now",
+"",
+"Not the same as a diagnosis: One occasion only; The project confirms on a second day; The clinic makes the diagnosis"
+]
+},
+"nar": "Who is counted in the third step? Surveys around the world use one rule, and this course uses it too. A person is counted as having high blood pressure if the average reading at the census is 140 over 90 or more, or if the person is taking medicine for high blood pressure now.\nThe second part matters. A woman who takes her tablets and has a reading of 128 over 80 has high blood pressure. It is under control. If she were left out, the project would lose sight of the very people it is trying to create.\nNow a caution. This rule is for counting a population. It is not a diagnosis for a person. A single raised reading can come from pain, hurry, fear or a full bladder. That is why the Ghana project requires a raised reading on two separate days before it refers a person who has never been diagnosed, and why the clinic, not the project, makes the diagnosis.\nSo the baseline will count somewhat more people as having high blood pressure than will later be confirmed. This is expected. Say so when you report. For one person, say \"a raised reading\". For the group, say \"counted as having high blood pressure at the census\".\nOne group needs a decision. Some people say they were once told they had high blood pressure, take no medicine, and have a normal reading at the census. Under the counting rule they are not counted. Record how many they are. The volunteers will check them again at the screening visits."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Three ways to describe control",
+"points": [
+"\"Out of whom?\" changes the answer",
+"Control among all people with high blood pressure is the hardest test",
+"Report the number, what it is out of, and the percentage"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Controlled, divided by all adults counted as having high blood pressure. Or: controlled, divided by those taking medicine. Always say which"
+]
+},
+"nar": "In Module 2 you learned to ask of every percentage: out of whom?\nTake an area where 480 adults are counted as having high blood pressure. Of them, 144 take medicine. Of those, 48 have a reading under control.\nControl among people taking medicine is 48 out of 144. That is one in three, or 33 percent.\nControl among all people with high blood pressure is 48 out of 480. That is one in ten, or 10 percent.\nBoth are true. They answer different questions. The first asks how well treatment is working for those who receive it. The second asks how well the whole community is protected. The second is always lower, and it is the hardest test.\nThe Ghana targets are written with care for this reason. The target of 55 percent controlled is for people on treatment. The targets of 70 percent aware and 70 percent linked to care are for people with high blood pressure. The target of 95 percent screened is for all adults aged 35 or older.\nThe Register's Reports page follows the same habit. Each row gives a number, what it is out of, the percentage, and the target where there is one. Write your own reports in the same way. A percentage with no \"out of\" is half a figure."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The cascade for diabetes",
+"points": [
+"The steps are the same in kind",
+"A census that tests no blood can fill only part of it",
+"The rest comes from the nurses' testing in the first months"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Adults aged 35 or older in the area ; Tested for blood sugar ; Raised result confirmed ; Know it ; In care ; At target"
+]
+},
+"nar": "Diabetes has a cascade of the same kind: adults in the area, those tested, those with diabetes, those who know, those in care, and those whose blood sugar is at target.\nThere is one large difference at the baseline. The Ghana census tests no blood. So on the day the census ends, the project knows only two things about diabetes. It knows how many adults say a health worker has told them they have it. And it knows who is at higher risk: people with a parent, brother or sister with diabetes, people once told their sugar was high, and people with a large waist.\nThe rest of the diabetes baseline comes in the first months, when the Promoters (nurse supervisors) test adults at the meetings of the Neighbor Groups. A raised result is repeated on another day, and a second raised result is referred for a laboratory test.\nSo the diabetes baseline has two dates. Known diabetes is dated at the census. The share of adults tested, and the people newly found, are dated at the end of the first round of testing. Report them apart, with their dates.\nDo not guess the missing part. A report that says \"about half of people with diabetes do not know it\" is quoting other studies. It may be right. It is not your baseline."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "What the census cannot tell you",
+"points": [
+"The census is short on purpose",
+"Habits and knowledge come from a survey of a sample",
+"Events are recorded from now on"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Habits: salt, activity, tobacco, alcohol ; What people know and believe ; Diabetes that has never been tested ; Whether a raised reading is lasting ; Deaths and strokes that were prevented"
+]
+},
+"nar": "The census is short on purpose. It cannot tell you everything.\nIt does not ask about habits: salt, fruit and vegetables, walking, tobacco, alcohol. It does not ask what people know about stroke, or why some people stop their medicine. These need a longer interview. The project asks them of a sample of adults, in a survey called the KPC survey. KPC stands for knowledge, practice and coverage. Module 10 teaches it. In Ghana, about 300 adults are interviewed while the census is under way, and again at the end.\nIt does not find diabetes that has never been tested, as you have just seen.\nIt cannot say whether a raised reading is lasting. That takes a second day.\nAnd it gives no starting figure for strokes, heart attacks or deaths. The maternal and child health version of this course teaches a study of past child deaths at this point. This version does not teach a study of past adult deaths. The reason is size. In an area with about 1,400 adults aged 35 or older, strokes and deaths in a year are few, and they rise and fall by chance. A project of 18 months could not show that it had reduced them. It would be dishonest to promise this.\nWhat the project does is record every serious event and death from the first day, and review each one to learn what could have been done. Module 13 teaches that. The proof that lowering blood pressure prevents strokes and deaths comes from large trials, which you met in Module 2. Your project's task is to show that blood pressure came under control. The trials show what follows."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Three sources, kept apart",
+"points": [
+"Each source answers different questions",
+"Compare like with like",
+"Say which source each figure comes from"
+],
+"visual": {
+"type": "compare",
+"args": [
+"The census: Every household; Once, at the start; Listing, a few questions, measurements",
+"",
+"The KPC survey: A sample of adults; At the start and at the end; Habits, knowledge, coverage",
+"",
+"The Register's records: Everyone who is visited; Every month; Readings, medicine, referrals, events"
+]
+},
+"nar": "A project like Ghana's has three sources of figures. Keep them apart in your mind and in your reports.\nThe census covers every household, once. It gives the size of the population and the cascade at the start.\nThe KPC survey covers a sample, at the start and at the end. It gives habits, knowledge and coverage, measured the same way both times.\nThe Register's routine records cover everyone the volunteers and nurses see, month after month. They give the cascade as it changes: new people found, referrals completed, readings under control.\nThe danger is to compare a figure from one source with a figure from another without saying so. A reading taken by an enumerator at a first meeting is not quite the same as a reading taken by a Leader Neighbor (Care Group Volunteer) the person has known for a year. People are calmer with someone they know. Readings taken later are often a little lower for this reason alone.\nThe safeguard is to state the source and the date of every figure. In Ghana there is a second safeguard. The survey at the end measures blood pressure in a sample, by enumerators, in the same way as at the start. The Register shows the survey's figure beside the figure from the home-visit records, and marks where they disagree."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "Before you publish a baseline",
+"points": [
+"A baseline is only as good as the census behind it",
+"Say who was missed",
+"Never show a person or a house"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Is the count complete? Call-backs closed ; How many adults were measured, out of how many listed? ; Were the readings taken by the method? ; Is every percentage given with its number and its \"out of\"? ; Are names and houses kept out?"
+]
+},
+"nar": "Before you give a baseline to anyone, ask five questions.\nIs the count complete? Wait for the call-backs.\nHow many adults aged 35 or older were measured, out of how many listed? If only 70 in every 100 were measured, the baseline describes the people who were at home. Working men are likely to be missing, and they may differ. Say so. Give the share measured for men and for women.\nWere the readings taken by the method? Module 7 gave the checks: the pair's method was watched, and readings ending in 0 were not too frequent.\nIs every percentage given with its number and its \"out of\"?\nAre names and houses kept out? A baseline is about a population. It shows no person and no household. In a small Neighbor Group, even a count can point to a person. Do not publish figures for groups so small that a neighbor could work out who is meant. Figures for the whole area, and for each Care Group, are safe.\nThen share it, in this order: the community and its leaders, the clinic and the district, and then the funder. Module 6 explained why."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: which step of the cascade?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"8.2"
+],
+"q": "Each person was measured at the census. Is the person counted as having high blood pressure at the baseline?",
+"why": "The counting rule: a raised average reading at the census, or taking medicine for high blood pressure now. The man who was told once and has a normal reading without medicine is not counted. He is recorded, and checked again at the screening visits.",
+"cats": [
+"Counted as having high blood pressure",
+"Not counted"
+],
+"items": [
+[
+"A man with an average reading of 152 over 96, never told",
+0
+],
+[
+"A woman taking tablets for high blood pressure, with a reading of 126 over 80",
+0
+],
+[
+"A man taking tablets, with a reading of 158 over 98",
+0
+],
+[
+"A woman with a reading of 124 over 78, never told",
+1
+],
+[
+"A man told five years ago, taking no medicine, with a reading of 130 over 82",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "A woman takes her tablets and her reading is 126 over 80. Where is she in the cascade?",
+"why": "Leaving her out would hide the people the project is trying to create.",
+"opts": [
+{
+"t": "At the last step: she has high blood pressure, knows it, takes medicine and is under control",
+"ok": true
+},
+{
+"t": "She is not in the cascade, because her reading is normal",
+"ok": false
+},
+{
+"t": "At the first step only",
+"ok": false
+},
+{
+"t": "She is counted as newly found",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "Which of these can the Ghana census NOT tell you on the day it ends?",
+"why": "No blood is tested at the census. That part of the diabetes baseline comes from the nurses' testing in the first months.",
+"opts": [
+{
+"t": "How many adults have diabetes that has never been tested",
+"ok": true
+},
+{
+"t": "How many adults aged 35 or older live in the area",
+"ok": false
+},
+{
+"t": "How many adults say they take medicine for high blood pressure",
+"ok": false
+},
+{
+"t": "How many adults had a raised reading",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each person into the right place. Then answer two questions."
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Practice: a baseline to present",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"8.1"
+],
+"q": "The slide for the district meeting",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "The census ended last week. You have the figures. Tomorrow you present to the district health officer and the clinic's staff. Your assistant has drafted a slide.",
+"who": "Assistant",
+"say": "\"I wrote: Forty percent of adults in the area have hypertension, and only ten percent are controlled. Shall I send it?\"",
+"ch": [
+[
+"Send it. The figures are striking and will get attention",
+"send"
+],
+[
+"Rewrite it with the numbers, the \"out of\", the source and the date: 480 of 1,200 adults measured had a raised reading or were taking medicine; 48 of those 480 were under control",
+"rewrite"
+],
+[
+"Leave the figures out, and say only that high blood pressure is common",
+"vague"
+]
+]
+},
+"send": {
+"id": "send",
+"end": "bad",
+"title": "The first question finds the gaps",
+"text": "The district officer asks: \"Forty percent of whom? Measured how? On one occasion?\" You do not have the answers on the slide. A clinic nurse adds that she cannot plan from a percentage. The figures were sound, and they were not believed."
+},
+"vague": {
+"id": "vague",
+"end": "bad",
+"title": "Nothing to plan from",
+"text": "The meeting is friendly and nothing follows. The clinic still does not know how many referrals to expect. A baseline that is not shared in numbers does none of its five jobs."
+},
+"rewrite": {
+"id": "rewrite",
+"ctx": "The officer reads the slide and nods.",
+"who": "District health officer",
+"say": "\"This is clear. But 1,200 were measured. How many adults are there?\"",
+"ch": [
+[
+"\"1,500 aged 35 or older were listed. We measured 80 in every 100. Most of the others were men at work, and we are making evening call-backs.\"",
+"honest"
+],
+[
+"\"About 1,200.\"",
+"hide"
+]
+]
+},
+"hide": {
+"id": "hide",
+"end": "bad",
+"title": "A gap that will be found later",
+"text": "When the district sees the full list, it will see 300 adults who were not measured. A gap that you state is a limit. A gap that someone else finds costs you their trust."
+},
+"honest": {
+"id": "honest",
+"end": "good",
+"title": "A baseline people can use",
+"text": "You have given the number, the \"out of\", the source and who was missed. The clinic's nurse asks how many of the 480 have never been told, and begins to plan referral days. That is a baseline doing its work."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"clinic"
+]
+},
+"nar": "A coordinator prepares to present the baseline. Choose what she does."
+},
+{
+"id": "s13",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a funder asks for the baseline before the call-backs are done?",
+"a": "Give a dated, provisional figure and say what is missing: so many adults listed, so many measured so far. Send the final figure when the call-backs are closed. Do not present a partial count as final."
+},
+{
+"q": "What if the share with a raised reading is much higher than you expected?",
+"a": "First check the method: were people rested and seated, and do the readings of one pair stand out? If the method was sound, believe your figures. One raised reading overstates somewhat, so the second readings will bring the figure down a little. Warn the clinic early."
+},
+{
+"q": "What if a leader asks which compounds have the most cases?",
+"a": "Explain that the project never shows figures by house or compound, because neighbors could tell who is meant. Offer figures for the whole area and for each Care Group area."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s14",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "What is a baseline?",
+"why": "Without a baseline, no later figure can be judged.",
+"opts": [
+{
+"t": "A measurement taken before the work begins, with which later measurements are compared",
+"ok": true
+},
+{
+"t": "The lowest reading a person has ever had",
+"ok": false
+},
+{
+"t": "The budget for the first year",
+"ok": false
+},
+{
+"t": "The list of volunteers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "Why does a census-based baseline tell you more than clinic records?",
+"why": "Clinic records describe those who come. The census went to every door.",
+"opts": [
+{
+"t": "It describes the whole population, including people no clinic has seen",
+"ok": true
+},
+{
+"t": "It is cheaper",
+"ok": false
+},
+{
+"t": "Clinic records are always wrong",
+"ok": false
+},
+{
+"t": "It includes laboratory tests",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"8.2"
+],
+"q": "Put the steps of the care cascade for high blood pressure in order, from the largest number to the smallest.",
+"why": "People are lost at each step. The losses show where to work.",
+"steps": [
+"Adults aged 35 or older in the area",
+"Measured",
+"Counted as having high blood pressure",
+"Know it",
+"Taking medicine",
+"Under control"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "By the counting rule used in this course, who is counted as having high blood pressure at the baseline?",
+"why": "This is a rule for counting a population. It is not a diagnosis for a person.",
+"opts": [
+{
+"t": "A person with a raised average reading at the census, or taking medicine for high blood pressure now",
+"ok": true
+},
+{
+"t": "Only a person diagnosed at a hospital",
+"ok": false
+},
+{
+"t": "Any person who feels unwell",
+"ok": false
+},
+{
+"t": "Only a person with a reading of 180 over 110 or more",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "480 adults are counted as having high blood pressure. 144 take medicine, and 48 of those are under control. What is control among all people with high blood pressure?",
+"why": "Out of whom? Among those on treatment it is 33 percent. Among all people with high blood pressure it is 10 percent. Say which you mean.",
+"opts": [
+{
+"t": "48 out of 480, or 10 percent",
+"ok": true
+},
+{
+"t": "48 out of 144, or 33 percent",
+"ok": false
+},
+{
+"t": "144 out of 480, or 30 percent",
+"ok": false
+},
+{
+"t": "48 percent",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "The Ghana target of 55 percent controlled is taken out of which group?",
+"why": "The target for control is for people on treatment. State the group every time.",
+"opts": [
+{
+"t": "People on treatment",
+"ok": true
+},
+{
+"t": "All adults aged 35 or older",
+"ok": false
+},
+{
+"t": "All households",
+"ok": false
+},
+{
+"t": "People who attended a lesson",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "Why does the diabetes baseline have two dates in a project like Ghana's?",
+"why": "No blood is tested at the census. Report each part with its own date.",
+"opts": [
+{
+"t": "Known diabetes is recorded at the census, and untested diabetes is found only when the nurses test in the first months",
+"ok": true
+},
+{
+"t": "Diabetes is measured twice by law",
+"ok": false
+},
+{
+"t": "The census is done twice",
+"ok": false
+},
+{
+"t": "The clinic reports once a year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "Why does this course not teach a study of past adult deaths at the baseline?",
+"why": "The project records and reviews every serious event from the first day. It shows change through the cascade, and relies on large trials for what follows from control.",
+"opts": [
+{
+"t": "In a small area, strokes and deaths in a year are few and vary by chance, so the project could not show a change",
+"ok": true
+},
+{
+"t": "Deaths do not matter in this project",
+"ok": false
+},
+{
+"t": "Families refuse to talk about deaths",
+"ok": false
+},
+{
+"t": "The Register cannot record a death",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "Where do the baseline figures on salt, activity and knowledge come from?",
+"why": "The census is kept short. Habits and knowledge are asked of a sample, at the start and at the end.",
+"opts": [
+{
+"t": "The KPC survey of a sample of adults",
+"ok": true
+},
+{
+"t": "The census of every household",
+"ok": false
+},
+{
+"t": "The clinic's register",
+"ok": false
+},
+{
+"t": "The budget",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "Only 70 of every 100 adults aged 35 or older listed were measured. What should the baseline report say?",
+"why": "A gap that you state is a limit. A gap that someone else finds costs trust.",
+"opts": [
+{
+"t": "The share measured, for men and for women, and that the figures describe those who were measured",
+"ok": true
+},
+{
+"t": "Nothing about it",
+"ok": false
+},
+{
+"t": "That all adults were measured",
+"ok": false
+},
+{
+"t": "That the missing 30 are healthy",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "To whom is the baseline given first?",
+"why": "The people who gave the answers hear them first. Then the clinic and the district, then the funder.",
+"opts": [
+{
+"t": "The community and its leaders",
+"ok": true
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "A journal",
+"ok": false
+},
+{
+"t": "Nobody. It is kept in the office",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s15",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 8 has the six steps of the cascade, the counting rule, the three sources of figures, and the five questions to ask before you publish a baseline.\nIn the next lesson you will work out a baseline by hand from census figures."
+}
+],
+"module": 8,
+"title": "Why measure at the start: the baseline and the care cascade",
+"paths": [
+"M"
+],
+"kind": "data",
+"words": 2079
+}

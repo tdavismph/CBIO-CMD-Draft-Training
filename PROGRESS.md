@@ -101,9 +101,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m08-l1 | Why measure at the start: the baseline and the care cascade | M | not started | none |
-| m08-l2 | Calculating the baseline measures by hand | M | not started | none |
-| m08-l3 | Using the baseline: expected numbers, clinic load and what it can show | M | not started | none |
+| m08-l1 | Why measure at the start: the baseline and the care cascade | M | checked | none |
+| m08-l2 | Calculating the baseline measures by hand | M | checked | none |
+| m08-l3 | Using the baseline: expected numbers, clinic load and what it can show | M | checked | none |
 
 ### Module 9: Interventions and plan (Level 2)
 

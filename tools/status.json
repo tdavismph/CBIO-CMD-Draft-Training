@@ -91,5 +91,14 @@
  },
  "ut2": {
   "status": "checked"
+ },
+ "m08-l1": {
+  "status": "checked"
+ },
+ "m08-l2": {
+  "status": "checked"
+ },
+ "m08-l3": {
+  "status": "checked"
  }
 }

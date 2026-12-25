@@ -1,0 +1,910 @@
+[
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "What is a baseline?",
+"why": "Without a baseline, no later figure can be judged.",
+"opts": [
+{
+"t": "A measurement taken before the work begins, with which later measurements are compared",
+"ok": true
+},
+{
+"t": "The lowest reading a person has ever had",
+"ok": false
+},
+{
+"t": "The budget for the first year",
+"ok": false
+},
+{
+"t": "The list of volunteers",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "Why does a census-based baseline tell you more than clinic records?",
+"why": "Clinic records describe those who come. The census went to every door.",
+"opts": [
+{
+"t": "It describes the whole population, including people no clinic has seen",
+"ok": true
+},
+{
+"t": "It is cheaper",
+"ok": false
+},
+{
+"t": "Clinic records are always wrong",
+"ok": false
+},
+{
+"t": "It includes laboratory tests",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "order",
+"comp": [
+"8.2"
+],
+"q": "Put the steps of the care cascade for high blood pressure in order, from the largest number to the smallest.",
+"why": "People are lost at each step. The losses show where to work.",
+"steps": [
+"Adults aged 35 or older in the area",
+"Measured",
+"Counted as having high blood pressure",
+"Know it",
+"Taking medicine",
+"Under control"
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "By the counting rule used in this course, who is counted as having high blood pressure at the baseline?",
+"why": "This is a rule for counting a population. It is not a diagnosis for a person.",
+"opts": [
+{
+"t": "A person with a raised average reading at the census, or taking medicine for high blood pressure now",
+"ok": true
+},
+{
+"t": "Only a person diagnosed at a hospital",
+"ok": false
+},
+{
+"t": "Any person who feels unwell",
+"ok": false
+},
+{
+"t": "Only a person with a reading of 180 over 110 or more",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "480 adults are counted as having high blood pressure. 144 take medicine, and 48 of those are under control. What is control among all people with high blood pressure?",
+"why": "Out of whom? Among those on treatment it is 33 percent. Among all people with high blood pressure it is 10 percent. Say which you mean.",
+"opts": [
+{
+"t": "48 out of 480, or 10 percent",
+"ok": true
+},
+{
+"t": "48 out of 144, or 33 percent",
+"ok": false
+},
+{
+"t": "144 out of 480, or 30 percent",
+"ok": false
+},
+{
+"t": "48 percent",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "The Ghana target of 55 percent controlled is taken out of which group?",
+"why": "The target for control is for people on treatment. State the group every time.",
+"opts": [
+{
+"t": "People on treatment",
+"ok": true
+},
+{
+"t": "All adults aged 35 or older",
+"ok": false
+},
+{
+"t": "All households",
+"ok": false
+},
+{
+"t": "People who attended a lesson",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "Why does the diabetes baseline have two dates in a project like Ghana's?",
+"why": "No blood is tested at the census. Report each part with its own date.",
+"opts": [
+{
+"t": "Known diabetes is recorded at the census, and untested diabetes is found only when the nurses test in the first months",
+"ok": true
+},
+{
+"t": "Diabetes is measured twice by law",
+"ok": false
+},
+{
+"t": "The census is done twice",
+"ok": false
+},
+{
+"t": "The clinic reports once a year",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "Why does this course not teach a study of past adult deaths at the baseline?",
+"why": "The project records and reviews every serious event from the first day. It shows change through the cascade, and relies on large trials for what follows from control.",
+"opts": [
+{
+"t": "In a small area, strokes and deaths in a year are few and vary by chance, so the project could not show a change",
+"ok": true
+},
+{
+"t": "Deaths do not matter in this project",
+"ok": false
+},
+{
+"t": "Families refuse to talk about deaths",
+"ok": false
+},
+{
+"t": "The Register cannot record a death",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "Where do the baseline figures on salt, activity and knowledge come from?",
+"why": "The census is kept short. Habits and knowledge are asked of a sample, at the start and at the end.",
+"opts": [
+{
+"t": "The KPC survey of a sample of adults",
+"ok": true
+},
+{
+"t": "The census of every household",
+"ok": false
+},
+{
+"t": "The clinic's register",
+"ok": false
+},
+{
+"t": "The budget",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "Only 70 of every 100 adults aged 35 or older listed were measured. What should the baseline report say?",
+"why": "A gap that you state is a limit. A gap that someone else finds costs trust.",
+"opts": [
+{
+"t": "The share measured, for men and for women, and that the figures describe those who were measured",
+"ok": true
+},
+{
+"t": "Nothing about it",
+"ok": false
+},
+{
+"t": "That all adults were measured",
+"ok": false
+},
+{
+"t": "That the missing 30 are healthy",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "To whom is the baseline given first?",
+"why": "The people who gave the answers hear them first. Then the clinic and the district, then the funder.",
+"opts": [
+{
+"t": "The community and its leaders",
+"ok": true
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "A journal",
+"ok": false
+},
+{
+"t": "Nobody. It is kept in the office",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.3"
+],
+"q": "Why is a percentage used to compare two areas, and not a count?",
+"why": "A percentage says how many in every hundred, so areas of different size can be compared.",
+"opts": [
+{
+"t": "A count depends on the size of the area, and a percentage does not",
+"ok": true
+},
+{
+"t": "Percentages are easier to write",
+"ok": false
+},
+{
+"t": "Counts are always wrong",
+"ok": false
+},
+{
+"t": "Funders ask for percentages",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"8.3"
+],
+"q": "Complete the name of the bottom number.",
+"why": "The denominator is the \"out of whom\". Check it first.",
+"fields": [
+{
+"pre": "The number that the people are taken out of is called the",
+"post": ".",
+"ans": [
+"denominator"
+],
+"why": ""
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.3"
+],
+"q": "What is the bottom number for \"the share counted as having high blood pressure\"?",
+"why": "Nothing is known about the readings of people who were not measured, so they cannot be in the bottom number.",
+"opts": [
+{
+"t": "The adults who were measured",
+"ok": true
+},
+{
+"t": "All adults listed, measured or not",
+"ok": false
+},
+{
+"t": "All households",
+"ok": false
+},
+{
+"t": "The people taking medicine",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "At a census, 900 adults were measured. 315 had a raised reading or were taking medicine. What share is counted as having high blood pressure?",
+"why": "315 / 900 = 0.35, or 35 percent.",
+"fields": [
+{
+"label": "Share",
+"ans": 35.0,
+"tol": 0.6,
+"unit": "percent"
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "400 people are counted as having high blood pressure. 120 take medicine, and 30 of those have a reading under control. Work out control in both ways.",
+"why": "30 / 400 = 7.5 percent. 30 / 120 = 25 percent. State which one you report.",
+"fields": [
+{
+"label": "Control among all with high blood pressure",
+"ans": 7.5,
+"tol": 0.6,
+"unit": "percent"
+},
+{
+"label": "Control among those taking medicine",
+"ans": 25.0,
+"tol": 0.6,
+"unit": "percent"
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "360 people are counted as having high blood pressure, and 162 of them say a health worker has told them. How many do not know?",
+"why": "360 less 162 is 198.",
+"fields": [
+{
+"label": "People who do not know",
+"ans": 198.0,
+"tol": 0.5,
+"unit": "people"
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "Awareness is 45 percent at the baseline and the target is 70 percent. How is the gap described?",
+"why": "Subtracting one percentage from another gives percentage points.",
+"opts": [
+{
+"t": "25 percentage points",
+"ok": true
+},
+{
+"t": "25 percent",
+"ok": false
+},
+{
+"t": "115 percent",
+"ok": false
+},
+{
+"t": "45 points",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "Of every 100 people with high blood pressure in an area, 80 know, 30 take medicine and 25 are under control. Where is the largest loss?",
+"why": "Fifty in every hundred know and take nothing. The first task here is to learn why, and to link people to care.",
+"opts": [
+{
+"t": "Between knowing and taking medicine",
+"ok": true
+},
+{
+"t": "Between having high blood pressure and knowing",
+"ok": false
+},
+{
+"t": "Between taking medicine and control",
+"ok": false
+},
+{
+"t": "There is no loss",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "A Neighbor Group has 8 people with high blood pressure, and 2 are under control. How should this be reported?",
+"why": "For a small group, give the count. One person would change the percentage by more than 12 points.",
+"opts": [
+{
+"t": "As a count: 2 of 8",
+"ok": true
+},
+{
+"t": "As 25 percent, compared with other groups",
+"ok": false
+},
+{
+"t": "As 2 percent",
+"ok": false
+},
+{
+"t": "It should be left out of all records",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "Two areas are combined. Area one: 40 of 80 know. Area two: 30 of 120 know. What is the share for both?",
+"why": "Add the counts: 70 of 200 is 35 percent. Never average percentages.",
+"opts": [
+{
+"t": "35 percent: 70 of 200",
+"ok": true
+},
+{
+"t": "37.5 percent: the average of 50 and 25",
+"ok": false
+},
+{
+"t": "75 percent",
+"ok": false
+},
+{
+"t": "50 percent",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "At a census, 70 percent of men and 89 percent of women aged 35 or older were measured. What should the report say?",
+"why": "A whole-area figure can hide a difference. State it, and plan call-backs for the group that was missed.",
+"opts": [
+{
+"t": "Both figures, with a note that the baseline describes men less fully",
+"ok": true
+},
+{
+"t": "Only the figure for women",
+"ok": false
+},
+{
+"t": "Only the average",
+"ok": false
+},
+{
+"t": "Nothing about the difference",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.4"
+],
+"q": "Why turn the baseline percentages into numbers of people?",
+"why": "Use percentages to judge and counts to plan.",
+"opts": [
+{
+"t": "Volunteers, nurses and clinics plan their work in people, visits and weeks",
+"ok": true
+},
+{
+"t": "Percentages are not allowed in reports",
+"ok": false
+},
+{
+"t": "Counts are easier to compare between areas",
+"ok": false
+},
+{
+"t": "Funders do not understand percentages",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "At a census, 400 people are counted as having high blood pressure. 160 have been told, and 100 take medicine. How many have a raised reading and have never been told?",
+"why": "400 - 160 = 240. Each is checked again on another day before any referral.",
+"fields": [
+{
+"label": "People to check again",
+"ans": 240.0,
+"tol": 0.5,
+"unit": "people"
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "A project expects to refer 240 people. The clinic can take 12 new patients a week. How many weeks are needed?",
+"why": "240 / 12 = 20 weeks. Pace the referrals, urgent cases first.",
+"fields": [
+{
+"label": "Weeks",
+"ans": 20.0,
+"tol": 0.5,
+"unit": "weeks"
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.4"
+],
+"q": "In what order are people sent to the clinic when referrals must be paced?",
+"why": "Urgent referrals are never held back. People already diagnosed need no second reading.",
+"opts": [
+{
+"t": "Urgent referrals at once; then people already diagnosed; then the newly confirmed",
+"ok": true
+},
+{
+"t": "In the order of house numbers",
+"ok": false
+},
+{
+"t": "Youngest first",
+"ok": false
+},
+{
+"t": "Those who ask most often first",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "An area has 520 households to visit every month and 40 Leader Neighbors. What is the average monthly list?",
+"why": "520 / 40 = 13. That is under the limit of 15 on average, so some groups will be over it. Check each group.",
+"fields": [
+{
+"label": "Monthly households for each Leader Neighbor",
+"ans": 13.0,
+"tol": 0.5,
+"unit": "households"
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.4"
+],
+"q": "The average monthly list is 10 households, and one Leader Neighbor has 19. What should happen?",
+"why": "The limit applies to each Leader Neighbor. A list that cannot be finished ends with a volunteer who stops.",
+"opts": [
+{
+"t": "Act before visits begin: more support from her Trainer, or a few households moved to the group next door by the Administrator",
+"ok": true
+},
+{
+"t": "Nothing. The average is under the limit",
+"ok": false
+},
+{
+"t": "She should visit only the first 15 and ignore the rest",
+"ok": false
+},
+{
+"t": "She should be replaced",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.6"
+],
+"q": "The target is 70 percent aware. 500 people are counted as having high blood pressure, and 200 know. How many more must be found and told to reach the target?",
+"why": "0.70 x 500 = 350. 350 - 200 = 150.",
+"fields": [
+{
+"label": "More people to find and tell",
+"ans": 150.0,
+"tol": 0.5,
+"unit": "people"
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "What can a comparison of the cascade before and after show by itself?",
+"why": "A baseline describes. To judge the cause, ask what else was happening and what national figures show.",
+"opts": [
+{
+"t": "How the cascade changed in this area, and whether the targets were met",
+"ok": true
+},
+{
+"t": "That the project caused all of the change",
+"ok": false
+},
+{
+"t": "That strokes and deaths fell",
+"ok": false
+},
+{
+"t": "That any other area would change in the same way",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Why should change in blood pressure be measured from a person's second reading and not from the reading that put them on the list?",
+"why": "Starting from the selecting reading makes every project look better than it is.",
+"opts": [
+{
+"t": "People picked for a high reading tend to read lower next time even with no treatment",
+"ok": true
+},
+{
+"t": "The first reading is always wrong",
+"ok": false
+},
+{
+"t": "The second reading is always higher",
+"ok": false
+},
+{
+"t": "The Register cannot store first readings",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Why does the Ghana project repeat its survey at the end with enumerators and the same method?",
+"why": "Readings by a familiar volunteer may be lower for that reason alone. The survey gives an independent figure to set beside the records.",
+"opts": [
+{
+"t": "So that the end is measured in the same way as the start, apart from the volunteers' own records",
+"ok": true
+},
+{
+"t": "Because volunteers cannot measure blood pressure",
+"ok": false
+},
+{
+"t": "Because the census must be done every year",
+"ok": false
+},
+{
+"t": "To give the enumerators more work",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Which line belongs in an honest final report?",
+"why": "Limits that you state yourself are part of the result, and they make the rest more credible.",
+"opts": [
+{
+"t": "\"We cannot say how much of this change is due to the project.\"",
+"ok": true
+},
+{
+"t": "\"No other factor could explain this change.\"",
+"ok": false
+},
+{
+"t": "\"The limits of this study are not worth listing.\"",
+"ok": false
+},
+{
+"t": "\"Control rose in every household.\"",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+}
+]

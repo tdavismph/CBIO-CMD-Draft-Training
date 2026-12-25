@@ -1,0 +1,256 @@
+comps: 8.3, 8.6
+source: Lesson m08-l1 of this course (the six steps of the cascade and the counting rule) and lesson m02-l2 ("out of whom?").
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8: a rate or proportion, not a count, is what allows comparison; small populations give figures that move from year to year; combine areas by adding the counts, never by averaging the rates.
+source: CBIO+ CMD Register Training, lesson 4.4 "Reports": each row gives a number, what it is out of, the percentage and the target; the Area box narrows the report to one Care Group.
+source: Ghana project narrative, version 8: targets of 95% screened, 70% aware, 70% linked to care, 70% taking medicine daily, 55% controlled among those treated.
+unverified: All figures in the worked example and in the practice tables are invented for teaching. They are not from Ghana or from any project.
+unverified: The advice not to report a percentage for a group of fewer than about 30 people, and to give the count in its place, is the course's own rule of thumb. For review by a statistician.
+unverified: The lesson compares the worked example with the targets as if "linked to care" could be read from "taking medicine now" at the census. At the baseline the census has no record of clinic attendance, so the lesson uses "taking medicine" as the nearest figure and says so. For review.
+unverified: This lesson has had no review by an epidemiologist.
+
+== intro | Welcome back
+V: icon | guide
+* Last lesson: the baseline and the six steps of the cascade
+* This lesson: work the figures out by hand
+* One formula, used six times
+* Small groups, and how to combine areas
+N: In the last lesson you learned what a baseline is and met the six steps of the care cascade.
+The Register works out these figures for you. So why learn to do it by hand? For three reasons. You will be asked what a figure means, and you can answer only if you know how it is made. You will meet reports made by others, on paper or in a spreadsheet, and you must be able to check them. And a coordinator who has done the sum once by hand will notice when a figure on a screen cannot be right.
+You need paper and a pencil. A calculator helps. Every step uses one formula.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+Two Care Group areas report on the people counted as having high blood pressure. In the first area, 90 people are taking medicine. In the second, 60 are.
+Which area is doing better?
+MCQ[8.3]: Area one has 90 people taking medicine for high blood pressure. Area two has 60. Which is doing better?
++ You cannot tell without knowing how many people have high blood pressure in each area
+- Area one, because 90 is more than 60
+- Area two, because fewer people need medicine
+- They are doing equally well
+! A count cannot be compared. If area one has 300 people with high blood pressure, 30 in every 100 take medicine. If area two has 120, 50 in every 100 do. The smaller count is the better result.
+
+== teach | Why a percentage, and not a count
+V: formula | The number of people at a step, divided by the number of people they are taken out of, times 100, gives the percentage
+* A count depends on the size of the area
+* A percentage can be compared between areas and over time
+* Every percentage has a top number and a bottom number
+N: A count tells you how much work there is. It cannot tell you how well you are doing, because it depends on the size of the area.
+To compare two areas, or one area at two times, you need a percentage. A percentage says how many in every hundred.
+The formula is the same every time. Take the number of people at a step. Divide it by the number of people they are taken out of. Multiply by 100.
+The top number is called the numerator. The bottom number is called the denominator. The denominator is the "out of whom".
+In the example, 90 divided by 300 is 0.30. Times 100 is 30 percent. And 60 divided by 120 is 0.50. Times 100 is 50 percent.
+Most mistakes in health figures are mistakes about the denominator. The top number is usually right. So when you check a percentage, check the bottom number first.
+
+== teach | The six figures and their denominators
+| Figure | Top number | Bottom number |
+| Measured | Adults aged 35 or older who were measured | All adults aged 35 or older listed |
+| Counted as having high blood pressure | Raised reading, or taking medicine | Adults measured |
+| Know it | Told by a health worker | Counted as having high blood pressure |
+| Taking medicine | Taking medicine now | Counted as having high blood pressure |
+| Controlled, among all | On medicine, with a reading below 140 over 90 | Counted as having high blood pressure |
+| Controlled, among treated | The same people | Taking medicine now |
+N: Here are the figures of the baseline, each with its top and bottom number. Keep this table beside you.
+The share measured is taken out of all adults aged 35 or older who were listed.
+The share counted as having high blood pressure is taken out of the adults who were measured. It cannot be taken out of all adults listed, because nothing is known about the readings of those who were not measured.
+The next three are taken out of the people counted as having high blood pressure: the share who know, the share taking medicine, and the share under control.
+The last is control among those treated. Its bottom number is the people taking medicine.
+Notice that the denominator changes twice as you go down the table. This is where reports go wrong. A report that divides the people under control by all adults listed gives a very small figure that means nothing.
+
+== teach | A worked example, step by step
+| At the census | Number |
+| Adults aged 35 or older listed | 1,500 |
+| Measured | 1,200 |
+| Raised reading, or taking medicine | 480 |
+| Of these: told by a health worker | 216 |
+| Of these: taking medicine now | 144 |
+| Of these: reading below 140 over 90 | 48 |
+N: Here is a worked example. The figures are invented. Follow each step on your own paper.
+An area has finished its census. It listed 1,500 adults aged 35 or older, and measured 1,200 of them.
+Step one, the share measured. 1,200 divided by 1,500 is 0.80. Times 100 is 80 percent.
+Step two, the share counted as having high blood pressure. 480 of those measured had a raised reading or were taking medicine. 480 divided by 1,200 is 0.40, or 40 percent.
+Step three, the share who know. 216 of the 480 said a health worker had told them. 216 divided by 480 is 0.45, or 45 percent.
+Step four, the share taking medicine. 144 divided by 480 is 0.30, or 30 percent.
+Step five, control among all. 48 divided by 480 is 0.10, or 10 percent.
+Step six, control among those treated. 48 divided by 144 is 0.33, or 33 percent.
+Check your work. Each count must be no larger than the one above it. 48 is less than 144, which is less than 216, which is less than 480. If a lower count is ever larger than a higher one, a number has been copied wrongly.
+One more figure is worth working out. How many people have high blood pressure and do not know? 480 less 216 is 264. That is a count, and it is the right kind of figure for its purpose. It tells the project how many people it has to find and tell.
+
+== teach | What the pattern tells you
+V: bars | Know it = 45 ; Taking medicine = 30 ; Under control = 10 | of every 100 adults counted as having high blood pressure
+* Find the largest loss
+* Compare each figure with its target
+* The largest loss points to the first task
+N: Now read the pattern. Of every 100 people counted as having high blood pressure in this area, 45 know, 30 take medicine and 10 are under control.
+Where is the largest loss? Between having high blood pressure and knowing it. Fifty-five in every hundred have never been told. The first task here is to find people and to confirm their readings.
+The next loss is between knowing and taking medicine. Fifteen in every hundred have been told and take nothing. The home visits will ask them why. Is it cost? Side effects? A belief that medicine is needed only when one feels ill?
+The last loss is between taking medicine and control. Of the 144 on medicine, 96 are not under control. That is two in every three. This is a question for the clinic as much as for the home. Are the doses right? Is medicine in stock? Do people take it every day?
+Now compare with targets. The Ghana targets are 70 percent aware and 55 percent controlled among those treated. This area stands at 45 and 33. The gaps are 25 points and 22 points.
+A word about the word "points". When a figure moves from 45 percent to 70 percent, it has risen by 25 percentage points. It has not risen by 25 percent. Say "points" when you subtract one percentage from another.
+
+== teach | Men and women, apart
+| | Men | Women |
+| Listed | 700 | 800 |
+| Measured | 490 | 710 |
+| Counted as having high blood pressure | 210 | 270 |
+| Know it | 63 | 153 |
+N: A figure for the whole area can hide a difference inside it. Work the same sums for men and for women.
+The share measured: for men, 490 divided by 700 is 70 percent. For women, 710 divided by 800 is 89 percent. So three men in ten were not measured.
+The share who know: for men, 63 divided by 210 is 30 percent. For women, 153 divided by 270 is 57 percent.
+Two things follow. Men were measured less often, and the men who have high blood pressure know it far less often. The whole-area figure of 45 percent described neither group well.
+The project can act on this. It can make its call-backs in the evening. It can hold some screening where men gather. It can ask Leader Neighbors (Care Group Volunteers) to plan visits for when the men are home.
+Check that the parts add up to the whole. 490 and 710 make 1,200. 210 and 270 make 480. 63 and 153 make 216. If the parts do not add up, find the mistake before you go on.
+The same can be done by age group and by Care Group area. In the Register, the Area box on the Reports page does the second of these.
+
+== teach | Small numbers move a lot
+V: bars | 1 of 10 under control = 10 ; 2 of 10 under control = 20 ; 7 of 70 under control = 10 ; 8 of 70 under control = 11 | percent
+* One person can change a small group's figure by many points
+* Give the count for a small group
+* Judge change on the whole area, or on a Care Group
+N: A percentage built on few people is unsteady.
+Take one Neighbor Group with 10 people who have high blood pressure. One is under control. That is 10 percent. Next month a second person comes under control. Now it is 20 percent. The figure has doubled, and one person did it. If that person misses her tablets for a week, it halves again.
+Now take a Care Group area with 70 such people, and 7 under control. That is also 10 percent. One more person makes 8 of 70, or about 11 percent. The figure hardly moves.
+Three habits follow.
+For a small group, give the count and not the percentage. Say "2 of 10", not "20 percent". This course suggests doing so whenever the bottom number is below about 30.
+Judge change on the whole area or on a Care Group area, where the numbers are large enough to be steady.
+And do not rank Leader Neighbors by a percentage. With ten or twelve people each, the order will change every month by chance, and good volunteers will be blamed for nothing.
+
+== teach | Add the counts, never average the percentages
+| Care Group area | Know it | Counted as having high blood pressure | Percent |
+| North | 30 | 60 | 50 |
+| South | 20 | 100 | 20 |
+| Both | 50 | 160 | 31 |
+N: To combine areas, add the counts. Never take the average of the percentages.
+Look at the table. In the North area, 30 of 60 people know. That is 50 percent. In the South area, 20 of 100 know. That is 20 percent.
+What is the figure for both together? The tempting answer is the average of 50 and 20, which is 35. It is wrong.
+Add the top numbers: 30 and 20 make 50. Add the bottom numbers: 60 and 100 make 160. Divide: 50 by 160 is 0.31, or 31 percent.
+The average is wrong because the South area is larger. It has more people, so it should count for more. Adding the counts does this by itself.
+The same rule holds when you combine months, or men and women, or the areas of two Promoters (nurse supervisors). Go back to the counts.
+
+== practice | Practice with census data
+V: icon | clipboard
+| At the census | Number |
+| Adults aged 35 or older listed | 1,400 |
+| Measured | 1,120 |
+| Raised reading, or taking medicine | 420 |
+| Of these: told by a health worker | 168 |
+| Of these: taking medicine now | 105 |
+| Of these: reading below 140 over 90 | 42 |
+N: Work out the baseline for this area. The figures are invented. Give each answer in percent. One of them has a half.
+CALC[8.3]: Work out the six figures for this area, in percent.
+? Share measured = 80 ~ 0.6 | percent
+? Counted as having high blood pressure, among those measured = 37.5 ~ 0.6 | percent
+? Know it = 40 ~ 0.6 | percent
+? Taking medicine = 25 ~ 0.6 | percent
+? Under control, among all with high blood pressure = 10 ~ 0.6 | percent
+? Under control, among those taking medicine = 40 ~ 0.6 | percent
+! 1,120 / 1,400 = 80. 420 / 1,120 = 37.5. 168 / 420 = 40. 105 / 420 = 25. 42 / 420 = 10. 42 / 105 = 40.
+CALC[8.3]: In the same area, how many people have high blood pressure and have never been told?
+? People to find and tell = 252 ~ 0.5 | people
+! 420 less 168 is 252. This is a count, and it sizes the first task.
+MCQ[8.6]: In this area the target is 70 percent aware. By how much does the baseline fall short?
++ 30 percentage points
+- 30 percent of 40
+- 70 percent
+- 110 points
+! 70 less 40 is 30 points. Say "points" when you subtract one percentage from another.
+
+== practice | Practice: check a report
+V: icon | question
+N: A colleague has drafted three lines for a report. Find what is wrong with each.
+MCQ[8.6]: The draft says: "Control of blood pressure is 3 percent (42 of 1,400 adults)." What is wrong?
++ The bottom number: control is taken out of people with high blood pressure, or out of those on medicine, not out of all adults listed
+- Nothing is wrong
+- The top number should be 1,400
+- Percentages should not be used for control
+! Dividing by all adults gives a figure that means nothing. Use 42 of 420, or 42 of 105, and say which.
+MCQ[8.6]: The draft says: "Neighbor Group 14 has the best control, at 50 percent. Neighbor Group 9 has the worst, at 0 percent." Group 14 has 2 of 4 under control. Group 9 has 0 of 3. What is the best advice?
++ Give counts for such small groups, and do not rank them: one person would change either figure completely
+- Praise the Leader Neighbor of group 14 in public and warn the Leader Neighbor of group 9
+- Report the two percentages as they are
+- Remove both groups from the project
+! With three or four people, a percentage says almost nothing. Compare Care Group areas, where the numbers are steadier.
+CALC[8.6]: Two Care Group areas are to be combined. In the East, 45 of 150 people with high blood pressure take medicine. In the West, 15 of 100 do. What share take medicine in the two areas together?
+? Share taking medicine, both areas = 24 ~ 0.6 | percent
+! Add the counts: 45 + 15 = 60, and 150 + 100 = 250. 60 / 250 = 24 percent. The average of 30 and 15 would give 22.5, which is wrong.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three problems that arise when figures are worked out.
+W: What if a lower step of the cascade has a larger count than the step above it? || A number has been copied or counted wrongly. For example, more people "under control" than "taking medicine" cannot be, by the definitions in this lesson. Go back to the records before you report anything.
+W: What if the Register's figure differs from your hand count? || Check that you are using the same definitions and the same area and dates. Read the row's "out of". If the difference remains, tell the Administrator. Do not publish either figure until you know why.
+W: What if someone asks for the figures by Neighbor Group? || Give counts, not percentages, and only to people who need them for the work, such as the Trainer and the Promoter. In a group of about 26 households, a published figure can point to a person.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[8.3]: Why is a percentage used to compare two areas, and not a count?
++ A count depends on the size of the area, and a percentage does not
+- Percentages are easier to write
+- Counts are always wrong
+- Funders ask for percentages
+! A percentage says how many in every hundred, so areas of different size can be compared.
+
+BLANK[8.3]: Complete the name of the bottom number.
+? The number that the people are taken out of is called the ___. = denominator
+! The denominator is the "out of whom". Check it first.
+
+MCQ[8.3]: What is the bottom number for "the share counted as having high blood pressure"?
++ The adults who were measured
+- All adults listed, measured or not
+- All households
+- The people taking medicine
+! Nothing is known about the readings of people who were not measured, so they cannot be in the bottom number.
+
+CALC[8.3]: At a census, 900 adults were measured. 315 had a raised reading or were taking medicine. What share is counted as having high blood pressure?
+? Share = 35 ~ 0.6 | percent
+! 315 / 900 = 0.35, or 35 percent.
+
+CALC[8.3]: 400 people are counted as having high blood pressure. 120 take medicine, and 30 of those have a reading under control. Work out control in both ways.
+? Control among all with high blood pressure = 7.5 ~ 0.6 | percent
+? Control among those taking medicine = 25 ~ 0.6 | percent
+! 30 / 400 = 7.5 percent. 30 / 120 = 25 percent. State which one you report.
+
+CALC[8.3]: 360 people are counted as having high blood pressure, and 162 of them say a health worker has told them. How many do not know?
+? People who do not know = 198 ~ 0.5 | people
+! 360 less 162 is 198.
+
+MCQ[8.6]: Awareness is 45 percent at the baseline and the target is 70 percent. How is the gap described?
++ 25 percentage points
+- 25 percent
+- 115 percent
+- 45 points
+! Subtracting one percentage from another gives percentage points.
+
+MCQ[8.6]: Of every 100 people with high blood pressure in an area, 80 know, 30 take medicine and 25 are under control. Where is the largest loss?
++ Between knowing and taking medicine
+- Between having high blood pressure and knowing
+- Between taking medicine and control
+- There is no loss
+! Fifty in every hundred know and take nothing. The first task here is to learn why, and to link people to care.
+
+MCQ[8.6]: A Neighbor Group has 8 people with high blood pressure, and 2 are under control. How should this be reported?
++ As a count: 2 of 8
+- As 25 percent, compared with other groups
+- As 2 percent
+- It should be left out of all records
+! For a small group, give the count. One person would change the percentage by more than 12 points.
+
+MCQ[8.6]: Two areas are combined. Area one: 40 of 80 know. Area two: 30 of 120 know. What is the share for both?
++ 35 percent: 70 of 200
+- 37.5 percent: the average of 50 and 25
+- 75 percent
+- 50 percent
+! Add the counts: 70 of 200 is 35 percent. Never average percentages.
+
+MCQ[8.6]: At a census, 70 percent of men and 89 percent of women aged 35 or older were measured. What should the report say?
++ Both figures, with a note that the baseline describes men less fully
+- Only the figure for women
+- Only the average
+- Nothing about the difference
+! A whole-area figure can hide a difference. State it, and plan call-backs for the group that was missed.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 8 has the table of the six figures with their top and bottom numbers, the worked example, and three rules: check the denominator first, give counts for small groups, and add counts when you combine areas.
+In the next lesson you will use the baseline to estimate the work ahead and to say what the project can show.

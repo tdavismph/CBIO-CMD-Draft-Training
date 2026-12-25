@@ -512,7 +512,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 15,
+"words": 2079,
+"audio": [],
+"bankModule": 8
 },
 {
 "id": "m08-l2",
@@ -521,7 +525,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1598,
+"audio": [],
+"bankModule": 8
 },
 {
 "id": "m08-l3",
@@ -530,7 +538,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 15,
+"words": 2142,
+"audio": [],
+"bankModule": 8
 }
 ]
 },
@@ -2304,5 +2316,5 @@
 ]
 }
 },
-"version": "1ad251a99d"
+"version": "6033ef3dea"
 }
