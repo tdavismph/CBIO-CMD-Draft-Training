@@ -4,6 +4,466 @@
 "comp": [
 "13.1"
 ],
+"q": "Which of these do you record?",
+"why": "We record a stroke, a heart attack, a stay in hospital for blood pressure or sugar, a foot sore that will not heal, and an amputation.",
+"opts": [
+{
+"t": "A stay in hospital because of blood pressure",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "A cold",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "A missed lesson",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A person has had a stroke and it is recorded. What changes?",
+"why": "A person who has had a stroke can have another. We follow them closely.",
+"opts": [
+{
+"t": "You visit every month and ask about the medicine every time",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "The person comes off your list",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "When do you ask about warning signs?",
+"why": "Ask about now, and about any time since your last visit.",
+"opts": [
+{
+"t": "At every visit",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Once a year",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "Where is the button to record an event, a death or a move?",
+"why": "Open the household, touch Health record on the person's card, then touch the button.",
+"opts": [
+{
+"t": "On the person's own page",
+"ok": true,
+"icon": "person"
+},
+{
+"t": "On the map",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "On the Trainer's tablet only",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "You hear that a man on your list had a stroke this morning. When do you tell your Trainer?",
+"why": "For a stroke, a heart attack or a death, tell your Trainer the same day.",
+"opts": [
+{
+"t": "Today",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "At the next meeting in two weeks",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "You do not tell her",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "Do you decide what illness a person had?",
+"why": "You are not a nurse. Choose the words that fit what the family said.",
+"opts": [
+{
+"t": "No. You record what the family tells you",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Yes. You examine the person",
+"ok": false,
+"icon": "nurse"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A person in care is going to move to another town. What do you tell them?",
+"why": "A move is a time when many people stop their medicine. Help them plan.",
+"opts": [
+{
+"t": "Carry your card and your medicine, and find a clinic in the first week",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Stop your medicine until you are settled",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "After you record a death, who is still on your list?",
+"why": "The person is no longer on your list. The family is, and they still need you.",
+"opts": [
+{
+"t": "The rest of the family",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "Nobody in that home",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Why do you visit a family after a death?",
+"why": "You go as a neighbor.",
+"opts": [
+{
+"t": "To be with them, because you care",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "To fill in a form",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "To teach a lesson",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Which of these should you never say?",
+"why": "We never blame the family, or the person who died.",
+"opts": [
+{
+"t": "He should have taken his medicine",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "I am sorry",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "I am here if you want to talk",
+"ok": false,
+"icon": "listen"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "What do you do with what the family tells you?",
+"why": "What a family tells you is private.",
+"opts": [
+{
+"t": "Keep it private",
+"ok": true,
+"icon": "book"
+},
+{
+"t": "Tell the neighbors",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Who asks the questions in the talk to learn what happened?",
+"why": "The family may not want to say some things to the person who visited every month.",
+"opts": [
+{
+"t": "A nurse, with your Trainer",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "You, alone",
+"ok": false,
+"icon": "volunteer"
+},
+{
+"t": "The landlord",
+"ok": false,
+"icon": "leader"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Why does the project have the talk to learn what happened?",
+"why": "We want to see what stops families from getting help in time.",
+"opts": [
+{
+"t": "To help other families",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "To find who is to blame",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "The family says they do not want the talk. What do you do?",
+"why": "It is their right to say no. You still visit the family as before.",
+"opts": [
+{
+"t": "Say thank you, and tell your Trainer",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell them they must",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Come back every day until they agree",
+"ok": false,
+"icon": "calendar"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A widow now lives alone. What do you do in the weeks after?",
+"why": "A person alone after a loss may stop eating well or stop taking medicine. She still needs you.",
+"opts": [
+{
+"t": "Visit a little more often for a while",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "Stop visiting, because the patient has died",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Wait four months",
+"ok": false,
+"icon": "calendar"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "You feel that the death was your fault. What do you do?",
+"why": "These feelings are normal. You did your work with care.",
+"opts": [
+{
+"t": "Talk with your Trainer. You do not have to carry it alone",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Stop being a Leader Neighbor",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Tell nobody",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
 "q": "According to Dr. Perry, what are vital events?",
 "why": "Migration means people who move into the area or out of it.",
 "opts": [

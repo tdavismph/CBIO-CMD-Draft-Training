@@ -1,0 +1,510 @@
+{
+"id": "m13-c1",
+"comps": [
+"13.1",
+"13.2",
+"13.3",
+"13.8"
+],
+"sources": [
+"CBIO+ CMD Register Training, lessons 2.9 \"An event, a death or a move\" (the button Record an event, a death or a move on each person's page; the events; a person who has moved away or died no longer appears on the lists) and 2.4b \"Warning signs since the last visit\" (signs that came and passed are still acted on).",
+"CMD Register, build 0.64 (README): the list of events and of reported causes of death; a person with a stroke or heart attack on record is followed as a survivor.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8: ask at every visit; pass the news on as soon as possible.",
+"Lessons m13-l1 and m13-l2 of this course."
+],
+"unverified": [
+"The plain words used for a stroke, a heart attack and a foot ulcer are general health teaching written for this lesson. For clinical review.",
+"The advice to tell the Trainer the same day of a stroke, a heart attack or a death, and to visit a person who is about to move, was written for this lesson.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Reporting an event, a death or a move.",
+"nar": "Hello again. I am your guide.\nToday is about news. Sometimes a person on your list is taken to hospital. Sometimes a person dies. Sometimes a family moves away.\nYou are often the first to hear. Today you will learn what to listen for, and how to record it in the tablet.\nThis lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A woman on your list was in hospital three nights for high sugar. She is home and feels better. Do you record it?",
+"why": "Record it. Every time a person is kept in hospital for blood pressure or sugar, we record it. It helps the nurse to follow her more closely.",
+"opts": [
+{
+"t": "Yes, record it",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "No, because she is better now",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "She was in hospital. Do you record it?",
+"nar": "First, try a question. It is fine to get it wrong.\nA woman on your list was in hospital for three nights. Her sugar was very high. She is home now and feels better. Do you record it? Tap one answer.\nThe first answer is: yes, record it. The second answer is: no, because she is better now."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why we record these things",
+"visual": {
+"type": "icon",
+"args": [
+"register ; heart"
+]
+},
+"cap": "So that the list is true, and people are followed well.",
+"nar": "Why do we record these things? There are three reasons.\nOne. So that your list stays true. A person who has died or moved must come off the list. Then nobody knocks on the door and asks for someone who is gone.\nTwo. So that people are followed well. A person who has had a stroke can have another. When the stroke is recorded, you visit that person every month, and you ask about the medicine every time.\nThree. So that the project can learn. After a death or a stroke, the nurses try to understand what happened. Then they can help the next family sooner."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Five things to listen for",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; warning"
+]
+},
+"cap": "Stroke. Heart attack. Hospital. Foot sore. Amputation.",
+"nar": "Listen for five things. You do not need to be a nurse to hear them. Record what the family tells you.\nA stroke. The family may say: his face dropped on one side. Or: her arm and leg went weak. Or: he could not speak.\nA heart attack. The family may say: he had a heavy pain in the chest. Or: she fell down suddenly.\nA stay in hospital, because of blood pressure or sugar.\nA foot sore that will not heal. This matters most for a person with diabetes.\nAn amputation. This means that a toe, a foot or part of a leg was removed.\nYou do not decide what the illness was. You choose the words in the tablet that fit what the family said."
+},
+{
+"id": "s05",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A wife says: his face dropped on one side and he could not speak. What do you record?",
+"why": "A face that drops and speech that is lost are signs of a stroke. Record what the family tells you.",
+"opts": [
+{
+"t": "A stroke",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "A foot sore",
+"ok": false,
+"icon": "person"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "His face dropped. He could not speak.",
+"nar": "Here is a question.\nA wife tells you: last week his face dropped on one side and he could not speak. The hospital kept him two nights. What do you record? Tap one answer.\nThe first answer is: a stroke. The second answer is: a foot sore. The third answer is: nothing."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "How you find out",
+"visual": {
+"type": "icon",
+"args": [
+"talk ; houses"
+]
+},
+"cap": "Ask at every visit. Listen between visits.",
+"nar": "How do you find out?\nAt every visit, the tablet asks about warning signs. You ask: right now, or at any time since I last came, have you had any of these? Read each sign.\nAsk one more thing in your own words. Has anyone in this home been in hospital? Has anyone moved? Has anyone died?\nBetween visits, listen. You live here. You hear of a funeral. You see a locked door. You see a neighbor come home from hospital.\nDo not wait for your next visit to that home. Record it when you hear it."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "In the tablet",
+"visual": {
+"type": "icon",
+"args": [
+"phone ; check"
+]
+},
+"cap": "Record an event, a death or a move.",
+"nar": "Here is how to record it.\nOpen the household. Find the person. Touch Health record on that person's card.\nUnder the person's colored labels is a button. It says: Record an event, a death or a move. Touch it.\nUnder What happened, touch the one that fits. Then touch Save.\nThat is all. It takes less than a minute.\nFor something serious, also tell your Trainer the same day. A stroke. A heart attack. A death. Call her if you can. If you cannot reach her, call your Promoter (nurse supervisor)."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "A death",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; calendar"
+]
+},
+"cap": "The date. The cause, as the family says it.",
+"nar": "When a person on your list dies, record the death in the same way.\nThe tablet asks for the date. It asks for the cause, as the family tells it. There is a short list to choose from. Stroke. Heart attack or sudden collapse. Heart failure. Kidney failure. A problem from diabetes. Another illness. An injury. Not known.\nMany families do not know the cause. Then choose Not known. Do not guess. Do not press the family.\nDo not ask about the cause on the day of the death. You can record the death with Not known, and learn more later.\nAfter you save, the person is no longer on your list. The family is still on your list. Your next lesson is about how to be with them."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "A move",
+"visual": {
+"type": "icon",
+"args": [
+"road ; houses"
+]
+},
+"cap": "Moved away. Record it.",
+"nar": "People move. A tenant leaves a room. A widow goes to live with her son.\nWhen a person or a family leaves our area for good, record it. Use the same button. Touch Moved away.\nWhy does it matter? If you do not record it, the tablet keeps asking you to visit a home where nobody lives. And the project thinks that person has stopped care.\nIf you hear that someone in care is going to move soon, visit before they go. Tell them: carry your clinic card. Carry your medicine. Find a clinic in the new place in the first week.\nIf a family moves to another room in our area, tell your Trainer. They stay in the project. They may pass to another Leader Neighbor."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "A door is locked for two months. A neighbor says the family has gone to another town. What do you do?",
+"why": "Record the move. Then your list is true again.",
+"opts": [
+{
+"t": "Record that they have moved away, and tell your Trainer",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Keep writing nobody home",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+0,
+1
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "A man on your list died last night. The family does not know the cause. What do you choose in the tablet?",
+"why": "Do not guess. Not known is an honest answer.",
+"opts": [
+{
+"t": "Not known",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "Stroke, because he had high blood pressure",
+"ok": false,
+"icon": "warning"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A locked door for two months.",
+"nar": "Here are two questions.\nFor two months, a door on your list has been locked. A neighbor says the family has gone to live in another town. What do you do? Tap one answer.\nThe first answer is: record that they have moved away, and tell your Trainer. The second answer is: keep writing nobody home."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a person tells you that their arm went weak last week, and then it passed?",
+"a": "This is a warning sign, even if it has passed. Touch the sign in the tablet. The tablet will tell you what to do. The person needs to go to the health facility today. Call your Trainer or your Promoter."
+},
+{
+"q": "What if you recorded something by mistake?",
+"a": "Tell your Trainer the same day. Do not leave it. She will ask for it to be corrected."
+},
+{
+"q": "What if you hear about a person who is not on your list?",
+"a": "If the person lives in another Leader Neighbor's group, tell your Trainer. If the person is a visitor, help as a neighbor. You do not record it."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Which of these do you record?",
+"why": "We record a stroke, a heart attack, a stay in hospital for blood pressure or sugar, a foot sore that will not heal, and an amputation.",
+"opts": [
+{
+"t": "A stay in hospital because of blood pressure",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "A cold",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "A missed lesson",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A person has had a stroke and it is recorded. What changes?",
+"why": "A person who has had a stroke can have another. We follow them closely.",
+"opts": [
+{
+"t": "You visit every month and ask about the medicine every time",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "The person comes off your list",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "When do you ask about warning signs?",
+"why": "Ask about now, and about any time since your last visit.",
+"opts": [
+{
+"t": "At every visit",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Once a year",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "Where is the button to record an event, a death or a move?",
+"why": "Open the household, touch Health record on the person's card, then touch the button.",
+"opts": [
+{
+"t": "On the person's own page",
+"ok": true,
+"icon": "person"
+},
+{
+"t": "On the map",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "On the Trainer's tablet only",
+"ok": false,
+"icon": "group"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "You hear that a man on your list had a stroke this morning. When do you tell your Trainer?",
+"why": "For a stroke, a heart attack or a death, tell your Trainer the same day.",
+"opts": [
+{
+"t": "Today",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "At the next meeting in two weeks",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "You do not tell her",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "Do you decide what illness a person had?",
+"why": "You are not a nurse. Choose the words that fit what the family said.",
+"opts": [
+{
+"t": "No. You record what the family tells you",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Yes. You examine the person",
+"ok": false,
+"icon": "nurse"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A person in care is going to move to another town. What do you tell them?",
+"why": "A move is a time when many people stop their medicine. Help them plan.",
+"opts": [
+{
+"t": "Carry your card and your medicine, and find a clinic in the first week",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Stop your medicine until you are settled",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "After you record a death, who is still on your list?",
+"why": "The person is no longer on your list. The family is, and they still need you.",
+"opts": [
+{
+"t": "The rest of the family",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "Nobody in that home",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember. Listen for a stroke, a heart attack, a stay in hospital, a foot sore and an amputation. Record deaths and moves. Use the button on the person's page. For something serious, tell your Trainer the same day.\nYou can practise this in the Register Training, in the lesson called An event, a death or a move."
+}
+],
+"module": 13,
+"title": "Reporting an event, a death or a move",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1025
+}

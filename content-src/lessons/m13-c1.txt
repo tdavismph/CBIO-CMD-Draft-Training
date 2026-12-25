@@ -1,0 +1,177 @@
+comps: 13.1, 13.2, 13.3, 13.8
+source: CBIO+ CMD Register Training, lessons 2.9 "An event, a death or a move" (the button Record an event, a death or a move on each person's page; the events; a person who has moved away or died no longer appears on the lists) and 2.4b "Warning signs since the last visit" (signs that came and passed are still acted on).
+source: CMD Register, build 0.64 (README): the list of events and of reported causes of death; a person with a stroke or heart attack on record is followed as a survivor.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8: ask at every visit; pass the news on as soon as possible.
+source: Lessons m13-l1 and m13-l2 of this course.
+unverified: The plain words used for a stroke, a heart attack and a foot ulcer are general health teaching written for this lesson. For clinical review.
+unverified: The advice to tell the Trainer the same day of a stroke, a heart attack or a death, and to visit a person who is about to move, was written for this lesson.
+unverified: The three "what if" answers were written for this lesson.
+
+== intro | Welcome
+V: icon | guide
+C: Reporting an event, a death or a move.
+N: Hello again. I am your guide.
+Today is about news. Sometimes a person on your list is taken to hospital. Sometimes a person dies. Sometimes a family moves away.
+You are often the first to hear. Today you will learn what to listen for, and how to record it in the tablet.
+This lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: She was in hospital. Do you record it?
+N: First, try a question. It is fine to get it wrong.
+A woman on your list was in hospital for three nights. Her sugar was very high. She is home now and feels better. Do you record it? Tap one answer.
+The first answer is: yes, record it. The second answer is: no, because she is better now.
+MCQ[13.1]: A woman on your list was in hospital three nights for high sugar. She is home and feels better. Do you record it?
++ {register} Yes, record it
+- {cross} No, because she is better now
+! Record it. Every time a person is kept in hospital for blood pressure or sugar, we record it. It helps the nurse to follow her more closely.
+
+== teach | Why we record these things
+V: icon | register ; heart
+C: So that the list is true, and people are followed well.
+N: Why do we record these things? There are three reasons.
+One. So that your list stays true. A person who has died or moved must come off the list. Then nobody knocks on the door and asks for someone who is gone.
+Two. So that people are followed well. A person who has had a stroke can have another. When the stroke is recorded, you visit that person every month, and you ask about the medicine every time.
+Three. So that the project can learn. After a death or a stroke, the nurses try to understand what happened. Then they can help the next family sooner.
+
+== teach | Five things to listen for
+V: icon | listen ; warning
+C: Stroke. Heart attack. Hospital. Foot sore. Amputation.
+N: Listen for five things. You do not need to be a nurse to hear them. Record what the family tells you.
+A stroke. The family may say: his face dropped on one side. Or: her arm and leg went weak. Or: he could not speak.
+A heart attack. The family may say: he had a heavy pain in the chest. Or: she fell down suddenly.
+A stay in hospital, because of blood pressure or sugar.
+A foot sore that will not heal. This matters most for a person with diabetes.
+An amputation. This means that a toe, a foot or part of a leg was removed.
+You do not decide what the illness was. You choose the words in the tablet that fit what the family said.
+
+== practice | Check what you heard
+V: icon | question
+C: His face dropped. He could not speak.
+N: Here is a question.
+A wife tells you: last week his face dropped on one side and he could not speak. The hospital kept him two nights. What do you record? Tap one answer.
+The first answer is: a stroke. The second answer is: a foot sore. The third answer is: nothing.
+MCQ[13.1]: A wife says: his face dropped on one side and he could not speak. What do you record?
++ {warning} A stroke
+- {person} A foot sore
+- {cross} Nothing
+! A face that drops and speech that is lost are signs of a stroke. Record what the family tells you.
+
+== teach | How you find out
+V: icon | talk ; houses
+C: Ask at every visit. Listen between visits.
+N: How do you find out?
+At every visit, the tablet asks about warning signs. You ask: right now, or at any time since I last came, have you had any of these? Read each sign.
+Ask one more thing in your own words. Has anyone in this home been in hospital? Has anyone moved? Has anyone died?
+Between visits, listen. You live here. You hear of a funeral. You see a locked door. You see a neighbor come home from hospital.
+Do not wait for your next visit to that home. Record it when you hear it.
+
+== teach | In the tablet
+V: icon | phone ; check
+C: Record an event, a death or a move.
+N: Here is how to record it.
+Open the household. Find the person. Touch Health record on that person's card.
+Under the person's colored labels is a button. It says: Record an event, a death or a move. Touch it.
+Under What happened, touch the one that fits. Then touch Save.
+That is all. It takes less than a minute.
+For something serious, also tell your Trainer the same day. A stroke. A heart attack. A death. Call her if you can. If you cannot reach her, call your Promoter (nurse supervisor).
+
+== teach | A death
+V: icon | heart ; calendar
+C: The date. The cause, as the family says it.
+N: When a person on your list dies, record the death in the same way.
+The tablet asks for the date. It asks for the cause, as the family tells it. There is a short list to choose from. Stroke. Heart attack or sudden collapse. Heart failure. Kidney failure. A problem from diabetes. Another illness. An injury. Not known.
+Many families do not know the cause. Then choose Not known. Do not guess. Do not press the family.
+Do not ask about the cause on the day of the death. You can record the death with Not known, and learn more later.
+After you save, the person is no longer on your list. The family is still on your list. Your next lesson is about how to be with them.
+
+== teach | A move
+V: icon | road ; houses
+C: Moved away. Record it.
+N: People move. A tenant leaves a room. A widow goes to live with her son.
+When a person or a family leaves our area for good, record it. Use the same button. Touch Moved away.
+Why does it matter? If you do not record it, the tablet keeps asking you to visit a home where nobody lives. And the project thinks that person has stopped care.
+If you hear that someone in care is going to move soon, visit before they go. Tell them: carry your clinic card. Carry your medicine. Find a clinic in the new place in the first week.
+If a family moves to another room in our area, tell your Trainer. They stay in the project. They may pass to another Leader Neighbor.
+
+== practice | Check what you heard
+V: icon | question
+C: A locked door for two months.
+N: Here are two questions.
+For two months, a door on your list has been locked. A neighbor says the family has gone to live in another town. What do you do? Tap one answer.
+The first answer is: record that they have moved away, and tell your Trainer. The second answer is: keep writing nobody home.
+MCQ[13.3]: A door is locked for two months. A neighbor says the family has gone to another town. What do you do?
++ {road} Record that they have moved away, and tell your Trainer
+- {calendar} Keep writing nobody home
+! Record the move. Then your list is true again.
+MCQ[13.3]: A man on your list died last night. The family does not know the cause. What do you choose in the tablet?
++ {question} Not known
+- {warning} Stroke, because he had high blood pressure
+! Do not guess. Not known is an honest answer.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a person tells you that their arm went weak last week, and then it passed? || This is a warning sign, even if it has passed. Touch the sign in the tablet. The tablet will tell you what to do. The person needs to go to the health facility today. Call your Trainer or your Promoter.
+W: What if you recorded something by mistake? || Tell your Trainer the same day. Do not leave it. She will ask for it to be corrected.
+W: What if you hear about a person who is not on your list? || If the person lives in another Leader Neighbor's group, tell your Trainer. If the person is a visitor, help as a neighbor. You do not record it.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[13.1]: Which of these do you record?
++ {clinic} A stay in hospital because of blood pressure
+- {sun} A cold
+- {book} A missed lesson
+! We record a stroke, a heart attack, a stay in hospital for blood pressure or sugar, a foot sore that will not heal, and an amputation.
+
+MCQ[13.1]: A person has had a stroke and it is recorded. What changes?
++ {calendar} You visit every month and ask about the medicine every time
+- {cross} The person comes off your list
+- {sun} Nothing
+! A person who has had a stroke can have another. We follow them closely.
+
+MCQ[13.2]: When do you ask about warning signs?
++ {talk} At every visit
+- {calendar} Once a year
+- {cross} Never
+! Ask about now, and about any time since your last visit.
+
+MCQ[13.3]: Where is the button to record an event, a death or a move?
++ {person} On the person's own page
+- {houses} On the map
+- {group} On the Trainer's tablet only
+! Open the household, touch Health record on the person's card, then touch the button.
+
+MCQ[13.3]: You hear that a man on your list had a stroke this morning. When do you tell your Trainer?
++ {phone} Today
+- {calendar} At the next meeting in two weeks
+- {cross} You do not tell her
+! For a stroke, a heart attack or a death, tell your Trainer the same day.
+
+MCQ[13.3]: Do you decide what illness a person had?
++ {listen} No. You record what the family tells you
+- {nurse} Yes. You examine the person
+! You are not a nurse. Choose the words that fit what the family said.
+
+MCQ[13.8]: A person in care is going to move to another town. What do you tell them?
++ {clinic} Carry your card and your medicine, and find a clinic in the first week
+- {cross} Stop your medicine until you are settled
+- {sun} Nothing
+! A move is a time when many people stop their medicine. Help them plan.
+
+MCQ[13.3]: After you record a death, who is still on your list?
++ {family} The rest of the family
+- {cross} Nobody in that home
+! The person is no longer on your list. The family is, and they still need you.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember. Listen for a stroke, a heart attack, a stay in hospital, a foot sore and an amputation. Record deaths and moves. Use the button on the person's page. For something serious, tell your Trainer the same day.
+You can practise this in the Register Training, in the lesson called An event, a death or a move.

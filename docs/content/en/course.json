@@ -807,7 +807,11 @@
 "L"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1025,
+"audio": [],
+"bankModule": 13
 },
 {
 "id": "m13-c2",
@@ -817,7 +821,11 @@
 "L"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1123,
+"audio": [],
+"bankModule": 13
 }
 ]
 },
@@ -2356,5 +2364,5 @@
 ]
 }
 },
-"version": "7cccea709f"
+"version": "208c0978a5"
 }

@@ -1,0 +1,199 @@
+comps: 13.8
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8: the interviewer's manner after a death (gentle, taking time, offering no judgments); the interview held between one week and one month after a death.
+source: Lesson m13-l3 of this course (the later conversation with the family, which this course proposes; a nurse asks, with the Trainer).
+source: CMD Register, build 0.64: after a death is recorded the person leaves the lists and the household stays; every adult aged 35 or older in the household is still followed.
+unverified: The guidance on a visit of sympathy (what to do, what never to say) was adapted from the maternal and child health course's lesson for community health workers, which was itself written for that course. No project document describes such a visit for this work.
+unverified: The later conversation is this course's proposal and is not a tool of the Ghana project. The lesson tells the volunteer that her project decides whether it is done.
+unverified: The lesson tells the volunteer to offer a blood pressure check to the husband or wife and to brothers and sisters of the person who died, on a later visit. The reasons given (shared food, family history, the strain of a loss) are general health teaching. For clinical review.
+unverified: The three "what if" answers were written for this lesson.
+
+== intro | Welcome
+V: icon | guide
+C: When a family has lost someone.
+N: Hello again. I am your guide.
+This lesson is about a sad part of your work. Sometimes a person on your list dies.
+These families are your neighbors. They need you to be kind and calm.
+Today you will learn how to be with a family at this time. You will also learn about a talk that may come later, to understand what happened.
+This lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).
+Take your time with this lesson. Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: You arrive at the home.
+N: First, try a question. It is fine to get it wrong.
+A man on your list died two days ago. You go to the home. What do you do first? Tap one answer.
+The first answer is: say you are sorry, and sit with the family. The second answer is: take out your tablet and ask what happened.
+MCQ[13.8]: A man on your list died two days ago. You go to the home. What do you do first?
++ {heart} Say you are sorry, and sit with the family
+- {clipboard} Take out your tablet and ask what happened
+! First, be with the family. The questions come later, when the family is ready.
+
+== teach | Why you go
+V: icon | heart ; handshake
+C: You go to be with the family.
+N: Why do you go to a home after a death?
+You go because the family is in pain, and you care about them.
+You are not there to teach. You are not there to fill in a form. You are not there to check anyone's blood pressure.
+You are there as a neighbor. A short, kind visit tells the family that they are not alone.
+Families remember who came.
+
+== teach | The first visit
+V: icon | listen ; talk
+C: Say sorry. Use the name. Sit. Listen.
+N: Here is what to do on the first visit.
+Follow the custom of the family. Go at the time when neighbors go.
+Greet the family quietly. Say that you are sorry.
+Use the name of the person who died.
+Sit with the family for a while. You do not need to say much.
+If they want to talk, listen. If they do not want to talk, that is fine.
+Do not tell the family how they should feel.
+Ask if there is anything they need. Then tell them you will come again.
+Keep your tablet in your bag. You can record the death before you come, or after you leave.
+
+== teach | Words that hurt
+V: icon | cross ; warning
+C: Never blame. Never ask why they waited.
+N: Some words hurt a family very much. Never say them.
+Never say: why did you not go to the hospital sooner?
+Never say: he should have taken his medicine.
+Never say: I told him many times.
+Never say: this could have been stopped.
+The family is already asking these things in their own hearts.
+We do not blame. Not with our words, and not with our face.
+And we keep what we hear private. What the family tells you is not for the neighbors.
+
+== practice | Check what you heard
+V: icon | question
+C: The wife says: it is my fault.
+N: Here is a question.
+The wife says: it is my fault. I should have made him take his tablets. What do you say? Tap one answer.
+The first answer is: yes, you should have. The second answer is: you cared for him as well as you could. I am so sorry. The third answer is: say nothing, and leave.
+MCQ[13.8]: The wife says: it is my fault. I should have made him take his tablets. What do you say?
++ {heart} You cared for him as well as you could. I am so sorry
+- {talk} Yes, you should have
+- {road} Say nothing, and leave
+! Do not blame her, and do not leave her alone with those words.
+
+== teach | The talk that may come later
+V: icon | calendar ; talk
+C: Later, a talk to learn what happened.
+N: Some weeks later, there may be another visit. It is a talk with the family to learn what happened. Your project decides if this talk is done.
+We do not have this talk in the first days. The family needs time. We wait until the days of prayer and remembrance are over, and until the family is ready.
+Who asks the questions? Not the Leader Neighbor. A nurse asks, and the Trainer comes with her.
+Why not you? You visited this person. The family may not want to say some things to your face. That is normal. It is not a judgment of you.
+Your part is important. You know the family. You ask them if they are willing. You bring the nurse to the door, and you say who she is. Then, if the family wishes, you leave.
+Tell the family why we ask. We want to understand what happened, so that we can help other families.
+Tell them they can say no, and they can stop at any time.
+
+== teach | What the talk is about
+V: icon | listen ; road
+C: The story, from the first sign.
+N: In this talk, the family tells the story from the beginning.
+When did they first see that something was wrong?
+When did they decide to get help? Who decided?
+How did they get to the hospital? How long did it take?
+What happened there?
+The nurse also asks about the months before. Was the medicine taken? What made it hard?
+The nurse listens to the whole story and writes it down. She does not say what the family should have done.
+After many of these talks, the project can see what stops families from getting help in time. Then it can change its work. You will hear what was learned at your Care Group meeting, without any names.
+
+== teach | The others in the home
+V: icon | family ; heart
+C: The family still needs you.
+N: After a death, the rest of the family still needs you.
+The husband or wife who is left is often 35 or older. They have eaten from the same pot for many years. A loss is also a heavy strain on the body. So their own blood pressure matters.
+Do not check it at the visit of sympathy. Come back on another day. Ask gently: may I check your blood pressure today?
+The brothers and sisters of the person who died may live nearby. High blood pressure and diabetes run in families. If they are on your list, make sure their checks are not missed.
+A person who lives alone after a death may stop cooking, stop going out, or stop taking medicine. Visit a little more often for a while. Tell your Trainer if you are worried.
+Come back in the weeks after. A second visit and a third visit mean a great deal.
+
+== practice | Check what you heard
+V: icon | question
+C: When is the talk?
+N: Here are two questions.
+When does the nurse have the talk to learn what happened? Tap one answer.
+The first answer is: on the day of the death. The second answer is: at the funeral. The third answer is: some weeks later, when the family is ready.
+MCQ[13.8]: When does the nurse have the talk to learn what happened?
++ {calendar} Some weeks later, when the family is ready
+- {listen} On the day of the death
+- {group} At the funeral
+! We wait. The family needs time first.
+MCQ[13.8]: A man has died. His wife is 60. When do you offer to check her blood pressure?
++ {calendar} On another day, after the visit of sympathy
+- {heart} At the visit of sympathy
+- {cross} Never
+! Not at the visit of sympathy. Come back on another day and ask gently. Her own health matters.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if the family is angry with you or with the clinic? || Listen. Do not argue. Say you are sorry for their loss. Then tell your Trainer what they said.
+W: What if the family does not want the talk? || That is their right. Say thank you. Tell your Trainer. You still visit the family as before.
+W: What if you feel very sad, or you feel it was your fault? || That is normal. You did your work with care. Talk with your Trainer or another Leader Neighbor. You do not have to carry it alone.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[13.8]: Why do you visit a family after a death?
++ {heart} To be with them, because you care
+- {clipboard} To fill in a form
+- {book} To teach a lesson
+! You go as a neighbor.
+
+MCQ[13.8]: Which of these should you never say?
++ {talk} He should have taken his medicine
+- {heart} I am sorry
+- {listen} I am here if you want to talk
+! We never blame the family, or the person who died.
+
+MCQ[13.8]: What do you do with what the family tells you?
++ {book} Keep it private
+- {talk} Tell the neighbors
+! What a family tells you is private.
+
+MCQ[13.8]: Who asks the questions in the talk to learn what happened?
++ {nurse} A nurse, with your Trainer
+- {volunteer} You, alone
+- {leader} The landlord
+! The family may not want to say some things to the person who visited every month.
+
+MCQ[13.8]: Why does the project have the talk to learn what happened?
++ {group} To help other families
+- {warning} To find who is to blame
+! We want to see what stops families from getting help in time.
+
+MCQ[13.8]: The family says they do not want the talk. What do you do?
++ {handshake} Say thank you, and tell your Trainer
+- {sun} Tell them they must
+- {calendar} Come back every day until they agree
+! It is their right to say no. You still visit the family as before.
+
+MCQ[13.8]: A widow now lives alone. What do you do in the weeks after?
++ {house} Visit a little more often for a while
+- {cross} Stop visiting, because the patient has died
+- {calendar} Wait four months
+! A person alone after a loss may stop eating well or stop taking medicine. She still needs you.
+
+MCQ[13.8]: You feel that the death was your fault. What do you do?
++ {talk} Talk with your Trainer. You do not have to carry it alone
+- {cross} Stop being a Leader Neighbor
+- {book} Tell nobody
+! These feelings are normal. You did your work with care.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson. It was not an easy one.
+Remember three things. First, be with the family. Never blame. And the talk to learn what happened comes later, with a nurse, when the family is ready.
+Your Care Group can practise these visits together. Ask your Trainer.
+
+== faith | Faith content
+V: icon | heart
+C: If the family wishes.
+N: Many families find comfort in prayer at a time of loss.
+If your project allows it, you may ask the family: would you like me to pray with you?
+It is the family's choice. If they say no, that is fine.
+Pray in a way that fits the family's own faith. If you do not share their faith, you can sit with them in silence.

@@ -135,8 +135,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | m13-l1 | The events register: deaths, strokes, heart attacks, moves and pregnancies | M N | checked | none |
 | m13-l2 | Finding and reporting every event | M N | checked | none |
 | m13-l3 | Learning from each death or serious event: the review interview | M N | checked | none |
-| m13-c1 | Reporting an event, a death or a move | T L | not started | none |
-| m13-c2 | When a family has lost someone | T L | not started | none |
+| m13-c1 | Reporting an event, a death or a move | T L | checked | none |
+| m13-c2 | When a family has lost someone | T L | checked | none |
 
 ### Module 14: Home visits (Level 2)
 

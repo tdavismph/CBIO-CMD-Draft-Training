@@ -1,0 +1,531 @@
+{
+"id": "m13-c2",
+"comps": [
+"13.8"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8: the interviewer's manner after a death (gentle, taking time, offering no judgments); the interview held between one week and one month after a death.",
+"Lesson m13-l3 of this course (the later conversation with the family, which this course proposes; a nurse asks, with the Trainer).",
+"CMD Register, build 0.64: after a death is recorded the person leaves the lists and the household stays; every adult aged 35 or older in the household is still followed."
+],
+"unverified": [
+"The guidance on a visit of sympathy (what to do, what never to say) was adapted from the maternal and child health course's lesson for community health workers, which was itself written for that course. No project document describes such a visit for this work.",
+"The later conversation is this course's proposal and is not a tool of the Ghana project. The lesson tells the volunteer that her project decides whether it is done.",
+"The lesson tells the volunteer to offer a blood pressure check to the husband or wife and to brothers and sisters of the person who died, on a later visit. The reasons given (shared food, family history, the strain of a loss) are general health teaching. For clinical review.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "When a family has lost someone.",
+"nar": "Hello again. I am your guide.\nThis lesson is about a sad part of your work. Sometimes a person on your list dies.\nThese families are your neighbors. They need you to be kind and calm.\nToday you will learn how to be with a family at this time. You will also learn about a talk that may come later, to understand what happened.\nThis lesson is for Leader Neighbors (Care Group Volunteers) and for Leader Neighbor Trainers (Care Group Promoters).\nTake your time with this lesson. Tap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A man on your list died two days ago. You go to the home. What do you do first?",
+"why": "First, be with the family. The questions come later, when the family is ready.",
+"opts": [
+{
+"t": "Say you are sorry, and sit with the family",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Take out your tablet and ask what happened",
+"ok": false,
+"icon": "clipboard"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "You arrive at the home.",
+"nar": "First, try a question. It is fine to get it wrong.\nA man on your list died two days ago. You go to the home. What do you do first? Tap one answer.\nThe first answer is: say you are sorry, and sit with the family. The second answer is: take out your tablet and ask what happened."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why you go",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; handshake"
+]
+},
+"cap": "You go to be with the family.",
+"nar": "Why do you go to a home after a death?\nYou go because the family is in pain, and you care about them.\nYou are not there to teach. You are not there to fill in a form. You are not there to check anyone's blood pressure.\nYou are there as a neighbor. A short, kind visit tells the family that they are not alone.\nFamilies remember who came."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The first visit",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; talk"
+]
+},
+"cap": "Say sorry. Use the name. Sit. Listen.",
+"nar": "Here is what to do on the first visit.\nFollow the custom of the family. Go at the time when neighbors go.\nGreet the family quietly. Say that you are sorry.\nUse the name of the person who died.\nSit with the family for a while. You do not need to say much.\nIf they want to talk, listen. If they do not want to talk, that is fine.\nDo not tell the family how they should feel.\nAsk if there is anything they need. Then tell them you will come again.\nKeep your tablet in your bag. You can record the death before you come, or after you leave."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Words that hurt",
+"visual": {
+"type": "icon",
+"args": [
+"cross ; warning"
+]
+},
+"cap": "Never blame. Never ask why they waited.",
+"nar": "Some words hurt a family very much. Never say them.\nNever say: why did you not go to the hospital sooner?\nNever say: he should have taken his medicine.\nNever say: I told him many times.\nNever say: this could have been stopped.\nThe family is already asking these things in their own hearts.\nWe do not blame. Not with our words, and not with our face.\nAnd we keep what we hear private. What the family tells you is not for the neighbors."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "The wife says: it is my fault. I should have made him take his tablets. What do you say?",
+"why": "Do not blame her, and do not leave her alone with those words.",
+"opts": [
+{
+"t": "You cared for him as well as you could. I am so sorry",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Yes, you should have",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Say nothing, and leave",
+"ok": false,
+"icon": "road"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The wife says: it is my fault.",
+"nar": "Here is a question.\nThe wife says: it is my fault. I should have made him take his tablets. What do you say? Tap one answer.\nThe first answer is: yes, you should have. The second answer is: you cared for him as well as you could. I am so sorry. The third answer is: say nothing, and leave."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The talk that may come later",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; talk"
+]
+},
+"cap": "Later, a talk to learn what happened.",
+"nar": "Some weeks later, there may be another visit. It is a talk with the family to learn what happened. Your project decides if this talk is done.\nWe do not have this talk in the first days. The family needs time. We wait until the days of prayer and remembrance are over, and until the family is ready.\nWho asks the questions? Not the Leader Neighbor. A nurse asks, and the Trainer comes with her.\nWhy not you? You visited this person. The family may not want to say some things to your face. That is normal. It is not a judgment of you.\nYour part is important. You know the family. You ask them if they are willing. You bring the nurse to the door, and you say who she is. Then, if the family wishes, you leave.\nTell the family why we ask. We want to understand what happened, so that we can help other families.\nTell them they can say no, and they can stop at any time."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "What the talk is about",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; road"
+]
+},
+"cap": "The story, from the first sign.",
+"nar": "In this talk, the family tells the story from the beginning.\nWhen did they first see that something was wrong?\nWhen did they decide to get help? Who decided?\nHow did they get to the hospital? How long did it take?\nWhat happened there?\nThe nurse also asks about the months before. Was the medicine taken? What made it hard?\nThe nurse listens to the whole story and writes it down. She does not say what the family should have done.\nAfter many of these talks, the project can see what stops families from getting help in time. Then it can change its work. You will hear what was learned at your Care Group meeting, without any names."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "The others in the home",
+"visual": {
+"type": "icon",
+"args": [
+"family ; heart"
+]
+},
+"cap": "The family still needs you.",
+"nar": "After a death, the rest of the family still needs you.\nThe husband or wife who is left is often 35 or older. They have eaten from the same pot for many years. A loss is also a heavy strain on the body. So their own blood pressure matters.\nDo not check it at the visit of sympathy. Come back on another day. Ask gently: may I check your blood pressure today?\nThe brothers and sisters of the person who died may live nearby. High blood pressure and diabetes run in families. If they are on your list, make sure their checks are not missed.\nA person who lives alone after a death may stop cooking, stop going out, or stop taking medicine. Visit a little more often for a while. Tell your Trainer if you are worried.\nCome back in the weeks after. A second visit and a third visit mean a great deal."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "When does the nurse have the talk to learn what happened?",
+"why": "We wait. The family needs time first.",
+"opts": [
+{
+"t": "Some weeks later, when the family is ready",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "On the day of the death",
+"ok": false,
+"icon": "listen"
+},
+{
+"t": "At the funeral",
+"ok": false,
+"icon": "group"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A man has died. His wife is 60. When do you offer to check her blood pressure?",
+"why": "Not at the visit of sympathy. Come back on another day and ask gently. Her own health matters.",
+"opts": [
+{
+"t": "On another day, after the visit of sympathy",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "At the visit of sympathy",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "When is the talk?",
+"nar": "Here are two questions.\nWhen does the nurse have the talk to learn what happened? Tap one answer.\nThe first answer is: on the day of the death. The second answer is: at the funeral. The third answer is: some weeks later, when the family is ready."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the family is angry with you or with the clinic?",
+"a": "Listen. Do not argue. Say you are sorry for their loss. Then tell your Trainer what they said."
+},
+{
+"q": "What if the family does not want the talk?",
+"a": "That is their right. Say thank you. Tell your Trainer. You still visit the family as before."
+},
+{
+"q": "What if you feel very sad, or you feel it was your fault?",
+"a": "That is normal. You did your work with care. Talk with your Trainer or another Leader Neighbor. You do not have to carry it alone."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Why do you visit a family after a death?",
+"why": "You go as a neighbor.",
+"opts": [
+{
+"t": "To be with them, because you care",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "To fill in a form",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "To teach a lesson",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Which of these should you never say?",
+"why": "We never blame the family, or the person who died.",
+"opts": [
+{
+"t": "He should have taken his medicine",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "I am sorry",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "I am here if you want to talk",
+"ok": false,
+"icon": "listen"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "What do you do with what the family tells you?",
+"why": "What a family tells you is private.",
+"opts": [
+{
+"t": "Keep it private",
+"ok": true,
+"icon": "book"
+},
+{
+"t": "Tell the neighbors",
+"ok": false,
+"icon": "talk"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Who asks the questions in the talk to learn what happened?",
+"why": "The family may not want to say some things to the person who visited every month.",
+"opts": [
+{
+"t": "A nurse, with your Trainer",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "You, alone",
+"ok": false,
+"icon": "volunteer"
+},
+{
+"t": "The landlord",
+"ok": false,
+"icon": "leader"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Why does the project have the talk to learn what happened?",
+"why": "We want to see what stops families from getting help in time.",
+"opts": [
+{
+"t": "To help other families",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "To find who is to blame",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "The family says they do not want the talk. What do you do?",
+"why": "It is their right to say no. You still visit the family as before.",
+"opts": [
+{
+"t": "Say thank you, and tell your Trainer",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell them they must",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Come back every day until they agree",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A widow now lives alone. What do you do in the weeks after?",
+"why": "A person alone after a loss may stop eating well or stop taking medicine. She still needs you.",
+"opts": [
+{
+"t": "Visit a little more often for a while",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "Stop visiting, because the patient has died",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Wait four months",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "You feel that the death was your fault. What do you do?",
+"why": "These feelings are normal. You did your work with care.",
+"opts": [
+{
+"t": "Talk with your Trainer. You do not have to carry it alone",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Stop being a Leader Neighbor",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Tell nobody",
+"ok": false,
+"icon": "book"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson. It was not an easy one.\nRemember three things. First, be with the family. Never blame. And the talk to learn what happened comes later, with a nurse, when the family is ready.\nYour Care Group can practise these visits together. Ask your Trainer."
+},
+{
+"id": "s14",
+"sec": "faith",
+"title": "Faith content",
+"visual": {
+"type": "icon",
+"args": [
+"heart"
+]
+},
+"cap": "If the family wishes.",
+"nar": "Many families find comfort in prayer at a time of loss.\nIf your project allows it, you may ask the family: would you like me to pray with you?\nIt is the family's choice. If they say no, that is fine.\nPray in a way that fits the family's own faith. If you do not share their faith, you can sit with them in silence."
+}
+],
+"module": 13,
+"title": "When a family has lost someone",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1123
+}
