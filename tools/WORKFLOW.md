@@ -15,4 +15,4 @@
    - `python3 tools/progress.py set <id> checked && python3 tools/progress.py render`, commit and push.
 4. Short lessons (kind `chw`, for Leader Neighbor Trainers and Leader Neighbors): captions (`C:`), picture answers, no typing, no role tags on items, 1,100 to 1,500 words.
 5. Unit tests are in `content-src/tests/`; run with `qa/serve.sh node qa/run_tests.mjs ut1` and with `--wrong`.
-6. Still to do after the lessons: unit tests ut2 to ut7, job aids, study guides, checklists and role-plays (`content-src/print/`), lesson plans (`plans/`), the competency framework (`framework/`), glossary (`content-src/glossary.txt`), whole-course checks, `REVIEW-NEEDED.md` (`tools/build_review.py`), README.
+6. All lessons, tests and printed materials are written (25 December 2026). After changing a lesson: `python3 tools/build_jobaids.py && python3 tools/build_study.py && python3 tools/build_framework.py && python3 tools/build_lessons.py && python3 tools/build_review.py`, then `bash qa/check_all.sh`. Still to do: rewrite wrong answers so that the correct answer is not the longest (`qa/check_keys.py`), clinical review, narration, pictures. See `REVIEW-NEEDED.md`.

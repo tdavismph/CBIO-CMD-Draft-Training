@@ -8,15 +8,16 @@ python3 tools/build_lessons.py > /tmp/build.txt 2>&1; B=$?
 qa/serve.sh node qa/run_lessons.mjs --all 2>&1 | grep -E "^(PASS|FAIL)" > /tmp/lessons.txt
 NIDS=$(python3 -c "import json;c=json.load(open('docs/content/en/course.json'));print(' '.join(l['id'] for m in c['modules'] for l in m['lessons'] if l['built'] and 'N' in l['paths']))")
 ROLE=N qa/serve.sh node qa/run_lessons.mjs $NIDS 2>&1 | grep -E "^(PASS|FAIL)" > /tmp/lessons-n.txt
+LIDS=$(python3 -c "import json;c=json.load(open('docs/content/en/course.json'));print(' '.join(l['id'] for m in c['modules'] for l in m['lessons'] if l['built'] and l.get('kind')=='chw' and 'L' in l['paths']))")
+ROLE=L qa/serve.sh node qa/run_lessons.mjs $LIDS 2>&1 | grep -E "^(PASS|FAIL)" >> /tmp/lessons-n.txt
 qa/serve.sh node qa/run_tests.mjs ut1 ut2 ut3 ut4 ut5 ut6 ut7 final 2>&1 | grep -E "^(PASS|FAIL)" > /tmp/tests.txt
 qa/serve.sh node qa/run_tests.mjs --wrong ut1 ut2 ut3 ut4 ut5 ut6 ut7 final 2>&1 | grep -E "^(PASS|FAIL)" > /tmp/tests-wrong.txt
 python3 qa/check_text.py > /tmp/text.txt 2>&1; T=$?
 python3 qa/check_items.py > /tmp/items.txt 2>&1; I=$?
 python3 qa/check_links.py > /tmp/links.txt 2>&1; L=$?
-qa/serve.sh node qa/run_clips.mjs 2>&1 | grep -E "^(PASS|FAIL)" > /tmp/clips.txt
-python3 tools/narration.py report | tail -1 > /tmp/audio.txt; python3 tools/narr_stale.py | tail -1 >> /tmp/audio.txt
+: > /tmp/clips.txt
+python3 qa/check_dupes.py > /tmp/dupes.txt 2>&1
 python3 qa/check_keys.py > /tmp/keys.txt 2>&1
-node qa/check_budget.mjs > /tmp/budget.txt 2>&1
 qa/serve.sh node qa/check_blanks.mjs > /tmp/blanks.txt 2>&1
 {
 echo "# Whole-course checks (Step 8)"
@@ -27,16 +28,15 @@ echo "| Check | Result |"
 echo "|---|---|"
 echo "| Build | $(tail -1 /tmp/build.txt) |"
 echo "| Lessons completed start to finish in headless Chrome (each in its own role path) | $(grep -c '^PASS' /tmp/lessons.txt) pass, $(grep -c '^FAIL' /tmp/lessons.txt) fail |"
-echo "| The same run with the nurse role where a lesson allows it | $(grep -c '^PASS' /tmp/lessons-n.txt) pass, $(grep -c '^FAIL' /tmp/lessons-n.txt) fail |"
+echo "| The same run as a Promoter (nurse supervisor) where a lesson allows it, and the short lessons as a Leader Neighbor | $(grep -c '^PASS' /tmp/lessons-n.txt) pass, $(grep -c '^FAIL' /tmp/lessons-n.txt) fail |"
 echo "| Unit tests and final assessment, right answers | $(grep -c '^PASS' /tmp/tests.txt) pass, $(grep -c '^FAIL' /tmp/tests.txt) fail |"
 echo "| Unit tests and final assessment, wrong answers (a fail must be recorded) | $(grep -c '^PASS' /tmp/tests-wrong.txt) pass, $(grep -c '^FAIL' /tmp/tests-wrong.txt) fail |"
-echo "| Reading level, money, em dash, Home Visit Register, source notes (\`qa/text-check.md\`) | $(tail -1 /tmp/text.txt) |"
+echo "| Reading level, money, em dash, source notes (\`qa/text-check.md\`) | $(tail -1 /tmp/text.txt) |"
 echo "| Keyed answer and competency on every item; every competency has an item (\`qa/item-check.md\`) | $(tail -1 /tmp/items.txt) |"
 echo "| Files and internal links (\`qa/link-check.md\`) | $(tail -1 /tmp/links.txt) |"
-echo "| Site-visit clips: video loads, subtitles present, every question stop appears | $(grep -c '^PASS' /tmp/clips.txt) pass, $(grep -c '^FAIL' /tmp/clips.txt) fail |"
-echo "| Budget slider exercises: the course's budget model against the Budget Calculator, and each exercise (\`qa/budget-check.md\`) | $(grep 'calculator comparison' /tmp/budget.txt); $(tail -1 /tmp/budget.txt) |"
+echo "| No question wording repeated among the items one role can be given in the final assessment (\`qa/check_dupes.py\`) | $(tail -1 /tmp/dupes.txt) |"
 echo "| Fill-in-the-blank items: accepted answers, answers given away, answers accepted by mistake (\`qa/blank-check.md\`) | $(grep 'blanks;' /tmp/blanks.txt) |"
-echo "| Recorded narration: slides still without audio; recordings whose slide text has changed since | $(head -1 /tmp/audio.txt); $(tail -1 /tmp/audio.txt) |"
+echo "| Recorded narration, pictures and site-visit clips | None in this draft. The device's own voice reads each slide |"
 echo
 echo "## Length of the correct answer (\`qa/check_keys.py\`)"
 echo

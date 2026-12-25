@@ -9,13 +9,13 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step | Status | Note |
 |---|---|---|
 | Step 1. Course shell with four role paths, pushed for GitHub Pages | done |  |
-| Step 2. Course definition, style sheet, glossary, competency framework | not started |  |
+| Step 2. Course definition, style sheet, glossary, competency framework | done |  |
 | Step 3. Level 1 lessons (Modules 1 to 4) | done |  |
 | Step 4. Level 2 lessons | done |  |
 | Step 5. Level 3 lessons (Modules 11 and 12) | done |  |
-| Step 6. Unit tests, final assessment and printed materials | in progress | Unit tests 1 to 7 and the final assessment are built and checked. Printed materials are not yet written. |
-| Step 7. Checks on the whole course | not started |  |
-| Step 8. Hand over | not started |  |
+| Step 6. Unit tests, final assessment and printed materials | done | Unit tests 1 to 7 and the final assessment are built and checked. Printed materials are not yet written. |
+| Step 7. Checks on the whole course | done |  |
+| Step 8. Hand over | in progress | REVIEW-NEEDED.md, README and the project status note are written. Waiting for review by Tom Davis and Ira Stollak. GitHub Pages is not yet switched on. |
 
 ## Lessons
 

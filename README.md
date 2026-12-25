@@ -2,7 +2,7 @@
 
 A version of the CBIO+ asynchronous online course for projects on cardiometabolic disease, above all high blood pressure and diabetes. It is adapted from the maternal and child health draft (tdavismph/CBIO-draft-training). The example project is the CMD demonstration planned in Accra, Ghana; the course says where another project may do things differently. Everything here is a draft for review. It is not for distribution.
 
-**This build is in progress.** `PROGRESS.md` lists every lesson and its status. `DECISIONS.md` lists the decisions taken.
+**Status, 25 December 2026.** All 79 lessons, the seven unit tests, the final assessment, the job aids, study guides, practice checklists, role-play kits, glossary and competency framework are written. Every lesson and test was completed from start to finish in a headless browser (`qa/whole-course-check.md`). No person has reviewed the text, no narration is recorded, and there are no pictures or site-visit clips. Start with `REVIEW-NEEDED.md`, which lists the five things most in need of review, every statement the build could not confirm, and every decision taken. `PROGRESS.md` lists every lesson. `DECISIONS.md` gives the decisions with their reasons.
 
 ## Test link
 
@@ -15,3 +15,6 @@ https://tdavismph.github.io/CBIO-CMD-Draft-Training/docs/ once GitHub Pages is s
 - Role paths: coordinator or manager, Promoter (nurse supervisor), Leader Neighbor Trainer (Care Group Promoter), Leader Neighbor (Care Group Volunteer).
 - The course links to the CBIO+ CMD Register Training (https://tdavismph.github.io/CMD-Register-Training/) and the CMD Register (https://tdavismph.github.io/cmd-register/). The map is in `content-src/register.json`.
 - Facts about the Ghana project and the Register's rules: `sources/cmd-facts.md`.
+- Printed materials are in `content-src/print/`. Job aids are assembled from the lessons by `python3 tools/build_jobaids.py`, study guides by `python3 tools/build_study.py` (from `tools/study_guides_1.py` and `tools/study_guides_2.py`), and the competency framework by `python3 tools/build_framework.py` (from `tools/framework_src.py`). Run these, then `python3 tools/build_lessons.py`, after a lesson changes.
+- `python3 tools/build_review.py` writes `REVIEW-NEEDED.md`. `bash qa/check_all.sh` runs every check and writes `qa/whole-course-check.md`; it needs Chrome and a Playwright install linked as `node_modules`.
+- The repository is public. The Ghana project's own documents, amounts of money and the names of project staff are not in it.

@@ -1,7 +1,11 @@
 [
 {
-"term": "Antenatal care",
-"def": "Health care for a woman during pregnancy."
+"term": "Action efficacy",
+"def": "In a Barrier Analysis, a person's belief that a behavior works: that doing it will prevent the problem."
+},
+{
+"term": "Administrator",
+"def": "In the CMD Register, the person who sets up the project: the map, the settings, the sign-ins and the groups."
 },
 {
 "term": "Applied task",
@@ -9,11 +13,11 @@
 },
 {
 "term": "Attribution",
-"def": "Deciding how far a change, such as fewer deaths, was caused by the program and not by something else."
+"def": "Deciding how far a change, such as better blood pressure control, was caused by the program and not by something else."
 },
 {
 "term": "Barrier Analysis",
-"def": "A short survey that compares people who do a behavior (Doers) with people who do not (Non-doers) to find what makes the difference."
+"def": "A short survey that compares people who do a behavior (Doers) with people who do not (Non-Doers) to find what makes the difference."
 },
 {
 "term": "Baseline",
@@ -24,12 +28,12 @@
 "def": "One sentence that says exactly who does what, and how often, in a Barrier Analysis."
 },
 {
-"term": "Birth plan",
-"def": "A family's plan for where a woman will give birth, who will go with her, how she will travel and how costs will be met."
+"term": "Blood pressure",
+"def": "The force of the blood against the walls of the blood vessels, given as two numbers, such as 140 over 90."
 },
 {
-"term": "Birth registry",
-"def": "The list of every birth in the program area, kept up to date during the project."
+"term": "Blood sugar",
+"def": "The amount of sugar in the blood. A finger-prick test gives a first, screening result."
 },
 {
 "term": "Branching scenario",
@@ -40,16 +44,24 @@
 "def": "A sentence that states what a program must change about a determinant found in a Barrier Analysis."
 },
 {
+"term": "Cardiometabolic disease (CMD)",
+"def": "Diseases of the heart and blood vessels and related conditions. In this course, above all high blood pressure and diabetes."
+},
+{
+"term": "Care cascade",
+"def": "The steps from having a condition to having it under control: measured, aware, on treatment, controlled. At each step some people are lost."
+},
+{
 "term": "Care Group",
-"def": "A group of 6 to 16 volunteers who meet regularly with a paid worker to learn one lesson, then teach it to their neighbors at home."
+"def": "A group of 6 to 16 volunteers who meet regularly with a trained worker to learn one lesson, then teach it to their neighbors. In Ghana, about seven Leader Neighbors with their Trainer."
 },
 {
-"term": "Care Group Volunteer (CGV)",
-"def": "A community member, usually a mother, chosen by her neighbors, who visits about 8 to 15 nearby households to share health lessons and report births, deaths and pregnancies. She is not paid."
+"term": "Care Group Promoter",
+"def": "The generic name for the worker who leads a Care Group. In Ghana this is the Leader Neighbor Trainer."
 },
 {
-"term": "Casa Materna",
-"def": "A community birthing center of the kind used in Guatemala, close to home, where trained staff attend births and traditional birth attendants are welcome."
+"term": "Care Group Volunteer",
+"def": "The generic name for a community member, chosen by neighbors, who visits nearby households and shares health lessons. In Ghana this is the Leader Neighbor."
 },
 {
 "term": "Catchment area",
@@ -61,35 +73,27 @@
 },
 {
 "term": "CBIO+",
-"def": "CBIO with two additions: Care Groups and community birthing centers."
-},
-{
-"term": "CBIO-MCH-Register",
-"def": "The phone and tablet register used in this course to record households, pregnant women, children, home visits, births, deaths and referrals."
+"def": "CBIO with additions. For cardiometabolic disease: the census and home visits, Care Groups and Neighbor Groups, and a working link with the clinic."
 },
 {
 "term": "Census",
-"def": "A visit to every household in the program area to list the people who live there."
+"def": "A visit to every household in the program area to list the people who live there. In this course, adults aged 35 or older are also measured, with their agreement."
 },
 {
-"term": "CHW",
-"def": "Community health worker. A trained worker, usually paid, who visits homes, teaches, checks for danger signs, refers and keeps records."
+"term": "Census only",
+"def": "One of the three answers an adult can give at the census: questions and measurements now, and no contact afterward."
 },
 {
-"term": "CMD",
-"def": "Cardiometabolic disease. Diseases of the heart and blood vessels and related conditions, such as high blood pressure and diabetes."
+"term": "Clinic entry",
+"def": "The record that clinic staff make in the CMD Register when they see a person: the reading, any test, the diagnosis, the medicines and the next review date. It closes a referral."
+},
+{
+"term": "CMD Register",
+"def": "The tablet register used as the example in this course to record households, readings, home visits, referrals, events and reports."
 },
 {
 "term": "Coding",
 "def": "Sorting open answers from a survey into groups with the same meaning so they can be counted."
-},
-{
-"term": "Comadrona",
-"def": "A traditional birth attendant in Guatemala."
-},
-{
-"term": "Community birthing center",
-"def": "A place close to the community where women can give birth with trained staff, in a way that respects local custom."
 },
 {
 "term": "Community diagnosis",
@@ -109,55 +113,59 @@
 },
 {
 "term": "Confidence interval",
-"def": "The range in which the true value for the whole population probably lies, given that a survey asked only a sample."
+"def": "The range in which the true value for the whole population probably lies, given that a survey asked only a sample. The lessons call it the range."
 },
 {
 "term": "Consent",
-"def": "A person's agreement, freely given after a clear explanation, to answer questions or have their information recorded."
+"def": "A person's agreement, freely given after a clear explanation, to answer questions, be measured or have information recorded."
+},
+{
+"term": "Controlled",
+"def": "Said of high blood pressure when a person on treatment has a reading below 140 over 90."
 },
 {
 "term": "Cost-sharing",
 "def": "An arrangement in which the community, the government or another partner pays for or provides part of what a project needs."
 },
 {
+"term": "Counselling page",
+"def": "A page in the CMD Register with a picture, a question to ask first, a few short messages and small actions the person can choose."
+},
+{
 "term": "Coverage",
 "def": "The share of people who need a service or practice who actually receive or do it."
 },
 {
-"term": "Danger sign",
-"def": "A sign that a pregnant woman, a mother or a child is seriously ill and must go to a health facility at once."
-},
-{
-"term": "Death registry",
-"def": "The list of every death in the program area, kept up to date during the project."
+"term": "Cue for action",
+"def": "In a Barrier Analysis, a reminder to do a behavior."
 },
 {
 "term": "Denominator",
-"def": "The bottom number in a rate or percentage: all the people or events that could have been counted."
+"def": "The bottom number in a percentage: all the people who could have been counted."
 },
 {
 "term": "Determinant",
 "def": "A reason that makes a person more or less likely to do a behavior, such as believing they are able to do it."
 },
 {
+"term": "Diabetes",
+"def": "A long-term condition in which blood sugar stays too high. It is confirmed by a laboratory test, and diagnosed by a clinician."
+},
+{
 "term": "Doer",
 "def": "In a Barrier Analysis, a person who does the behavior being studied."
 },
 {
-"term": "Due list",
-"def": "The list in the register of people who should be visited or contacted, with the most urgent first."
-},
-{
-"term": "Elite capture",
-"def": "When better-connected community members take a larger share of a program's benefits than others."
+"term": "Enumerator",
+"def": "A paid survey worker who does the census and the survey interviews, usually in a pair."
 },
 {
 "term": "Epidemiological priorities",
 "def": "The most frequent, serious, readily preventable or treatable health conditions in a population, found from data."
 },
 {
-"term": "Exclusive breastfeeding",
-"def": "Giving a baby only breast milk, with no water or other food or drink, for the first 6 months."
+"term": "Event",
+"def": "In this course, a stroke, a heart attack, a hospital admission for blood pressure or sugar, a foot ulcer or an amputation. Deaths and moves are recorded in the same way."
 },
 {
 "term": "Fidelity",
@@ -168,16 +176,20 @@
 "def": "Studies done before or during a project to guide what it does, such as a KPC survey or a Barrier Analysis."
 },
 {
+"term": "Handover",
+"def": "Passing the parts of a project that should continue to those who will carry them, such as the health service and the community."
+},
+{
 "term": "Health facility",
 "def": "A clinic, health center or hospital."
 },
 {
-"term": "High-risk household",
-"def": "A household where a death or serious illness is more likely, for example one with a pregnant woman, a newborn or a malnourished child."
+"term": "High blood pressure",
+"def": "Blood pressure that stays at 140 over 90 or more. It usually gives no sign, and can lead to stroke, heart attack and kidney disease. Also called hypertension."
 },
 {
 "term": "Home visit",
-"def": "A planned visit by a CHW or volunteer to a family at home."
+"def": "A planned visit by a Leader Neighbor to a person at home."
 },
 {
 "term": "Household",
@@ -185,103 +197,107 @@
 },
 {
 "term": "Impact",
-"def": "A change in health itself, such as fewer deaths, as distinct from services delivered."
+"def": "A change in health itself, as distinct from services delivered."
 },
 {
 "term": "Indicator",
-"def": "A number, usually a percentage or a rate, that shows how far a program has reached a goal."
+"def": "A number, usually a percentage, that shows how far a program has reached a goal."
 },
 {
-"term": "Infant mortality rate",
-"def": "The number of babies who die before their first birthday for every 1,000 live births."
+"term": "Influencing Group",
+"def": "In a Barrier Analysis, the people who can support a behavior or block it, such as the person who cooks or a faith leader."
 },
 {
 "term": "Job aid",
-"def": "A short printed summary a worker can use on the job."
+"def": "A printed summary a worker can use on the job."
 },
 {
 "term": "KPC survey",
-"def": "A sample survey of knowledge, practices and coverage, usually of mothers of young children."
+"def": "A sample survey of knowledge, practices and coverage. In this course, of adults aged 35 to 79, by independent interviewers."
 },
 {
-"term": "Live birth",
-"def": "A baby born showing any sign of life."
+"term": "Leader Neighbor",
+"def": "In Ghana, a volunteer with a modest stipend, chosen by the adults of her or his own Neighbor Group, who teaches the monthly lesson, visits homes, measures blood pressure, counsels and refers. Generic name: Care Group Volunteer."
 },
 {
-"term": "Maternal death",
-"def": "The death of a woman while pregnant or within 42 days of the end of the pregnancy, from a cause related to the pregnancy or its care."
+"term": "Leader Neighbor Trainer",
+"def": "In Ghana, the community worker who leads one Care Group of about seven Leader Neighbors and goes with them on home visits. Often called the Trainer. Generic name: Care Group Promoter."
 },
 {
-"term": "Maternal mortality ratio",
-"def": "The number of maternal deaths for every 100,000 live births."
-},
-{
-"term": "MCH",
-"def": "Maternal and child health."
+"term": "Linked to care",
+"def": "Said of a person found by the project who has been seen at the clinic and started on treatment."
 },
 {
 "term": "Ministry of Health (MOH)",
-"def": "The government body responsible for health services."
+"def": "The government body responsible for health services. The lessons often say \"the health service\"."
 },
 {
-"term": "Mortality rate",
-"def": "The number of deaths in a group over a period, compared with the size of the group."
+"term": "Modelled estimate",
+"def": "A figure worked out by calculation and not counted, such as the events averted by a fall in blood pressure. It is reported as an estimate, with its range and source."
 },
 {
-"term": "Mortality review",
-"def": "A regular meeting in which staff look at the deaths recorded, their causes and the delays, and decide what to change."
-},
-{
-"term": "MUAC",
-"def": "Mid-upper arm circumference. A measurement around a child's upper arm, used to find children who are dangerously thin."
+"term": "Monthly list",
+"def": "The households a Leader Neighbor visits every month, because someone there is in care or at risk."
 },
 {
 "term": "Neighbor Group",
-"def": "The households that one Care Group Volunteer visits."
+"def": "The households that one Leader Neighbor serves. In Ghana, about 26."
 },
 {
-"term": "Neonatal death",
-"def": "The death of a baby in the first 28 days of life."
-},
-{
-"term": "Non-doer",
+"term": "Non-Doer",
 "def": "In a Barrier Analysis, a person who does not do the behavior being studied."
 },
 {
 "term": "Numerator",
-"def": "The top number in a rate or percentage: the people or events counted."
+"def": "The top number in a percentage: the people counted."
+},
+{
+"term": "Out of stock",
+"def": "Said of a medicine that the clinic or pharmacy does not have. The Register reports it to the Promoter and makes no referral."
 },
 {
 "term": "Positive deviance",
-"def": "The fact that some families do better than their neighbors with the same resources, because of what they do."
+"def": "The fact that some families do better than their neighbors with the same means, because of what they do."
 },
 {
 "term": "Positive Deviance Inquiry",
-"def": "A study that finds such families and learns their practices."
+"def": "A study that finds such families and learns their practices. It was developed for child malnutrition."
 },
 {
-"term": "Pregnancy registry",
-"def": "The list of every known pregnancy in the program area, kept up to date during the project."
+"term": "Priority Group",
+"def": "In a Barrier Analysis, the people who should do the behavior."
 },
 {
 "term": "Promoter",
-"def": "A paid worker who trains and supervises Care Groups. In this course the CHW often has this role."
+"def": "In Ghana, a nurse of the health service who trains and supervises the Trainers, tests blood sugar and manages the link with the clinic. Generic name: nurse supervisor. In the Care Groups manual, \"Promoter\" means the worker who leads Care Groups."
+},
+{
+"term": "Pulse survey",
+"def": "A few short questions asked of people in care, for example about waiting times and how they were treated."
 },
 {
 "term": "QIVC",
-"def": "Quality improvement and verification checklist. A list of steps a supervisor watches for while a worker does a task, scored Yes or No."
+"def": "Quality improvement and verification checklist. A list of steps a supervisor watches for while a worker does a task, each answered Yes or No."
+},
+{
+"term": "Raised reading",
+"def": "A blood pressure reading of 140 over 90 or more. One raised reading is not a diagnosis."
 },
 {
 "term": "Referral",
 "def": "Sending a person to a health facility for care, and following up to see that they arrived and were treated."
 },
 {
-"term": "Respectful maternity care",
-"def": "Care in pregnancy and childbirth that treats the woman with dignity, gives her privacy, and respects her choices and customs."
+"term": "Respectful care",
+"def": "Care that treats a person with dignity, tells the truth in plain words, keeps readings private, and respects the person's choices, time, faith and customs."
 },
 {
-"term": "Retrospective mortality study",
-"def": "Questions asked during the census about children who died in a set period before it, used to estimate the death rate at the start."
+"term": "Review date",
+"def": "The date on which a person on treatment is due back at the clinic."
+},
+{
+"term": "Review interview",
+"def": "A conversation with the family after a death or a serious event, proposed by this course, to learn where the person was lost and what delayed care on the day."
 },
 {
 "term": "Routine home visitation",
@@ -296,24 +312,32 @@
 "def": "A described situation in which the learner must decide what to do."
 },
 {
+"term": "Screening visit",
+"def": "A visit, about three times a year, to a household with nobody in care or at risk, mainly to measure blood pressure again."
+},
+{
+"term": "Self-efficacy",
+"def": "In a Barrier Analysis, a person's belief that he or she is able to do a behavior."
+},
+{
+"term": "Sharps container",
+"def": "A closed box for used lancets and needles."
+},
+{
 "term": "Simple random sampling",
 "def": "Choosing people for a survey by chance from a full list, so that each has the same chance of being chosen."
 },
 {
-"term": "Stillbirth",
-"def": "A baby born with no sign of life."
+"term": "Stroke",
+"def": "Sudden damage to the brain when its blood supply is cut off or a vessel bursts. Signs include a drooping face, a weak arm and unclear speech."
 },
 {
 "term": "Supportive supervision",
-"def": "Supervision that helps a worker improve by observing, praising what is done well, and solving problems together."
+"def": "Supervision that helps a worker improve by observing, naming what is done well, and solving problems together."
 },
 {
-"term": "Traditional birth attendant",
-"def": "A community member, usually an older woman, who helps women give birth and has not had formal clinical training."
-},
-{
-"term": "Under-five mortality rate",
-"def": "The number of children who die before their fifth birthday for every 1,000 live births."
+"term": "Today list",
+"def": "The list in the CMD Register of the people a Leader Neighbor should visit or contact, with the most urgent first."
 },
 {
 "term": "Unit test",
@@ -321,14 +345,10 @@
 },
 {
 "term": "Verbal autopsy",
-"def": "An interview with the family after a death to find the probable cause and the delays in getting care."
+"def": "An interview with the family after a death to find the probable cause and the delays in getting care. This course adapts it as the review interview."
 },
 {
-"term": "Vital events",
-"def": "Pregnancies, births and deaths."
-},
-{
-"term": "Vital events registry",
-"def": "The three lists (pregnancies, births, deaths) that record every vital event in the program area."
+"term": "Warning sign",
+"def": "A sign that a person may be having a stroke, a heart attack or another emergency, and must go to a health facility at once."
 }
 ]

@@ -181,7 +181,7 @@ W: What if a partner wants its name on the project in return for very little? ||
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-BLANK[6.4]: When should the health service first be involved?
+BLANK[6.4]: From which day of a project should the health service be involved?
 ? From the ___ day. = first
 ! The Kenya team's advice: involve the government at every step, from the first day.
 

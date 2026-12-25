@@ -54,7 +54,7 @@ for (const id of ids) for (const role of (id === 'final' ? ['M', 'N', 'T', 'L'] 
   await page.goto(BASEURL + 'index.html#/' + (id === 'final' ? 'final' : 'test/' + id)); await page.reload(); await page.waitForSelector('#q .act', { timeout: 8000 }).catch(() => {});
   let ok = true, note = ''; const boxes = await page.$$('#q .act');
   if (!boxes.length) { ok = false; note += ' no items shown;'; }
-  for (const box of boxes) { const q = (await (await box.$('h3')).innerText()).trim(); const a = bank.find(x => x.q === q); if (!a) { ok = false; note += ` item not found: ${q.slice(0, 40)};`; continue; } await answer(page, box, a, wrong && a.type === 'mcq'); }
+  for (const box of boxes) { const q = (await (await box.$('h3')).innerText()).trim(); const a = bank.find(x => x.q === q && (!x.paths || x.paths.includes(role))) || bank.find(x => x.q === q); if (!a) { ok = false; note += ` item not found: ${q.slice(0, 40)};`; continue; } await answer(page, box, a, wrong && a.type === 'mcq'); }
   await page.waitForTimeout(200);
   const st = await page.evaluate(() => JSON.parse(localStorage.getItem('cbio-cmd-course-v1')));
   const rec = st.tests[id] || {};

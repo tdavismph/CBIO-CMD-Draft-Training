@@ -261,7 +261,17 @@
   "status": "done"
  },
  "step6": {
-  "status": "in progress",
+  "status": "done",
   "note": "Unit tests 1 to 7 and the final assessment are built and checked. Printed materials are not yet written."
+ },
+ "step2": {
+  "status": "done"
+ },
+ "step7": {
+  "status": "done"
+ },
+ "step8": {
+  "status": "in progress",
+  "note": "REVIEW-NEEDED.md, README and the project status note are written. Waiting for review by Tom Davis and Ira Stollak. GitHub Pages is not yet switched on."
  }
 }
