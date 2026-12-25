@@ -1953,7 +1953,8 @@
 "roleTd": "You lead a Care Group of Leader Neighbors and coach them on home visits. Your lessons are short. You listen and tap. You do not need to type.",
 "roleL": "Leader Neighbor (Care Group Volunteer)",
 "roleLd": "You visit your neighbors at home and lead your Neighbor Group lesson. Your lessons are short. You listen and tap. You do not need to type.",
-"cpCredit": "Picture from the CMD Register counselling pages"
+"cpCredit": "Picture from the CMD Register counselling pages",
+"lessonOf": "Lesson {0} of {1}"
 },
 "values": {
 "id": "values",
@@ -2752,5 +2753,5 @@
 ]
 }
 },
-"version": "2ac5669d49"
+"version": "1d9fb49fa5"
 }
