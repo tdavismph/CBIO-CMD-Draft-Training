@@ -1313,7 +1313,11 @@
 "M"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 2305,
+"audio": [],
+"bankModule": 19
 }
 ]
 },
@@ -2476,5 +2480,5 @@
 ]
 }
 },
-"version": "2d47fa82f9"
+"version": "4f20899a6c"
 }

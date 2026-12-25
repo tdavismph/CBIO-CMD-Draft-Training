@@ -389,5 +389,447 @@
 "paths": [
 "M"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "What are the four rules for protecting people's data in this lesson?",
+"why": "Ask and respect the answer. Limit access. Keep records safe. Share figures, and names hardly ever.",
+"opts": [
+{
+"t": "Consent, who may see, storage, and what is shared",
+"ok": true
+},
+{
+"t": "Speed, cost, size, and the kind of tablet",
+"ok": false
+},
+{
+"t": "The census, the survey, the Register and the report",
+"ok": false
+},
+{
+"t": "Plan the work, act, review it, and plan again",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "An adult answers \"No\" at the census. What is recorded?",
+"why": "\"Census only\" allows the questions and measurements now, with no contact afterward. \"No\" records nothing but the name.",
+"opts": [
+{
+"t": "Nothing but the name",
+"ok": true
+},
+{
+"t": "Everything, in case of a change of mind",
+"ok": false
+},
+{
+"t": "The blood pressure only",
+"ok": false
+},
+{
+"t": "The reason, for the leaders to see",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "A man chooses \"group meetings only\" before his first home visit. What follows?",
+"why": "Each adult answers for himself or herself. A warning sign is still acted on at once.",
+"opts": [
+{
+"t": "Home visits stop, and his Leader Neighbor no longer sees his health record",
+"ok": true
+},
+{
+"t": "Home visits go on, as his wife agreed for the household",
+"ok": false
+},
+{
+"t": "His record is passed to his congregation's leader",
+"ok": false
+},
+{
+"t": "He is asked again every week until he agrees",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "Why may a person ask that messages to a phone stay general?",
+"why": "A message that mentions blood pressure can reveal a condition to whoever holds the phone.",
+"opts": [
+{
+"t": "Others may read a shared phone",
+"ok": true
+},
+{
+"t": "General messages cost less to send",
+"ok": false
+},
+{
+"t": "The network requires it",
+"ok": false
+},
+{
+"t": "The person cannot read",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"19.4"
+],
+"q": "What does a Leader Neighbor see in the Register?",
+"why": "Each person sees what she needs for her work.",
+"fields": [
+{
+"pre": "Her own",
+"post": ".",
+"ans": [
+"households | household | houses"
+],
+"why": ""
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "Why does the Leader Neighbor's map not show by colour who has high blood pressure?",
+"why": "The map shows which households are on monthly visits and which are on screening visits, and nothing about conditions.",
+"opts": [
+{
+"t": "A neighbor may glance at the screen",
+"ok": true
+},
+{
+"t": "Colours use too much battery",
+"ok": false
+},
+{
+"t": "The Leader Neighbor does not need to know",
+"ok": false
+},
+{
+"t": "The clinic has forbidden maps",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "Before records of real people are entered into any system, what must the coordinator know?",
+"why": "The Register's own notes set these three conditions.",
+"opts": [
+{
+"t": "Where the data are stored, what the law requires, and whether security was reviewed",
+"ok": true
+},
+{
+"t": "Which make of tablet is used, and what each one costs",
+"ok": false
+},
+{
+"t": "What the funder prefers, and which system it used before",
+"ok": false
+},
+{
+"t": "Nothing more than how to enter a record",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "Who receives the answers a person gave in the independent survey?",
+"why": "People must be able to answer freely about their care.",
+"opts": [
+{
+"t": "None of the field workers or clinic staff. Only results for the whole area are shared",
+"ok": true
+},
+{
+"t": "The person's Leader Neighbor",
+"ok": false
+},
+{
+"t": "The person's Trainer and the clinic",
+"ok": false
+},
+{
+"t": "The leaders of the neighborhood",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Which lines of evidence does this lesson ask a small, short project to set side by side?",
+"why": "Deaths are too few to be a line of evidence at this size.",
+"opts": [
+{
+"t": "Services given, the care cascade, and the change in readings",
+"ok": true
+},
+{
+"t": "The budget, the staff list and the calendar",
+"ok": false
+},
+{
+"t": "Deaths, births and marriages",
+"ok": false
+},
+{
+"t": "The census, the map and the tablets",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Why must the endline survey use the same questions, ages and method as the baseline?",
+"why": "A changed method can produce a difference by itself.",
+"opts": [
+{
+"t": "So that a difference reflects a change in people, not in the measuring",
+"ok": true
+},
+{
+"t": "So that the same people are interviewed twice",
+"ok": false
+},
+{
+"t": "So that the survey costs less",
+"ok": false
+},
+{
+"t": "So that the results can be kept from the district",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "People enter care because a reading was high. What follows for the change in their readings?",
+"why": "A group chosen for high readings reads somewhat lower next time. The survey of a random sample is the fairer test.",
+"opts": [
+{
+"t": "Part of the fall would have happened anyway, since readings vary from day to day",
+"ok": true
+},
+{
+"t": "The fall is entirely due to the medicine",
+"ok": false
+},
+{
+"t": "Their readings cannot fall at all",
+"ok": false
+},
+{
+"t": "The readings should be left out of the report",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "How should the Register's estimate of events averted appear in the final report?",
+"why": "It rests on the fall in readings and on published trials, and inherits their limits.",
+"opts": [
+{
+"t": "As an estimate from a calculation, with its range and source",
+"ok": true
+},
+{
+"t": "As the number of lives the project saved",
+"ok": false
+},
+{
+"t": "As a count of strokes that did not happen",
+"ok": false
+},
+{
+"t": "It should be left out",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "The 2005 manual discusses comparison groups. What does it say about leaving one group without services, in order to compare?",
+"why": "It offers a similar area nearby, other projects, and national figures, each with limits.",
+"opts": [
+{
+"t": "It is not acceptable",
+"ok": true
+},
+{
+"t": "It is the best method, and should be used",
+"ok": false
+},
+{
+"t": "It is required by most funders",
+"ok": false
+},
+{
+"t": "It is acceptable for one year",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "An indicator did not improve. What does the report do?",
+"why": "What did not work teaches as much as what did.",
+"opts": [
+{
+"t": "Reports it, with the likely reason",
+"ok": true
+},
+{
+"t": "Leaves it out",
+"ok": false
+},
+{
+"t": "Changes the baseline figure",
+"ok": false
+},
+{
+"t": "Reports it as a success",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Which sentence follows Dr. Perry's model for stating a result?",
+"why": "Say what you measured, how, and what else could explain it.",
+"opts": [
+{
+"t": "\"The change is consistent with the program's work, and does not prove it was the cause\"",
+"ok": true
+},
+{
+"t": "\"The program caused the whole of this change\"",
+"ok": false
+},
+{
+"t": "\"Nothing can be said about this change\"",
+"ok": false
+},
+{
+"t": "\"The change proves that every project should copy ours\"",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
 }
 ]
