@@ -80,3 +80,82 @@ The Four Helpers: check your numbers; eat well and move more; take your medicine
 
 ## Sustainability (WP)
 Salvation Army corps (congregations) are asked to carry volunteer recognition and health insurance premium support after the demonstration. Corps host support groups, cooking demonstrations and walking groups. Monthly totals only would go to the national health information system (DHIMS2).
+
+## Added from four Ghana documents supplied on 25 December 2026
+
+Sources: **NAR** Project narrative, version 8 (tracked changes accepted). **HD** IGHA internal handover deck, December 2026. **SK** Skills to Be Learned by Each Cadre, draft of 23 November 2026. **QA** Responses to Barbara's questions (from narrative version 8 and the budget workbook of 24 November 2026). Amounts of money and names of people in these documents are not used in the course.
+
+### Goal and setting (NAR, HD)
+- First application of CBIO+ to cardiometabolic disease. The goal: test whether CBIO+ can find undiagnosed high blood pressure and diabetes, link people to treatment at Salvation Army facilities, improve control of blood pressure and blood sugar, and change household diet and activity, at a cost low enough to scale. High blood pressure and diabetes are co-equal targets, handled in the same visits.
+- NAR defines CBIO+ as the Census-Based, Impact-Oriented approach with Care Groups: "the Plus" is Care Groups.
+- Planning estimates in NAR (to be replaced by Ghana STEPS 2023 figures and the project's own baseline): more than 30% of Ghanaian adults have high blood pressure, about 47% among the urban poor; up to about 70% in some urban populations do not know it. Type 2 diabetes about 6 to 9% of adults, about 8% in urban-poor Accra, about half undiagnosed.
+- World figures quoted in HD from WHO fact sheets (2025) and WHO AFRO (2026): 82% of premature deaths from noncommunicable diseases are in low- and middle-income countries; raised blood pressure accounts for 25% of deaths from noncommunicable diseases; in the African Region up to 44% of adults aged 30 to 79 have high blood pressure, fewer than half are diagnosed and fewer than one in five have it controlled. Ghana STEPS Report 2023: noncommunicable diseases cause about 45% of deaths.
+- The gap is not treatment capacity. It is case-finding and sustained behavior change at the household. Medicines are covered by the National Health Insurance Scheme (NHIS); some laboratory tests are not, so the project pays for the confirmatory blood sugar test.
+- A catchment of about 4,550 people is roughly one urban CHPS zone (CHPS: Community-based Health Planning and Services, Ghana's community level of the health service).
+
+### What differs from maternal and child health CBIO+ (HD slide 6)
+- Risk-targeted visits: monthly for households with a patient or an adult at risk; about three a year for the rest, mainly to re-screen. Part of the reason was the small budget and the wish to give Leader Neighbors a stipend.
+- A stipended frontline: the work is heavier and more clinical.
+- Blood is handled by a clinical cadre: finger-prick tests by the Promoters; volunteers do blood pressure, waist and weight.
+- The census is the first of the two blood pressure occasions needed to confirm a new case.
+- Clinic staff use the same Register as the volunteers.
+
+### Roles (NAR 4.1, HD 7 and 8, QA)
+- NAR calls the nurses "CHO / Care Group Promoters" and the Leader Neighbor Trainers "Trainers". The course follows decision 1 (Leader Neighbor Trainer = Care Group Promoter; Promoter = nurse supervisor). This difference is flagged in REVIEW-NEEDED.md.
+- Leader Neighbor: about 11 or 12 patient or at-risk households (15 at most) plus about 15 screening households; target 26 in all. Of the monthly households, about 10 have high blood pressure and about 2 diabetes (QA). A recheck surge is expected in the first two months as cases are found. Receives a tablet, a badge and T-shirt, in-village training, a yearly gift, public recognition and a modest monthly stipend. Chosen from adults aged 35 or older in the Neighbor Group; need not be a patient. Recruited partly through Salvation Army corps, but serves every household regardless of faith.
+- Trainer: a two-week rhythm. In the first week she prepares and teaches the Care Group (about four to six hours). In the alternate week she goes with two to four Leader Neighbors on home visits to observe and coach, so each Leader Neighbor is coached about every other off-week. A little under 20.5 hours a month. Receives a stipend, health insurance premium for herself and family, a tablet and a work kit (raincoat, boots, torch, bag, and a bicycle or a transport allowance).
+- Promoters: salaries are contributed in kind by the health service. Finger-prick tests take most of the time they give to the project.
+- Every Leader Neighbor, Trainer and Promoter has an automated blood pressure monitor. One scale for each Care Group. Six portable height measures for the census pairs.
+- Tablets sync about twice a month through the Trainer's portable router. The Register asks the user to find Wi-Fi or to call when something urgent is unsent.
+
+### Training cascade (QA)
+1. Two SA Ghana staff attend a 10-day Care Group and CBIO+ training at KIKOP in Kenya.
+2. Those staff, with the field coordinator, run a 5-day central training for the 7 Trainers and 2 Promoters.
+3. Trainers train the 48 Leader Neighbors in their own area on the usual Care Group schedule (Lessons A and B, then a little at every meeting).
+CMD-specific pieces: the Register (through the Register Training), the twelve group lessons, and hands-on skills (blood pressure, waist), which are taught in Ghana by local clinical staff.
+
+### Skills by cadre (SK)
+- Leader Neighbor: measure blood pressure (seating, five-minute rest, cuff size, two readings one to two minutes apart, a third if the two differ by more than about 10); recognise warning signs and arrange a same-day referral; follow the referral result the tablet shows and explain a raised reading without naming a diagnosis; measure waist and weight in private; ask about signs of high and low blood sugar and do the foot check; book untested adults for screening; look after the tablet and cuff; follow the steps of the visit in order; ask each question as written, tap the answer given and share only the page that opens; ask about daily medicine, record every reason and counsel on each reason without advising on the drug or dose; agree one or two small commitments and follow them up; keep information private and ask who may stay in the room; teach a flipchart lesson in sequence (game, attendance, story, pictures, activity, barriers, practice, commitments); keep the household list current.
+- Trainer: all of these to the standard needed to teach and correct them; lead the two-weekly Care Group meeting; observe group lessons and home visits with the two QIVCs, score and give feedback; coach two to four Leader Neighbors in the alternate week; check blood pressure technique; review each referral; report to the Promoter monthly; handle absences, equipment faults, and a Leader Neighbor whose own reading is raised.
+- Promoter: finger-prick blood sugar test, infection prevention, sharps disposal; interpret and explain that a raised result needs a second test; repeat raised blood pressure readings; organise screening; manage the referral link and pace new referrals; train the Trainers (Lessons A and B, the practical session, the skills check); supervise the Trainers, including observing them with the QIVC; know the thresholds and the first response to an emergency or low blood sugar; read the Register reports with the Administrator and feed results back to the Care Groups.
+
+### Referral rules as built into the Register (HD slide 9, NAR 4.2 and 4.4)
+| Finding | What the Register does |
+|---|---|
+| Any warning sign, at any blood pressure | Same-day emergency referral; counselling is hidden |
+| Pregnant woman, 140/90 or more on a single reading | Referral (160/110 or more: same day) |
+| Not diagnosed, 140/90 or more on two occasions (the census counts as one) | Paced referral into clinic appointment slots |
+| Not diagnosed, first reading 160/100 or more | Re-check within 7 days |
+| 180/110 or more with no symptoms, not pregnant | Prompt referral, within days |
+| Diagnosed, off treatment or reading still raised | Referral back to the clinic (no second occasion needed) |
+| Off medicine only because the clinic is out of stock | A task for the Promoter, not a referral |
+| Seen at a facility in the last 30 days | No new referral, unless a warning sign |
+| Finger-prick blood sugar raised | Fasting re-test, then laboratory confirmation |
+- Two readings are averaged; if they differ by more than about 10, a third is taken and the last two are averaged (NAR).
+- Pacing: about a third of households are followed up each month in the first three months, so that new patients are spread out and the clinic is not overwhelmed.
+- Review of referrals at each Care Group meeting (QA): the Trainer opens the referral list. Each referral shows its reason, its urgency and the days since it was made. It stays open until clinic staff record the consultation (which closes it and returns the clinic reading, results, diagnosis, medicines and next review date), or until the Trainer or Promoter closes it as declined or seen elsewhere. A Leader Neighbor cannot close a referral. For each open referral the Trainer and Leader Neighbor add a follow-up entry: has the person gone, the reasons for not going, the action agreed (a return visit, a companion from the corps). Emergency and prompt referrals, and any referral open more than 14 days, go on the Leader Neighbor's list until a follow-up is recorded.
+
+### Expected yield: planning estimates, not results (NAR 5, HD 11)
+| Stage | High blood pressure | Diabetes |
+|---|---|---|
+| Adults aged 35 or older | 1,365 | 1,365 |
+| Screened or tested (95%) | 1,297 | 1,297 |
+| Raised or screen-positive | 480 (37% of screened) | about 117 (9%) |
+| Newly identified | 240 (half) | about 59 (half) |
+| Started on treatment and retained to a first follow-up (70%) | 168 | about 41 |
+| Controlled by endline | 92 (55% of treated) | about 21 (50%) |
+Other targets: 70% of people with high blood pressure know their status; 70% take medicine as prescribed; 50% of adults do 150 minutes or more of moderate activity a week (baseline about 34%); adults meeting the "good nutrition" criteria up 20 percentage points.
+
+### "Good nutrition" (NAR 4.5)
+At least five servings of fruit and vegetables a day. Less salt: no salt added at the table, limited seasoning cubes and processed foods, aiming below 5 g a day. No more than one sugary drink a day, ideally none. Whole grains and local staples in place of refined starches where possible. Limited fried, highly processed or fatty foods. Enough water. Moderate portions.
+
+### Partners (NAR 4.6, 4.7; HD)
+- Salvation Army corps (congregations): a pool of volunteers; halls for meetings, training and screening; corps officers convene the opening meetings and endorse the census; corps members accompany referred adults to the clinic ("linkage companions"); corps host support groups, cooking demonstrations, salt-reduction commitments and walking groups; corps may carry volunteer recognition and insurance premiums afterwards. Service stays open to every household regardless of faith, and screening is never tied to church attendance.
+- A Value-Based Care pilot led by the National Health Insurance Authority with PharmAccess and the Christian Health Association of Ghana (CHAG) runs in mission-sector facilities. The project plans to ask CHAG about sharing counselling materials. The Salvation Army's Accra facilities are not part of the pilot.
+- Health information: the project does not need its own DHIMS2 account. Steps: confirm the clinic already reports monthly; agree which community totals the district wants (adults screened, raised readings, referrals made and completed), never individual records; ask whether the clinic uses the WHO NCD eTracker; write data-sharing terms into the district agreement under the Data Protection Act, 2012 (Act 843). Keep the project's own records as a backup.
+- Rules to work within: Nursing and Midwifery Council, Health Facilities Regulatory Agency, Ghana Health Service.
+- In the last three months the Leader Neighbor stipend steps down to a lower rate that local sources could keep paying, to test whether volunteers continue.
+- NAR suggests following blood pressure trends in a similar comparison population to help show causation, if funds allow.
+
+### Open decisions listed in HD (December 2026)
+Census in January or after Eid; whether to add a yearly kidney test and who pays; bicycle or transport allowance for Trainers; tablet model; who carries out the clinical review of content and thresholds; review of the Twi and Hausa drafts; who holds the Administrator and Translator roles. Everything is built and nothing has been field-tested.
