@@ -1,0 +1,2204 @@
+{
+"levels": {
+"1": "Introduction to CBIO+",
+"2": "Implementing CBIO+ for cardiometabolic disease",
+"3": "Add-on modules"
+},
+"modules": [
+{
+"n": 0,
+"title": "Start here: choose your role and add-on modules",
+"short": "Start here",
+"level": 1,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": null,
+"lessons": []
+},
+{
+"n": 1,
+"title": "What CBIO+ is and how it differs from other community health approaches",
+"short": "What CBIO+ is",
+"level": 1,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": null,
+"lessons": [
+{
+"id": "m01-l1",
+"title": "What CBIO is",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": true,
+"slides": 15,
+"words": 2321,
+"audio": [],
+"bankModule": 1
+},
+{
+"id": "m01-l2",
+"title": "What CBIO+ adds: Care Groups and a strong link to the clinic",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m01-l3",
+"title": "How CBIO+ differs from other approaches",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m01-c1",
+"title": "What CBIO+ is",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 2,
+"title": "The evidence for CBIO+, and for community work on high blood pressure and diabetes",
+"short": "The evidence",
+"level": 1,
+"opt": null,
+"paths": [
+"M",
+"N"
+],
+"test": null,
+"lessons": [
+{
+"id": "m02-l1",
+"title": "What CBIO and CBIO+ projects have achieved",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m02-l2",
+"title": "Evidence on high blood pressure and diabetes, and how to judge evidence",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 3,
+"title": "Deciding whether CBIO+ fits your setting, what you need to start, and how to phase it",
+"short": "Fit, needs and phasing",
+"level": 1,
+"opt": null,
+"paths": [
+"M"
+],
+"test": null,
+"lessons": [
+{
+"id": "m03-l1",
+"title": "Does CBIO+ fit your setting?",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m03-l2",
+"title": "What you need to start",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m03-l3",
+"title": "How to phase a CBIO+ project",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 4,
+"title": "Staffing configurations: Promoters, Leader Neighbor Trainers and Leader Neighbors",
+"short": "Staffing",
+"level": 1,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": "ut1",
+"lessons": [
+{
+"id": "m04-l1",
+"title": "Who does what: the roles in a CBIO+ project",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m04-l2",
+"title": "Building a staffing structure for a population",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m04-c1",
+"title": "Your team: who supports you and whom you support",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 5,
+"title": "Budgeting with the CBIO+ Budget Calculator",
+"short": "Budgeting",
+"level": 2,
+"opt": null,
+"paths": [
+"M"
+],
+"test": null,
+"lessons": [
+{
+"id": "m05-l1",
+"title": "What drives the cost of a CBIO+ project",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m05-l2",
+"title": "Three scenarios in the Budget Calculator",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m05-l3",
+"title": "From the calculator to a line-item budget",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+}
+]
+},
+{
+"n": 6,
+"title": "Community entry: trust, first meetings, partnerships, agreements and health committees",
+"short": "Community entry",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": null,
+"lessons": [
+{
+"id": "m06-l1",
+"title": "Building trust before the work begins",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m06-l2",
+"title": "First meetings with community leaders and members",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m06-l3",
+"title": "Working with the health service, partnerships and cost-sharing",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m06-l4",
+"title": "Written agreements and health committees",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m06-c1",
+"title": "Entering a community with respect",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 7,
+"title": "Mapping, household numbering and the census in the CMD Register",
+"short": "Mapping and census",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": "ut2",
+"lessons": [
+{
+"id": "m07-l1",
+"title": "Mapping the project area",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m07-l2",
+"title": "Numbering households",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m07-l3",
+"title": "The census: scope, measurements and the interview",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m07-l4",
+"title": "The census in the CMD Register, checks and updates",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m07-c1",
+"title": "The census and your list of households",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m07-c2",
+"title": "Your Neighbor Group on the map, and a new household",
+"paths": [
+"L"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m07-c3",
+"title": "Your Care Group area, and confirming new households",
+"paths": [
+"T"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 8,
+"title": "The baseline from the census: the care cascade for high blood pressure and diabetes",
+"short": "Baseline",
+"level": 2,
+"opt": null,
+"paths": [
+"M"
+],
+"test": null,
+"lessons": [
+{
+"id": "m08-l1",
+"title": "Why measure at the start: the baseline and the care cascade",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m08-l2",
+"title": "Calculating the baseline measures by hand",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m08-l3",
+"title": "Using the baseline: expected numbers, clinic load and what it can show",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+}
+]
+},
+{
+"n": 9,
+"title": "Choosing the first interventions, setting indicators and writing the implementation plan",
+"short": "Interventions and plan",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N"
+],
+"test": null,
+"lessons": [
+{
+"id": "m09-l1",
+"title": "Choosing the first interventions",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m09-l2",
+"title": "Setting indicators",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m09-l3",
+"title": "Writing the implementation plan",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 10,
+"title": "The KPC survey on the priority behaviors and coverage",
+"short": "KPC survey",
+"level": 2,
+"opt": null,
+"paths": [
+"M"
+],
+"test": "ut3",
+"lessons": [
+{
+"id": "m10-l1",
+"title": "What a KPC survey is and when to do it",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m10-l2",
+"title": "Sampling and the questionnaire",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m10-l3",
+"title": "Planning and budgeting a KPC survey",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m10-l4",
+"title": "Reading KPC results and using them",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+}
+]
+},
+{
+"n": 11,
+"title": "Barrier Analysis on key behaviors",
+"short": "Barrier Analysis",
+"level": 3,
+"opt": "ba",
+"paths": [
+"M",
+"N"
+],
+"test": null,
+"lessons": [
+{
+"id": "m11-l1",
+"title": "What Barrier Analysis is and when to use it",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m11-l2",
+"title": "The behavior statement and the questionnaire",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m11-l3",
+"title": "Interviewing and coding responses",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m11-l4",
+"title": "Finding significant determinants and using the results",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 12,
+"title": "Positive Deviance Inquiry",
+"short": "Positive Deviance Inquiry",
+"level": 3,
+"opt": "pdi",
+"paths": [
+"M"
+],
+"test": null,
+"lessons": [
+{
+"id": "m12-l1",
+"title": "Positive Deviance Inquiry",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 13,
+"title": "The events register and the review of deaths and serious events",
+"short": "Events",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": null,
+"lessons": [
+{
+"id": "m13-l1",
+"title": "The events register: deaths, strokes, heart attacks, moves and pregnancies",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m13-l2",
+"title": "Finding and reporting every event",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m13-l3",
+"title": "Learning from each death or serious event: the review interview",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m13-c1",
+"title": "Reporting an event, a death or a move",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m13-c2",
+"title": "When a family has lost someone",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 14,
+"title": "Routine home visitation: monthly visits, screening visits and priority contact",
+"short": "Home visits",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": "ut4",
+"lessons": [
+{
+"id": "m14-l1",
+"title": "The routine home visit system: monthly visits and screening visits",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m14-l2",
+"title": "Priority contact: raised readings, referrals and missed medicine",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m14-c1",
+"title": "The steps of a home visit",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m14-c2",
+"title": "Warning signs and referral",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m14-c3",
+"title": "Your Today list in the Register",
+"paths": [
+"L"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 15,
+"title": "Setting up and using Care Groups and Neighbor Groups",
+"short": "Care Groups",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": "ut6",
+"lessons": [
+{
+"id": "m15-l1",
+"title": "What a Care Group is, and the Care Group criteria",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l2",
+"title": "Forming Neighbor Groups and Care Groups",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l3",
+"title": "Roles, and what keeps volunteers motivated",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l4",
+"title": "Lesson design, Care Group meetings and Neighbor Group meetings",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l5",
+"title": "Home visits by Leader Neighbors",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l6",
+"title": "Supervision and quality checklists",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l7",
+"title": "Registers and reports",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l8",
+"title": "Sustaining Care Groups",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-c1",
+"title": "What a Care Group is and your part in it",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m15-c2",
+"title": "Leading the Neighbor Group lesson",
+"paths": [
+"L"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m15-c3",
+"title": "Leading the Care Group meeting and coaching your Leader Neighbors",
+"paths": [
+"T"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 16,
+"title": "Working with the clinic: referral, blood sugar screening and medicines",
+"short": "Working with the clinic",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": "ut7",
+"lessons": [
+{
+"id": "m16-l1",
+"title": "High blood pressure and diabetes: the harm they do and where people are lost from care",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-l2",
+"title": "Respectful care for people with long-term conditions",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-l3",
+"title": "Assessing the local clinic and what care costs a family",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-l4",
+"title": "The referral pathway: emergency, prompt and routine referrals",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-l5",
+"title": "Blood sugar screening at group meetings, medicine supply and a plan with the clinic",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-c1",
+"title": "Helping each person reach the clinic and stay in care",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 17,
+"title": "Supervision and quality assurance",
+"short": "Supervision",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N"
+],
+"test": null,
+"lessons": [
+{
+"id": "m17-l1",
+"title": "Supportive supervision",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m17-l2",
+"title": "Quality checklists: scoring and feedback",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 18,
+"title": "Reviewing events and coverage data and changing the approach",
+"short": "Data review",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": null,
+"lessons": [
+{
+"id": "m18-l1",
+"title": "Reviewing deaths and serious events: the review meeting",
+"paths": [
+"M",
+"N"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m18-l2",
+"title": "Reading the care cascade and coverage data and deciding what to change",
+"paths": [
+"M",
+"N"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m18-c1",
+"title": "Using your own numbers",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 19,
+"title": "Sustainability, handover, data protection and the final evaluation",
+"short": "Sustainability",
+"level": 2,
+"opt": null,
+"paths": [
+"M"
+],
+"test": "ut5",
+"lessons": [
+{
+"id": "m19-l1",
+"title": "Sustainability and handover",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m19-l2",
+"title": "Data protection and the final evaluation",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 20,
+"title": "Final assessment and certificate",
+"short": "Final assessment",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"T",
+"L"
+],
+"test": null,
+"lessons": [
+{
+"id": "m20-l1",
+"title": "Final assessment for coordinators, managers and Promoters",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m20-c1",
+"title": "Final check for Leader Neighbor Trainers and Leader Neighbors",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"built": false
+}
+]
+}
+],
+"tests": {
+"ut1": {
+"title": "Level 1 unit test: introduction to CBIO+",
+"modules": [
+1,
+2,
+3,
+4
+],
+"built": false
+},
+"ut2": {
+"title": "Unit test: starting up (budget, community entry, mapping and census)",
+"modules": [
+5,
+6,
+7
+],
+"built": false
+},
+"ut3": {
+"title": "Unit test: baseline, priorities and the KPC survey",
+"modules": [
+8,
+9,
+10
+],
+"built": false
+},
+"ut4": {
+"title": "Unit test: events and home visits",
+"modules": [
+13,
+14
+],
+"built": false
+},
+"ut5": {
+"title": "Unit test: quality, data review and sustainability",
+"modules": [
+17,
+18,
+19
+],
+"built": false
+},
+"ut6": {
+"title": "Unit test: Care Groups",
+"modules": [
+15
+],
+"built": false
+},
+"ut7": {
+"title": "Unit test: working with the clinic",
+"modules": [
+16
+],
+"built": false
+}
+},
+"print": [],
+"ui": {
+"appTitle": "CBIO+ course for cardiometabolic disease",
+"draftBanner": "Draft for review. Content has not yet been checked by CBIO-IGH, IGHA or clinical reviewers.",
+"logo1": "CBIO Initiatives for Global Health",
+"logo2": "Impact Global Health Alliance",
+"home": "Home",
+"changeRole": "Change role or modules",
+"glossary": "Glossary",
+"materials": "Printable materials",
+"certificate": "Certificate",
+"practiceNav": "Supervised practice",
+"clipsNav": "Site visit clips",
+"setupTitle": "Start here: choose your role",
+"setupIntro": "This course teaches the CBIO+ approach for projects on cardiometabolic disease (CMD), above all high blood pressure and diabetes. CBIO stands for Census-Based, Impact-Oriented. The examples come from the CMD project planned in Accra, Ghana. Your project may do some things differently. Choose the role that is closest to your work. The course will then show only the lessons for that role. You can change this later.",
+"roleM": "Coordinator or manager",
+"roleMd": "You plan, budget and lead a project. You see every lesson.",
+"roleN": "Promoter (nurse supervisor)",
+"roleNd": "You train and supervise Leader Neighbor Trainers, re-check readings, test blood sugar and work with the clinic.",
+"optTitle": "Which of these does your project use?",
+"optIntro": "These modules are optional. Tick the ones your project uses. The rest of the course does not depend on them.",
+"opt_ba": "Barrier Analysis (4 lessons)",
+"opt_pdi": "Positive Deviance Inquiry (1 lesson)",
+"nameLabel": "Your name, as it should appear on a certificate (optional, kept on this device only)",
+"start": "Start the course",
+"privacy": "Your progress and scores are saved on this device only. Nothing is sent to anyone.",
+"level": "Level {0}",
+"module": "Module {0}",
+"optional": "Optional",
+"notBuilt": "not yet built",
+"lessonsDone": "{0} of {1} lessons passed",
+"continue": "Continue",
+"open": "Open",
+"passed": "Passed",
+"started": "Started",
+"unitTest": "Unit test",
+"takeTest": "Take the test",
+"testLocked": "Pass the lessons of these modules first. You may also open the test now to try it.",
+"valuesTitle": "Optional lesson: the values behind CBIO+",
+"valuesNote": "Not scored. It includes faith content behind a button.",
+"offlineBtn": "Download my lessons to use without a connection",
+"offlineBusy": "Downloading {0} of {1} files",
+"offlineDone": "Ready. Your lessons will now open without a connection on this device.",
+"offlineFail": "The download did not finish. Try again when you have a connection.",
+"reset": "Erase my progress on this device",
+"resetAsk": "Erase all progress and scores on this device?",
+"sec_intro": "Introduction",
+"sec_try": "Try it first",
+"sec_teach": "Lesson",
+"sec_practice": "Practice",
+"sec_whatif": "What if?",
+"sec_check": "Knowledge check",
+"sec_jobaid": "Job aid",
+"sec_faith": "Faith content",
+"back": "Back",
+"next": "Next",
+"finish": "Finish the lesson",
+"close": "Close",
+"play": "Play",
+"pause": "Pause",
+"replay": "Play again",
+"listenDevice": "Listen (device voice)",
+"noAudio": "No recorded narration yet for this slide. Read the text below.",
+"subsOn": "Show the words",
+"subsOff": "Hide the words",
+"illustration": "Illustration",
+"slideOf": "Slide {0} of {1}",
+"dirMCQ": "Choose one answer. A right answer earns 3 points on the first try, 2 on the second and 1 on the third.",
+"dirMCQ1": "Choose one answer. You have one try.",
+"dirOrder": "Put the steps in order. Drag a step, or use the arrows. Then press Check. You have four passes.",
+"dirMatch": "Tap an item on the left, then tap its match on the right.",
+"dirSort": "Put each item in the right group. Drag it, or tap the item and then tap the group. Then press Check.",
+"dirCalc": "Work out each answer and type it in. Then press Check. You have three tries.",
+"dirScen": "Choose what you would do. If a choice does not work out, go back and try another.",
+"dirAssign": "Write your answer. Then compare it with the model answer and tick what your answer contains.",
+"dirFlip": "Decide your answer, then tap the card to check.",
+"dirPoll": "Choose the answer that fits you today.",
+"check": "Check",
+"correct": "Correct. +{0}",
+"notRight": "Not right. Tries left: {0}",
+"noPoints": "No points. The right answer is shown in red.",
+"pointsWorth": "Worth up to {0}",
+"scoreOf": "Score: {0} of {1}",
+"up": "Move up",
+"down": "Move down",
+"inPlace": "{0} of {1} in the right place. Passes left: {2}",
+"orderRight": "Correct order. +{0}",
+"allMatched": "All matched.",
+"placeAll": "Place every item in a group first.",
+"sortRes": "{0} of {1} in the right group.",
+"sortFinal": "The right groups are now shown. Items you did not place correctly are in red.",
+"goBack": "Go back one step",
+"startAgain": "Start again",
+"whatDo": "What do you do?",
+"writeMore": "Write at least {0} words first.",
+"compare": "Compare with the model answer",
+"modelAnswer": "Model answer",
+"rubricTitle": "Tick each point your answer contains",
+"iGot": "I got it",
+"iMissed": "I missed it",
+"yourNext": "Your next step",
+"checkIntro": "You pass with {0}% or more. If you do not pass, you can try again with different questions.",
+"checkResult": "Your score: {0} of {1} points ({2}%).",
+"checkPass": "You passed this lesson.",
+"checkFail": "You have not passed yet. Review the lesson, then try again. The questions will be different.",
+"tryAgain": "Try again with different questions",
+"answerAll": "Answer every question to see your score.",
+"jobaidOpen": "Open the job aid for this module",
+"studyOpen": "Open the team study guide for this module",
+"seeFaith": "See Faith content",
+"faithNote": "This part is optional and is never scored.",
+"lessonDone": "Lesson complete",
+"lessonDoneTxt": "Your result is saved on this device.",
+"backHome": "Back to the course",
+"nextLesson": "Next lesson",
+"sourcesTitle": "Source notes for this lesson",
+"sources": "Sources",
+"unverified": "Statements marked [UNVERIFIED], for review",
+"testIntro": "This test is a set of situations. For each one, choose what you would do. You have one try for each. You pass with {0}% or more.",
+"testResult": "Your score: {0} of {1} points ({2}%).",
+"testPass": "You passed this test.",
+"testFail": "You have not passed yet. You can try again. Some situations will be different.",
+"finalTitle": "Final assessment",
+"finalIntro": "The final assessment draws questions from every module in your path. You have one try for each question. You pass with {0}% or more.",
+"startFinal": "Start the final assessment",
+"certTitle": "Your certificate",
+"certIntro": "A certificate is made on this device as a PDF. Every certificate in this version is marked DRAFT.",
+"certNone": "You have not yet met the requirements for a certificate.",
+"cert1": "Introduction to CBIO+",
+"cert2": "CBIO+ Practitioner, level one (knowledge and decisions shown online)",
+"cert3": "CBIO+ Practitioner, level two (with supervised practice)",
+"certNeed1": "Needs: every Level 1 lesson in your path passed, and the Level 1 unit test passed.",
+"certNeed2": "Needs: every core lesson and unit test in your path passed, and the final assessment passed.",
+"certNeed3": "Needs: level one, and each supervised practice checklist for your role entered at 80% or more.",
+"certGet": "Download the PDF",
+"certName": "Name on the certificate",
+"certLine": "has completed",
+"certPath": "Role path: {0}",
+"certAdd": "Add-on modules completed: {0}",
+"certNoAdd": "none",
+"certDate": "Date: {0}",
+"certDraft": "DRAFT",
+"certFoot": "Produced in the learner's browser. Not recorded or verified. Draft course, not yet reviewed.",
+"certOrg": "CBIO Initiatives for Global Health and Impact Global Health Alliance",
+"glossaryIntro": "Every term used in the course, with a plain definition.",
+"search": "Search",
+"materialsIntro": "Pages to print: a two-page job aid and a two-page team study guide for each module, six role-play kits, and the supervisor checklists.",
+"kind_jobaid": "Job aids",
+"kind_study": "Team study guides",
+"kind_roleplay": "Role-play kits",
+"kind_checklists": "Supervisor checklists",
+"kind_storyboard": "Clip storyboards",
+"kind_other": "Other pages",
+"practiceIntro": "For the level-two certificate, a supervisor watches you do each task and scores a checklist. Enter each result here. It is kept on this device only.",
+"practiceScore": "Score (%)",
+"practiceBy": "Supervisor's name",
+"practiceDate": "Date observed",
+"save": "Save",
+"saved": "Saved on this device",
+"clipsIntro": "Short illustrated clips of activities you can observe in a CBIO+ project. Each clip stops two or three times for a question.",
+"clipNotBuilt": "This clip is not built yet. Its storyboard is in the printable materials.",
+"answerToGoOn": "Answer to continue",
+"clipEnd": "End of the clip.",
+"loading": "Loading",
+"loadFail": "This page could not be loaded. Check your connection and try again.",
+"listenQ": "Listen",
+"dirBlank": "Type the missing word or number from memory. Then press Check. You have three tries for each blank.",
+"dirBlank1": "Type the missing word or number. Then press Check. You have one try.",
+"blankLabel": "Your answer",
+"blankHint": "The answer starts with {0}.",
+"dirBudget": "Move the sliders to change the plan. Bring the cost to the target and keep every quality limit. Then press Check my plan.",
+"budIndexNote": "is the cost of this plan. The example project is 100.",
+"budYearNote": "is the cost of this plan for one year.",
+"budTotalNote": "is the cost of this plan for the whole project.",
+"budAltTotal": "Whole project: {0} over {1} years.",
+"budAltYear": "That is about {0} a year, for {1} years.",
+"budTargetYear": "Target: {0} a year, give or take {1}.",
+"budTargetTotal": "Target: {0} for the whole project, give or take {1}.",
+"budNoteMoney": "This exercise uses the steps and the example prices of the CBIO+ Budget Calculator. Amounts are in US dollars, rounded to the nearest hundred. They are examples. Your own prices will give different results.",
+"budTarget": "Target: {0}, give or take {1}.",
+"budOn": "This plan is on target.",
+"budOver": "This plan is {0} above the target.",
+"budUnder": "This plan is {0} below the target.",
+"budCheck": "Check my plan",
+"budRight": "This plan works. +{0}",
+"budShown": "No points. One plan that works is now shown.",
+"budBroken": "Quality limits broken: {0}. Look for the warning signs in the list.",
+"budTooHigh": "The cost is still above the target.",
+"budTooLow": "The cost is now below the target. You have cut more than you need to.",
+"budNote": "This exercise uses the steps and the example prices of the CBIO+ Budget Calculator. It shows no money. Your own prices will give different results.",
+"bud_pop": "People served",
+"bud_years": "Years of the project",
+"bud_hhPerCHV": "Households for each CHW",
+"bud_commPerCoord": "Communities for each supervisor",
+"bud_womenPerCGV": "Enrolled women for each Care Group Volunteer",
+"bud_cgvPerGroup": "Volunteers in each Care Group",
+"bud_groupsPerProm": "Care Groups for each promoter",
+"bud_careGroups": "Use Care Groups",
+"bud_kpc": "Household surveys at the start and at the end",
+"bud_vitalEvents": "Census and registration of births and deaths",
+"bud_ba": "Formative research",
+"bud_vhc": "Health committee meetings",
+"budCat_staff": "Salaries and stipends",
+"budCat_run": "Community work and running costs",
+"budCat_equip": "Equipment",
+"budCat_setup": "Census and set-up",
+"budCat_me": "Surveys and review",
+"budCat_ta": "Technical support",
+"budCat_cbc": "Birthing centers",
+"budPeople": "People served",
+"budHH": "Households",
+"budComm": "Communities",
+"budCHW": "Community Health Workers",
+"budSup": "Supervisors",
+"budWomen": "Enrolled women",
+"budCGV": "Care Group Volunteers",
+"budGroups": "Care Groups",
+"budProm": "Promoters",
+"budYears": "Years",
+"budVisits": "Scheduled home visits for one CHW each month",
+"budPerSup": "CHWs and promoters for one supervisor",
+"settings": "Settings",
+"setVoice": "The voice",
+"setRate": "Speed of the voice",
+"setSlower": "Slower",
+"setNormal": "Normal",
+"setFaster": "Faster",
+"setSample": "Hear a sample",
+"setSampleStop": "Stop the sample",
+"setRateReset": "Back to normal speed",
+"setAuto": "Start the voice by itself on each new slide",
+"setAutoNote": "When this is off, each slide stays silent until you press Play.",
+"setSubs": "Show the words of the voice under each slide",
+"setLook": "How the course looks",
+"setTheme": "Light or dark",
+"setLight": "Light",
+"setDark": "Dark",
+"setAutoTheme": "Same as this device",
+"setSize": "Size of the text",
+"setSize1": "Normal",
+"setSize2": "Large",
+"setSize3": "Larger",
+"setLang": "Language",
+"setLangNote": "The course is in English only for now. Other languages will be added here.",
+"setSaved": "Your choices are saved on this device only.",
+"setDone": "Done",
+"speedBtn": "Speed {0}",
+"regNav": "Register practice",
+"regTitle": "Practice with the CMD Register",
+"regIntro": "The CBIO Cardiometabolic Disease Register (CMD Register) is the register that this course teaches. It has its own training, the CBIO+ CMD Register Training, with hands-on lessons for each role. In each lesson you read a step on one side of the screen and do it in the Register on the other side, with example data. Do the Register lessons below alongside the course lessons they go with.",
+"regPilot": "The Register is a pilot build, and its rules are drafts for clinical review in Ghana. Use its example data for practice. Do not enter the records of real people.",
+"regNote": "A tick shows a lesson that you have finished in the Register training in this browser. The Register training keeps that record itself. This course only reads it, and sends nothing anywhere.",
+"regOpenTraining": "Open the Register training",
+"regOpenRegister": "Open the Register with example data",
+"regOpenManual": "Open the Register user manual",
+"regPanelTitle": "Practise this in the CMD Register",
+"regPanelText": "These lessons of the Register training go with this lesson. Open the training, choose your role, and do them with the example data.",
+"regDone": "Done",
+"minutes": "{0} min",
+"regGoesWith": "Goes with: {0}",
+"regVideoTitle": "Video: the Register in use",
+"setBuild": "Build up each diagram in time with the voice",
+"regVideoNote": "The video plays from Google Drive and needs a connection.",
+"regVideoOpen": "Open the video in a new tab",
+"regWatch": "Watch the Register video, and see all Register practice",
+"progTitle": "You have passed {0} of {1} lessons",
+"roleT": "Leader Neighbor Trainer (Care Group Promoter)",
+"roleTd": "You lead a Care Group of Leader Neighbors and coach them on home visits. Your lessons are short. You listen and tap. You do not need to type.",
+"roleL": "Leader Neighbor (Care Group Volunteer)",
+"roleLd": "You visit your neighbors at home and lead your Neighbor Group lesson. Your lessons are short. You listen and tap. You do not need to type.",
+"cpCredit": "Picture from the CMD Register counselling pages"
+},
+"checklists": [
+{
+"id": "A",
+"title": "A. Introducing the program at a home (competency 6.8)",
+"roles": [
+"N",
+"T",
+"L"
+]
+},
+{
+"id": "B",
+"title": "B. Measuring blood pressure and waist (competency 14.7)",
+"roles": [
+"N",
+"T",
+"L"
+]
+},
+{
+"id": "C",
+"title": "C. Monthly home visit with the Register (competencies 14.7 and 14.5)",
+"roles": [
+"L",
+"T"
+]
+},
+{
+"id": "D",
+"title": "D. Reporting an event, a death or a move (competency 13.8)",
+"roles": [
+"L",
+"T"
+]
+},
+{
+"id": "E",
+"title": "E. Review interview after a death or serious event (competency 13.7)",
+"roles": [
+"N"
+]
+},
+{
+"id": "F",
+"title": "F. Leading a group lesson (competency 15.12)",
+"roles": [
+"L",
+"T"
+]
+},
+{
+"id": "G",
+"title": "G. Supervision feedback (competency 17.6)",
+"roles": [
+"N",
+"T"
+]
+}
+],
+"register": {
+"about": "Snapshot of the CBIO+ CMD Register Training (tdavismph/CMD-Register-Training, for CMD Register build 0.64), taken on 25 December 2026. The course links to that training; it does not copy it. The map from course lessons to Register lessons was made from the lesson titles and the training's README.",
+"training": "https://tdavismph.github.io/CMD-Register-Training/",
+"register": "https://tdavismph.github.io/cmd-register/",
+"manual": "https://tdavismph.github.io/cmd-register/docs/ghana-workplan.html",
+"key": "cmdtrain1",
+"video": {
+"drive": "10IzcdOiPGgHS4blVOK8Hp4ZPZoJY5KW0",
+"title": "Video: the CMD Register in use",
+"file": "Supplied by the project lead on 25 December 2026, played from Google Drive"
+},
+"roles": {
+"M": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"C",
+"E",
+"K",
+"S"
+],
+"N": [
+"1",
+"2",
+"3",
+"4",
+"C"
+],
+"T": [
+"1",
+"2",
+"3"
+],
+"L": [
+"1",
+"2"
+]
+},
+"parts": {
+"1": [
+"Starting out",
+"Everyone"
+],
+"2": [
+"Home visits and group lessons",
+"Leader Neighbor"
+],
+"3": [
+"Supporting a Care Group",
+"Leader Neighbor Trainer"
+],
+"4": [
+"Screening, quality and reports",
+"Promoter"
+],
+"5": [
+"Setting up and running the project",
+"Administrator"
+],
+"C": [
+"Clinic staff",
+"Clinic staff"
+],
+"E": [
+"Census",
+"Enumerators"
+],
+"K": [
+"The KPC survey",
+"Enumerators"
+],
+"S": [
+"Survey supervision",
+"Survey supervisor"
+],
+"T": [
+"Translating the counselling pages",
+"Translator"
+]
+},
+"lessons": [
+{
+"id": "1.1",
+"part": "1",
+"title": "How this manual works",
+"mins": 5
+},
+{
+"id": "1.2",
+"part": "1",
+"title": "Opening the Register",
+"mins": 5
+},
+{
+"id": "1.3",
+"part": "1",
+"title": "Finding a household and a person",
+"mins": 10
+},
+{
+"id": "2.1",
+"part": "2",
+"title": "The Today list",
+"mins": 5
+},
+{
+"id": "2.2",
+"part": "2",
+"title": "A screening visit from start to finish",
+"mins": 15
+},
+{
+"id": "2.3",
+"part": "2",
+"title": "A raised reading",
+"mins": 10
+},
+{
+"id": "2.4",
+"part": "2",
+"title": "Danger signs and very high readings",
+"mins": 10
+},
+{
+"id": "2.4b",
+"part": "2",
+"title": "Warning signs since the last visit",
+"mins": 12
+},
+{
+"id": "2.4c",
+"part": "2",
+"title": "Asking permission, and when a person wants visits to stop",
+"mins": 15
+},
+{
+"id": "2.4d",
+"part": "2",
+"title": "Where you are when you save a visit",
+"mins": 8
+},
+{
+"id": "2.4e",
+"part": "2",
+"title": "A phone number, and agreeing to messages",
+"mins": 12
+},
+{
+"id": "2.4f",
+"part": "2",
+"title": "My own check",
+"mins": 10
+},
+{
+"id": "2.5",
+"part": "2",
+"title": "Visiting a person on treatment",
+"mins": 20
+},
+{
+"id": "2.6",
+"part": "2",
+"title": "Following up a referral",
+"mins": 10
+},
+{
+"id": "2.7",
+"part": "2",
+"title": "Counselling pages",
+"mins": 10
+},
+{
+"id": "2.8",
+"part": "2",
+"title": "The group lesson",
+"mins": 10
+},
+{
+"id": "2.8a",
+"part": "2",
+"title": "Where the group meets, and the nurse's visit",
+"mins": 10
+},
+{
+"id": "2.9",
+"part": "2",
+"title": "An event, a death or a move",
+"mins": 5
+},
+{
+"id": "2.10",
+"part": "2",
+"title": "The map",
+"mins": 5
+},
+{
+"id": "2.11",
+"part": "2",
+"title": "Adding a new household",
+"mins": 10
+},
+{
+"id": "2.12",
+"part": "2",
+"title": "My results",
+"mins": 5
+},
+{
+"id": "2.13",
+"part": "2",
+"title": "Leader Neighbor check",
+"mins": 10
+},
+{
+"id": "3.1",
+"part": "3",
+"title": "My Care Group page",
+"mins": 5
+},
+{
+"id": "3.2",
+"part": "3",
+"title": "Confirming new households",
+"mins": 5
+},
+{
+"id": "3.3",
+"part": "3",
+"title": "Observing a home visit (QIVC)",
+"mins": 20
+},
+{
+"id": "3.4",
+"part": "3",
+"title": "Observing a group lesson (QIVC)",
+"mins": 10
+},
+{
+"id": "3.5",
+"part": "3",
+"title": "Referrals",
+"mins": 10
+},
+{
+"id": "3.6",
+"part": "3",
+"title": "The household map and Results",
+"mins": 5
+},
+{
+"id": "3.6a",
+"part": "3",
+"title": "Meeting places and the nurse's sessions",
+"mins": 10
+},
+{
+"id": "3.6b",
+"part": "3",
+"title": "A Leader Neighbor's own record",
+"mins": 8
+},
+{
+"id": "3.7",
+"part": "3",
+"title": "Trainer check",
+"mins": 10
+},
+{
+"id": "3.8",
+"part": "3",
+"title": "Messages to send",
+"mins": 15
+},
+{
+"id": "4.1",
+"part": "4",
+"title": "A fingerstick result",
+"mins": 15
+},
+{
+"id": "4.1a",
+"part": "4",
+"title": "A screening session at a group meeting",
+"mins": 15
+},
+{
+"id": "4.2",
+"part": "4",
+"title": "Blood pressure re-checks",
+"mins": 10
+},
+{
+"id": "4.3",
+"part": "4",
+"title": "Quality of work",
+"mins": 10
+},
+{
+"id": "4.4",
+"part": "4",
+"title": "Reports",
+"mins": 15
+},
+{
+"id": "4.5",
+"part": "4",
+"title": "Care Groups compared",
+"mins": 5
+},
+{
+"id": "4.6",
+"part": "4",
+"title": "The census map",
+"mins": 5
+},
+{
+"id": "4.7",
+"part": "4",
+"title": "Medicine out of stock",
+"mins": 10
+},
+{
+"id": "4.8",
+"part": "4",
+"title": "Promoter check",
+"mins": 10
+},
+{
+"id": "5.1",
+"part": "5",
+"title": "Workers, sign-in names and PINs",
+"mins": 10
+},
+{
+"id": "5.2",
+"part": "5",
+"title": "Settings and the programme calendar",
+"mins": 10
+},
+{
+"id": "5.3",
+"part": "5",
+"title": "Census progress",
+"mins": 5
+},
+{
+"id": "5.4",
+"part": "5",
+"title": "The census map area",
+"mins": 10
+},
+{
+"id": "5.5",
+"part": "5",
+"title": "Setting the Neighbor Groups",
+"mins": 15
+},
+{
+"id": "5.6",
+"part": "5",
+"title": "Care Group areas",
+"mins": 10
+},
+{
+"id": "5.7",
+"part": "5",
+"title": "Recording the Leader Neighbors",
+"mins": 10
+},
+{
+"id": "5.8",
+"part": "5",
+"title": "Changes after fixing",
+"mins": 10
+},
+{
+"id": "5.9",
+"part": "5",
+"title": "Administrator check",
+"mins": 10
+},
+{
+"id": "5.10",
+"part": "5",
+"title": "The KPC survey: sample, rounds and results",
+"mins": 15
+},
+{
+"id": "5.11",
+"part": "5",
+"title": "Pulse surveys",
+"mins": 12
+},
+{
+"id": "5.12",
+"part": "5",
+"title": "Phone numbers and messages: the Settings",
+"mins": 8
+},
+{
+"id": "C.0",
+"part": "C",
+"title": "What the community team does",
+"mins": 10
+},
+{
+"id": "C.1",
+"part": "C",
+"title": "A referred patient at the clinic",
+"mins": 15
+},
+{
+"id": "C.2",
+"part": "C",
+"title": "The Patients list",
+"mins": 10
+},
+{
+"id": "C.3",
+"part": "C",
+"title": "Referrals, the census map and Reports",
+"mins": 10
+},
+{
+"id": "E.1",
+"part": "E",
+"title": "At the door",
+"mins": 10
+},
+{
+"id": "E.2",
+"part": "E",
+"title": "Interviewing each adult",
+"mins": 20
+},
+{
+"id": "E.3",
+"part": "E",
+"title": "Call-backs, refusals and empty houses",
+"mins": 10
+},
+{
+"id": "E.4",
+"part": "E",
+"title": "The edge of the project area",
+"mins": 6
+},
+{
+"id": "E.5",
+"part": "E",
+"title": "Phone numbers and messages at the census",
+"mins": 6
+},
+{
+"id": "K.1",
+"part": "K",
+"title": "How to treat the person you interview",
+"mins": 15
+},
+{
+"id": "K.2",
+"part": "K",
+"title": "When an answer is not clear",
+"mins": 15
+},
+{
+"id": "K.3",
+"part": "K",
+"title": "Find the mistakes",
+"mins": 15
+},
+{
+"id": "K.4",
+"part": "K",
+"title": "A KPC interview on the Register",
+"mins": 25
+},
+{
+"id": "K.5",
+"part": "K",
+"title": "Looking at the KPC form before an interview",
+"mins": 8
+},
+{
+"id": "S.1",
+"part": "S",
+"title": "What the Survey supervisor does",
+"mins": 10
+},
+{
+"id": "S.2",
+"part": "S",
+"title": "Checking each pair's KPC interviews",
+"mins": 20
+},
+{
+"id": "S.3",
+"part": "S",
+"title": "The questionnaire, on screen and on paper",
+"mins": 6
+},
+{
+"id": "S.4",
+"part": "S",
+"title": "The boundary of the project area",
+"mins": 12
+},
+{
+"id": "T.1",
+"part": "T",
+"title": "Translating the counselling pages",
+"mins": 15
+}
+],
+"map": {
+"m04-l1": [
+"C.0"
+],
+"m04-c1": [
+"1.1",
+"1.2"
+],
+"m07-l1": [
+"4.6",
+"5.4",
+"S.4"
+],
+"m07-l2": [
+"E.1",
+"5.5"
+],
+"m07-l3": [
+"E.1",
+"E.2",
+"E.3",
+"E.4",
+"E.5"
+],
+"m07-l4": [
+"1.2",
+"1.3",
+"5.3",
+"5.4",
+"5.5",
+"5.6",
+"5.7",
+"5.8",
+"3.2",
+"2.11"
+],
+"m07-c1": [
+"1.1",
+"1.2",
+"1.3"
+],
+"m07-c2": [
+"2.10",
+"2.11"
+],
+"m07-c3": [
+"3.1",
+"3.2",
+"3.6"
+],
+"m08-l3": [
+"4.4"
+],
+"m09-l2": [
+"4.4",
+"5.2"
+],
+"m10-l1": [
+"5.10",
+"K.4"
+],
+"m10-l2": [
+"K.1",
+"K.2",
+"K.5",
+"S.3"
+],
+"m10-l3": [
+"S.1",
+"S.2"
+],
+"m10-l4": [
+"K.3",
+"5.10"
+],
+"m13-l1": [
+"2.9"
+],
+"m13-l2": [
+"2.9",
+"2.11",
+"3.2"
+],
+"m13-c1": [
+"2.9"
+],
+"m14-l1": [
+"2.1",
+"2.2",
+"2.5",
+"2.7",
+"2.4c",
+"2.4d",
+"2.4e",
+"2.4f"
+],
+"m14-l2": [
+"2.3",
+"2.4",
+"2.4b",
+"2.6",
+"3.5",
+"4.2"
+],
+"m14-c1": [
+"2.2",
+"2.5",
+"2.7",
+"2.4c"
+],
+"m14-c2": [
+"2.3",
+"2.4",
+"2.4b",
+"2.6"
+],
+"m14-c3": [
+"2.1",
+"2.12",
+"2.4f"
+],
+"m15-l2": [
+"5.5",
+"5.6",
+"5.7",
+"5.8"
+],
+"m15-l4": [
+"2.8",
+"2.8a",
+"3.6a"
+],
+"m15-l5": [
+"2.2",
+"2.5",
+"2.7"
+],
+"m15-l6": [
+"3.3",
+"3.4",
+"4.3"
+],
+"m15-l7": [
+"2.12",
+"3.1",
+"4.4",
+"4.5"
+],
+"m15-c1": [
+"3.1"
+],
+"m15-c2": [
+"2.8",
+"2.8a"
+],
+"m15-c3": [
+"3.1",
+"3.3",
+"3.4",
+"3.6a",
+"3.6b",
+"3.8"
+],
+"m16-l4": [
+"2.6",
+"3.5",
+"C.1",
+"C.2",
+"C.3"
+],
+"m16-l5": [
+"4.1",
+"4.1a",
+"4.7",
+"2.8a",
+"3.6a"
+],
+"m16-c1": [
+"2.6",
+"3.5"
+],
+"m17-l1": [
+"4.3",
+"3.1"
+],
+"m17-l2": [
+"3.3",
+"3.4",
+"4.3"
+],
+"m18-l2": [
+"4.4",
+"4.5",
+"5.11"
+],
+"m18-c1": [
+"2.12",
+"3.6"
+],
+"m19-l2": [
+"5.1",
+"5.12",
+"2.4c"
+],
+"m20-l1": [
+"4.8",
+"5.9"
+],
+"m20-c1": [
+"2.13",
+"3.7"
+]
+}
+},
+"version": "9a099dee71"
+}

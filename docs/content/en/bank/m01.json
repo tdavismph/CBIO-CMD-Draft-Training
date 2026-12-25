@@ -1,0 +1,302 @@
+[
+{
+"type": "blank",
+"comp": [
+"1.1"
+],
+"q": "What does \"census-based\" mean in CBIO?",
+"why": "Census-based means the program involves every household in its area, not only those who come for services and not only a sample.",
+"fields": [
+{
+"pre": "",
+"post": "household in the program area is listed and takes part.",
+"ans": [
+"every",
+"each",
+"all"
+],
+"why": ""
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"1.1"
+],
+"q": "Match each term to its meaning in CBIO.",
+"why": "The name CBIO holds the first two ideas. The three kinds of priority come from Dr. John Wyon: what the local data show, what the community names, and the program's own list, which combines them.",
+"pairs": [
+[
+"Census-based",
+"Every household in the program area is listed and takes part"
+],
+[
+"Impact-oriented",
+"The program checks whether the health of its population has improved"
+],
+[
+"Epidemiological priorities",
+"The most frequent, serious, preventable or treatable conditions in the local population"
+],
+[
+"Community priorities",
+"The problems that community members themselves name"
+],
+[
+"Program priorities",
+"A combination of the other two kinds of priority"
+]
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.1"
+],
+"q": "A program describes itself as \"community-based\". Why might it still not be census-based?",
+"why": "Dr. Perry keeps the word \"census\" because a community-based program does not necessarily include every household and every person.",
+"opts": [
+{
+"t": "It may work in a community without including every household",
+"ok": true
+},
+{
+"t": "It may not have a health facility in the community",
+"ok": false
+},
+{
+"t": "It may be run by the government instead of an organization",
+"ok": false
+},
+{
+"t": "It may use volunteers instead of paid workers",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.3"
+],
+"q": "A community asks for a shorter wait at the clinic. The local data show that many adults have raised blood pressure and do not know it. What should a CBIO program do?",
+"why": "Program priorities are a combination of the epidemiological priorities and the community's priorities.",
+"opts": [
+{
+"t": "Treat both as inputs and set program priorities that combine them",
+"ok": true
+},
+{
+"t": "Work only on blood pressure, because data are more reliable than opinions",
+"ok": false
+},
+{
+"t": "Work only on the wait at the clinic, because the community always decides",
+"ok": false
+},
+{
+"t": "Wait until the two lists agree before starting any work",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.3"
+],
+"q": "Why does a CBIO program collect local data when national health figures already exist?",
+"why": "What is true for a country may not be true for one program area, so priorities are set from local data.",
+"opts": [
+{
+"t": "Epidemiological priorities can differ from one place to another",
+"ok": true
+},
+{
+"t": "National figures are usually wrong",
+"ok": false
+},
+{
+"t": "Donors do not accept national figures",
+"ok": false
+},
+{
+"t": "Local data are cheaper to collect than national data",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"1.2"
+],
+"q": "What is the first step of the CBIO cycle?",
+"why": "Trust comes first. The census, the diagnosis and the plan all depend on the community taking part.",
+"fields": [
+{
+"pre": "The first step is building a relationship of",
+"post": "between the program and the community.",
+"ans": [
+"trust"
+],
+"why": ""
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.2"
+],
+"q": "In the CBIO cycle, what happens after the program has been carried out and monitored for some years?",
+"why": "Health problems change, so the diagnosis is repeated. Lecture 01 gives five to seven years.",
+"opts": [
+{
+"t": "The community diagnosis is repeated and the cycle starts again",
+"ok": true
+},
+{
+"t": "The program ends and the staff move to a new area",
+"ok": false
+},
+{
+"t": "The census is thrown away and a survey replaces it",
+"ok": false
+},
+{
+"t": "The community takes over and data collection stops",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Why is recording strokes and deaths at every home better than a sample survey for counting them in a program area?",
+"why": "Strokes, heart attacks and deaths are rare events, so a sample must be very large. A program in contact with every household can record each one directly.",
+"opts": [
+{
+"t": "A survey needs a very large sample to measure rare events, while home visits can record each event as it happens",
+"ok": true
+},
+{
+"t": "Families refuse to answer a survey team's questions about deaths, but they will always tell a home visitor",
+"ok": false
+},
+{
+"t": "Surveys are not allowed to ask about deaths, so only home visitors can record them",
+"ok": false
+},
+{
+"t": "Home visitors are better trained than survey teams, so the events they record are given the right cause",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Which of these is NOT one of the three things routine home visits do in this lesson?",
+"why": "Home visits build trust, deliver teaching and checks, and find what a clinic cannot see. They work alongside health facilities and do not replace them.",
+"opts": [
+{
+"t": "They replace the need for a health facility",
+"ok": true
+},
+{
+"t": "They build trust between visitors and families",
+"ok": false
+},
+{
+"t": "They bring teaching and checks to the home",
+"ok": false
+},
+{
+"t": "They find new cases and serious events that a clinic cannot see",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.1"
+],
+"q": "What is a care cascade?",
+"why": "A care cascade counts the adults in the population, those measured, those with the condition, those in care and those under control. It shows where people are lost.",
+"opts": [
+{
+"t": "A series of counts, from all adults to those under control, where some people are lost at each step",
+"ok": true
+},
+{
+"t": "A list of the medicines a clinic gives for high blood pressure, in order of strength",
+"ok": false
+},
+{
+"t": "The order in which households are visited in a month, from first to last",
+"ok": false
+},
+{
+"t": "A chain of referrals from the home to the clinic and then to the hospital",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+}
+]

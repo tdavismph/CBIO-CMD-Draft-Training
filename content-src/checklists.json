@@ -1,0 +1,59 @@
+[
+ {
+  "id": "A",
+  "title": "A. Introducing the program at a home (competency 6.8)",
+  "roles": [
+   "N",
+   "T",
+   "L"
+  ]
+ },
+ {
+  "id": "B",
+  "title": "B. Measuring blood pressure and waist (competency 14.7)",
+  "roles": [
+   "N",
+   "T",
+   "L"
+  ]
+ },
+ {
+  "id": "C",
+  "title": "C. Monthly home visit with the Register (competencies 14.7 and 14.5)",
+  "roles": [
+   "L",
+   "T"
+  ]
+ },
+ {
+  "id": "D",
+  "title": "D. Reporting an event, a death or a move (competency 13.8)",
+  "roles": [
+   "L",
+   "T"
+  ]
+ },
+ {
+  "id": "E",
+  "title": "E. Review interview after a death or serious event (competency 13.7)",
+  "roles": [
+   "N"
+  ]
+ },
+ {
+  "id": "F",
+  "title": "F. Leading a group lesson (competency 15.12)",
+  "roles": [
+   "L",
+   "T"
+  ]
+ },
+ {
+  "id": "G",
+  "title": "G. Supervision feedback (competency 17.6)",
+  "roles": [
+   "N",
+   "T"
+  ]
+ }
+]

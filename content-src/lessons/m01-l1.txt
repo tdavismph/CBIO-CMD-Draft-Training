@@ -1,0 +1,236 @@
+comps: 1.1, 1.2, 1.3, 1.5
+source: CBIO Lecture Transcripts, Lecture 01 (Henry Perry), 00:04 to 35:29. This lecture is the source for every teaching slide unless another source is named.
+source: Perry H, Robison N, Chavez D, Taja O, Hilari C, Shanklin D, Wyon J. Attaining health for all through community partnerships: principles of the census-based, impact-oriented (CBIO) approach to primary health care developed in Bolivia, South America. Social Science and Medicine 1999; 48: 1053 to 1067.
+source: Shanklin D, Sillan D. The Census-Based, Impact-Oriented Methodology: A Resource Guide for Equitable and Effective Primary Health Care. Curamericas and the CORE Group, 2005. Chapters 1 to 3.
+source: Ghana hypertension and diabetes demonstration: work plan, February 2027 to July 2028 (draft of 14 December 2026). CMD Register, build 0.64 (targets and the list of warning signs).
+unverified: "Five to seven years" before the community diagnosis is repeated is the figure given in Lecture 01 at 15:30, where the speaker says it comes from the 1999 article. The article's page was not checked.
+unverified: The cycle is shown here as seven steps. Lecture 01 lists the steps in one passage and adds "resources" as a step that the original diagram does not show. The wording of the seven steps is the course's own.
+unverified: Lecture 01 lists measures of community health for maternal and child health programs. The measures given here for a cardiometabolic disease project (share of adults measured, diagnosed, on treatment and controlled; strokes, heart attacks and deaths) are taken from the reports of the CMD Register, not from the lecture. For review.
+unverified: The Ghana project is a plan (work plan of 14 December 2026). It has not yet started, so the lesson describes what is planned, not what has happened.
+
+== intro | Welcome to the course
+V: icon | guide
+* What "census-based" means
+* What "impact-oriented" means
+* Two kinds of priorities
+* The CBIO cycle
+* Why every home is visited
+N: Hello, and welcome to the CBIO+ course for cardiometabolic disease. I am your guide. I will be with you in every lesson.
+This is the first lesson, so there is no earlier lesson to recall. In later lessons I will start with a short reminder of the lesson before.
+CBIO stands for Census-Based, Impact-Oriented. It is a way of running a health program together with a community. CBIO+ is CBIO with additions, which you will meet in the next lesson.
+Cardiometabolic disease, or CMD, means diseases of the heart and blood vessels and related conditions. This course is about the two most common ones: high blood pressure and diabetes.
+The examples in this course come from a project planned in Accra, the capital of Ghana. Ghana is the example. Your project may do some things differently, and that is expected. I will say "in the Ghana project" when a number or a rule belongs to that project and not to CBIO+ itself.
+In this lesson you will learn what the two halves of the name mean. You will learn about two kinds of priorities, and about the steps a CBIO program follows. You will also learn why a CBIO program visits every home.
+Each lesson follows the same order. First you try a problem. Then comes the teaching, then practice, and then a short knowledge check. Let us begin.
+
+== try | Try it first
+V: icon | clinic ; houses
+N: Before I teach anything, try this problem. Use what you already know. A wrong answer here costs you nothing, and you will see why the right answer is right.
+A clinic keeps good records. Last year it treated 400 adults for high blood pressure. The nurse in charge wants to know one thing: what share of all the adults with high blood pressure in the area are being treated? Which piece of information is the clinic missing?
+MCQ[1.1]: The clinic treated 400 adults for high blood pressure last year. To know what share of all adults with high blood pressure in its area are treated, what does the clinic still need?
++ A list of every adult who lives in the area, with a blood pressure reading for each, including those who never came
+- A count of the blood pressure tablets it received from the district
+- The number of adults who came to the clinic for any reason
+- The names of the 400 adults it treated
+! The clinic knows who came. It does not know who did not come. High blood pressure usually has no signs, so many people who have it never come. Only a list of every household and every adult in the area, with a reading for each, can show who was missed. Making that list is the "census" in census-based.
+
+== teach | Two halves of one name
+V: compare | Census-based: Every household is listed, Every household takes part, The program knows who is missed || Impact-oriented: Health is measured in a defined population, The program checks whether health improved, It counts results and not only services
+* Census-based: every household takes part
+* Impact-oriented: the program measures whether health improved
+N: The name has two halves. Take them one at a time.
+"Census-based" means that the program involves every household in its area. A census is a visit to every household to list the people who live there. Dr. Henry Perry, who helped develop CBIO in Bolivia, explains why he keeps this word. A program can call itself "community-based" and still leave some households out. "Census" means every household and every person is included.
+"Impact-oriented" means that the program measures health in a defined population. A defined population is all the people living inside agreed boundaries. The program then checks whether the health of those people has improved. Impact means a change in health itself. Fewer strokes is an impact. So is a larger share of adults whose blood pressure is under control. Impact is different from counting the services a program delivered, such as the number of visits made.
+CBIO began in places where many young children and mothers died, and there the first question was whether fewer were dying. In a cardiometabolic disease project the first questions are about adults. How many of the adults with high blood pressure or diabetes have been found? How many are in care? How many have the condition under control?
+So the name is a short description of the method. Know every household. Measure whether health got better.
+
+== teach | The community as the patient
+V: steps | Examine: the community diagnosis ; Treat: the program plan ; Examine again: has health improved?
+* A long-term partnership of trust
+* Diagnose before you treat
+* Show with evidence whether health improved
+N: What is a CBIO program trying to achieve? Dr. Perry names three overall goals.
+The first is a long-term partnership of trust between the health program and the community. A partnership means the two work together, and each has a say. This is hard for programs paid for from outside, because their funding is often short and aimed at one disease.
+The second goal is better health for the whole community. A community here can be a village of 500 people. It can also be part of a city. The Ghana project plans to work in one urban area of Accra with about 4,550 people.
+The third goal is evidence. The program must be able to show, with good information, whether health has improved or has not improved.
+Dr. Perry compares this work to a doctor treating a patient. In CBIO the patient is the community. A good doctor examines the patient and makes a diagnosis before choosing a treatment. A CBIO program does the same. It makes a community diagnosis, which is a summary of the community's health problems, built from its own data and its people's views. Then it chooses what to do. The treatment can change over time, as the patient's condition changes.
+
+== teach | Ways to measure a community's health
+V: cascade | All adults aged 35 or older ; Blood pressure measured ; Raised or already diagnosed ; In care ; Under control
+* Measure the whole defined population
+* How many adults were measured
+* How many are in care
+* How many have the condition under control
+N: To diagnose a community, a program has to measure its health. Dr. Perry lists measures for programs on the health of mothers and children: deaths, the nutrition of young children, disability, immunization and family planning. He also says that a project on a different health problem chooses different measures, and he gives high blood pressure as his example.
+For high blood pressure, a project can count five things in its defined population. One: how many adults there are. Two: how many have had their blood pressure measured. Three: how many have high blood pressure. Four: how many of those are in care, which means a health worker has confirmed the condition and given treatment. Five: how many have their blood pressure under control.
+Each number is smaller than the one before. The series is called a care cascade. A cascade is a series of steps where some people are lost at each step. A project can make the same count for diabetes.
+A program records these numbers at the beginning. This first measurement is called the baseline. Later measurements are compared with it. Module 8 teaches the baseline.
+A project also records serious events: strokes, heart attacks and deaths. These are the harm that the work is meant to prevent. In one small area over one year they are few, so the cascade shows change sooner.
+The principle is the same in every CBIO project: decide what you will measure, and measure it for the whole defined population.
+
+== teach | Two kinds of priorities
+V: compare | Community priorities: What community members say matters most, Found by asking them, May include needs outside health || Epidemiological priorities: Most frequent, Serious, Readily preventable or treatable, Found from local data
+* Community priorities: what people say matters most
+* Epidemiological priorities: frequent, serious, preventable or treatable
+* A program plans for both
+N: A program cannot do everything. It has to choose. CBIO uses two kinds of priorities to choose.
+Community priorities are the health problems that community members themselves say matter most. The program finds them by asking. It can ask at home visits, in a survey of some households, or in group discussions with women, men, young people or older people. Some programs ask people to vote.
+Epidemiological priorities are found from data. Epidemiology is the study of how often health problems occur in a population and why. Dr. John Wyon, whose work is behind CBIO, gave this definition. Epidemiological priorities are the most frequent, serious, readily preventable or treatable conditions in the local population. Each word matters. A condition is a priority when it is common, when it does real harm, and when something can be done about it.
+High blood pressure fits each word in many places. It is common among adults. It leads to strokes, heart attacks and kidney disease. It can be found with a simple machine and controlled with medicine and daily habits.
+The two lists are often different. People rarely name high blood pressure as their main worry, because it usually has no signs. A community may put the cost of medicines or the wait at the clinic first, while the data point to strokes. The lists can also differ from place to place, so national figures are not enough. A program needs local data.
+The program's own priorities are a mix of both lists.
+
+== teach | The CBIO cycle
+V: cycle | Build trust ; Find both kinds of priorities ; Focus on the highest priorities ; Count the resources ; Write the plan ; Carry out and monitor ; Repeat the diagnosis
+* Seven steps that repeat
+* Trust comes first
+* The diagnosis is repeated after some years
+N: The work of a CBIO program follows a cycle. A cycle is a set of steps that repeats. Here are the steps in order.
+One. Build a relationship of trust between the program and the community.
+Two. Find the epidemiological priorities and the community's priorities. This is the community diagnosis.
+Three. Focus on the highest priority problems.
+Four. Count the resources available. Resources are money, staff, and what the community itself can give, above all its people.
+Five. Write a plan. Dr. Perry calls it a detailed implementation plan.
+Six. Carry out the plan, and monitor. To monitor is to keep checking what is happening. In a cardiometabolic disease project this includes each person's readings, each referral and each serious event.
+Seven. After some years, repeat the community diagnosis. Dr. Perry gives five to seven years. Then the cycle starts again, because the community's health problems will have changed.
+Notice what comes first. Trust comes before the census and before any service. The rest of the cycle depends on it. Module 6 of this course is about how to build it.
+
+== teach | Defining the population
+V: scene | map
+* Agree the boundaries
+* Map who lives where
+* List the residents
+* Find the people at highest risk
+N: To measure the health of a population, a program must first say exactly who is in it. Dr. Perry describes four tasks.
+First, define the boundaries of the area. Second, make a map that shows who lives where. Third, find out who the residents are. This is the census. Fourth, find out who is at high risk. People at high risk are those more likely to die or fall seriously ill. In a cardiometabolic disease project they are adults whose blood pressure or blood sugar is raised, people who have stopped their medicine, and people who have already had a stroke or a heart attack.
+In the Ghana project, the census team plans to visit every household and list everyone. The team measures the blood pressure of each adult aged 35 or older who agrees. So the census itself finds many of the people at high risk.
+This is a lot of work. Dr. Perry says plainly that no program can do it alone. It can be done only together with the community.
+It also gives the program something most health services do not have. A clinic knows the people who walk in. A CBIO program knows every household, including the ones that never come. Later modules teach each task: the map, household numbers and the census in Module 7, and visits to high-risk households in Module 14.
+
+== teach | Visiting every home
+V: scene | visit
+* Builds trust in both directions
+* Brings teaching and checks to the home
+* Finds new cases and serious events
+N: CBIO programs visit every home on a schedule. They do not wait for people to come. This is called routine home visitation.
+When Dr. Perry and his colleagues began this in Bolivia in the early 1980s, many people thought it was laughable, because it needs so many workers. Over forty years its value has been shown again and again, and there are ways to do it without great expense.
+Home visits do three things.
+They build trust. Staff and volunteers come to know the families, and families come to know them. Each learns from the other.
+They carry services to the home. A visitor can teach healthy practices and the warning signs of serious illness. In a cardiometabolic disease project the visitor also measures blood pressure, asks whether medicine is being taken, and refers people to the clinic.
+They find what a clinic cannot see. A visitor who goes from home to home finds the adult whose blood pressure has risen since the last check. She learns who has stopped going to the clinic. She can record every stroke, every heart attack and every death. Dr. Perry explains why this matters. To measure rare events with a survey of only some households, you need a very large number of households. A program that is in contact with every household can simply record each event as it happens.
+Not every home needs the same number of visits. In the Ghana project, a household with a person who has high blood pressure or diabetes, or who is at risk, is visited every month. Every other household is visited about three times a year to check blood pressure again.
+
+== teach | What this gives staff and communities
+V: icon | chw ; family
+* Staff can see whether their work is making a difference
+* Communities get accurate information about their own health
+* The method can take on new health problems
+N: Dr. Perry gives several reasons why he believes in this approach. Three are useful to remember.
+First, it helps local staff. Local data give them a way to decide how to spend their time. The data also let them see whether they are making progress.
+Second, it helps the community. With some technical support from the program, a community gets accurate information about its own health. It can use that information to plan.
+Third, the method can take on new problems. As the priorities of a community change, the same steps apply. Dr. Perry points to high blood pressure in communities where it has become a priority and where deaths of mothers and children are no longer as common as they were. The Ghana project is one application of that idea.
+He also gives a warning that applies to the whole course. Putting ideas into practice is always harder than it sounds. Every setting is different, and a program has to adapt. A project in a village will not look like a project in a crowded part of a city. The principles are what stay the same: every household, measured results, local priorities and partnership.
+
+== practice | Practice: put the cycle in order
+N: Now practise. Put the seven steps of the CBIO cycle in order. You can drag each step, or use the arrows beside it. Then press Check.
+ORDER[1.2]: Put the steps of the CBIO cycle in order, starting with the first.
+1. Build a relationship of trust between the program and the community
+2. Find the epidemiological priorities and the community's priorities
+3. Focus on the highest priority problems
+4. Count the resources available
+5. Write a detailed implementation plan
+6. Carry out the plan and monitor
+7. Repeat the community diagnosis after some years
+! Trust comes first because every later step depends on the community taking part. The plan comes only after the priorities and resources are known. The diagnosis is repeated because health problems change.
+
+== practice | Practice: which kind of priority?
+N: Here is a second practice. Each statement describes a priority. Decide whether it is a community priority or an epidemiological priority. Drag each one to its group, or tap the statement and then tap the group.
+SORT[1.3]: Is each one a community priority or an epidemiological priority?
+@ Community priority | Epidemiological priority
+A: At a community meeting, most people vote for a shorter wait at the clinic.
+A: People tell home visitors that their greatest worry is the cost of medicines.
+A: Older men in a group discussion ask for help with eye problems.
+B: Census readings show that one adult in three aged 35 or older has raised blood pressure.
+B: Clinic records show that stroke was the most common cause of adult deaths last year.
+B: Register reports show that half of the people given medicine have stopped taking it.
+! Community priorities come from what people say. Epidemiological priorities come from local data on which conditions are frequent, serious, and preventable or treatable. A program plans with both lists.
+
+== whatif | What if?
+V: icon | question
+N: Things do not always go as planned in the field. Here are three problems programs meet, with a way to think about each. Open each box to read the answer.
+W: What if the community's priorities and the data point to different problems? || This is common, and it is expected. The program's priorities are a mix of both. Tell the community what the data show, listen to what matters to them, and plan for some of each. A community whose own priorities are ignored has less reason to trust the program.
+W: What if national figures already tell us how common high blood pressure is? || National figures are a useful start. Priorities can differ from place to place, so a CBIO program uses local data to decide. What is true for the country may not be true for your area. The census gives the local figure.
+W: What if leaders say that visiting every home is too much work? || The work is real, and no program can do it alone. It is done with the community, and Module 4 shows how volunteers share it. Explain what visiting every home makes possible: no household is left out, and people who feel well but have raised blood pressure are found before they are harmed.
+
+== check | Knowledge check
+draw: 5
+N: This is the knowledge check for the lesson. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again, and some of the questions will be different.
+BLANK[1.1]: What does "census-based" mean in CBIO?
+? ___ household in the program area is listed and takes part. = every / each / all
+! Census-based means the program involves every household in its area, not only those who come for services and not only a sample.
+
+MATCH[1.1]: Match each term to its meaning in CBIO.
+Census-based => Every household in the program area is listed and takes part
+Impact-oriented => The program checks whether the health of its population has improved
+Epidemiological priorities => The most frequent, serious, preventable or treatable conditions in the local population
+Community priorities => The problems that community members themselves name
+Program priorities => A combination of the other two kinds of priority
+! The name CBIO holds the first two ideas. The three kinds of priority come from Dr. John Wyon: what the local data show, what the community names, and the program's own list, which combines them.
+
+MCQ[1.1]: A program describes itself as "community-based". Why might it still not be census-based?
++ It may work in a community without including every household
+- It may not have a health facility in the community
+- It may be run by the government instead of an organization
+- It may use volunteers instead of paid workers
+! Dr. Perry keeps the word "census" because a community-based program does not necessarily include every household and every person.
+
+MCQ[1.3]: A community asks for a shorter wait at the clinic. The local data show that many adults have raised blood pressure and do not know it. What should a CBIO program do?
++ Treat both as inputs and set program priorities that combine them
+- Work only on blood pressure, because data are more reliable than opinions
+- Work only on the wait at the clinic, because the community always decides
+- Wait until the two lists agree before starting any work
+! Program priorities are a combination of the epidemiological priorities and the community's priorities.
+
+MCQ[1.3]: Why does a CBIO program collect local data when national health figures already exist?
++ Epidemiological priorities can differ from one place to another
+- National figures are usually wrong
+- Donors do not accept national figures
+- Local data are cheaper to collect than national data
+! What is true for a country may not be true for one program area, so priorities are set from local data.
+
+BLANK[1.2]: What is the first step of the CBIO cycle?
+? The first step is building a relationship of ___ between the program and the community. = trust
+! Trust comes first. The census, the diagnosis and the plan all depend on the community taking part.
+
+MCQ[1.2]: In the CBIO cycle, what happens after the program has been carried out and monitored for some years?
++ The community diagnosis is repeated and the cycle starts again
+- The program ends and the staff move to a new area
+- The census is thrown away and a survey replaces it
+- The community takes over and data collection stops
+! Health problems change, so the diagnosis is repeated. Lecture 01 gives five to seven years.
+
+MCQ[1.5]: Why is recording strokes and deaths at every home better than a sample survey for counting them in a program area?
++ A survey needs a very large sample to measure rare events, while home visits can record each event as it happens
+- Families refuse to answer a survey team's questions about deaths, but they will always tell a home visitor
+- Surveys are not allowed to ask about deaths, so only home visitors can record them
+- Home visitors are better trained than survey teams, so the events they record are given the right cause
+! Strokes, heart attacks and deaths are rare events, so a sample must be very large. A program in contact with every household can record each one directly.
+
+MCQ[1.5]: Which of these is NOT one of the three things routine home visits do in this lesson?
++ They replace the need for a health facility
+- They build trust between visitors and families
+- They bring teaching and checks to the home
+- They find new cases and serious events that a clinic cannot see
+! Home visits build trust, deliver teaching and checks, and find what a clinic cannot see. They work alongside health facilities and do not replace them.
+
+MCQ[1.1]: What is a care cascade?
++ A series of counts, from all adults to those under control, where some people are lost at each step
+- A list of the medicines a clinic gives for high blood pressure, in order of strength
+- The order in which households are visited in a month, from first to last
+- A chain of referrals from the home to the clinic and then to the hospital
+! A care cascade counts the adults in the population, those measured, those with the condition, those in care and those under control. It shows where people are lost.
+
+== jobaid | Job aid
+V: icon | book
+N: You have finished the first lesson. The job aid for Module 1 is a two-page summary you can print. It lists the meaning of census-based and impact-oriented, the two kinds of priorities, and the seven steps of the cycle. There is also a study guide for teams who take this module together.
+In the next lesson you will learn what the plus in CBIO+ adds: Care Groups and a strong link to the clinic.

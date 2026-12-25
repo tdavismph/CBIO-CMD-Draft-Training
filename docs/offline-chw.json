@@ -1,0 +1,16 @@
+{
+"version": "9a099dee71",
+"files": [
+"./",
+"index.html",
+"app.css",
+"app.js",
+"budget.js",
+"img/logo-cbioigh.png",
+"img/logo-igha.png",
+"img/logo-cbioigh.jpg",
+"img/logo-igha.jpg",
+"content/en/course.json",
+"content/en/glossary.json"
+]
+}
