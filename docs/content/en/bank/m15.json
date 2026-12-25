@@ -1073,5 +1073,423 @@
 "M",
 "N"
 ]
+},
+{
+"type": "blank",
+"comp": [
+"15.7"
+],
+"q": "About how long does a group lesson take, by the flipcharts' own timing?",
+"why": "The eight steps are timed to fit. A Care Group meeting in Ghana lasts 90 to 120 minutes.",
+"fields": [
+{
+"pre": "About",
+"post": "minutes.",
+"ans": [
+"90 | ninety"
+],
+"why": ""
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What happens in the step called \"attendance and troubleshooting\"?",
+"why": "It shows that the last lesson did not end when the meeting ended.",
+"opts": [
+{
+"t": "The leader notes who came, and asks how the last commitments went and what was hard",
+"ok": true
+},
+{
+"t": "The leader reports her own hours and travel for the month",
+"ok": false
+},
+{
+"t": "The group agrees the price of salt and other goods at the market",
+"ok": false
+},
+{
+"t": "The leader reads out each person's last blood pressure",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What happens in \"practice and coaching\" at the Care Group meeting?",
+"why": "No Leader Neighbor should leave without having taught the lesson once.",
+"opts": [
+{
+"t": "Each Leader Neighbor practises teaching the lesson, and the Trainer coaches",
+"ok": true
+},
+{
+"t": "The Trainer reads the story again, and the Leader Neighbors listen",
+"ok": false
+},
+{
+"t": "Each Leader Neighbor takes a short written test on the lesson",
+"ok": false
+},
+{
+"t": "The Promoter speaks to the group about its results",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "Why does the lesson begin with a game?",
+"why": "The lesson depends on people speaking.",
+"opts": [
+{
+"t": "It helps people relax, so that they speak freely",
+"ok": true
+},
+{
+"t": "It fills the time while late members arrive",
+"ok": false
+},
+{
+"t": "It tests what they remember of the last lesson",
+"ok": false
+},
+{
+"t": "It pleases the leaders, who enjoy the games",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "After the story, what does the leader do first?",
+"why": "Learn what people do now, before telling them anything.",
+"opts": [
+{
+"t": "Asks what people here do now, and listens without correcting",
+"ok": true
+},
+{
+"t": "Asks whether they have memorised the messages",
+"ok": false
+},
+{
+"t": "Names those who did not keep their last commitment",
+"ok": false
+},
+{
+"t": "Explains each picture at length",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "Which step is most often skipped, and most separates a Care Group lesson from a health talk?",
+"why": "Knowing is not doing. The group looks for answers to what makes the behavior hard.",
+"opts": [
+{
+"t": "The discussion of barriers and solutions",
+"ok": true
+},
+{
+"t": "The taking of attendance",
+"ok": false
+},
+{
+"t": "The story",
+"ok": false
+},
+{
+"t": "The game",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "How does the lesson end?",
+"why": "A commitment that a person chooses and says aloud is more often kept.",
+"opts": [
+{
+"t": "Each person says what she will try before the next meeting",
+"ok": true
+},
+{
+"t": "With a short test on what was taught in the lesson",
+"ok": false
+},
+{
+"t": "With the leader asking whether anyone has a question",
+"ok": false
+},
+{
+"t": "With the leader's summary of the lesson and nothing more",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "How does the Neighbor Group meeting differ from the Care Group meeting?",
+"why": "The lesson is the same.",
+"opts": [
+{
+"t": "It has the same steps, and in place of practising to teach, neighbors tell each other the main messages",
+"ok": true
+},
+{
+"t": "It is a different lesson, chosen by the Leader Neighbor, and has only three of the steps",
+"ok": false
+},
+{
+"t": "It has the same steps except the activity and the commitment",
+"ok": false
+},
+{
+"t": "It has the same steps and lasts twice as long, about three hours",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.7"
+],
+"q": "How many monthly lessons do the Neighbor Groups receive in the Ghana project?",
+"why": "Leader Neighbors receive two more of their own before these begin.",
+"fields": [
+{
+"pre": "",
+"post": "lessons, one a month.",
+"ans": [
+"12 | twelve"
+],
+"why": ""
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "Who is invited to the Neighbor Group's monthly lesson in Ghana?",
+"why": "Eleven or twelve people, each with someone from home. Other households are reached by screening visits.",
+"opts": [
+{
+"t": "The people in care in that Neighbor Group, and their family members",
+"ok": true
+},
+{
+"t": "Every adult in all 26 households",
+"ok": false
+},
+{
+"t": "Only people who have had a stroke",
+"ok": false
+},
+{
+"t": "The Leader Neighbors of the whole Care Group",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What happens to a person in care who misses the monthly lesson?",
+"why": "The home visit follows up the lesson.",
+"opts": [
+{
+"t": "The person moves up the Leader Neighbor's home visit list, and hears the main messages at home",
+"ok": true
+},
+{
+"t": "The person is removed from the program",
+"ok": false
+},
+{
+"t": "The person must wait for next month's lesson",
+"ok": false
+},
+{
+"t": "Nothing. Attendance is not noted",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "Where do the lessons of a Care Group program come from?",
+"why": "A short list of behaviors, each built on real barriers.",
+"opts": [
+{
+"t": "From the program's priorities, and from what is known to stop people doing each behavior",
+"ok": true
+},
+{
+"t": "From a general health textbook, taken chapter by chapter in the order in which it is printed",
+"ok": false
+},
+{
+"t": "From whatever each Trainer prefers and knows best, so that she can teach it with confidence",
+"ok": false
+},
+{
+"t": "From the funder's list of messages, which is the same for every program that it supports",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In the activity of the lesson on salt, who measures the salt?",
+"why": "People learn a behavior by doing it.",
+"opts": [
+{
+"t": "A participant, for the people who eat from her own pot",
+"ok": true
+},
+{
+"t": "The Trainer only, while the others watch closely",
+"ok": false
+},
+{
+"t": "The Promoter, who brings the salt",
+"ok": false
+},
+{
+"t": "No one. It is described, and shown in a picture",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is the Activity Leader's task?",
+"why": "One member of the group does this each time.",
+"opts": [
+{
+"t": "To gather the things needed for the lesson's activity before the meeting",
+"ok": true
+},
+{
+"t": "To lead the whole lesson in place of the Leader Neighbor",
+"ok": false
+},
+{
+"t": "To measure blood pressure at the meeting",
+"ok": false
+},
+{
+"t": "To record attendance on the tablet",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
 }
 ]

@@ -1,0 +1,249 @@
+comps: 15.7
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 8 with Handouts 2, 4 and 5 (modules and lessons; the eight parts of a lesson and the time for each; the flip chart; what differs between a Care Group meeting and a neighbor group meeting) and Lesson 10 (the schedule of meetings at each level).
+source: CBIO CMD flipcharts, drafts of November 2026 (tdavismph/cbio-cmd-flipcharts): Lesson B, "How to use the lessons and help people change" (the steps of a group lesson and their cue pictures; the Activity Leader; what helps people change; commitments), Lesson 5, "Less salt, and hidden salt" (the sections and their minutes; the activity of measuring a household's daily salt), and the list of the twelve monthly lessons.
+source: Ghana work plan of 14 December 2026 and project narrative, version 8: one lesson a month; the Care Group meets twice a month for 90 to 120 minutes, first for the month's lesson and second for open referrals and problems; the Leader Neighbor teaches the lesson to the people in care and their families in the first half of the month; the Promoter does the finger-prick tests at that meeting; a person who misses the meeting moves up the home visit list.
+source: CBIO Lecture Transcripts, Lecture 10, 16:25 to 20:35 (Ann Carubo, Kenya: practical lessons) and 35:37 (Henry Perry: volunteers meet every two weeks and learn from one another's successes and failures).
+source: Lessons m11-l4 (bridges and activities) and m14-l1 (the steps of a home visit) of this course.
+unverified: The manual was read through a reading tool, in parts and in paraphrase. The manual lists eight parts beginning with the lesson objectives. The flipcharts for this project begin with the game and count the story and the pictures as two steps. This lesson teaches the flipcharts' eight steps and says where the manual differs.
+unverified: The flipcharts are drafts. Their pictures have not been pre-tested and their content has not had clinical review. The minutes given are those printed in Lesson 5 (90 minutes in all).
+unverified: The table of five signs of a lesson that changes behavior was written for this course.
+unverified: The cases in the practice and the knowledge check are invented.
+
+== intro | Welcome back
+V: icon | guide
+* Twelve lessons, one a month
+* The eight steps of a group lesson
+* The same lesson, taught twice
+* What makes a lesson change behavior
+N: Welcome back. This lesson goes inside the group lesson.
+A group lesson is not a talk. It has eight steps, in a set order, and each step is there for a reason. The same eight steps are used twice: once when the Leader Neighbor Trainer (Care Group Promoter) teaches her Leader Neighbors (Care Group Volunteers), and again when each Leader Neighbor teaches the people in care in her Neighbor Group and their families.
+You will learn the steps and their order, how the twelve lessons are arranged through the year, and what separates a lesson that changes behavior from one that only informs.
+The lessons described here are the flipcharts written for the Ghana project. Another program would write its own, on the same pattern.
+Role-play kit 5, on the Materials page, lets a team rehearse a full lesson.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A Trainer has ninety minutes with her Leader Neighbors. She explains the new lesson carefully for seventy minutes, and answers questions for twenty. What is missing?
+MCQ[15.7]: A Trainer explains the lesson for 70 minutes and answers questions for 20. What is missing?
++ The Leader Neighbors never practised teaching it, and no one discussed what makes the behavior hard
+- Nothing. The lesson was thorough, and the Leader Neighbors had time to ask questions
+- A written test at the end, to show what each Leader Neighbor had understood
+- A longer explanation, since 70 minutes is short for a whole lesson
+! Within two weeks each Leader Neighbor must teach this lesson herself. She needs to have done it once, with coaching.
+
+== teach | Twelve lessons, one a month
+V: steps | Two first lessons for Leader Neighbors only: their work, and how to teach ; Then twelve monthly lessons for the Neighbor Groups ; Each lesson is a flipchart on the tablet ; One lesson a month ; The year ends with family support
+| Months | Lessons |
+| 1 to 4 | Two quiet conditions and the Four Helpers. High blood pressure. Diabetes. Know your numbers |
+| 5 to 9 | Less salt. Less sugar, more water. The healthy plate. Move more. Alcohol, tobacco, stress and sleep |
+| 10 to 12 | Medicine every day and every clinic visit. Low sugar, high sugar and emergencies. Family support |
+* Each lesson names a few behaviors
+* Build each lesson on what stops people
+I: Where the pattern comes from || The eight steps and the flipchart with a story come from the Care Groups manual (TOPS, 2014, Lesson 8) and from the Nurturing Care Group lesson plans. The twelve lessons for high blood pressure and diabetes were drafted for the Ghana project in November 2026. Their pictures have not yet been pre-tested and their content has not yet had clinical review.
+N: The content of a Care Group program is arranged in lessons, and the lessons in modules. In a program for mothers there may be twenty or more lessons, one every two weeks.
+The Ghana project has twelve, one a month for the twelve months of field work. The first four explain the conditions: what high blood pressure and diabetes are, why a person can feel well and still be in danger, and what the numbers mean. The next five are about daily life: salt, sugar, the plate, movement, and alcohol, tobacco, stress and sleep. The last three are about staying in care: medicine every day, what to do in an emergency, and how a family helps.
+One idea runs through all twelve. It is called the Four Helpers: check your numbers, eat well and move more, take your medicine every day, and help each other at home.
+Before the twelve, Leader Neighbors receive two lessons of their own. One is on their work. The other is on how to teach and how to help adults change.
+Each lesson is carried by a flipchart: large pictures with a story. In Ghana the flipchart is on the tablet. One side shows the picture to the group. The other side gives the Leader Neighbor the story, the questions and the messages to read.
+Which lessons? They come from your priorities, set in Module 9, and from the behaviors that go with them. A Care Group curriculum is not a general course in health. And each lesson should be built on what actually stops people, which you learned to study in Module 11. If people add salt because the food tastes flat without it, the lesson is about onion, ginger and pepper. It is not a lecture on arteries.
+
+== teach | The eight steps: opening
+V: steps | 1. Game (5 minutes) ; 2. Attendance and troubleshooting (10 minutes) ; 3. Story and questions about what people do now (10 minutes)
+* A game makes it safe to speak
+* Ask about the last commitments
+* Listen to the answers. Do not correct yet
+N: The flipcharts set out eight steps. A small cue picture marks each one, so that a Leader Neighbor can follow them in order. Together they take about ninety minutes. The first three open the meeting.
+One. The game, five minutes. This is not decoration. People who have laughed together speak more freely afterward, and the lesson depends on their speaking. Each game has a seated form for those who cannot move quickly.
+Two. Attendance and troubleshooting, ten minutes. The Leader Neighbor notes who came, and which family member came with each person. She asks about important events. Then she asks about the last lesson. What did you commit to? Were you able to keep it? What made it hard?
+That question matters more than it seems. It tells everyone that the last lesson was not finished when the meeting ended. Dr. Perry has watched this many times in Care Groups. The volunteers meet, hear what happened to each other, and learn from one another's successes and failures.
+Three. The story and the questions, ten minutes. The Leader Neighbor reads the flipchart story. It is about a family like the families in the room. Then she asks questions. What do people here do? How much salt goes into the pot? She listens and does not correct. The aim is to learn what people do now, before telling them anything.
+The manual's own list begins with a statement of the lesson's objectives, and that is good practice: every lesson is for a behavior, and the person leading it should be able to say which.
+
+== teach | The eight steps: the lesson
+V: steps | 4. The pictures and their messages (about 20 minutes) ; 5. Activity: do the behavior (15 minutes) ; 6. Discuss barriers and solutions (10 minutes)
+* "What do you think these pictures mean?"
+* Practise the behavior with real things
+* "What might prevent your household from doing this?"
+N: The next three steps are the heart of the lesson.
+Four. The pictures, about twenty minutes. Each lesson has two or three pictures after the story. For each, the Leader Neighbor first asks, "What do you think these pictures mean?" She affirms what is right in the answers. Then she reads the messages printed in bold, and explains them. A lesson has only a few messages.
+Five. The activity, fifteen minutes. People do the behavior, with real things, brought from their own homes where possible. In the lesson on salt, one participant puts a level teaspoon of salt in a bowl for each person who eats from her pot. Then she takes out half a teaspoon for each seasoning cube that went into yesterday's food, and half for each salted fish. The group sees what is left. Often it is very little. One member of each group, the Activity Leader, gathers what is needed before the meeting.
+Six. Barriers and solutions, ten minutes. The Leader Neighbor asks what might prevent each household from trying this. People talk in pairs for three minutes, and then share. The food tastes flat. My husband adds salt at the table. The cube is cheaper than fish. The group looks for answers together. Often another person has already solved the same problem.
+This sixth step is the one most often skipped by a person who is short of time. It is also the one that most separates a Care Group lesson from a health talk.
+
+== teach | The eight steps: practice and commitment
+V: steps | 7. Practice and coaching in pairs (10 minutes) ; 8. Request commitments (10 minutes)
+| | In the Care Group meeting | In the Neighbor Group meeting |
+| Who leads | The Trainer | The Leader Neighbor |
+| Who attends | About seven Leader Neighbors | The people in care and their family members |
+| Step 2 | Leader Neighbors report problems with their groups and visits | Neighbors say how their last commitments went |
+| Step 7 | Each Leader Neighbor practises teaching. The Trainer coaches | Neighbors tell each other the main messages |
+| Step 8 | Leader Neighbors commit to try the behavior and to teach it | Neighbors commit to try the behavior, or a first step |
+N: The last two steps turn the lesson into action.
+Seven. Practice and coaching, ten minutes. In the Care Group meeting, every Leader Neighbor practises teaching the lesson. They work in pairs with the flipchart, one as Leader Neighbor and one as neighbor, and then change places. The Trainer walks among them and coaches. No Leader Neighbor should leave without having taught the lesson once.
+Eight. The commitment, ten minutes. Each person says aloud one thing she will do before the next meeting. It can be the whole behavior, or a first step. "I will leave the cube out of the morning porridge." Nobody is pressed. A commitment that a person chooses, and says in front of others, is more often kept. And someone will ask about it next time.
+The same eight steps are used when the Leader Neighbor meets her Neighbor Group. Two things change. In step two, neighbors do not report on teaching. They say how their last commitments went. In step seven, they do not practise teaching. Each tells the main messages to the person beside her, so that everyone has said them once.
+The people invited are those in care and their families: in Ghana, eleven or twelve people in a Neighbor Group, each with someone from home. Each lesson names the family member who most needs to hear it. For the lesson on salt, it is the person who buys and cooks the food.
+The Neighbor Group meeting is never a different lesson.
+
+== teach | The month, and what makes a lesson work
+V: steps | The Promoter goes through the lesson with her Trainers ; First Care Group meeting: the Trainer teaches the lesson ; First half of the month: each Leader Neighbor teaches her Neighbor Group ; Home visits follow up the lesson ; Second Care Group meeting: referrals and problems
+| A lesson that changes behavior | A lesson that only informs |
+| Names one behavior | Covers a whole subject |
+| Asks what people do now | Tells them what they should do |
+| Has people do it | Describes it |
+| Discusses what makes it hard | Assumes knowing is enough |
+| Ends with a commitment | Ends with "any questions?" |
+N: Put the meetings in a row and you have the rhythm of the month.
+The Promoter (nurse supervisor) goes through the new lesson with her Trainers. At the first Care Group meeting of the month, each Trainer teaches it to her Leader Neighbors. In the first half of the month, each Leader Neighbor teaches it to her Neighbor Group. In Ghana the Promoter comes to that meeting to do the finger-prick tests of blood sugar. A person who misses the meeting moves up the Leader Neighbor's list of home visits, and hears the main messages at home.
+The home visits of the month then follow up the lesson, one person at a time. At the second Care Group meeting, the group goes through every open referral and the problems of the month. Then the next month begins with a question: what happened?
+The Care Groups manual recommends a lesson every two weeks. A program for cardiometabolic disease has more to do at each home visit, and Ghana chose one lesson a month. Another program may choose differently.
+What makes a lesson work? Compare two.
+One names a single behavior. The other covers a whole subject.
+One asks what people do now. The other tells them what they should do.
+One has people do the thing. The other describes it.
+One discusses what makes it hard. The other assumes that knowing is enough.
+One ends with each person saying what she will try. The other ends with "any questions?"
+When you review a draft lesson, or observe a meeting, look for these five things.
+
+== practice | Practice: the order of a lesson
+V: icon | question
+N: Put the eight steps of a group lesson in order.
+ORDER[15.7]: Put the eight steps of a group lesson in order.
+1. Game
+2. Attendance and troubleshooting
+3. Story and questions about what people do now
+4. The pictures and their messages
+5. Activity: do the behavior
+6. Discuss barriers and solutions
+7. Practice and coaching in pairs
+8. Request commitments
+! Open, teach, practise, commit. The whole lesson takes about ninety minutes.
+MATCH[15.7]: Match each step to its purpose.
+Game => Makes it easier for people to speak
+Attendance and troubleshooting => Records who came, and asks how the last commitments went
+Discuss barriers and solutions => Finds what would make the behavior hard at home
+Practice and coaching in pairs => Each Leader Neighbor teaches the lesson once before she leaves
+Request commitments => Each person says what she will try
+! Each step is there for a reason. Skipping one weakens the lesson.
+
+== practice | Practice: observing a meeting
+V: scene | caregroup
+N: You are a Promoter. You sit in on a Trainer's Care Group meeting. Choose what you say afterward.
+SCEN[15.7]: After the meeting
+# start: The Trainer took attendance, read the story well, and measured the salt into the bowl herself while the Leader Neighbors watched. She ran short of time, skipped barriers and practice, and closed with "any questions?" The meeting lasted two and a half hours. :: The Trainer :: "It went well, I think. They listened closely. Only the time was a problem."
+> "The story was clear and they were with you. Two things for next time: let one of them measure the salt for her own pot, and keep time for each one to practise teaching. Where could we find twenty minutes?" -> coach
+> "It was fine. Just try to be quicker." -> fine
+# fine (bad): Nothing changes :: At the next meeting the pictures again take an hour. The Leader Neighbors have still never taught the lesson. In their own groups, several of them simply tell people to "eat less salt".
+# coach: She looks at her plan. The pictures took an hour because she explained each one at length. :: The Trainer :: "If I shorten the pictures, they may not understand it all."
+> "Ask what they think each picture means, and let them tell it. That is quicker, and you learn what they already know. Then read only the bold messages. Then they measure, they discuss what is hard at home, they practise in pairs, and each says what she will do." -> good
+> "Then keep the pictures as they are, and drop the game and the attendance." -> drop
+# drop (bad): The wrong steps are cut :: Without troubleshooting, nobody learns that two Leader Neighbors have not been able to hold their group meetings. The meeting is still a talk, only shorter.
+# good (good): A meeting with all eight steps :: At the next meeting the pictures take twenty minutes. Every Leader Neighbor takes part in the activity, names what would be hard at home, teaches the lesson to a partner, and says what she will do. The meeting ends in ninety minutes.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if only half the Leader Neighbors come? || Hold the meeting for those present, and find out why the others did not come. Visit them and teach them the lesson before their own group meets, so that their neighbors still receive it. Attendance below seventy in a hundred is a signal to look for a cause.
+W: What if the Leader Neighbors say their neighbors did not try the last behavior? || That is what step two is for. Ask what stood in the way. Bring the answer to the Promoter. The home visits of the month can return to it, and a later lesson may need to as well.
+W: What if a tablet will not open the flipchart? || The flipcharts are stored on the tablet and work without a connection once they have been opened. If one fails, share a partner's tablet, or teach with real objects and the story told aloud. Do not skip the meeting. Tell the Trainer the same day.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+BLANK[15.7]: About how long does a group lesson take, by the flipcharts' own timing?
+? About ___ minutes. = 90 | ninety
+! The eight steps are timed to fit. A Care Group meeting in Ghana lasts 90 to 120 minutes.
+
+MCQ[15.7]: What happens in the step called "attendance and troubleshooting"?
++ The leader notes who came, and asks how the last commitments went and what was hard
+- The leader reports her own hours and travel for the month
+- The group agrees the price of salt and other goods at the market
+- The leader reads out each person's last blood pressure
+! It shows that the last lesson did not end when the meeting ended.
+
+MCQ[15.7]: What happens in "practice and coaching" at the Care Group meeting?
++ Each Leader Neighbor practises teaching the lesson, and the Trainer coaches
+- The Trainer reads the story again, and the Leader Neighbors listen
+- Each Leader Neighbor takes a short written test on the lesson
+- The Promoter speaks to the group about its results
+! No Leader Neighbor should leave without having taught the lesson once.
+
+MCQ[15.7]: Why does the lesson begin with a game?
++ It helps people relax, so that they speak freely
+- It fills the time while late members arrive
+- It tests what they remember of the last lesson
+- It pleases the leaders, who enjoy the games
+! The lesson depends on people speaking.
+
+MCQ[15.7]: After the story, what does the leader do first?
++ Asks what people here do now, and listens without correcting
+- Asks whether they have memorised the messages
+- Names those who did not keep their last commitment
+- Explains each picture at length
+! Learn what people do now, before telling them anything.
+
+MCQ[15.7]: Which step is most often skipped, and most separates a Care Group lesson from a health talk?
++ The discussion of barriers and solutions
+- The taking of attendance
+- The story
+- The game
+! Knowing is not doing. The group looks for answers to what makes the behavior hard.
+
+MCQ[15.7]: How does the lesson end?
++ Each person says what she will try before the next meeting
+- With a short test on what was taught in the lesson
+- With the leader asking whether anyone has a question
+- With the leader's summary of the lesson and nothing more
+! A commitment that a person chooses and says aloud is more often kept.
+
+MCQ[15.7]: How does the Neighbor Group meeting differ from the Care Group meeting?
++ It has the same steps, and in place of practising to teach, neighbors tell each other the main messages
+- It is a different lesson, chosen by the Leader Neighbor, and has only three of the steps
+- It has the same steps except the activity and the commitment
+- It has the same steps and lasts twice as long, about three hours
+! The lesson is the same.
+
+BLANK[15.7]: How many monthly lessons do the Neighbor Groups receive in the Ghana project?
+? ___ lessons, one a month. = 12 | twelve
+! Leader Neighbors receive two more of their own before these begin.
+
+MCQ[15.7]: Who is invited to the Neighbor Group's monthly lesson in Ghana?
++ The people in care in that Neighbor Group, and their family members
+- Every adult in all 26 households
+- Only people who have had a stroke
+- The Leader Neighbors of the whole Care Group
+! Eleven or twelve people, each with someone from home. Other households are reached by screening visits.
+
+MCQ[15.7]: What happens to a person in care who misses the monthly lesson?
++ The person moves up the Leader Neighbor's home visit list, and hears the main messages at home
+- The person is removed from the program
+- The person must wait for next month's lesson
+- Nothing. Attendance is not noted
+! The home visit follows up the lesson.
+
+MCQ[15.7]: Where do the lessons of a Care Group program come from?
++ From the program's priorities, and from what is known to stop people doing each behavior
+- From a general health textbook, taken chapter by chapter in the order in which it is printed
+- From whatever each Trainer prefers and knows best, so that she can teach it with confidence
+- From the funder's list of messages, which is the same for every program that it supports
+! A short list of behaviors, each built on real barriers.
+
+MCQ[15.7]: In the activity of the lesson on salt, who measures the salt?
++ A participant, for the people who eat from her own pot
+- The Trainer only, while the others watch closely
+- The Promoter, who brings the salt
+- No one. It is described, and shown in a picture
+! People learn a behavior by doing it.
+
+MCQ[15.7]: What is the Activity Leader's task?
++ To gather the things needed for the lesson's activity before the meeting
+- To lead the whole lesson in place of the Leader Neighbor
+- To measure blood pressure at the meeting
+- To record attendance on the tablet
+! One member of the group does this each time.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the eight steps of a group lesson with their times, the list of the twelve lessons, and the five signs of a lesson that changes behavior.
+In the next lesson you will follow the Leader Neighbor to her neighbors' homes.
