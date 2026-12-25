@@ -1,0 +1,819 @@
+{
+"id": "m16-l1",
+"comps": [
+"16.1",
+"16.2"
+],
+"sources": [
+"World Health Organization. Hypertension fact sheet, 25 September 2025 (1.4 billion adults aged 30 to 79 with hypertension in 2024; two-thirds in low- and middle-income countries; 44 percent unaware; untreated hypertension leads to heart disease, stroke and kidney disease), and the news release on the second Global report on hypertension, 23 September 2025 (just over one in five have it under control).",
+"World Health Organization. Diabetes fact sheet, 14 November 2024 (830 million people with diabetes in 2022; 59 percent of adults aged 30 or older with diabetes not taking medication; higher risk of heart attack, stroke and kidney failure; loss of sight; foot ulcers and amputation).",
+"Ettehad D, Emdin CA, Kiran A, and others. Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. Lancet 2016;387:957-967.",
+"CMD Register, build 0.64, and the CMD Register Training, lessons 2.5, 2.6, 3.5, 4.4 and 5.11: the list of reasons for not taking medicine; the list of reasons for not going to the facility; Reports, section 4 \"Staying on treatment\" and section 5 \"Referrals\" (referred, seen, seen in time, seen elsewhere, declined, still open); pulse surveys; the lists of events and of causes of death.",
+"Ghana project narrative, version 8 (planning estimates of how common the two conditions are; medicines covered by the national health insurance). Lessons m08-l1, m13-l3 and m18-l1 of this course."
+],
+"unverified": [
+"The planning estimates for Ghana (more than 30 percent of adults with high blood pressure; type 2 diabetes in about 6 to 9 percent; about half of each not diagnosed) are the narrative's, known to the course through the work plan's summary. They are to be replaced by the Ghana STEPS survey of 2023 and the project's own baseline.",
+"The six places where people are lost from care, and the grouping of reasons under \"at home, on the way, at the clinic\", were arranged for this lesson from the Register's two lists of reasons. The four delays in an emergency are adapted by the course from the delays used in maternal health. For review.",
+"The three accounts in the practice are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"The harm that two quiet conditions do",
+"How much of it treatment prevents",
+"Six places where people are lost from care",
+"Finding the causes where you work"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 16. So far this course has been about the community: finding people, visiting them, teaching and supporting them. This module is about the other half of the work, the clinic.\nA Leader Neighbor (Care Group Volunteer) can find a raised blood pressure. She cannot diagnose or treat it. If the person she refers never arrives, or arrives and finds no medicine, her visit has changed nothing.\nThis first lesson looks at what is at stake. You will see the harm that high blood pressure and diabetes do, how much of it treatment prevents, the places where people are lost between a first reading and a controlled one, and how to find the causes where you work."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Of every ten adults in the world with high blood pressure, about how many have it under control?",
+"why": "Just over one in five, by the World Health Organization's report of 2025. The other eight are not all untreated. Some were never told, some never reached care, some stopped, and some take medicine that is not yet enough.",
+"opts": [
+{
+"t": "About two",
+"ok": true
+},
+{
+"t": "About five",
+"ok": false
+},
+{
+"t": "About seven",
+"ok": false
+},
+{
+"t": "About nine",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nOf every ten adults in the world who have high blood pressure, about how many have it under control?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The harm they do",
+"points": [
+"Years without a sign",
+"Then an event that changes a household in a day",
+"Both conditions together do more harm than either alone"
+],
+"visual": {
+"type": "icon",
+"args": [
+"heart ; warning"
+]
+},
+"table": [
+[
+"Condition",
+"What it damages over years",
+"What the family sees"
+],
+[
+"High blood pressure",
+"Blood vessels of the brain, the heart and the kidneys",
+"A stroke. A heart attack. Heart failure. Kidney failure"
+],
+[
+"Diabetes",
+"Blood vessels, eyes, kidneys and nerves",
+"The same, and also loss of sight, foot ulcers and amputation"
+]
+],
+"nar": "High blood pressure and diabetes have one thing in common above all. For years a person feels well.\nDuring those years, raised pressure is damaging the blood vessels of the brain, the heart and the kidneys. Raised sugar is damaging blood vessels too, and the eyes, the kidneys and the nerves.\nThen comes an event. A stroke. A heart attack. A heart that can no longer pump well. Kidneys that fail. With diabetes there are others: loss of sight, a foot ulcer that does not heal, an amputation.\nThese are the events the Register asks Leader Neighbors to record, as you saw in Module 13: a stroke, a heart attack, a hospital admission, a foot ulcer, an amputation, a death.\nAn event of this kind changes a household in a day. The person who earned may never work again. Someone else leaves work or school to give care. Savings go on hospital bills.\nThe World Health Organization counts 1.4 billion adults aged 30 to 79 with high blood pressure, two-thirds of them in low- and middle-income countries, and about 830 million people with diabetes. Many people have both, and the two together do more harm than either alone."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What treatment prevents",
+"points": [
+"Lower pressure, fewer events",
+"The benefit depends on staying on treatment",
+"It cannot be seen by the person"
+],
+"visual": {
+"type": "bars",
+"args": [
+"Major heart and blood vessel events = 20 ; Deaths from any cause = 13",
+"percent fewer, for each 10 mmHg lower"
+]
+},
+"info": [
+{
+"t": "Where these figures come from",
+"a": "Ettehad D, Emdin CA, Kiran A, and others. Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. Lancet 2016;387:957-967. The review pooled 123 trials with 613,815 participants. For each 10 mmHg fall in the upper (systolic) reading, the relative risk was 0.80 (95 percent confidence interval 0.77 to 0.83) for major cardiovascular events and 0.87 (0.84 to 0.91) for death from any cause. The CMD Register uses these two figures for its modelled events averted."
+}
+],
+"nar": "How much of this harm can be prevented? For high blood pressure the answer is known with unusual confidence.\nA review of 123 trials, with more than six hundred thousand people, found that each fall of 10 in the upper reading brought about 20 percent fewer major events of the heart and blood vessels, and about 13 percent fewer deaths from any cause. The benefit was seen in people who started with higher readings and in those who started with lower ones.\nTwo things follow for a program.\nThe benefit comes from the fall in pressure, and the fall lasts only while the medicine is taken. A person who takes tablets for three months and stops has gained three months.\nAnd the person cannot feel the benefit. A stroke that does not happen is invisible. Nobody wakes up grateful for it. This is why people stop, and why a program must keep showing people their numbers.\nFor diabetes the picture is similar. Keeping the blood sugar and the blood pressure in range, looking after the feet, and having the eyes and kidneys checked delay or prevent the harm."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "How many are reached",
+"points": [
+"The gap is not mainly a lack of medicine",
+"It is people who were never found, and people who were lost"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"10 adults with high blood pressure ; About 6 know it ; Fewer are on treatment ; About 2 are under control"
+]
+},
+"table": [
+[
+"",
+"The world",
+"Planning estimates for Ghana"
+],
+[
+"Adults with high blood pressure",
+"1 in 3 adults aged 30 to 79",
+"More than 3 in 10 adults"
+],
+[
+"Of these, do not know",
+"44 percent",
+"About half or more"
+],
+[
+"Of these, under control",
+"Just over 1 in 5",
+"To be measured at baseline"
+],
+[
+"Adults with diabetes who take no medicine",
+"59 percent of those aged 30 or older",
+"About half are not diagnosed"
+]
+],
+"nar": "Now set the harm beside how many people are reached.\nIn the world, about one adult in three aged 30 to 79 has high blood pressure. Of these, 44 percent do not know it. Just over one in five have it under control.\nFor diabetes, the World Health Organization reports that 59 percent of adults aged 30 or older who have it take no medicine for it.\nThe Ghana project wrote its plan from estimates of the same kind: high blood pressure in more than three adults in ten, diabetes in about six to nine in a hundred, and about half of each not diagnosed. These are planning figures. The baseline of Module 8 replaces them with the project's own.\nThe medicines for both conditions are old, cheap and effective. In Ghana they are covered by the national health insurance for people whose card is active.\nSo the gap is not mainly a lack of treatment. It is people who were never found, and people who were found and then lost. Finding them is the work of the census and the home visits. This module is about not losing them."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Six places where people are lost",
+"visual": {
+"type": "steps",
+"args": [
+"1. Never measured ; 2. Measured once, never confirmed ; 3. Referred, never arrived ; 4. Seen, not started on treatment ; 5. Started, then stopped ; 6. On treatment, not controlled"
+]
+},
+"table": [
+[
+"Where the person is lost",
+"Who can act"
+],
+[
+"Never measured",
+"The census and the Leader Neighbor's screening visits"
+],
+[
+"Measured once, never confirmed",
+"The Leader Neighbor or the Promoter, with a second reading"
+],
+[
+"Referred, never arrived",
+"Leader Neighbor, Trainer, a companion, the family"
+],
+[
+"Seen, not started on treatment",
+"The clinic"
+],
+[
+"Started, then stopped",
+"Leader Neighbor, the family, the clinic's supply of medicine"
+],
+[
+"On treatment, not controlled",
+"The clinician, at review"
+]
+],
+"nar": "Between a first raised reading and a controlled blood pressure there are six places where a person can be lost.\nOne. Never measured. The person was away at the census, or refused, or is younger than 35.\nTwo. Measured once and never confirmed. One raised reading is not a diagnosis. If nobody comes back for a second reading, nothing follows.\nThree. Referred, and never arrived. The slip is in a drawer. The clinic is far, the card has lapsed, or the person feels well.\nFour. Seen at the clinic, and not started on treatment. The person waited four hours and left. The test was not done. The clinician was not there.\nFive. Started, then stopped. The tablets ran out. The clinic had none. The person felt well, or felt worse on the medicine.\nSix. On treatment, and still not controlled. The dose needs changing, and nobody has reviewed it.\nYou met these as numbers in Module 8, where they were called the care cascade. Here they are people.\nLook at the right-hand column of the table. The community team can act on four of the six. Two belong to the clinic. A program that works only in the community will find people and then lose them at the clinic's door.\nThat is the reason for the design you have been learning. The Promoter (nurse supervisor) is a nurse of the health service. The clinic records in the same Register. And every referral stays open until the clinic says the person came."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Why people are lost",
+"points": [
+"Ask, and record the reason",
+"\"Feels well\" is the most natural reason of all",
+"Some reasons are the clinic's to remove"
+],
+"visual": {
+"type": "compare",
+"args": [
+"At home: Feels well; Fear of the result; A family member does not agree; Prefers herbs or prayer; Forgot, or did not understand",
+"",
+"On the way and at the clinic: Cost of the visit, tests or medicines; Transport or distance; No time; Insurance card not active; Long waits or poor treatment; The medicine was not in stock"
+]
+},
+"nar": "Why are people lost? The Register carries two lists of reasons, and a Leader Neighbor ticks the ones a person gives.\nThe first list is for a referred person who has not gone. The cost of the visit, the tests or the medicines. Transport or distance. No time, because of work or caring for others. Feels well. Fear of the result or of the facility. The insurance card is not active. Prefers herbs or prayer. Long waits or poor treatment at the facility. A family member does not agree. Forgot, or did not understand the referral.\nThe second list is for a person who is not taking medicine every day. I forget. I feel well, or my reading was normal. It makes me feel unwell. I could not pay for it. The facility or pharmacy did not have it. Too many medicines, or not sure when to take each. I use herbs or prayer instead.\nThree things stand out.\n\"Feels well\" is on both lists. It is the most natural reason of all. In most illnesses, feeling well means being well. Here it does not, and that has to be explained again and again.\nMany reasons are not about knowledge. A person who knows exactly why the medicine matters still cannot take a tablet that the clinic did not have.\nAnd several reasons are the clinic's to remove, not the family's: long waits, poor treatment, medicine out of stock. The next lessons take these up."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "When minutes matter",
+"points": [
+"Most of the time is lost at home",
+"A plan made in calm days saves hours"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Delay 1: recognising the warning sign ; Delay 2: deciding to go ; Delay 3: reaching the facility ; Delay 4: receiving care there"
+]
+},
+"nar": "The six places describe a slow loss, over months. There is also a fast one.\nWhen a stroke or a heart attack begins, the harm grows by the hour. Programs for mothers have long described the time lost in an emergency as a set of delays. The same delays apply here.\nThe first is recognising the sign. A drooping face or a weak arm is taken for tiredness. The family waits to see whether it passes.\nThe second is deciding to go. Who decides? Is that person at home? Is there money?\nThe third is reaching the facility. Which one? By what transport, at night?\nThe fourth is receiving care on arrival.\nYou saw in Module 13 that most of the time is lost at home, in the first two delays. This is why every visit begins with the warning signs, why families are taught them, and why a household makes its emergency plan in calmer days: which facility, what transport, who goes, whose money.\nThe fourth delay belongs to the health service. A project can learn about it from the people it refers, and can take what it learns to those in charge."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Finding the local causes",
+"points": [
+"Your own figures first",
+"National figures where yours are few",
+"Findings are for a conversation, not for blame"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Read the referrals report: referred, seen, seen in time, declined, still open ; Read the reasons people give ; Ask one question of everyone in care ; Review each death and serious event ; Take the findings to the clinic"
+]
+},
+"nar": "World figures tell you that people are lost. They do not tell you where your own program is losing them. For that you have four sources.\nThe referrals report. For emergency, prompt and routine referrals, the Register shows how many were made, how many were seen at the facility, how many were seen in time, how many were seen elsewhere, how many declined, and how many are still open. Seen in time means within one day for an emergency, seven days for a prompt referral, and fourteen for a routine one.\nThe reasons. The same report adds up the reasons people gave for not going. Another section adds up the reasons for not taking medicine, and counts the reports of medicine out of stock.\nA single question. The Administrator can put one question to everyone in care for a few weeks, through the home visits. How long did you wait at the clinic the last time you went? Did you get all of your medicine? This is called a pulse survey.\nThe reviews. Each death and each serious event is reviewed, as in Modules 13 and 18. One careful account of a stroke can show all four delays.\nIn a small project the numbers will be few. Three strokes in a year cannot show a pattern. Set them beside district and national figures, and read each account for what it shows.\nThen take what you find to the clinic, as a matter for a shared conversation and not for blame. Lesson 5 of this module shows how."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: where is the reason?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"16.2"
+],
+"q": "Sort each reason: mainly with the person and family, or mainly with the health service?",
+"why": "The first group needs explaining, listening and the family's support. The second needs a change at the clinic. A program must work on both.",
+"cats": [
+"Mainly with the person and family",
+"Mainly with the health service"
+],
+"items": [
+[
+"\"I feel well, so I do not need the clinic\"",
+0
+],
+[
+"\"My husband says the herbs are enough\"",
+0
+],
+[
+"\"I was afraid of what they would find\"",
+0
+],
+[
+"\"The pharmacy had none of my tablets\"",
+1
+],
+[
+"\"I waited five hours and was not seen\"",
+1
+],
+[
+"\"The nurse shouted at me for coming late\"",
+1
+]
+]
+},
+{
+"type": "match",
+"comp": [
+"16.2"
+],
+"q": "Match each person to the place where he or she is being lost.",
+"why": "Each place has its own remedy, and its own person who can act.",
+"pairs": [
+[
+"A man whose first reading was raised, and who has not been visited since",
+"Measured once, never confirmed"
+],
+[
+"A woman referred three weeks ago who has not gone",
+"Referred, never arrived"
+],
+[
+"A man who took tablets for two months and stopped when they ran out",
+"Started, then stopped"
+],
+[
+"A woman who takes her tablets daily and still reads 162 over 100",
+"On treatment, not controlled"
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each reason by where it lies."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: three accounts",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A man of 63 was found slumped and unable to speak at six in the evening. The family thought he was tired and put him to bed. In the morning he could not move his right side, and they took him to hospital. Which delay cost the most time?",
+"why": "Twelve hours passed at home before anyone decided to go. Teaching families the warning signs is aimed at this delay.",
+"opts": [
+{
+"t": "Recognising the warning sign",
+"ok": true
+},
+{
+"t": "Reaching the facility",
+"ok": false
+},
+{
+"t": "Receiving care at the facility",
+"ok": false
+},
+{
+"t": "No time was lost",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A woman was referred after two raised readings. She went to the clinic twice. Both times she waited most of the day and left unseen, because she had to open her stall. Where was she lost, and who can act?",
+"why": "She did everything asked of her. Another visit from the Leader Neighbor will not help. The clinic's hours or its queue must change.",
+"opts": [
+{
+"t": "At the clinic, before treatment began. The Promoter and those in charge of the clinic can act",
+"ok": true
+},
+{
+"t": "At home. She did not understand the referral",
+"ok": false
+},
+{
+"t": "On the way. She had no transport",
+"ok": false
+},
+{
+"t": "Nowhere. She chose not to be treated",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "A man says: \"I took the tablets for three months and my pressure came down to normal. So I am cured, and I stopped.\" What should he understand?",
+"why": "High blood pressure is controlled, not cured. A Leader Neighbor explains this. She does not advise on the medicine itself, and she refers him back to the clinic.",
+"opts": [
+{
+"t": "The medicine lowers the pressure only while it is taken. The benefit ends when it stops",
+"ok": true
+},
+{
+"t": "He is right. Three months is a full course",
+"ok": false
+},
+{
+"t": "He should take them one month in every three",
+"ok": false
+},
+{
+"t": "He should take them only when he has a headache",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"nar": "Read each account and choose the best answer."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if our referrals report shows that most people referred are never seen?",
+"a": "Read the reasons recorded, by Care Group. If one reason leads, such as a lapsed insurance card or long waits, work on that reason with the clinic and the community leaders. If the reasons are spread, look at how referrals are explained, and whether anyone goes with the person."
+},
+{
+"q": "What if there have been too few strokes and deaths to show any pattern?",
+"a": "Review each one carefully all the same. Use district or national figures for the size of the problem, and your own accounts for how the delays happen where you work."
+},
+{
+"q": "What if people say they prefer herbs or prayer?",
+"a": "Record it without argument. Respect for a person's faith keeps the door open. Many people use both. The Leader Neighbor can explain that the medicine works only on the days it is taken, and invite a respected religious leader to say that prayer and medicine go together."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Which of these is a harm of long-standing high blood pressure?",
+"why": "Also heart attack, heart failure and kidney failure.",
+"opts": [
+{
+"t": "Stroke",
+"ok": true
+},
+{
+"t": "Malaria",
+"ok": false
+},
+{
+"t": "Broken bones",
+"ok": false
+},
+{
+"t": "Cataract in a child",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Which harms does diabetes add to those of high blood pressure?",
+"why": "Raised sugar damages the eyes, the kidneys and the nerves, as well as the blood vessels.",
+"opts": [
+{
+"t": "Loss of sight, foot ulcers and amputation",
+"ok": true
+},
+{
+"t": "Hearing loss and tooth decay only",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "Tuberculosis in every case",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Why do people with high blood pressure or diabetes often go years without care?",
+"why": "In most illnesses, feeling well means being well. Here it does not.",
+"opts": [
+{
+"t": "They feel well",
+"ok": true
+},
+{
+"t": "The medicines do not exist",
+"ok": false
+},
+{
+"t": "The conditions are rare",
+"ok": false
+},
+{
+"t": "They are always in pain",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"16.1"
+],
+"q": "A review of 123 trials found that each fall of 10 in the upper blood pressure reading brought about how many percent fewer major events of the heart and blood vessels?",
+"why": "And about 13 percent fewer deaths from any cause. The benefit lasts while the medicine is taken.",
+"fields": [
+{
+"pre": "About",
+"post": "percent fewer.",
+"ans": [
+"20 | twenty"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "By the World Health Organization's figures of 2025, what share of adults with high blood pressure do not know that they have it?",
+"why": "And just over one in five have it under control.",
+"opts": [
+{
+"t": "44 percent",
+"ok": true
+},
+{
+"t": "4 percent",
+"ok": false
+},
+{
+"t": "90 percent",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"16.2"
+],
+"q": "Put the six places where people are lost in order, from first to last.",
+"why": "The community team can act on four of the six. Two belong to the clinic.",
+"steps": [
+"Never measured",
+"Measured once, never confirmed",
+"Referred, never arrived",
+"Seen, not started on treatment",
+"Started, then stopped",
+"On treatment, not controlled"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "Which reason for not going to the clinic is the clinic's to remove?",
+"why": "The Register records all of these. Some need explaining at home. Some need a change at the facility.",
+"opts": [
+{
+"t": "Long waits or poor treatment at the facility",
+"ok": true
+},
+{
+"t": "Feels well",
+"ok": false
+},
+{
+"t": "A family member does not agree",
+"ok": false
+},
+{
+"t": "Fear of the result",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A person knows exactly why the medicine matters, and has not taken it for two weeks because the clinic had none. What kind of problem is this?",
+"why": "Many reasons are not about knowledge. Record the reason, and the Promoter asks at the dispensary.",
+"opts": [
+{
+"t": "A problem of supply, which more teaching will not solve",
+"ok": true
+},
+{
+"t": "A problem of knowledge",
+"ok": false
+},
+{
+"t": "A problem of attitude",
+"ok": false
+},
+{
+"t": "No problem",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "In the Register's referrals report, what does \"seen in time\" mean for a routine referral?",
+"why": "One day for an emergency, seven days for a prompt referral, fourteen for a routine one.",
+"opts": [
+{
+"t": "Seen at the facility within 14 days",
+"ok": true
+},
+{
+"t": "Seen within 1 hour",
+"ok": false
+},
+{
+"t": "Seen within 1 year",
+"ok": false
+},
+{
+"t": "Seen at any time",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "In an emergency such as a stroke, where is most of the time usually lost?",
+"why": "This is why every visit begins with the warning signs, and why households make an emergency plan.",
+"opts": [
+{
+"t": "At home, in recognising the sign and deciding to go",
+"ok": true
+},
+{
+"t": "In the ambulance",
+"ok": false
+},
+{
+"t": "At the pharmacy",
+"ok": false
+},
+{
+"t": "In the laboratory",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "What is a pulse survey in the Register?",
+"why": "For example: the last time you went to the clinic for your medicine, did you get all of it?",
+"opts": [
+{
+"t": "One question put to everyone in care for a few weeks, through the home visits",
+"ok": true
+},
+{
+"t": "A count of each person's heartbeats",
+"ok": false
+},
+{
+"t": "A yearly census of all households",
+"ok": false
+},
+{
+"t": "A test of the Leader Neighbors' knowledge",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A project has had three strokes in a year. How should it use them?",
+"why": "Small numbers show how things happen. They do not show how often.",
+"opts": [
+{
+"t": "Review each account for the delays it shows, and use district or national figures for the size of the problem",
+"ok": true
+},
+{
+"t": "Ignore them, since three is too few",
+"ok": false
+},
+{
+"t": "Publish a local stroke rate from them",
+"ok": false
+},
+{
+"t": "Blame the three Leader Neighbors",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "Of the six places where people are lost, which belong mainly to the clinic?",
+"why": "A program that works only in the community will find people and lose them at the clinic's door.",
+"opts": [
+{
+"t": "Seen but not started on treatment, and on treatment but not controlled",
+"ok": true
+},
+{
+"t": "Never measured, and measured once",
+"ok": false
+},
+{
+"t": "Referred and never arrived",
+"ok": false
+},
+{
+"t": "All six",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 16 has the six places where people are lost, the two lists of reasons, and the four delays.\nIn the next lesson you will look at how people with long-term conditions are treated when they reach care, and why it decides whether they come back."
+}
+],
+"module": 16,
+"title": "High blood pressure and diabetes: the harm they do and where people are lost from care",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1742
+}

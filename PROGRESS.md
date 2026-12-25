@@ -174,7 +174,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m16-l1 | High blood pressure and diabetes: the harm they do and where people are lost from care | M N | not started | none |
+| m16-l1 | High blood pressure and diabetes: the harm they do and where people are lost from care | M N | checked | none |
 | m16-l2 | Respectful care for people with long-term conditions | M N | not started | none |
 | m16-l3 | Assessing the local clinic and what care costs a family | M N | not started | none |
 | m16-l4 | The referral pathway: emergency, prompt and routine referrals | M N | not started | none |

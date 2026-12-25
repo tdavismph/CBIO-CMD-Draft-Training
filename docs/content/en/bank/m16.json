@@ -1,0 +1,387 @@
+[
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Which of these is a harm of long-standing high blood pressure?",
+"why": "Also heart attack, heart failure and kidney failure.",
+"opts": [
+{
+"t": "Stroke",
+"ok": true
+},
+{
+"t": "Malaria",
+"ok": false
+},
+{
+"t": "Broken bones",
+"ok": false
+},
+{
+"t": "Cataract in a child",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Which harms does diabetes add to those of high blood pressure?",
+"why": "Raised sugar damages the eyes, the kidneys and the nerves, as well as the blood vessels.",
+"opts": [
+{
+"t": "Loss of sight, foot ulcers and amputation",
+"ok": true
+},
+{
+"t": "Hearing loss and tooth decay only",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "Tuberculosis in every case",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Why do people with high blood pressure or diabetes often go years without care?",
+"why": "In most illnesses, feeling well means being well. Here it does not.",
+"opts": [
+{
+"t": "They feel well",
+"ok": true
+},
+{
+"t": "The medicines do not exist",
+"ok": false
+},
+{
+"t": "The conditions are rare",
+"ok": false
+},
+{
+"t": "They are always in pain",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"16.1"
+],
+"q": "A review of 123 trials found that each fall of 10 in the upper blood pressure reading brought about how many percent fewer major events of the heart and blood vessels?",
+"why": "And about 13 percent fewer deaths from any cause. The benefit lasts while the medicine is taken.",
+"fields": [
+{
+"pre": "About",
+"post": "percent fewer.",
+"ans": [
+"20 | twenty"
+],
+"why": ""
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "By the World Health Organization's figures of 2025, what share of adults with high blood pressure do not know that they have it?",
+"why": "And just over one in five have it under control.",
+"opts": [
+{
+"t": "44 percent",
+"ok": true
+},
+{
+"t": "4 percent",
+"ok": false
+},
+{
+"t": "90 percent",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "order",
+"comp": [
+"16.2"
+],
+"q": "Put the six places where people are lost in order, from first to last.",
+"why": "The community team can act on four of the six. Two belong to the clinic.",
+"steps": [
+"Never measured",
+"Measured once, never confirmed",
+"Referred, never arrived",
+"Seen, not started on treatment",
+"Started, then stopped",
+"On treatment, not controlled"
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "Which reason for not going to the clinic is the clinic's to remove?",
+"why": "The Register records all of these. Some need explaining at home. Some need a change at the facility.",
+"opts": [
+{
+"t": "Long waits or poor treatment at the facility",
+"ok": true
+},
+{
+"t": "Feels well",
+"ok": false
+},
+{
+"t": "A family member does not agree",
+"ok": false
+},
+{
+"t": "Fear of the result",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A person knows exactly why the medicine matters, and has not taken it for two weeks because the clinic had none. What kind of problem is this?",
+"why": "Many reasons are not about knowledge. Record the reason, and the Promoter asks at the dispensary.",
+"opts": [
+{
+"t": "A problem of supply, which more teaching will not solve",
+"ok": true
+},
+{
+"t": "A problem of knowledge",
+"ok": false
+},
+{
+"t": "A problem of attitude",
+"ok": false
+},
+{
+"t": "No problem",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "In the Register's referrals report, what does \"seen in time\" mean for a routine referral?",
+"why": "One day for an emergency, seven days for a prompt referral, fourteen for a routine one.",
+"opts": [
+{
+"t": "Seen at the facility within 14 days",
+"ok": true
+},
+{
+"t": "Seen within 1 hour",
+"ok": false
+},
+{
+"t": "Seen within 1 year",
+"ok": false
+},
+{
+"t": "Seen at any time",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "In an emergency such as a stroke, where is most of the time usually lost?",
+"why": "This is why every visit begins with the warning signs, and why households make an emergency plan.",
+"opts": [
+{
+"t": "At home, in recognising the sign and deciding to go",
+"ok": true
+},
+{
+"t": "In the ambulance",
+"ok": false
+},
+{
+"t": "At the pharmacy",
+"ok": false
+},
+{
+"t": "In the laboratory",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "What is a pulse survey in the Register?",
+"why": "For example: the last time you went to the clinic for your medicine, did you get all of it?",
+"opts": [
+{
+"t": "One question put to everyone in care for a few weeks, through the home visits",
+"ok": true
+},
+{
+"t": "A count of each person's heartbeats",
+"ok": false
+},
+{
+"t": "A yearly census of all households",
+"ok": false
+},
+{
+"t": "A test of the Leader Neighbors' knowledge",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A project has had three strokes in a year. How should it use them?",
+"why": "Small numbers show how things happen. They do not show how often.",
+"opts": [
+{
+"t": "Review each account for the delays it shows, and use district or national figures for the size of the problem",
+"ok": true
+},
+{
+"t": "Ignore them, since three is too few",
+"ok": false
+},
+{
+"t": "Publish a local stroke rate from them",
+"ok": false
+},
+{
+"t": "Blame the three Leader Neighbors",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "Of the six places where people are lost, which belong mainly to the clinic?",
+"why": "A program that works only in the community will find people and lose them at the clinic's door.",
+"opts": [
+{
+"t": "Seen but not started on treatment, and on treatment but not controlled",
+"ok": true
+},
+{
+"t": "Never measured, and measured once",
+"ok": false
+},
+{
+"t": "Referred and never arrived",
+"ok": false
+},
+{
+"t": "All six",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+}
+]
