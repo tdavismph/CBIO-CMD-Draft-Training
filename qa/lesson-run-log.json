@@ -268,5 +268,32 @@
   "best": 100,
   "note": "",
   "date": "2026-12-25"
+ },
+ {
+  "id": "m09-l1",
+  "ok": true,
+  "slides": 14,
+  "activities": 17,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "m09-l2",
+  "ok": true,
+  "slides": 12,
+  "activities": 18,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "m09-l3",
+  "ok": true,
+  "slides": 14,
+  "activities": 17,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
  }
 ]

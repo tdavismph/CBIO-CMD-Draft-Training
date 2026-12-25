@@ -1,0 +1,941 @@
+[
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "What are epidemiological priorities?",
+"why": "Frequent, serious, and something practical can be done. The baseline shows which conditions these are.",
+"opts": [
+{
+"t": "The most frequent, serious, readily preventable or treatable conditions in the community",
+"ok": true
+},
+{
+"t": "The conditions that the project's funder has chosen to pay for in the community",
+"ok": false
+},
+{
+"t": "The conditions that the staff know best and find the most interesting to work on",
+"ok": false
+},
+{
+"t": "The conditions that the nearest hospital treats most often in its wards",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "According to Dr. Perry, what do communities most often ask for?",
+"why": "Requests for curative care are the most common. Some communities name other problems, such as alcohol.",
+"opts": [
+{
+"t": "Better care for the sick: a doctor, an ambulance, a hospital",
+"ok": true
+},
+{
+"t": "More surveys of what families know and do",
+"ok": false
+},
+{
+"t": "Fewer home visits, and shorter ones",
+"ok": false
+},
+{
+"t": "A census and a new map every month",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "How are program priorities reached in CBIO?",
+"why": "They are a combination of the two lists. Dr. Perry says the process differs from program to program.",
+"opts": [
+{
+"t": "By combining the priorities from the data with the community's own, together with the community",
+"ok": true
+},
+{
+"t": "By the manager alone, from the data, before the findings are shown to anyone",
+"ok": false
+},
+{
+"t": "By a vote of the staff at the end of the baseline study",
+"ok": false
+},
+{
+"t": "By copying the list of priorities in the national health plan",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "Why choose only a small number of program priorities?",
+"why": "A few priorities done well for every family achieve more than many done thinly.",
+"opts": [
+{
+"t": "Because a program can only do so much with the people and means it has",
+"ok": true
+},
+{
+"t": "Because most communities have only a few health problems",
+"ok": false
+},
+{
+"t": "Because funders ask for short reports with few indicators",
+"ok": false
+},
+{
+"t": "Because a census can record only a few conditions",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "In Montero, Bolivia, the data showed children dying in the second year of life almost as often as in the first, from diarrhea and malnutrition. What did the project do?",
+"why": "The local pattern of deaths set the priority. Epidemiological priorities differ from place to place.",
+"opts": [
+{
+"t": "Worked on community water systems and tested water treatment in the home",
+"ok": true
+},
+{
+"t": "Built a small hospital for children with diarrhea",
+"ok": false
+},
+{
+"t": "Stopped home visits to children over one year old",
+"ok": false
+},
+{
+"t": "Changed the census form to record each child's weight",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "Which is one of the three tests this course uses for a possible intervention?",
+"why": "The three tests: it acts on a main loss or cause, we can deliver it, and the community wants or accepts it.",
+"opts": [
+{
+"t": "Can we deliver it to every household that needs it, with the people and means we have?",
+"ok": true
+},
+{
+"t": "Is it a new approach that has not been used in this district before?",
+"ok": false
+},
+{
+"t": "Was it used with success by a program in at least one other country?",
+"ok": false
+},
+{
+"t": "Can it be delivered without a vehicle, a tablet or any printed material?",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "A project's conditions are fixed in advance: high blood pressure and diabetes. What is still chosen from the baseline and with the community?",
+"why": "The purpose says which conditions. The cascade and the community say where to begin.",
+"opts": [
+{
+"t": "What comes first within that purpose: finding people, reaching the clinic, staying on medicine, or changing habits",
+"ok": true
+},
+{
+"t": "Nothing. The plan is already complete",
+"ok": false
+},
+{
+"t": "Which other diseases to add in the first month",
+"ok": false
+},
+{
+"t": "Whether to do a census",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "The community asks for clean water. The manual suggests that water systems may best be:",
+"why": "Water, latrines and literacy can be handled by partners, who gain from a health program that knows the community and measures results.",
+"opts": [
+{
+"t": "Managed by another agency, working together with the health program",
+"ok": true
+},
+{
+"t": "Refused, because water is not a matter for a health program",
+"ok": false
+},
+{
+"t": "Built by the health volunteers in their own communities",
+"ok": false
+},
+{
+"t": "Left until the project's health targets have been reached",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.3"
+],
+"q": "Why give the baseline findings back to the community?",
+"why": "The manual calls this an important step for trust and for the community's part in solving shared problems.",
+"opts": [
+{
+"t": "It builds trust and starts the discussion from which solutions come",
+"ok": true
+},
+{
+"t": "The law requires it in every country where projects work",
+"ok": false
+},
+{
+"t": "It fills the time before services begin, and keeps staff busy",
+"ok": false
+},
+{
+"t": "So that the leaders can check the arithmetic and sign the report",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.3"
+],
+"q": "Which is the clearest way to tell a community meeting that 40 percent of adults aged 35 or older had a raised reading?",
+"why": "The manual advises plain words, pictures and everyday objects.",
+"opts": [
+{
+"t": "\"Of every ten adults here aged 35 or older, four had a raised reading\"",
+"ok": true
+},
+{
+"t": "\"The proportion with a raised reading is zero point four\"",
+"ok": false
+},
+{
+"t": "\"Forty percent had a raised reading, with a margin of error\"",
+"ok": false
+},
+{
+"t": "Hand out the printed table of the census results",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"9.3"
+],
+"q": "Which is the last of the six questions on the manual's planning chart?",
+"why": "The chart ends with how the action will be followed. This leads to indicators, the subject of the next lesson.",
+"fields": [
+{
+"pre": "How will we",
+"post": "that we are doing it?",
+"ans": [
+"know"
+],
+"why": ""
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.3"
+],
+"q": "Not everyone speaks in a large community meeting. What does the manual suggest?",
+"why": "Smaller groups let more people speak, and existing gatherings can be used.",
+"opts": [
+{
+"t": "Also meet smaller groups, such as leaders, women's groups, men's groups and youth groups",
+"ok": true
+},
+{
+"t": "Cancel the large meeting, and send a written report to each household",
+"ok": false
+},
+{
+"t": "Ask people who did not speak to write their views and hand them in",
+"ok": false
+},
+{
+"t": "Accept the views of those who spoke as the views of the community",
+"ok": false
+}
+],
+"lesson": "m09-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"9.4"
+],
+"q": "In a coverage indicator, what is the name for all the people who should have received the service?",
+"why": "The numerator is those reached. The denominator is everyone who should have been reached.",
+"fields": [
+{
+"pre": "The",
+"post": ".",
+"ans": [
+"denominator"
+],
+"why": ""
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"9.4"
+],
+"q": "In a CBIO program, where does the denominator for most coverage indicators come from?",
+"why": "The census counts everyone, so the program knows the whole group and not only those who came.",
+"fields": [
+{
+"pre": "The",
+"post": ".",
+"ans": [
+"census"
+],
+"why": ""
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "The manual writes each indicator in three columns. What are they?",
+"why": "Each indicator has a statement, a numerator over a denominator, and a named source for each number.",
+"opts": [
+{
+"t": "The indicator, the formula, and the source of the information",
+"ok": true
+},
+{
+"t": "The name of the indicator, its cost, and the date",
+"ok": false
+},
+{
+"t": "The Neighbor Group, the health worker, and the month",
+"ok": false
+},
+{
+"t": "The target, the result, and the reason for a gap",
+"ok": false
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"9.4"
+],
+"q": "225 of 300 people who needed a service received it. What is the coverage?",
+"why": "225 / 300 x 100 = 75 percent. These are the figures of the manual's own example.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "Which indicator is written best?",
+"why": "It says what is counted, among whom, and over what period, and it can be written as a numerator over a denominator.",
+"opts": [
+{
+"t": "\"Percentage of people on treatment for high blood pressure whose latest reading, taken in the past three months, was below 140 over 90\"",
+"ok": true
+},
+{
+"t": "\"Number of people on treatment who came to the clinic at any time in the past 12 months, as counted from the clinic register\"",
+"ok": false
+},
+{
+"t": "\"Percentage of people on treatment with good control, as judged by the nurse, among the patients who are known to the health workers\"",
+"ok": false
+},
+{
+"t": "\"Readings taken at the clinic and at home in the past 12 months for all people on treatment in the program area, as a total: 4,120 readings\"",
+"ok": false
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "Besides a percentage, what else do coverage records give a CBIO team?",
+"why": "The manual notes that the same analysis shows who is missing, so that visits can be planned.",
+"opts": [
+{
+"t": "The names of those who have not been reached, for follow-up",
+"ok": true
+},
+{
+"t": "The cause of each stroke in the area, for the review",
+"ok": false
+},
+{
+"t": "The national rate of coverage, for comparison",
+"ok": false
+},
+{
+"t": "The staff who should be paid more for good results",
+"ok": false
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "What is a target?",
+"why": "An objective carries an indicator and a target, for example from 45 percent aware to 70 percent in eighteen months.",
+"opts": [
+{
+"t": "The level the program aims to reach by a set date",
+"ok": true
+},
+{
+"t": "The number of staff",
+"ok": false
+},
+{
+"t": "The level measured before the program began",
+"ok": false
+},
+{
+"t": "All the people who should receive a service",
+"ok": false
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"9.5"
+],
+"q": "Match each indicator to its kind.",
+"why": "Services provided show whether the work is being done. Coverage shows whether it reaches everyone who needs it. Health results show whether health itself has changed.",
+"pairs": [
+[
+"Number of group sessions held",
+"Services provided"
+],
+[
+"Percentage of adults aged 35 or older measured in the past 12 months",
+"Coverage"
+],
+[
+"Percentage of people with high blood pressure who have it under control",
+"Health results"
+]
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.5"
+],
+"q": "Why should a program document services provided and coverage as well as health results?",
+"why": "Dr. Perry says plausibility is strengthened by measuring outputs and changes in coverage.",
+"opts": [
+{
+"t": "A rise in control is more believable when the services and the rise in coverage are shown beside it",
+"ok": true
+},
+{
+"t": "Because health results cannot be measured at all, so services and coverage take their place",
+"ok": false
+},
+{
+"t": "Because funders judge a report by its length, and services and coverage add tables to it",
+"ok": false
+},
+{
+"t": "Because funders and ministries ignore health results, and ask only about services and coverage",
+"ok": false
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.5"
+],
+"q": "The manual warns that data collection must not become \"the tail that wags the dog\". What does it mean?",
+"why": "Keep to a small set of indicators that the team will use.",
+"opts": [
+{
+"t": "Health workers should spend most of their time giving services, not reporting on them",
+"ok": true
+},
+{
+"t": "Data should not be collected by health workers at all, only by outside survey teams",
+"ok": false
+},
+{
+"t": "Only managers should see the data, so that health workers are not distracted by it",
+"ok": false
+},
+{
+"t": "A report on each service should be written and checked before the next service is given",
+"ok": false
+}
+],
+"lesson": "m09-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"9.6"
+],
+"q": "Match each plan or meeting to what it is.",
+"why": "The plans fit inside one another: the year's plan for the program, the community's plan for its own actions, and each worker's plan for the month.",
+"pairs": [
+[
+"Annual work plan",
+"The basis for all program activity, monitoring, supervision and evaluation"
+],
+[
+"The community's own plan",
+"What the community itself will do, who is in charge, when, and how it will know"
+],
+[
+"Monthly work plan",
+"Each worker's own plan of when and where she will visit, meet and report"
+],
+[
+"Annual evaluation workshop",
+"The whole team reviews every objective and indicator"
+]
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Which of these is a part of an implementation plan?",
+"why": "The plan names objectives, who is reached, activities, who is responsible, the schedule, what is needed, and how progress is followed.",
+"opts": [
+{
+"t": "Who is responsible for each activity",
+"ok": true
+},
+{
+"t": "The names of all household members",
+"ok": false
+},
+{
+"t": "The blood pressure reading of each person",
+"ok": false
+},
+{
+"t": "The map legend",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "How does the manual say an objective should be written?",
+"why": "For example: measure the blood pressure of 95 percent of adults aged 35 or older by the end of month 12.",
+"opts": [
+{
+"t": "As a sentence that begins with an action verb, with a measurable indicator and a target",
+"ok": true
+},
+{
+"t": "As a single word or a short title, so that it is easy to remember",
+"ok": false
+},
+{
+"t": "As a question that the team will try to answer by the end of the year",
+"ok": false
+},
+{
+"t": "As a sentence without numbers or dates, so that the plan stays flexible",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"9.6"
+],
+"q": "In the manual's startup schedule, when is the first evaluation workshop held?",
+"why": "About six months of planning and data collection, services running well within twelve months, and the first evaluation at eighteen.",
+"fields": [
+{
+"pre": "At about",
+"post": "months.",
+"ans": [
+"18"
+],
+"why": ""
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"9.6"
+],
+"q": "In the manual's startup schedule, which comes first?",
+"why": "The relationship with the community comes before the census and all that follows.",
+"fields": [
+{
+"pre": "Community",
+"post": ".",
+"ans": [
+"mobilization",
+"mobilisation"
+],
+"why": ""
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "What happens at the annual evaluation workshop?",
+"why": "The manual says it usually takes three to five days, and its results feed the next year's plan.",
+"opts": [
+{
+"t": "The whole team reviews every objective and indicator, and what stood in the way where targets were missed",
+"ok": true
+},
+{
+"t": "The manager reads next year's plan aloud to the staff, and asks whether anyone has a question",
+"ok": false
+},
+{
+"t": "New health workers and supervisors are interviewed and hired for the year that is about to begin",
+"ok": false
+},
+{
+"t": "The census is repeated in every community, and the results are compared with the first one",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Why does the Ghana work plan start its census in the middle of March and pause it at Easter?",
+"why": "Dates are chosen for local reasons. Confirm every date with the people who will do the work and with community leaders.",
+"opts": [
+{
+"t": "The census is kept away from the fast of Ramadan and from a major holiday, when people are tired, busy or away",
+"ok": true
+},
+{
+"t": "The tablets are delivered only in March",
+"ok": false
+},
+{
+"t": "Blood pressure is lower in March",
+"ok": false
+},
+{
+"t": "The clinic is closed in February",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Dr. Perry says the work plan is drawn from the resources available. What do resources include?",
+"why": "He stresses that resources are not just money.",
+"opts": [
+{
+"t": "Staff, volunteers and what the community can give, as well as funds",
+"ok": true
+},
+{
+"t": "Funds only: what the funder and the organization give",
+"ok": false
+},
+{
+"t": "Vehicles, tablets and other equipment the project owns",
+"ok": false
+},
+{
+"t": "Only those items that appear in the funder's budget",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.7"
+],
+"q": "An objective reads: \"Strengthen screening.\" What does it lack?",
+"why": "Rewrite it, for example: raise the share of adults aged 35 or older measured in the past 12 months from 80 to 95 percent by the end of year one.",
+"opts": [
+{
+"t": "A measurable indicator, a target and a date",
+"ok": true
+},
+{
+"t": "A longer title, and a full sentence",
+"ok": false
+},
+{
+"t": "The name of the funder and partner",
+"ok": false
+},
+{
+"t": "Nothing. Short objectives are best",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.7"
+],
+"q": "An activity on the schedule is marked \"everyone\" in the column for who is in charge. What is the risk?",
+"why": "Name one role or one person for each activity.",
+"opts": [
+{
+"t": "No one will take it up, because no one person is responsible",
+"ok": true
+},
+{
+"t": "Too many people will take it up, and they will do it twice",
+"ok": false
+},
+{
+"t": "It will be finished too early, before the others are ready",
+"ok": false
+},
+{
+"t": "None. A task that belongs to everyone is sure to be done",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+}
+]

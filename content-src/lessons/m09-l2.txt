@@ -1,0 +1,223 @@
+comps: 9.4, 9.5
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Create health indicators" and the pages before it (pp. 70 to 73): coverage as numerator divided by denominator; "250 immunized, out of what?"; the indicator tables with three columns (indicator, formula, information source); the examples on growth monitoring contacts, prenatal contacts and full immunization (225 of 300 is 75 percent); the first coverage measure suggested (high-risk families contacted as planned); the use of the analysis to find who has been missed. Chapter 6: objectives with measurable indicators and targets; the community scoreboard. Chapter 9: data work must not become "the tail that wags the dog".
+source: Sillan D. CBIO Methodology Trainers Guide (2004), Module 1, Session B (three tiers of monitoring and evaluation: services provided, coverage, mortality impact) and Module 3, Session A (the coverage strategy).
+source: CBIO Lecture Transcripts, Lecture 09, 02:19 (Henry Perry): a claim that the program reduced deaths is more plausible when services provided and coverage are documented alongside mortality. Lecture 08, 32:36: immunization coverage and family planning use as measures of health.
+source: CBIO+ CMD Register Training, lesson 4.4 "Reports": nine sections (hypertension from screening to control; diabetes from testing to control; blood pressure change; staying on treatment; referrals; habits and risk; events and deaths; work done; quality of work); each row gives a number, what it is out of, the percentage and the target; section 8 counts a household as visited only when every member who is due has been visited.
+source: Ghana project narrative, version 8, and CMD Register settings: targets of 95% screened, 70% aware, 70% linked to care, 70% taking medicine daily, 55% controlled among those treated.
+source: Lessons m08-l1 to m08-l3 of this course (the cascade, denominators, small numbers).
+unverified: The five parts of a well-written indicator (what is counted, among whom, over what period, the formula, the source of each number) and the list of five common faults were written for the course from the manual's indicator tables. The manual shows examples and does not give such a list.
+unverified: The advice to keep to a small set of indicators (one or two for each priority) applies the manual's warning about data work. The number is a suggestion written for the course.
+unverified: The advice on setting a target (start from the baseline, ask what is reachable, look at what similar projects reached) was written for the course. The manual says that objectives include targets and does not say how to set them.
+unverified: The example indicators in this lesson (measured in the past 12 months; seen at a clinic within 30 days of referral; latest reading in the past three months below 140 over 90; medicine taken on each of the past seven days) are illustrations written for the course. The periods are the course's own. The CMD Register's own definitions, and the Ministry of Health's, should be used where they differ. For review.
+unverified: This lesson calls the third kind of indicator "health results" and places control of blood pressure there, with strokes and deaths as the final results that a small project cannot measure. Donna Sillan's guide calls the third tier "impact" and means mortality. The placing is the course's own. For review.
+unverified: All figures in the practice items are invented, apart from the manual's own example of 225 of 300.
+
+== intro | Welcome back
+V: icon | guide
+* The last question on the planning chart: how will we know?
+* What an indicator is
+* Three kinds of indicator
+* How to write one well
+N: Welcome back. In the last lesson you chose a small number of program priorities with the community. The planning chart ended with a question. How will we know that we are doing it?
+This lesson answers that question. The answer is an indicator. An indicator is a measure that shows whether something is happening, or changing. The share of adults whose blood pressure was measured this year is an indicator. The number of home visits made last month is an indicator. The share of people with high blood pressure who have it under control is an indicator.
+In Module 8 you worked out the steps of the care cascade. Each step is an indicator. This lesson widens the view. You will learn three kinds of indicator and what each can tell you. Then you will learn to write an indicator so that two people who work it out will get the same answer.
+This lesson is for coordinators and for nurses.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A nurse reports with pride that 250 adults in her area had their blood pressure checked last year. Is that a good result?
+MCQ[9.4]: A nurse reports that 250 adults had their blood pressure checked last year. Is that a good result?
++ It is impossible to say without knowing how many adults there are
+- Yes. 250 adults is a large number for one nurse in a year
+- No. 250 adults in a whole year is too few for any area
+- Yes, as long as it is more than in the year before
+! The manual asks of every count: out of what? If there are 250 adults aged 35 or older, it is every one. If there are 1,000, it is one adult in four.
+
+== teach | A number needs a whole to stand against
+V: bars | 250 of 250 adults = 100 ; 250 of 1,000 adults = 25 | percent measured
+* Numerator: those who received the service
+* Denominator: all those who should have received it
+* Coverage = numerator / denominator x 100
+N: The manual puts it in one line. Numbers alone may be meaningless unless they are compared to the whole group.
+Two hundred and fifty adults measured. Out of what? If the area has two hundred and fifty adults aged 35 or older, every one was reached. If it has one thousand, three of every four were missed.
+You met the two numbers in Module 8. The number on top is the numerator. Here it is the adults who were measured. The number beneath is the denominator. It is all the adults who should have been measured. Divide the first by the second and multiply by one hundred. The result is coverage, as a percentage.
+Coverage is the share of the people who need a service who receive it.
+This is where the census earns its keep. Most health programs know their numerators. They count what they did. Few know their denominators, because they have never counted everyone. A CBIO program has. The manual says the census data will be important for exactly this.
+Coverage does one more thing. The same records that give you the percentage give you the names. You can see which adults have not been measured, and plan a visit to each.
+
+== teach | Three kinds of indicator
+V: steps | Services provided: how much we did ; Coverage: what share of those in need we reached ; Health results: whether health changed
+| Kind | Example | What it tells you |
+| Services provided (also called outputs) | Home visits made this month | Whether the work is being done |
+| Coverage | Share of adults aged 35 or older measured in the past 12 months | Whether the work reaches everyone who needs it |
+| Health results (impact) | Share of people with high blood pressure who have it under control | Whether health has changed |
+N: Donna Sillan's training guide describes three tiers of measurement.
+The first tier counts the services provided. How many home visits were made? How many group lessons were held? These are also called outputs. They tell you whether the work is being done.
+The second tier measures coverage in the population. What share of adults aged 35 or older were measured this year? What share of the people who were referred reached the clinic? Coverage tells you whether the work reaches everyone who needs it.
+The third tier measures impact: whether health has changed. In maternal and child health this means deaths. In this work the final results are strokes, heart attacks and deaths, and Module 8 explained why a small project cannot measure a change in them. So the health result that a project can measure is control: of all the people with high blood pressure, how many have it under control? Large trials have shown that control prevents strokes and deaths.
+A program needs all three kinds, and each answers a different question. A team can make many visits and still miss half the households. Coverage can be high and control unchanged, if people reach the clinic and the dispensary has no medicine.
+Dr. Perry gives another reason. When health improves, critics will ask whether the program caused it. The case is far stronger if you can also show the services you gave and the rise in coverage that goes with it.
+The guide notes that most programs stop at the first or second tier. CBIO asks for the third as well.
+
+== teach | The parts of a well-written indicator
+V: steps | What is counted, exactly ; Among whom ; Over what period ; The formula: numerator over denominator ; Where each number comes from
+| Indicator | Formula | Source |
+| Percentage of adults aged 35 or older whose blood pressure was measured in the past 12 months | Adults aged 35 or older with a reading in the past 12 months / all adults aged 35 or older on the register x 100 | Numerator: visit records. Denominator: the census, kept up to date |
+| Percentage of people referred after a second raised reading who were seen at a clinic within 30 days | Such referrals with a clinic visit recorded within 30 days / all such referrals made in the quarter x 100 | Numerator: the clinic's record of the visit. Denominator: the referral list |
+N: The manual writes every indicator in a table with three columns: the indicator, the formula, and the source of the information. Its own examples are about children and pregnant women. The table shows two written the same way for this work.
+Look at the first. Percentage of adults aged 35 or older whose blood pressure was measured in the past twelve months.
+It says what is counted, exactly: a reading was taken. Not "adults reached" or "adults followed".
+It says among whom: adults aged 35 or older.
+It says over what period: the past twelve months.
+The formula puts the adults with a reading on top, and all adults of that age on the register beneath.
+And it names where each number comes from. The numerator comes from the visit records. The denominator comes from the census, kept up to date.
+This course suggests checking every indicator for these five parts. The test is simple. Give the indicator to two people. If each can work it out without asking you a question, and they reach the same answer, it is well written.
+The manual works one example through. If two hundred and twenty-five of three hundred people received a service, the formula gives seventy-five percent.
+
+== teach | Five common faults
+V: icon | warning
+| Fault | Example | Repair |
+| No denominator | "320 people taught about salt" | "Percentage of adults aged 35 or older who attended at least one group lesson in the past three months" |
+| The two numbers describe different groups | People of any age with a reading, over adults aged 35 or older | Use the same group on top and beneath |
+| A vague word | "Patients who take their medicine well" | "People on treatment who say they took their medicine on each of the past seven days" |
+| No period | "Adults screened" | "...measured at least once in the past 12 months" |
+| No source | Nothing is said about where the figures come from | Name the record for each number |
+N: Five faults are common. Learn to spot them.
+The first is a number with no denominator. Three hundred and twenty people taught about salt. Out of how many?
+The second is a numerator and a denominator that describe different groups. People of any age who were measured are divided by the number of adults aged 35 or older. The result can pass one hundred percent, which is a sure sign of this fault.
+The third is a vague word. Patients who take their medicine well. Two people will count this in two ways. Replace the vague word with something that can be seen or asked: people on treatment who say they took their medicine on each of the past seven days.
+The fourth is a missing period. Adults screened. In what period? Once, ever? Or in the past year?
+The fifth is a missing source. If no one knows which record holds the numbers, the indicator will not be worked out.
+This work has a fault of its own, which you met in Module 8: control with the wrong denominator, or with none stated. "Fifty-five percent controlled" must say whether it is taken out of people on treatment or out of all people with high blood pressure.
+There is one more fault of a different kind: too many indicators. The manual warns that collecting and reporting data must not become the tail that wags the dog. Health workers should spend most of their time giving services. This course suggests one or two indicators for each program priority, with at least one of coverage.
+
+== teach | Where to begin, and how to set a target
+V: icon | chart ; calendar
+* A first indicator: the share of high-risk households visited as planned
+* A target is the level you aim to reach by a set date
+* Start from the baseline
+* Show progress to the community on a scoreboard
+N: Which indicator should come first? The manual suggests one that fits every CBIO program. What percentage of high-risk families are in fact contacted as the program planned?
+In this work the high-risk households are those on the monthly list. So the first indicator is: of the households due a monthly visit, in how many was every person who was due visited this month? The CMD Register counts it in this strict way. A household where the wife was seen and the husband was not is counted as visited in part.
+The Register works out its indicators from the records that Leader Neighbors (Care Group Volunteers) make at each visit and that the clinic makes. Its Reports page has nine sections, from screening to control, staying on treatment, referrals, habits, events, work done and quality of work. Each row shows the number, what it is out of, the percentage and the target. Module 18 teaches how to read them.
+An objective needs a target as well as an indicator. A target is the level you aim to reach by a set date. The manual says objectives should carry measurable indicators and targets. It does not say how to choose the level, so here is this course's suggestion. Start from the baseline. Ask what is reachable with the staff you have. Look at what similar projects reached. Then write it down: from 45 percent aware to 70 percent in eighteen months.
+The Ghana project set five targets in this way: 95 percent of adults aged 35 or older screened, 70 percent of people with high blood pressure aware, 70 percent linked to care, 70 percent of those treated taking medicine every day, and 55 percent of those treated under control.
+Share the indicators with the community. The manual describes a scoreboard, posted in a public place, that shows coverage month by month against the target. People can then see for themselves whether the work is advancing. On a public scoreboard, show figures for the whole area only.
+
+== practice | Practice: three kinds
+V: icon | question
+N: Sort each indicator into its kind.
+SORT[9.5]: Services provided, coverage, or health results?
+@ Services provided | Coverage | Health results
+A: Number of Care Group meetings held this quarter
+A: Number of home visits made by each Leader Neighbor this month
+B: Percentage of adults aged 35 or older measured in the past 12 months
+B: Percentage of referred people seen at a clinic within 30 days
+B: Percentage of monthly households visited as planned
+C: Percentage of people with high blood pressure who have it under control
+C: Strokes among adults in the area in a year
+! Counts of work done are services provided. A share of those in need who were reached is coverage. A change in health itself is a health result.
+MCQ[9.5]: A team made 2,000 home visits this quarter, more than planned. Of the households on monthly lists, 55 percent were visited as planned. What does this show?
++ The work is being done, but it is not reaching all the households that need it
+- The program is a success, since more visits were made than planned
+- The census counted too many households
+- Coverage matters less when the number of visits is above the plan
+! Services provided and coverage answer different questions. Some households are being visited often and others not at all.
+
+== practice | Practice: fix the indicator
+V: icon | clipboard
+N: Each of these indicators has a fault. Choose the best repair.
+MCQ[9.4]: "Number of people who attended a lesson on salt: 320." What is the best repair?
++ "Percentage of adults aged 35 or older who attended at least one group lesson on salt in the past six months"
+- "Number of people who attended a lesson on salt in the past six months: 320, which is a good result"
+- "Many adults attended one or more lessons on salt in the past six months"
+- "Lessons on salt were popular with adults in all Neighbor Groups this half-year"
+! The repair adds a denominator (adults aged 35 or older), an exact count (at least one lesson) and a period.
+MCQ[9.4]: "Percentage of patients who receive good follow-up." What is the main fault?
++ "Good" is vague. Two people would count it differently
+- It has no percentage, so it cannot be compared
+- It is about patients only, and leaves out their families
+- It is too short to count as a complete indicator
+! Replace the vague word with something that can be counted, such as a home visit in each of the past three months.
+MCQ[9.4]: An indicator divides "people of any age with a blood pressure reading" by "adults aged 35 or older". The result is 108 percent. What went wrong?
++ The numerator and the denominator describe different groups
+- Many adults were measured twice
+- The census counted too many adults
+- Nothing. Coverage can pass 100 percent in a good year
+! The people on top must be drawn from the same group as the people beneath. Younger adults who were measured do not belong in this numerator.
+CALC[9.4]: A register lists 1,400 adults aged 35 or older. The records show that 1,190 had a blood pressure reading in the past 12 months. What is the coverage?
+? Coverage = 85 ~ 0.5 | percent
+! 1,190 / 1,400 = 0.85. Times 100 = 85 percent. And 210 adults are still to be reached.
+MATCH[9.4]: Match each number to the place it comes from.
+Adults aged 35 or older with a reading in the past 12 months => The visit records
+All adults aged 35 or older in the area => The census, kept up to date
+Referred people who were seen at the clinic => The clinic's record of the visit
+Home visits made this month => The Leader Neighbor's visit records
+! Every indicator names a source for its numerator and a source for its denominator. In CBIO the denominator usually comes from the census.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three questions that come up.
+W: What if coverage comes out above 100 percent? || Look for a mismatch between the two groups, or a census that is out of date. New families may have arrived since the count. Correct the denominator. Do not report a figure above 100.
+W: What if the funder requires twenty indicators? || Report them, and choose a few for the team and the community to follow month by month. Ask which ones can be worked out from records you already keep.
+W: What if an indicator cannot be worked out from routine records, such as how much salt a household uses? || It needs a survey. Module 10 covers the KPC survey, which measures knowledge and practices that records do not show.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+BLANK[9.4]: In a coverage indicator, what is the name for all the people who should have received the service?
+? The ___. = denominator
+! The numerator is those reached. The denominator is everyone who should have been reached.
+BLANK[9.4]: In a CBIO program, where does the denominator for most coverage indicators come from?
+? The ___. = census
+! The census counts everyone, so the program knows the whole group and not only those who came.
+MCQ[9.4]: The manual writes each indicator in three columns. What are they?
++ The indicator, the formula, and the source of the information
+- The name of the indicator, its cost, and the date
+- The Neighbor Group, the health worker, and the month
+- The target, the result, and the reason for a gap
+! Each indicator has a statement, a numerator over a denominator, and a named source for each number.
+CALC[9.4]: 225 of 300 people who needed a service received it. What is the coverage?
+? Coverage = 75 ~ 0.5 | percent
+! 225 / 300 x 100 = 75 percent. These are the figures of the manual's own example.
+MCQ[9.4]: Which indicator is written best?
++ "Percentage of people on treatment for high blood pressure whose latest reading, taken in the past three months, was below 140 over 90"
+- "Number of people on treatment who came to the clinic at any time in the past 12 months, as counted from the clinic register"
+- "Percentage of people on treatment with good control, as judged by the nurse, among the patients who are known to the health workers"
+- "Readings taken at the clinic and at home in the past 12 months for all people on treatment in the program area, as a total: 4,120 readings"
+! It says what is counted, among whom, and over what period, and it can be written as a numerator over a denominator.
+MCQ[9.4]: Besides a percentage, what else do coverage records give a CBIO team?
++ The names of those who have not been reached, for follow-up
+- The cause of each stroke in the area, for the review
+- The national rate of coverage, for comparison
+- The staff who should be paid more for good results
+! The manual notes that the same analysis shows who is missing, so that visits can be planned.
+MCQ[9.4]: What is a target?
++ The level the program aims to reach by a set date
+- The number of staff
+- The level measured before the program began
+- All the people who should receive a service
+! An objective carries an indicator and a target, for example from 45 percent aware to 70 percent in eighteen months.
+MATCH[9.5]: Match each indicator to its kind.
+Number of group sessions held => Services provided
+Percentage of adults aged 35 or older measured in the past 12 months => Coverage
+Percentage of people with high blood pressure who have it under control => Health results
+! Services provided show whether the work is being done. Coverage shows whether it reaches everyone who needs it. Health results show whether health itself has changed.
+MCQ[9.5]: Why should a program document services provided and coverage as well as health results?
++ A rise in control is more believable when the services and the rise in coverage are shown beside it
+- Because health results cannot be measured at all, so services and coverage take their place
+- Because funders judge a report by its length, and services and coverage add tables to it
+- Because funders and ministries ignore health results, and ask only about services and coverage
+! Dr. Perry says plausibility is strengthened by measuring outputs and changes in coverage.
+MCQ[9.5]: The manual warns that data collection must not become "the tail that wags the dog". What does it mean?
++ Health workers should spend most of their time giving services, not reporting on them
+- Data should not be collected by health workers at all, only by outside survey teams
+- Only managers should see the data, so that health workers are not distracted by it
+- A report on each service should be written and checked before the next service is given
+! Keep to a small set of indicators that the team will use.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 9 has the three kinds of indicator, the five parts of a well-written indicator, and the five common faults.
+In the next lesson you will put priorities, indicators and activities together in a written plan.

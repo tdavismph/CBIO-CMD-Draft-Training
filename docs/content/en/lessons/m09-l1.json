@@ -1,0 +1,784 @@
+{
+"id": "m09-l1",
+"comps": [
+"9.1",
+"9.2",
+"9.3"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 6, \"Putting the Pieces Together\" (pp. 39 to 45): what is known after the census; criteria for families at high risk and the Bolivian visiting guidelines; \"Provide baseline study feedback to communities and solicit their input\"; \"What interventions are needed and affordable?\" with the planning chart of six questions and the five results of a planning meeting; the range of interventions; \"Presentation of quantitative results\".",
+"CBIO Lecture Transcripts, Lecture 01, 12:47 to 21:18 (Henry Perry): two kinds of priorities; ways to learn the community's priorities; what comes first where many die; program priorities as a combination. Lecture 08, 28:53 to 30:38 (the usual community request for curative care; alcoholism in Gadchiroli), 39:31 (list the problems, then ask for the top priority), 40:05 (underlying causes), 46:14 (priorities change over years), 1:11:59 (Montero, Bolivia: diarrhea, malnutrition and water), 1:14:53 (Carabuco, Bolivia: injuries), 1:29:43 (a small number of program priorities; a work plan from the resources available).",
+"Ghana project narrative, version 8, and work plan of 14 December 2026: the project's purpose (to find undiagnosed high blood pressure and diabetes, link people to treatment, improve control and change diet and activity); home screening, re-checks and paced referral; monthly Neighbor Group lessons and home counselling; blood sugar testing by the nurses; corps members who accompany referred adults to the clinic; formative research after the baseline. The census records whether a household's health insurance card is active (Register Training, lesson E.2)."
+],
+"unverified": [
+"The sources say that program priorities are \"some combination\" of the two lists, reached with the community by a process Dr. Perry calls \"ill-defined\". The three tests in this lesson (does it act on a main cause of death, can we deliver it, does the community want it) and the two-list table are a teaching device written for the course, built from the manual's heading \"What interventions are needed and affordable?\" and the lectures.",
+"The advice on answering a community request that the program cannot meet alone (say so plainly, carry the request to those who can act, look for the health need behind it) was written for this lesson from the manual's instruction to \"acknowledge and accept these local priorities\" and to work with other agencies.",
+"The invented neighborhood \"Riverside\", with its figures and its community list, was written for teaching. It uses the invented baseline of Module 8. For review.",
+"In Ghana the conditions (high blood pressure and diabetes) were chosen before the census, by the project's design. The lesson says so, and teaches that the data and the community still decide what comes first within that purpose. This framing is the course's own. For review.",
+"The lesson's reading of a request for free medicine (cost and supply behind it; health insurance renewal and reports of medicine out of stock as things a project can do) was written for this lesson. Whether Ghana's health insurance covers a given medicine was not checked, and the lesson does not say that it does."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Module 8: the baseline",
+"Module 9: from findings to a plan",
+"This lesson: choosing what to work on first",
+"Then: indicators, and the written plan"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 9. The census is finished. In Module 8 you measured where the community starts: how many adults have high blood pressure, how many know, how many take medicine, and how many are under control.\nModule 9 turns those findings into a plan. It has three lessons. This one is about choosing the first things the program will work on. The second is about indicators, the measures that show whether the plan is working. The third is about writing the plan down.\nA project like Ghana's begins with its purpose already set: high blood pressure and diabetes. You may ask what is left to choose. A great deal. The purpose says which conditions. It does not say whether the first effort should go into finding people, into helping them reach the clinic, into keeping them on medicine, or into changing what is cooked at home. The baseline and the community answer that.\nThe method comes from maternal and child health, and some of its best examples do too. You will meet two of them from Bolivia."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "The data show that most people with high blood pressure here have never been told. The community asks for free medicine. What should the program do?",
+"why": "CBIO joins the two lists. Neither one is set aside. A request for free medicine and a low share of people on treatment may share a root: medicine that costs too much or is not in stock.",
+"opts": [
+{
+"t": "Treat both as real: look for where they meet, and plan with the community",
+"ok": true
+},
+{
+"t": "Follow the data. The community does not understand the problem",
+"ok": false
+},
+{
+"t": "Follow the community. Give up the screening and buy medicine",
+"ok": false
+},
+{
+"t": "Wait until the two lists agree",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA baseline shows that more than half of the adults with high blood pressure in an area have never been told. At the first meetings, community leaders ask for one thing above all: free medicine.\nWhat should the program do with these two findings?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What the team now knows",
+"points": [
+"The total population is the denominator",
+"The data show who is at greatest risk",
+"The community's views were gathered from the first meetings on"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Where every household is ; How many adults, of what ages ; How many have a raised reading, and how many know ; How many are in care and under control ; Who was missed ; What the community says it wants"
+]
+},
+"nar": "Chapter six of the 2005 manual opens with a question. By the end of the steps so far, what is known?\nThe team knows where every household is. It knows the total population, which the manual calls the denominator. It knows the ages and sex of the adults. It knows the care cascade: how many have a raised reading, how many know, how many take medicine, how many are under control. It knows who was missed at the census. And it has heard, from the first meetings onward, what the community says it wants.\nThe manual's first step is a working meeting of the staff. The coordinator leads it, with the Survey supervisor and the Promoters (nurse supervisors). They go through the tables and ask one question. Which households are at greatest risk of illness and death?\nIn maternal and child health the manual's answers are families with a young child or a pregnant woman. In Bolivia, this step led to a simple rule: more visits each year for those families, and one visit a year for every household.\nA project on high blood pressure and diabetes asks the same question and gets its own answers. A household with a person in care. A household with a person who has a raised reading that is not yet confirmed, or a high risk of diabetes. A household with a person who has had a stroke or a heart attack. In the Ghana design these households are visited every month, and all the others about three times a year. The rule has the same origin as Bolivia's: put the visits where the risk is."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The first list: what the data show",
+"points": [
+"The most frequent, serious, readily preventable or treatable conditions",
+"Within one condition: the largest loss in the cascade",
+"Look at underlying causes",
+"The list differs from place to place"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; clipboard"
+]
+},
+"nar": "The first list is called the epidemiological priorities. Epidemiology is the study of how often illness and death occur in a population, and why. Dr. Perry defines these priorities as the most frequent, serious, readily preventable or treatable conditions in the community.\nEach word does work. Frequent: it affects many. Serious: it kills or disables. Readily preventable or treatable: something practical can be done about it at community level.\nHe reminds us to look at underlying causes, and not only at the final illness. A stroke is the final illness. High blood pressure that was never found, or medicine that ran out, is the cause beneath it.\nThe list is local. In Montero, in the lowlands of Bolivia, the project found that children died in their second year of life almost as often as in their first, from diarrhea and malnutrition. That finding led the project to work with the local government on water systems. In Carabuco, in the highlands, six years of death records showed injuries as the second leading cause of death. No one had expected that.\nIn a project whose conditions are already chosen, the first list is made inside the cascade. Module 8 taught you to find the largest loss. In one area, most people with high blood pressure have never been told. In another, most have been told and few take medicine. In a third, many take medicine and few are under control. These are three different first lists, and they call for different work.\nAdd what else the data show. Were men measured less often? Is one Care Group area far worse than the others? Does the survey show that nearly every household cooks with seasoning cubes? Each of these is a finding for the list."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The second list: what the community says",
+"points": [
+"Ask at home visits",
+"Hold group discussions: older women, older men, working men, younger adults",
+"List the problems first. Then ask which matters most",
+"A vote is one way"
+],
+"visual": {
+"type": "icon",
+"args": [
+"talk ; group"
+]
+},
+"nar": "The second list is the community's own priorities, as its members see and understand them.\nDr. Perry says there is no single standard way to learn them. He names several. Ask each household during home visits. Ask a sample of households a short set of questions. Hold group discussions with separate groups. For this work they might be older women, older men, men of working age and younger adults. Each group will name different things. In one project in India, the community voted.\nA participant in the lectures added a useful step. First list all the problems people name. Then ask a second question: which of these is really the most important?\nWhat do communities ask for? Most often, says Dr. Perry, better care for the sick. We want a doctor. We want an ambulance. We want a hospital. Some answers are a surprise. In Gadchiroli, in India, communities named alcohol as a leading health problem. The program there built a response to it.\nThe manual adds that communities may name the care of old people, or violence in the home. Its instruction to staff is clear. They must openly acknowledge and accept these local priorities, and balance them against the priorities of the Ministry of Health, of funders, and of the data."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Giving the findings back",
+"points": [
+"\"Of every ten adults here aged 35 or older, four had a raised reading\"",
+"Do not give a speech or a lecture",
+"Post the results where people can see them"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Hold the meetings as soon as the tables are ready ; Meet the whole community if possible, and smaller groups as well ; Show a few findings, with pictures ; Say percentages in plain words ; Ask what people think, and what should be done"
+]
+},
+"nar": "Before any choice is made, the findings go back to the people they came from. The manual gives two reasons. Returning the information builds trust. And it starts the discussion from which solutions come.\nHold these meetings as soon as the tables are ready. A meeting of the whole community is the ideal, but the manual notes that not everyone will speak in a large meeting. So meet smaller groups too: leaders, women's groups, men's groups, youth groups. Use gatherings that already take place.\nChoose a few findings. The manual suggests the number of people by age and sex, the main illnesses and the ages they strike, and the main causes of death. For this work, choose the steps of the cascade, and show no name and no house.\nPresent them so that they can be understood. The manual says this should not be a speech, a lecture or a class. Use maps, bar charts, drawings and flip charts. Say percentages in plain words. Forty percent becomes: of every ten adults here aged 35 or older, four had a raised reading. Or show it with everyday objects: a loaf of bread cut in pieces, a stick marked with colored tape, drawn figures.\nThen ask. What do you think of these findings? What should be done? Do you agree with what we suggest?\nThe manual also suggests posting the results in a public place before the meeting, and keeping them there afterward as a scoreboard that is updated as the work goes on."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Joining the two lists",
+"points": [
+"Program priorities are a combination of the two lists",
+"Choose a small number. \"We can only do so much\"",
+"Look for the places where the two lists meet"
+],
+"visual": {
+"type": "compare",
+"args": [
+"What the data show: More than half of people with high blood pressure have never been told; Of those told, one in three takes no medicine; Men were measured least; Nearly every household cooks with seasoning cubes",
+"",
+"What the community asks for: Free medicine; A doctor at the clinic every day; The drains cleaned; Work for young people"
+]
+},
+"nar": "Now the two lists are joined. Dr. Perry is frank about this step. He calls it a process that is not well defined, done together with the community, and different in every program. Its result is a small number of program priorities, because, as he says, we can only do so much.\nThis course offers a simple way to work through it. It is a teaching aid, and your team may find a better one.\nPut the lists side by side. In an invented neighborhood called Riverside, the data show four things. More than half of the people with high blood pressure have never been told. Of those who have been told, one in three takes no medicine. Men were measured least often. And nearly every household cooks with seasoning cubes, which are mostly salt. The community asks for four things: free medicine, a doctor at the clinic every day, the drains cleaned, and work for young people.\nLook first for the places where the lists meet. Free medicine and people who take no medicine meet. Behind the request is a real problem: medicine costs money, and sometimes the dispensary has none. A program may not be able to give medicine. It can find out what stops people. It can help households renew their health insurance. It can report to the clinic each time a medicine is out of stock.\nThe doctor and the clinic meet the data too. People who have waited half a day and gone home unseen do not go back. A program cannot supply a doctor. It can agree referral days and appointment times with the clinic, so that a referred person is expected.\nThen look at what is left on each side. Drains and jobs are beyond a health program. Say so plainly. Take the request to those who can act, such as the assembly member or another organization. The manual notes that such needs may be handled best by other agencies, who will welcome a health partner that knows the community."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Three tests for a possible intervention",
+"points": [
+"An intervention is an action a program takes to improve health",
+"Follow the Ministry of Health's standards"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Does it act on a main loss in the cascade, or a main cause of illness here? ; Can we deliver it to every household that needs it, with the people and means we have? ; Does the community want it, or accept it?"
+]
+},
+"table": [
+[
+"Possible intervention in Riverside",
+"Main loss?",
+"Can we deliver it?",
+"Wanted?"
+],
+[
+"Blood pressure checks at home for every adult aged 35 or older",
+"Yes",
+"Yes",
+"Yes"
+],
+[
+"Help to reach the clinic, and monthly visits to support medicine-taking",
+"Yes",
+"Yes",
+"Yes"
+],
+[
+"Group lessons and home counselling on salt, food and activity",
+"Yes",
+"Yes",
+"Yes, once explained"
+],
+[
+"Free medicine for everyone",
+"Partly",
+"No. Work with the clinic on insurance and stock",
+"Yes"
+]
+],
+"nar": "An intervention is an action a program takes to improve health: checking blood pressure at home, going with a person to the clinic, teaching a family to cook with less salt.\nThe manual's heading for this step is a question: what interventions are needed and affordable? This course turns it into three tests.\nFirst, does it act on a main loss in the cascade, or on a main cause of illness in this place? The baseline answers this.\nSecond, can we deliver it to every household that needs it, with the people and means we have? Dr. Perry reminds us that resources are not only funds. They include staff, volunteers and what the community itself can give.\nThird, does the community want it, or accept it once it is explained?\nAn intervention that passes all three is a strong first choice. One that passes the first test and fails the second may wait for a later year, or be taken to a partner.\nWhatever is chosen follows the standards and protocols of the Ministry of Health. In this field that means the national guidelines for high blood pressure and diabetes, and the rules on what each kind of worker may do.\nThe order matters too. Finding people comes before everything else, and the clinic must be ready before people are found. Lessons on salt help everyone, and they do not replace treatment for a person whose reading is very high.\nThe choice is not permanent. Dr. Perry notes that both lists change over three to seven years. In Montero, decades after the work on child deaths began, high blood pressure had become the leading cause of death, apart from COVID-19. The diagnosis is repeated, and the priorities move with it."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "The planning meeting and its chart",
+"visual": {
+"type": "icon",
+"args": [
+"flipchart ; group"
+]
+},
+"table": [
+[
+"Question",
+"Example for Riverside"
+],
+[
+"What health problems affect the most families?",
+"High blood pressure: about four in ten adults aged 35 or older, and more than half do not know"
+],
+[
+"Which groups are most affected?",
+"Adults aged 35 or older. Men are the least often measured"
+],
+[
+"What can we do to solve these problems?",
+"Check every adult at home, check raised readings again, and help people reach the clinic"
+],
+[
+"Who is in charge of that action?",
+"Leader Neighbors, with their Trainers and the nurses"
+],
+[
+"When will we do it?",
+"Every month for households with a person in care or at risk. About three times a year for the others"
+],
+[
+"How will we know that we are doing it?",
+"The records show who has been checked, who has reached the clinic, and who is under control"
+]
+],
+"nar": "After the feedback meetings, the manual calls for a second round of meetings in each community, with local leaders and volunteers present. It admits that this is a lot of work, and says it is worth it for the commitment it builds.\nBring the findings. Draw a planning chart on a large sheet, with six questions down the side.\nWhat health problems affect the most families? Which groups are most affected? What can we do to solve these problems? Who is in charge of that action? When will we do it? How will we know that we are doing it?\nThe manual's own example is about diarrhea in children under two. The table shows the same chart filled in for Riverside. The people in charge are the Leader Neighbors (Care Group Volunteers), with their Leader Neighbor Trainers (Care Group Promoters) and the nurses.\nThe coordinator leads the meeting, and makes sure that everyone present has a chance to speak.\nThe manual lists five results to carry out of each meeting: goals for the year, the groups of people to be reached, the main activities, who is responsible for each, and how progress will be followed.\nThe staff then have much more to do. They turn this outline into indicators and a written plan. That is the subject of the next two lessons."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: two lists and three tests",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"9.1"
+],
+"q": "Which list does each item come from?",
+"why": "The first list comes from counting. The second comes from asking and listening. Program priorities combine the two.",
+"cats": [
+"From the data",
+"From the community"
+],
+"items": [
+[
+"More than half of people with high blood pressure have never been told",
+0
+],
+[
+"Seven men in ten were measured, and nine women in ten",
+0
+],
+[
+"Of every 100 people on medicine, 33 are under control",
+0
+],
+[
+"\"We want a doctor at the clinic every day\"",
+1
+],
+[
+"\"Medicine should be free\"",
+1
+],
+[
+"\"The drains must be cleaned\"",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "An intervention acts on a main loss in the cascade and the community wants it, but the program has no means to deliver it this year. What is the best course?",
+"why": "It passes two of the three tests. Be honest about the third, and look for another route.",
+"opts": [
+{
+"t": "Plan it for a later year, or take it to a partner who can deliver it",
+"ok": true
+},
+{
+"t": "Promise it to the community for this year, and look for the means",
+"ok": false
+},
+{
+"t": "Remove it from the list of priorities, and say nothing more",
+"ok": false
+},
+{
+"t": "Start it at once in one Neighbor Group, without a plan or staff",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"9.3"
+],
+"q": "Put these steps in order.",
+"why": "Staff analysis comes first, then feedback, then planning with the community, then the written plan.",
+"steps": [
+"Staff study the census and baseline tables and identify the households at highest risk",
+"The findings are given back to the community in clear pictures and plain words",
+"A planning meeting in each community fills in the planning chart",
+"Staff write objectives, indicators and the work plan"
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "First, sort each item. Does it belong to the list drawn from the data, or to the community's own list?"
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: the feedback meeting",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"9.3"
+],
+"q": "Giving the findings back",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "Eighty people have come. You have twenty tables of figures from the census and the baseline.",
+"who": "Your colleague",
+"say": "\"Shall I read out all the tables, so that nothing is hidden?\"",
+"ch": [
+[
+"Choose five findings, draw each one large on a flip chart, and say each in plain words",
+"shown"
+],
+[
+"Read out all twenty tables",
+"tables"
+]
+]
+},
+"tables": {
+"id": "tables",
+"end": "bad",
+"title": "People drift away",
+"text": "After the fourth table, people at the back begin to leave. The manual warns that the findings should not be given as a lecture. Few people heard the finding that mattered most."
+},
+"shown": {
+"id": "shown",
+"ctx": "You say: \"Of every ten adults here with high blood pressure, more than five have never been told.\" The room is quiet. A leader stands.",
+"who": "Community leader",
+"say": "\"You tell us we are sick. We told you what we need: medicine that we can afford. Did you not hear us?\"",
+"ch": [
+[
+"\"We heard you. Many people who were told they have high blood pressure are not taking medicine. Can we talk about what stops them: the cost, the wait, or an empty shelf at the dispensary?\"",
+"joined"
+],
+[
+"\"Free medicine is not in our plan. The data show that finding new cases is the priority.\"",
+"refused"
+]
+]
+},
+"refused": {
+"id": "refused",
+"end": "bad",
+"title": "The leaders stop attending",
+"text": "You set the community's priority aside. The manual tells staff to acknowledge and accept local priorities and to balance them with the data. Trust built over months is damaged in one sentence."
+},
+"joined": {
+"id": "joined",
+"end": "good",
+"title": "The meeting turns to the clinic",
+"text": "People describe the long wait, the cost of a month's tablets and the days when the dispensary had none. You promise to bring these to the clinic and the district, and to help households check their health insurance. You say plainly that the project cannot give medicine. The leaders agree to meet again to plan."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"meeting"
+]
+},
+"nar": "You are leading a feedback meeting in Riverside. Choose what you do."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the community's first priority has nothing to do with health, such as a road?",
+"a": "Acknowledge it. Say plainly what a health program can and cannot do. Offer to carry the request to the local government or to an organization that builds roads. Then ask what health problems matter most."
+},
+{
+"q": "What if only a few older men speak at the meeting?",
+"a": "Hold separate discussions with women, with men of working age and with younger adults. The manual notes that not everyone feels free to speak in a large meeting. Bring what you hear back to the leaders."
+},
+{
+"q": "What if the funder has already fixed the interventions?",
+"a": "Say so openly. The community can still shape where the work starts, who is reached first, and how. Record the priorities you could not meet and raise them with the funder."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "What are epidemiological priorities?",
+"why": "Frequent, serious, and something practical can be done. The baseline shows which conditions these are.",
+"opts": [
+{
+"t": "The most frequent, serious, readily preventable or treatable conditions in the community",
+"ok": true
+},
+{
+"t": "The conditions that the project's funder has chosen to pay for in the community",
+"ok": false
+},
+{
+"t": "The conditions that the staff know best and find the most interesting to work on",
+"ok": false
+},
+{
+"t": "The conditions that the nearest hospital treats most often in its wards",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "According to Dr. Perry, what do communities most often ask for?",
+"why": "Requests for curative care are the most common. Some communities name other problems, such as alcohol.",
+"opts": [
+{
+"t": "Better care for the sick: a doctor, an ambulance, a hospital",
+"ok": true
+},
+{
+"t": "More surveys of what families know and do",
+"ok": false
+},
+{
+"t": "Fewer home visits, and shorter ones",
+"ok": false
+},
+{
+"t": "A census and a new map every month",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "How are program priorities reached in CBIO?",
+"why": "They are a combination of the two lists. Dr. Perry says the process differs from program to program.",
+"opts": [
+{
+"t": "By combining the priorities from the data with the community's own, together with the community",
+"ok": true
+},
+{
+"t": "By the manager alone, from the data, before the findings are shown to anyone",
+"ok": false
+},
+{
+"t": "By a vote of the staff at the end of the baseline study",
+"ok": false
+},
+{
+"t": "By copying the list of priorities in the national health plan",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "Why choose only a small number of program priorities?",
+"why": "A few priorities done well for every family achieve more than many done thinly.",
+"opts": [
+{
+"t": "Because a program can only do so much with the people and means it has",
+"ok": true
+},
+{
+"t": "Because most communities have only a few health problems",
+"ok": false
+},
+{
+"t": "Because funders ask for short reports with few indicators",
+"ok": false
+},
+{
+"t": "Because a census can record only a few conditions",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "In Montero, Bolivia, the data showed children dying in the second year of life almost as often as in the first, from diarrhea and malnutrition. What did the project do?",
+"why": "The local pattern of deaths set the priority. Epidemiological priorities differ from place to place.",
+"opts": [
+{
+"t": "Worked on community water systems and tested water treatment in the home",
+"ok": true
+},
+{
+"t": "Built a small hospital for children with diarrhea",
+"ok": false
+},
+{
+"t": "Stopped home visits to children over one year old",
+"ok": false
+},
+{
+"t": "Changed the census form to record each child's weight",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "Which is one of the three tests this course uses for a possible intervention?",
+"why": "The three tests: it acts on a main loss or cause, we can deliver it, and the community wants or accepts it.",
+"opts": [
+{
+"t": "Can we deliver it to every household that needs it, with the people and means we have?",
+"ok": true
+},
+{
+"t": "Is it a new approach that has not been used in this district before?",
+"ok": false
+},
+{
+"t": "Was it used with success by a program in at least one other country?",
+"ok": false
+},
+{
+"t": "Can it be delivered without a vehicle, a tablet or any printed material?",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "A project's conditions are fixed in advance: high blood pressure and diabetes. What is still chosen from the baseline and with the community?",
+"why": "The purpose says which conditions. The cascade and the community say where to begin.",
+"opts": [
+{
+"t": "What comes first within that purpose: finding people, reaching the clinic, staying on medicine, or changing habits",
+"ok": true
+},
+{
+"t": "Nothing. The plan is already complete",
+"ok": false
+},
+{
+"t": "Which other diseases to add in the first month",
+"ok": false
+},
+{
+"t": "Whether to do a census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "The community asks for clean water. The manual suggests that water systems may best be:",
+"why": "Water, latrines and literacy can be handled by partners, who gain from a health program that knows the community and measures results.",
+"opts": [
+{
+"t": "Managed by another agency, working together with the health program",
+"ok": true
+},
+{
+"t": "Refused, because water is not a matter for a health program",
+"ok": false
+},
+{
+"t": "Built by the health volunteers in their own communities",
+"ok": false
+},
+{
+"t": "Left until the project's health targets have been reached",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.3"
+],
+"q": "Why give the baseline findings back to the community?",
+"why": "The manual calls this an important step for trust and for the community's part in solving shared problems.",
+"opts": [
+{
+"t": "It builds trust and starts the discussion from which solutions come",
+"ok": true
+},
+{
+"t": "The law requires it in every country where projects work",
+"ok": false
+},
+{
+"t": "It fills the time before services begin, and keeps staff busy",
+"ok": false
+},
+{
+"t": "So that the leaders can check the arithmetic and sign the report",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.3"
+],
+"q": "Which is the clearest way to tell a community meeting that 40 percent of adults aged 35 or older had a raised reading?",
+"why": "The manual advises plain words, pictures and everyday objects.",
+"opts": [
+{
+"t": "\"Of every ten adults here aged 35 or older, four had a raised reading\"",
+"ok": true
+},
+{
+"t": "\"The proportion with a raised reading is zero point four\"",
+"ok": false
+},
+{
+"t": "\"Forty percent had a raised reading, with a margin of error\"",
+"ok": false
+},
+{
+"t": "Hand out the printed table of the census results",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"9.3"
+],
+"q": "Which is the last of the six questions on the manual's planning chart?",
+"why": "The chart ends with how the action will be followed. This leads to indicators, the subject of the next lesson.",
+"fields": [
+{
+"pre": "How will we",
+"post": "that we are doing it?",
+"ans": [
+"know"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.3"
+],
+"q": "Not everyone speaks in a large community meeting. What does the manual suggest?",
+"why": "Smaller groups let more people speak, and existing gatherings can be used.",
+"opts": [
+{
+"t": "Also meet smaller groups, such as leaders, women's groups, men's groups and youth groups",
+"ok": true
+},
+{
+"t": "Cancel the large meeting, and send a written report to each household",
+"ok": false
+},
+{
+"t": "Ask people who did not speak to write their views and hand them in",
+"ok": false
+},
+{
+"t": "Accept the views of those who spoke as the views of the community",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 9 has the two lists, the three tests, the points for a feedback meeting and the planning chart with its six questions.\nIn the next lesson you will take the last question on the chart, how will we know, and learn to write an indicator."
+}
+],
+"module": 9,
+"title": "Choosing the first interventions",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2198
+}
