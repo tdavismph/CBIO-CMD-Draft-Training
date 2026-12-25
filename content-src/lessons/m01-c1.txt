@@ -1,0 +1,180 @@
+comps: 1.4, 1.5
+source: CBIO Lecture Transcripts, Lecture 01 (Henry Perry): 01:47 (every household), 22:09 and 22:48 (home visits), 23:42 and 26:11 (Care Groups).
+source: Ghana project narrative, version 8, sections 4.1 to 4.3. CBIO CMD flipcharts, Lesson A (Your Work as a Leader Neighbor) and Lesson 1 (the Four Helpers), drafts of November 2026.
+source: Outline of 28 November 2026: what "audio-first" means for short lessons.
+unverified: The Ghana project has not started. The numbers in this lesson (about 26 homes, about 11 or 12 visited each month, about three screening visits a year, about seven Leader Neighbors in a Care Group) are plans.
+unverified: The lesson speaks to Leader Neighbors and Leader Neighbor Trainers together. Whether Trainers should have their own first lesson is for reviewers to decide.
+
+== intro | Welcome
+V: icon | guide
+C: Welcome. Listen, then tap.
+N: Hello, and welcome. I am your guide. I will be with you in every lesson.
+You are a Leader Neighbor (Care Group Volunteer) or a Leader Neighbor Trainer (Care Group Promoter). Your work helps your neighbors stay well. This course will help you do it well.
+In each lesson, you listen. Then you tap an answer. You do not need to write.
+Today you will learn what CBIO plus is. You will learn why we visit homes. And you will learn the three parts of the work.
+The examples come from a project in Accra, in Ghana. Your project may do some things in a different way. Your Trainer or your Promoter (nurse supervisor) will tell you.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | clinic
+C: Who does the clinic miss?
+N: First, try a question. It is fine to get it wrong.
+A clinic sits in your area. Some people go to the clinic. Some people never go, because they feel well.
+High blood pressure is quiet. A person can have it for years and feel fine.
+Here is the question. Which people with high blood pressure does the clinic not know about?
+Tap one answer. The first answer is: the people who come to the clinic. The second answer is: the people who never come.
+MCQ[1.5]: Which people with high blood pressure does the clinic not know about?
++ {houses} The people who never come
+- {clinic} The people who come to the clinic
+! The clinic knows the people who come. It does not know the people who stay at home and feel well. Some of them have high blood pressure and do not know it.
+
+== teach | Every home counts
+V: icon | houses
+C: We count every home.
+N: CBIO is a way of working. The letters stand for Census-Based, Impact-Oriented. These are big words. Here is what they mean.
+Census-based means we count every home. A team goes to every house in the area. They write down who lives there. They check the blood pressure of each adult aged 35 or older who agrees. No home is left out.
+Think about the man who works all day and never goes to a clinic. Think about the woman who feels well and does not know her blood pressure is high. Think about the family that is very poor. We count them too. They are part of our work.
+
+== teach | We check that health gets better
+V: icon | heart
+C: Is blood pressure under control?
+N: Impact-oriented means we check if our work is helping.
+We ask simple questions. How many of our neighbors have had a blood pressure check? How many of those with high blood pressure are getting care? How many now have it under control?
+Under control means the numbers have come down to a safe level.
+Each visit you record helps to answer these questions. Later lessons will show you how.
+When more of your neighbors have their blood pressure under control, you will know your work made a difference.
+
+== teach | Why we visit homes
+V: scene | visit
+C: Visits build trust and bring help.
+N: In CBIO, we do not wait for people to come to us. We go to them. We visit homes again and again, on a plan.
+Home visits do three good things.
+One. They build trust. The family gets to know you. You get to know the family.
+Two. They bring help to the home. You check blood pressure. You ask about medicine. You share a lesson. You send a person to the clinic when the tablet tells you to.
+Three. They help us learn what has changed. Someone has stopped the medicine. Someone was taken to hospital. Someone has moved away. Nothing is missed.
+
+== practice | Check what you heard
+V: icon | question
+C: Why do we visit homes?
+N: Here is a question about what you just heard.
+Why do we visit homes? Tap one answer.
+The first answer is: so that no one with high blood pressure is missed. The second answer is: because the clinic is closed. The third answer is: to count how much money each family has.
+MCQ[1.5]: Why do we visit homes?
++ {houses} So that no one with high blood pressure is missed
+- {clinic} Because the clinic is closed
+- {money} To count how much money each family has
+! We visit homes so that no one is missed. Visits build trust, bring help, and tell us what has changed.
+
+== teach | The three parts of the work
+V: cascade | CBIO: every home counted and checked ; Plus Care Groups ; Plus the clinic
+C: The work has three parts.
+N: Now, what is the plus?
+The work has three parts.
+The first part is CBIO itself. That is what you just learned. We count every home. We visit homes. We check that health gets better.
+The second part is Care Groups.
+The third part is the clinic.
+Let us look at Care Groups and the clinic.
+
+== teach | Care Groups and Neighbor Groups
+V: scene | caregroup
+C: Leader Neighbors teach their neighbors.
+N: A Leader Neighbor is a volunteer. Her neighbors chose her. A Leader Neighbor can be a woman or a man.
+In the Ghana project, each Leader Neighbor has about 26 homes near her own home. These homes are her Neighbor Group.
+About seven Leader Neighbors form a Care Group. They meet their Trainer two times a month. In the meeting they learn one lesson. For example, they learn how to use less salt.
+Then each Leader Neighbor teaches the same lesson to her neighbors. So one meeting reaches many homes.
+Some homes have a person with high blood pressure or diabetes, or a person at risk. In Ghana, that is about 11 or 12 of the 26 homes. These neighbors come to a group lesson every month. The Leader Neighbor also visits each of them at home every month.
+The other homes get a short visit about three times a year. The Leader Neighbor checks blood pressure again.
+
+== teach | The clinic
+V: icon | clinic ; nurse
+C: The clinic finds out and treats.
+N: The third part is the clinic.
+You are not a nurse. You check blood pressure, you share lessons and you refer. To refer means to send a person to the clinic.
+You never tell a person, "You have high blood pressure." You say, "Your reading is high today. The clinic needs to check it."
+You never tell a person to change a medicine or to stop a medicine. For that, the person goes to the health worker.
+At the clinic, a health worker checks again. The health worker says if the person has the condition and gives medicine.
+Then your work goes on. You help the person take the medicine every day and keep every clinic visit.
+
+== practice | Check the three parts
+V: icon | question
+C: What does a Leader Neighbor do?
+N: Here are two questions about the three parts.
+First question. What does a Leader Neighbor do? Tap one answer.
+The first answer is: she teaches and visits the families near her home. The second answer is: she gives out medicine. The third answer is: she works in the hospital.
+MCQ[1.4]: What does a Leader Neighbor do?
++ {volunteer} She teaches and visits the families near her home
+- {cross} She gives out medicine
+- {clinic} She works in the hospital
+! A Leader Neighbor learns a lesson in her Care Group. Then she teaches it to her neighbors and visits them at home. She does not give medicine.
+
+N: Second question. Who says that a person has high blood pressure? Tap one answer.
+The first answer is: the health worker at the clinic. The second answer is: the Leader Neighbor. The third answer is: the neighbors.
+MCQ[1.4]: Who says that a person has high blood pressure?
++ {nurse} The health worker at the clinic
+- {volunteer} The Leader Neighbor
+- {group} The neighbors
+! The Leader Neighbor checks and refers. The health worker at the clinic checks again and says if the person has the condition.
+
+== whatif | What if?
+V: icon | talk
+C: What if a family asks why you came?
+N: Sometimes things are hard in the field. Here is one example.
+What if a family says: we are not sick, so why do you visit us?
+You can say this. We visit every home, sick or well. High blood pressure is quiet. Many people have it and feel fine. A check takes a few minutes. I am not a nurse. I check, I share lessons, and I send people to the clinic when it is needed.
+Speak kindly. Ask if you may come in. If they say not today, thank them, and come back another day.
+W: What if a family says they are not sick and asks why you visit? || Say that you visit every home, sick or well, because high blood pressure is quiet and many people have it and feel fine. Say that you are not a nurse. Ask if you may come in. If they say not today, thank them and come back another day.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Listen and tap.
+N: Now a short check. You will hear four questions. Tap one answer for each. To pass, you need most answers right on the first try. If you do not pass, you can try again.
+MCQ[1.5]: In CBIO, which homes are counted?
++ {houses} Every home in our area
+- {clinic} Only homes near the clinic
+- {warning} Only homes where someone is sick
+! Census-based means every home is counted. No home is left out.
+
+MCQ[1.5]: What do home visits build between you and the family?
++ {handshake} Trust
+- {money} Debt
+- {warning} Fear
+! Home visits build trust. The family gets to know you, and you get to know the family.
+
+MCQ[1.5]: Why can a person have high blood pressure and not know it?
++ {heart} It is quiet. The person feels well
+- {talk} The person does not want to know
+- {clinic} The clinic keeps it secret
+! High blood pressure usually has no signs. That is why we check every adult aged 35 or older.
+
+MCQ[1.4]: What are the three parts of the work?
++ {houses} CBIO, Care Groups and the clinic
+- {clinic} A hospital, a school and a market
+- {phone} A phone, a radio and a car
+! The work is CBIO, with Care Groups and the clinic.
+
+MCQ[1.4]: In the Ghana project, which homes does a Leader Neighbor visit every month?
++ {heart} Homes with a person who has high blood pressure or diabetes, or who is at risk
+- {houses} Every home in the city
+- {house} Only her own home
+! Homes with a person in care or at risk get a visit every month. The other homes get a visit about three times a year.
+
+MCQ[1.4]: A neighbor's reading is high. What do you say?
++ {talk} "Your reading is high today. The clinic needs to check it."
+- {cross} "You have high blood pressure. Take two tablets."
+- {warning} "Nothing. I keep it secret."
+! You explain the reading in plain words and refer. You do not name a disease and you do not advise on medicine.
+
+MCQ[1.4]: Who leads a Care Group of Leader Neighbors?
++ {group} The Leader Neighbor Trainer
+- {clinic} The doctor at the hospital
+- {leader} The chief
+! Each Trainer leads one Care Group. In Ghana a Care Group has about seven Leader Neighbors.
+
+== jobaid | Well done
+V: icon | check
+C: Well done. You finished lesson one.
+N: Well done. You have finished the first lesson.
+Remember three things. We count every home. We visit homes on a plan. We check that health gets better.
+Your Trainer or your Promoter has a page for this module. Ask to see it.
+In your next lesson, you will learn about your team: who supports you, and whom you support.

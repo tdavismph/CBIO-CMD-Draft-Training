@@ -1,5 +1,215 @@
 [
 {
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "In CBIO, which homes are counted?",
+"why": "Census-based means every home is counted. No home is left out.",
+"opts": [
+{
+"t": "Every home in our area",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Only homes near the clinic",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "Only homes where someone is sick",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "What do home visits build between you and the family?",
+"why": "Home visits build trust. The family gets to know you, and you get to know the family.",
+"opts": [
+{
+"t": "Trust",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Debt",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Fear",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Why can a person have high blood pressure and not know it?",
+"why": "High blood pressure usually has no signs. That is why we check every adult aged 35 or older.",
+"opts": [
+{
+"t": "It is quiet. The person feels well",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "The person does not want to know",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "The clinic keeps it secret",
+"ok": false,
+"icon": "clinic"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What are the three parts of the work?",
+"why": "The work is CBIO, with Care Groups and the clinic.",
+"opts": [
+{
+"t": "CBIO, Care Groups and the clinic",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "A hospital, a school and a market",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "A phone, a radio and a car",
+"ok": false,
+"icon": "phone"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "In the Ghana project, which homes does a Leader Neighbor visit every month?",
+"why": "Homes with a person in care or at risk get a visit every month. The other homes get a visit about three times a year.",
+"opts": [
+{
+"t": "Homes with a person who has high blood pressure or diabetes, or who is at risk",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Every home in the city",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Only her own home",
+"ok": false,
+"icon": "house"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "A neighbor's reading is high. What do you say?",
+"why": "You explain the reading in plain words and refer. You do not name a disease and you do not advise on medicine.",
+"opts": [
+{
+"t": "\"Your reading is high today. The clinic needs to check it.\"",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "\"You have high blood pressure. Take two tablets.\"",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "\"Nothing. I keep it secret.\"",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Who leads a Care Group of Leader Neighbors?",
+"why": "Each Trainer leads one Care Group. In Ghana a Care Group has about seven Leader Neighbors.",
+"opts": [
+{
+"t": "The Leader Neighbor Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "The doctor at the hospital",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "The chief",
+"ok": false,
+"icon": "leader"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"T",
+"L"
+]
+},
+{
 "type": "blank",
 "comp": [
 "1.1"
@@ -294,6 +504,597 @@
 }
 ],
 "lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "In this course, what does a cardiometabolic disease project add to the CBIO foundation?",
+"why": "The Ghana project describes CBIO+ as CBIO with Care Groups. It also depends on a working link to the clinic, which confirms and treats.",
+"opts": [
+{
+"t": "Care Groups and a strong link to the clinic",
+"ok": true
+},
+{
+"t": "A second census and a national survey",
+"ok": false
+},
+{
+"t": "A hospital and an ambulance",
+"ok": false
+},
+{
+"t": "Paid nurses in every household",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"1.4"
+],
+"q": "Match each part of CBIO+ to what it does.",
+"why": "The foundation finds and follows every household. Care Groups carry lessons and support into homes. The clinic confirms and treats.",
+"pairs": [
+[
+"Care Group",
+"Volunteers learn one lesson with a trained worker, then teach it to their neighbors"
+],
+[
+"Link to the clinic",
+"A raised reading is confirmed by a health worker, treatment starts, and the result comes back"
+],
+[
+"CBIO foundation",
+"Lists every household, measures the adults and follows each household with home visits"
+],
+[
+"Neighbor Group",
+"The households that one Leader Neighbor serves"
+]
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"1.4"
+],
+"q": "What limit do the Care Group criteria set for one volunteer?",
+"why": "Fifteen is the upper limit in the Care Group criteria. In the Ghana project a Leader Neighbor visits about 11 or 12 households each month.",
+"fields": [
+{
+"pre": "No more than",
+"post": "households to visit regularly for one volunteer.",
+"ans": [
+"15",
+"fifteen"
+],
+"why": ""
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "In the Ghana project, which households does a Leader Neighbor visit every month?",
+"why": "Monthly contact goes where the risk is. The other households get a screening visit about three times a year.",
+"opts": [
+{
+"t": "Households with a person who has high blood pressure or diabetes, or who is at risk",
+"ok": true
+},
+{
+"t": "Every household in her Neighbor Group, whatever the readings were",
+"ok": false
+},
+{
+"t": "Only households where a person has had a stroke",
+"ok": false
+},
+{
+"t": "Only households that ask for a visit",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What happens to a household with no person in care or at risk?",
+"why": "No household is dropped. Screening visits check blood pressure again, so new cases are found.",
+"opts": [
+{
+"t": "It gets a screening visit about three times a year, and joins the monthly list if a reading is raised",
+"ok": true
+},
+{
+"t": "It is taken off the list until the next census",
+"ok": false
+},
+{
+"t": "It is visited every month like all the others",
+"ok": false
+},
+{
+"t": "It is asked to come to the clinic once a year",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Why does a Leader Neighbor refer a person with raised blood pressure, and not tell the person that he or she has high blood pressure?",
+"why": "A Leader Neighbor measures and refers. Confirming the condition and choosing treatment belong to clinic staff.",
+"opts": [
+{
+"t": "A reading is not a diagnosis; a health worker must confirm the condition before treatment starts",
+"ok": true
+},
+{
+"t": "The tablet does not show the reading to the Leader Neighbor",
+"ok": false
+},
+{
+"t": "Leader Neighbors are not allowed to speak about blood pressure",
+"ok": false
+},
+{
+"t": "The person would have to pay the Leader Neighbor for a diagnosis",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What does it mean to pace referrals?",
+"why": "A census finds many people at once. Booking them into agreed places over the first months keeps the clinic from being overwhelmed.",
+"opts": [
+{
+"t": "To spread new patients over time, at a number each week that the clinic has agreed it can see",
+"ok": true
+},
+{
+"t": "To send every person with a raised reading to the clinic on the same day",
+"ok": false
+},
+{
+"t": "To refer only people who can pay for transport",
+"ok": false
+},
+{
+"t": "To wait a year before referring anyone",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "A project asks each unpaid volunteer to work ten hours a week. What does Dr. Perry's guidance say?",
+"why": "Three to four hours a week is described as a fair request. At eight hours or more, it is right to pay.",
+"opts": [
+{
+"t": "At eight hours or more a week the work should be paid, or the tasks reduced",
+"ok": true
+},
+{
+"t": "Ten hours a week is the usual load for a volunteer",
+"ok": false
+},
+{
+"t": "Volunteers should never be given a fixed number of hours",
+"ok": false
+},
+{
+"t": "Hours do not matter if the volunteers agree",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "order",
+"comp": [
+"1.4"
+],
+"q": "Put these steps for one person in order, from the census to control.",
+"why": "Two raised readings on different days lead to a referral. The clinic confirms and treats. The Care Group structure then supports the person month after month.",
+"steps": [
+"The census team measures a raised blood pressure",
+"The Leader Neighbor measures again on another day, and it is still raised",
+"The person is referred to the clinic",
+"Clinic staff confirm the condition and give medicine",
+"Monthly group lessons and home visits support daily medicine and new habits"
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"1.7"
+],
+"q": "In Dr. Wyon's picture of three kinds of public health work, which kind is CBIO?",
+"why": "CBIO is a form of community-oriented public health: working with communities to help them improve their own health. Dr. Perry says this is the weakest of the three legs worldwide.",
+"fields": [
+{
+"pre": "CBIO is community-",
+"post": "public health.",
+"ans": [
+"oriented",
+"orientated"
+],
+"why": ""
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "According to Dr. Ari Johnson, when does a census-based program's responsibility for a person begin?",
+"why": "Most systems act as if responsibility begins at the clinic door. A census-based program is responsible for everyone in its area, including those who never reach the door.",
+"opts": [
+{
+"t": "As soon as the person needs care, wherever they are",
+"ok": true
+},
+{
+"t": "When the person arrives at the clinic",
+"ok": false
+},
+{
+"t": "When the person pays the registration fee",
+"ok": false
+},
+{
+"t": "When the district office adds the person to its records",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "Which statement is true of CBIO+ and not of a program that only waits for patients?",
+"why": "A program that knows every household can see its own gaps. Treating patients, employing workers and reporting are common to most programs.",
+"opts": [
+{
+"t": "It can say which adults in its area have never had their blood pressure measured",
+"ok": true
+},
+{
+"t": "It treats people with high blood pressure who come to the clinic",
+"ok": false
+},
+{
+"t": "It employs health workers who have been trained",
+"ok": false
+},
+{
+"t": "It reports its services to the health service",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "What is \"elite capture\"?",
+"why": "Dr. Perry warns that a few influential people can take control of decisions. Reaching every home and hearing the people in every home helps prevent it.",
+"opts": [
+{
+"t": "A few people with influence steering a program's benefits toward themselves",
+"ok": true
+},
+{
+"t": "Hiring only the best-educated people in a community as its health workers",
+"ok": false
+},
+{
+"t": "Recording the names of community leaders first when the census is carried out",
+"ok": false
+},
+{
+"t": "Collecting data on the richest households before the others are visited",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"1.7"
+],
+"q": "Match each level of result to its example.",
+"why": "Counting services shows effort. Coverage shows how much of the whole population was reached. The third level shows whether health itself changed.",
+"pairs": [
+[
+"Services counted",
+"The number of home visits made last month"
+],
+[
+"Coverage",
+"The share of all adults aged 35 or older in the area whose blood pressure was measured"
+],
+[
+"Change in health",
+"The share of people with high blood pressure who now have it under control"
+]
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "How does CBIO+ relate to health facilities?",
+"why": "The lectures describe CBIO as a complement to health facilities. It raises the right use of services and lowers the load of preventable disease.",
+"opts": [
+{
+"t": "It works with them: it sends people to the clinic when needed and helps them stay on treatment",
+"ok": true
+},
+{
+"t": "It replaces them: care is given at home visits, so that people no longer need to travel to a clinic",
+"ok": false
+},
+{
+"t": "It competes with them: people who are visited at home take their health problems to the program instead",
+"ok": false
+},
+{
+"t": "It works apart from them: the program reports to its funder, and the clinic to the health service",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "Why does a CBIO+ project on high blood pressure need a clinic that works well?",
+"why": "CBIO+ finds people who need care and refers them. The clinic must then confirm and treat, so the partnership runs both ways.",
+"opts": [
+{
+"t": "Volunteers only measure and refer, and a referral helps only if the person is received, confirmed and treated",
+"ok": true
+},
+{
+"t": "The clinic has the trained staff and the records that are needed to carry out the census and to draw the map",
+"ok": false
+},
+{
+"t": "All blood pressure readings must be taken in a clinic, so volunteers bring every adult there once a month",
+"ok": false
+},
+{
+"t": "Volunteers are paid by the clinic, and a clinic that does not work well cannot pay them on time",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "Which of these is an effect of Care Groups that helps the clinic?",
+"why": "Care Groups change practices in the home. Less preventable disease means a clinic with few resources has fewer serious cases to treat.",
+"opts": [
+{
+"t": "People take their medicine every day and use less salt, so fewer arrive with a stroke or another serious problem",
+"ok": true
+},
+{
+"t": "Volunteers take over part of the nurses' clinical work, so that the nurses have more time for serious cases",
+"ok": false
+},
+{
+"t": "People stop using the clinic for review visits, so that its staff have fewer people to see each week",
+"ok": false
+},
+{
+"t": "Volunteers record every clinic visit that people make, so the clinic no longer needs to keep its own records",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.8"
+],
+"q": "In the Ghana project, which of these stays the same as in a CBIO+ project for mothers and children?",
+"why": "The census, home visits, Care Groups and measured results stay. In Ghana, visits go by risk, Leader Neighbors receive a modest stipend, and blood tests are done by nurses.",
+"opts": [
+{
+"t": "A census of every household at the start",
+"ok": true
+},
+{
+"t": "Every household is visited every month",
+"ok": false
+},
+{
+"t": "Volunteers receive no payment of any kind",
+"ok": false
+},
+{
+"t": "Volunteers do every test, including blood tests",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.8"
+],
+"q": "Why can the CBIO method be used for high blood pressure and diabetes?",
+"why": "The method follows the epidemiological and community priorities. When they change, the program's work changes.",
+"opts": [
+{
+"t": "It starts by asking which conditions are most frequent, serious, and preventable or treatable in the population, whatever they are",
+"ok": true
+},
+{
+"t": "It was first designed for the diseases of adults, and was only later adapted for other needs",
+"ok": false
+},
+{
+"t": "It uses the same list of priority diseases in every country, and that list already includes the main diseases of adults",
+"ok": false
+},
+{
+"t": "It works only where clinics are already strong, and in such places the health problems of adults are the ones that remain",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.8"
+],
+"q": "Why is home-to-home work well suited to high blood pressure?",
+"why": "Dr. Perry's example: a visitor who goes to every home can measure every adult, find those with raised readings and help them start and stay on treatment.",
+"opts": [
+{
+"t": "Most people with high blood pressure feel well and do not know they have it, so they do not come to a clinic by themselves",
+"ok": true
+},
+{
+"t": "Blood pressure can only be measured correctly in a person's own home",
+"ok": false
+},
+{
+"t": "Clinics are not allowed to treat high blood pressure",
+"ok": false
+},
+{
+"t": "High blood pressure spreads from one household member to another",
+"ok": false
+}
+],
+"lesson": "m01-l3",
 "paths": [
 "M",
 "N"

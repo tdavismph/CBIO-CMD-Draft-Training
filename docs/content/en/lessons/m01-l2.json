@@ -1,0 +1,521 @@
+{
+"id": "m01-l2",
+"comps": [
+"1.4"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 01 (Henry Perry), 23:42 to 30:23 (Care Groups, the cascade, \"CBIO-lite\", volunteers reporting events).",
+"CBIO Lecture Transcripts, Lecture 10, 00:03 (\"CBIO Plus\" defined) and 04:56 to 05:56 (Tom Davis: Care Groups are census-based; visiting those who do not come to meetings).",
+"CBIO Lecture Transcripts, Lecture 04, 23:45 (volunteers work three to four hours a week and are not paid; eight hours or more should be paid).",
+"Food Security and Nutrition Network SBC Task Force. Care Groups: A Training Manual for Program Design and Implementation. TOPS, 2014. Lesson 3 (criteria: no more than 15 households for each volunteer; 6 to 16 members in a group).",
+"Ghana project narrative, version 8, Background and sections 4.1 to 4.4 and 4.7. IGHA handover deck, December 2026, slides 6 to 9. Ghana work plan of 14 December 2026."
+],
+"unverified": [
+"Dr. Perry defines CBIO+ in Lecture 10 as CBIO with Care Groups and local birthing centers, for maternal and child health. The Ghana narrative defines CBIO+ as CBIO with Care Groups. This lesson treats a working link to the clinic as the second addition in a cardiometabolic disease project, in the place the birthing center holds in maternal and child health. That reading is the course's own. For review.",
+"The Ghana project has not started. Numbers of households, group sizes and meeting times are plans from the narrative and the work plan.",
+"Leader Neighbors in Ghana receive a modest stipend and work six hours a week or less. Lecture 04 says three to four hours is a fair request of an unpaid volunteer. The lesson presents the Ghana choice as one answer, not as a CBIO+ rule."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"The CBIO foundation",
+"Care Groups and Neighbor Groups",
+"A strong link to the clinic",
+"How the three fit together"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you learned what CBIO means. Census-based means every household takes part. Impact-oriented means the program measures whether health improved. You learned about community priorities and epidemiological priorities, the seven steps of the cycle, and why every home is visited.\nThis lesson is about the plus in CBIO+. In this course we call the original method the CBIO foundation. The plus is what a project adds to it.\nIn maternal and child health, Dr. Henry Perry defines CBIO+ as CBIO with two parts added: Care Groups and local birthing centers. A project on high blood pressure and diabetes has no use for a birthing center. The Ghana project describes CBIO+ as CBIO with Care Groups. It also depends on a second thing at every step, which is a working link to the clinic. This lesson teaches both.\nYou will learn what each addition is, what problem it solves, and how the parts work together. Later modules teach each one in detail. Remember that Ghana is the example. Another project may use different numbers and different names."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "match",
+"comp": [
+"1.4"
+],
+"q": "Match each problem to the part of CBIO+ that answers it.",
+"why": "The census and the register tell the program who lives in its area and what their readings are. Care Groups multiply teaching and support through volunteers who each visit a few neighbors. The link to the clinic turns a raised reading into a diagnosis and treatment.",
+"pairs": [
+[
+"The program does not know how many adults in its area have raised blood pressure.",
+"The CBIO foundation: census, home visits and the register"
+],
+[
+"Two nurses cannot visit hundreds of people every month to support daily medicine and new habits.",
+"Care Groups"
+],
+[
+"People are told their blood pressure is high, but few of them reach the clinic and start treatment.",
+"A strong link to the clinic"
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first, using what you know from the last lesson. Here are three problems a program might face. For each one, choose the part of CBIO+ that you think answers it. Tap a problem on the left, then tap its match on the right."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Three parts, one system",
+"points": [
+"The foundation finds and follows every household",
+"Care Groups change practices in the home",
+"The clinic confirms and treats"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"CBIO foundation: census, home visits, register, community diagnosis ; Plus Care Groups: volunteers teach and support their neighbors ; Plus the link to the clinic: referral, confirmation, treatment"
+]
+},
+"nar": "CBIO+ for cardiometabolic disease has three parts.\nThe first part is the CBIO foundation. It is everything you met in the last lesson. The program builds trust, maps its area, lists every household in a census, measures the adults, visits homes on a schedule, records readings and events in a register, and makes a community diagnosis.\nThe second part is Care Groups. A Care Group is a group of volunteers who meet with a trained worker to learn one lesson, and then teach it to their neighbors.\nThe third part is the link to the clinic. A volunteer can measure blood pressure. She cannot say that a person has a disease, and she cannot give medicine. Only clinic staff can confirm the condition and treat it. So the project and the clinic agree how people are sent, how they are received, and how the result comes back.\nEach addition answers a need that the foundation alone leaves open. A census finds people with raised readings, but finding them changes nothing by itself. High blood pressure and diabetes last for life. People need medicine every day and new habits with food, salt and movement. That takes regular contact over many months, which Care Groups give. And none of it works unless the person reaches a clinic that has medicine and treats people well."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What a Care Group is",
+"points": [
+"Volunteers chosen from the community",
+"One lesson at each meeting",
+"Each volunteer serves households near her own home"
+],
+"visual": {
+"type": "scene",
+"args": [
+"caregroup"
+]
+},
+"nar": "Here is how a Care Group works in any project.\nCommunity members serve as volunteers. The Ghana project calls them Leader Neighbors (Care Group Volunteers). This course uses the Ghana names for each role. The first time a name appears in a lesson, the general name follows in brackets. A Leader Neighbor is chosen by the neighbors she or he will serve.\nBetween 6 and 16 volunteers form one Care Group. They meet regularly with a trained worker. In Ghana this worker is the Leader Neighbor Trainer (Care Group Promoter), and each Trainer leads one Care Group of about seven Leader Neighbors. The group meets twice a month.\nAt each meeting the group learns one lesson. In Ghana there are twelve monthly lessons. They cover what high blood pressure and diabetes are, knowing your numbers, salt, sugar, the healthy plate, moving more, medicine every day, and emergencies.\nAfter the meeting, each Leader Neighbor teaches the same lesson to her own neighbors. The households one Leader Neighbor serves are called her Neighbor Group. They are close to her home, so she knows the families, and they know her.\nThe Care Group criteria set a limit of 15 households for one volunteer to visit regularly. A volunteer with more cannot visit them all well."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The Care Group cascade",
+"points": [
+"One lesson passes down to every home that needs it",
+"Volunteers go to those who do not come",
+"Volunteers report what they find"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Program staff write the lesson ; Promoters, the nurses who supervise ; Leader Neighbor Trainers ; Leader Neighbors ; Every household with a person in care or at risk"
+]
+},
+"nar": "Dr. Perry calls this a cascade. A cascade passes something down from level to level. Program staff prepare the lesson. In Ghana two nurses, called Promoters (nurse supervisors), train the Leader Neighbor Trainers. Each Trainer teaches the Leader Neighbors of her Care Group. Each Leader Neighbor then teaches her neighbors. In this way a small team can reach hundreds of homes with the same lesson in one month.\nDr. Tom Davis, who helped spread the approach, makes a point about fairness. Many programs call people to a meeting or to the clinic. The poorest often do not come. They may have no money for transport, or work that does not let them go. A volunteer goes to them. Like CBIO, Care Groups start from a list of every household to be served, so no one is left behind.\nVolunteers do a second job. When they visit, they learn what has changed in their households. Someone has stopped their medicine. Someone was taken to hospital. Someone has died or moved away. They report these at the next Care Group meeting. Dr. Perry describes this as a simple way to keep information up to date.\nIn Ghana the Leader Neighbor records each visit on a tablet, in an app called the CMD Register. You will meet it in Module 7."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Two contacts a month, and screening for the rest",
+"points": [
+"Monthly contact where the need is greatest",
+"Everyone else is checked again about three times a year"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Households with a person in care or at risk: One Neighbor Group meeting a month, One home visit a month, About 11 or 12 households",
+"",
+"All other households: A screening visit about three times a year, Blood pressure checked again, About 15 households"
+]
+},
+"nar": "A Care Group project for mothers and children usually visits every household each month. The Ghana project does it differently, and the reason is worth understanding.\nHigh blood pressure and diabetes are not spread evenly. Some households have a person with one of these conditions, or a person at risk. A person at risk has had one raised reading, or has a raised risk score for diabetes. Other households have no such person today.\nIn Ghana each Leader Neighbor serves about 26 households. About 11 or 12 of them have a person in care or at risk. These households get two contacts every month. In the first half of the month the Leader Neighbor leads a Neighbor Group meeting and teaches the month's lesson. After that she visits each of these households at home. She checks blood pressure, asks about medicine, counsels and refers. Family members are welcome at both.\nThe other 15 or so households get a screening visit about three times a year. The Leader Neighbor measures the blood pressure of the adults aged 35 or older. If a reading is raised, that household joins the monthly list.\nSo visits go where the risk is, and nobody is dropped. Every household is still on the list and still checked. Your project may choose a different pattern. What matters is that the pattern is written down and covers every household."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Volunteers, time and pay",
+"points": [
+"A few hours a week is a fair request of a volunteer",
+"Heavier, more clinical work is a reason to pay"
+],
+"visual": {
+"type": "compare",
+"args": [
+"The Care Group manual: Volunteers are not paid, About three to four hours a week, No more than 15 households",
+"",
+"The Ghana project: A modest stipend, Six hours a week or less, About 11 or 12 households each month and about 15 for screening"
+]
+},
+"nar": "In most Care Group projects, volunteers are not paid. Is that fair? Dr. Perry addresses the question directly.\nHe says a Care Group Volunteer generally works three to four hours a week, and the program feels this is a reasonable amount to ask. He adds that if the work grows to eight hours or more a week, it is right to pay for it. He also notes that this is a debated matter, and that relying on volunteers can become unjust if programs ask too much.\nThe Ghana project made a different choice. A Leader Neighbor there measures blood pressure, uses a tablet, follows referrals and leads a monthly group. That work is heavier and closer to clinical work than teaching a health lesson. It is planned at six hours a week or less. So the project gives each Leader Neighbor a modest stipend. A stipend is a small regular payment that is less than a wage. Other organizations in the area also pay stipends, which made unpaid work hard to ask for.\nThe Leader Neighbor Trainer does more: she teaches, coaches and supervises. She receives a larger stipend and a work kit.\nVolunteers gain other things too. Many speakers in the CBIO lectures describe people who became respected in their communities through this work. Module 15 covers what keeps volunteers motivated.\nOne more term. Dr. Perry sometimes calls Care Groups used without the rest of the method \"CBIO-lite\". They can be started quickly, without the full census, and they keep several CBIO principles."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Why the link to the clinic matters",
+"points": [
+"A reading is not a diagnosis",
+"The clinic confirms and treats",
+"The project paces referrals so the clinic can cope"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Raised reading at home ; Second raised reading on another day ; Referred to the clinic ; Seen, confirmed and treated ; Result back to the Leader Neighbor"
+]
+},
+"nar": "Now the third part.\nA Leader Neighbor is not a nurse. She measures and she refers. She never tells a person \"you have high blood pressure\", and she never advises on medicine doses. A raised reading must be confirmed by a health worker before treatment starts.\nThis puts the clinic at the center of the project. Three things have to work.\nFirst, the right people are sent at the right speed. A person with a warning sign, such as chest pain or weakness on one side, goes the same day. A person with a very high reading goes within days. A person with a reading that is raised but not very high is checked again on another day. Only if it is still raised is the person referred.\nSecond, the clinic can receive them. A census that measures every adult finds many people at once. In Ghana the plan is to pace referrals. To pace is to spread over time. The clinic agrees how many new patients it can see each week, and the project books people into those places over the first months.\nThird, the result comes back. In Ghana the clinic staff use the same Register as the volunteers. When they record the visit, the referral closes, and the Leader Neighbor sees the diagnosis, the medicines and the next review date at her next visit.\nModule 16 teaches how to build this link."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "How the three parts work together",
+"points": [
+"Each part feeds the others",
+"Every adult is measured",
+"Every referral is followed until it is closed"
+],
+"visual": {
+"type": "steps",
+"args": [
+"The census finds a raised reading ; The Leader Neighbor checks again at a home visit ; The person is referred and the clinic confirms and treats ; Monthly group lesson and home visit support medicine and habits ; The Register shows whether blood pressure is under control"
+]
+},
+"nar": "The three parts are strongest together. Follow one person to see how. I will call him Mr. Mensah. He is 52 and feels well.\nThe census team visits his home and measures his blood pressure. It is raised. This is the CBIO foundation at work. Without the census, nobody would know.\nHis household is placed in a Neighbor Group. His Leader Neighbor visits and measures again. The reading is still raised. Two raised readings on two different days mean a referral.\nShe explains the reading in plain words and gives him a referral slip. At the next Care Group meeting, her Trainer goes through every open referral and asks whether each person has gone. Mr. Mensah has not. The Leader Neighbor visits again and learns why. A church member offers to go with him.\nAt the clinic, staff confirm high blood pressure and give medicine. They record it in the Register.\nFrom then on Mr. Mensah comes to the monthly Neighbor Group lesson, and his Leader Neighbor visits him at home each month. She measures, asks about his medicine and agrees one small action with him and his wife.\nAfter some months the Register shows that his blood pressure is under control. The project can count him in its results, because every adult was listed at the start."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: which part does what?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"1.4"
+],
+"q": "Which part of CBIO+ does each task belong to?",
+"why": "The foundation finds and follows every household and measures health. Care Groups carry lessons and support into homes through volunteers. The clinic confirms and treats, and the project and the clinic agree how people are sent and received.",
+"cats": [
+"CBIO foundation",
+"Care Groups",
+"Link to the clinic"
+],
+"items": [
+[
+"Listing every household in a census",
+0
+],
+[
+"Measuring the blood pressure of every adult aged 35 or older at the start",
+0
+],
+[
+"Making the community diagnosis",
+0
+],
+[
+"Leader Neighbors meeting their Trainer to learn one lesson",
+1
+],
+[
+"A Leader Neighbor teaching the month's lesson to her Neighbor Group",
+1
+],
+[
+"Confirming that a person has high blood pressure",
+2
+],
+[
+"Giving medicine and setting the next review date",
+2
+],
+[
+"Agreeing how many new patients can be seen each week",
+2
+]
+]
+}
+],
+"nar": "Now practise. Put each task with the part of CBIO+ that does it. Drag each task to its group, or tap the task and then tap the group. Then press Check."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the clinic near us has no medicine or too few staff?",
+"a": "Then finding more patients will not help them, and may harm trust. Module 16 shows how to assess the clinic before the census, and how to agree a number of new patients each week that the clinic can manage. A project may need to help solve a supply problem before it starts screening."
+},
+{
+"q": "What if volunteers are asked to do more and more tasks?",
+"a": "Count the hours. Dr. Perry's guide is three to four hours a week for an unpaid volunteer. If the work is reaching eight hours or more a week, it is no longer volunteer work, and the program should pay for it or reduce the tasks. The Ghana project plans six hours or less and gives a modest stipend."
+},
+{
+"q": "What if we start Care Groups before doing a full census?",
+"a": "Some programs do. Dr. Perry calls this \"CBIO-lite\". Care Groups still require a list of every household to be served. In a cardiometabolic disease project the census also gives the first blood pressure reading, so starting without it means measuring everyone some other way. Module 3 compares the options."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Here are three questions that managers often ask about the additions. Open each box."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "In this course, what does a cardiometabolic disease project add to the CBIO foundation?",
+"why": "The Ghana project describes CBIO+ as CBIO with Care Groups. It also depends on a working link to the clinic, which confirms and treats.",
+"opts": [
+{
+"t": "Care Groups and a strong link to the clinic",
+"ok": true
+},
+{
+"t": "A second census and a national survey",
+"ok": false
+},
+{
+"t": "A hospital and an ambulance",
+"ok": false
+},
+{
+"t": "Paid nurses in every household",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"1.4"
+],
+"q": "Match each part of CBIO+ to what it does.",
+"why": "The foundation finds and follows every household. Care Groups carry lessons and support into homes. The clinic confirms and treats.",
+"pairs": [
+[
+"Care Group",
+"Volunteers learn one lesson with a trained worker, then teach it to their neighbors"
+],
+[
+"Link to the clinic",
+"A raised reading is confirmed by a health worker, treatment starts, and the result comes back"
+],
+[
+"CBIO foundation",
+"Lists every household, measures the adults and follows each household with home visits"
+],
+[
+"Neighbor Group",
+"The households that one Leader Neighbor serves"
+]
+]
+},
+{
+"type": "blank",
+"comp": [
+"1.4"
+],
+"q": "What limit do the Care Group criteria set for one volunteer?",
+"why": "Fifteen is the upper limit in the Care Group criteria. In the Ghana project a Leader Neighbor visits about 11 or 12 households each month.",
+"fields": [
+{
+"pre": "No more than",
+"post": "households to visit regularly for one volunteer.",
+"ans": [
+"15",
+"fifteen"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "In the Ghana project, which households does a Leader Neighbor visit every month?",
+"why": "Monthly contact goes where the risk is. The other households get a screening visit about three times a year.",
+"opts": [
+{
+"t": "Households with a person who has high blood pressure or diabetes, or who is at risk",
+"ok": true
+},
+{
+"t": "Every household in her Neighbor Group, whatever the readings were",
+"ok": false
+},
+{
+"t": "Only households where a person has had a stroke",
+"ok": false
+},
+{
+"t": "Only households that ask for a visit",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What happens to a household with no person in care or at risk?",
+"why": "No household is dropped. Screening visits check blood pressure again, so new cases are found.",
+"opts": [
+{
+"t": "It gets a screening visit about three times a year, and joins the monthly list if a reading is raised",
+"ok": true
+},
+{
+"t": "It is taken off the list until the next census",
+"ok": false
+},
+{
+"t": "It is visited every month like all the others",
+"ok": false
+},
+{
+"t": "It is asked to come to the clinic once a year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Why does a Leader Neighbor refer a person with raised blood pressure, and not tell the person that he or she has high blood pressure?",
+"why": "A Leader Neighbor measures and refers. Confirming the condition and choosing treatment belong to clinic staff.",
+"opts": [
+{
+"t": "A reading is not a diagnosis; a health worker must confirm the condition before treatment starts",
+"ok": true
+},
+{
+"t": "The tablet does not show the reading to the Leader Neighbor",
+"ok": false
+},
+{
+"t": "Leader Neighbors are not allowed to speak about blood pressure",
+"ok": false
+},
+{
+"t": "The person would have to pay the Leader Neighbor for a diagnosis",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What does it mean to pace referrals?",
+"why": "A census finds many people at once. Booking them into agreed places over the first months keeps the clinic from being overwhelmed.",
+"opts": [
+{
+"t": "To spread new patients over time, at a number each week that the clinic has agreed it can see",
+"ok": true
+},
+{
+"t": "To send every person with a raised reading to the clinic on the same day",
+"ok": false
+},
+{
+"t": "To refer only people who can pay for transport",
+"ok": false
+},
+{
+"t": "To wait a year before referring anyone",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "A project asks each unpaid volunteer to work ten hours a week. What does Dr. Perry's guidance say?",
+"why": "Three to four hours a week is described as a fair request. At eight hours or more, it is right to pay.",
+"opts": [
+{
+"t": "At eight hours or more a week the work should be paid, or the tasks reduced",
+"ok": true
+},
+{
+"t": "Ten hours a week is the usual load for a volunteer",
+"ok": false
+},
+{
+"t": "Volunteers should never be given a fixed number of hours",
+"ok": false
+},
+{
+"t": "Hours do not matter if the volunteers agree",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"1.4"
+],
+"q": "Put these steps for one person in order, from the census to control.",
+"why": "Two raised readings on different days lead to a referral. The clinic confirms and treats. The Care Group structure then supports the person month after month.",
+"steps": [
+"The census team measures a raised blood pressure",
+"The Leader Neighbor measures again on another day, and it is still raised",
+"The person is referred to the clinic",
+"Clinic staff confirm the condition and give medicine",
+"Monthly group lessons and home visits support daily medicine and new habits"
+]
+}
+],
+"draw": 5,
+"nar": "This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "You have finished this lesson. The job aid for Module 1 has a one-page picture of the three parts of CBIO+ for cardiometabolic disease and how they connect.\nIn the next lesson you will compare CBIO+ with other ways of running community health programs."
+}
+],
+"module": 1,
+"title": "What CBIO+ adds: Care Groups and a strong link to the clinic",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1937
+}

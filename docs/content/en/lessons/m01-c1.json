@@ -1,0 +1,499 @@
+{
+"id": "m01-c1",
+"comps": [
+"1.4",
+"1.5"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 01 (Henry Perry): 01:47 (every household), 22:09 and 22:48 (home visits), 23:42 and 26:11 (Care Groups).",
+"Ghana project narrative, version 8, sections 4.1 to 4.3. CBIO CMD flipcharts, Lesson A (Your Work as a Leader Neighbor) and Lesson 1 (the Four Helpers), drafts of November 2026.",
+"Outline of 28 November 2026: what \"audio-first\" means for short lessons."
+],
+"unverified": [
+"The Ghana project has not started. The numbers in this lesson (about 26 homes, about 11 or 12 visited each month, about three screening visits a year, about seven Leader Neighbors in a Care Group) are plans.",
+"The lesson speaks to Leader Neighbors and Leader Neighbor Trainers together. Whether Trainers should have their own first lesson is for reviewers to decide."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Welcome. Listen, then tap.",
+"nar": "Hello, and welcome. I am your guide. I will be with you in every lesson.\nYou are a Leader Neighbor (Care Group Volunteer) or a Leader Neighbor Trainer (Care Group Promoter). Your work helps your neighbors stay well. This course will help you do it well.\nIn each lesson, you listen. Then you tap an answer. You do not need to write.\nToday you will learn what CBIO plus is. You will learn why we visit homes. And you will learn the three parts of the work.\nThe examples come from a project in Accra, in Ghana. Your project may do some things in a different way. Your Trainer or your Promoter (nurse supervisor) will tell you.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Which people with high blood pressure does the clinic not know about?",
+"why": "The clinic knows the people who come. It does not know the people who stay at home and feel well. Some of them have high blood pressure and do not know it.",
+"opts": [
+{
+"t": "The people who never come",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "The people who come to the clinic",
+"ok": false,
+"icon": "clinic"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clinic"
+]
+},
+"cap": "Who does the clinic miss?",
+"nar": "First, try a question. It is fine to get it wrong.\nA clinic sits in your area. Some people go to the clinic. Some people never go, because they feel well.\nHigh blood pressure is quiet. A person can have it for years and feel fine.\nHere is the question. Which people with high blood pressure does the clinic not know about?\nTap one answer. The first answer is: the people who come to the clinic. The second answer is: the people who never come."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Every home counts",
+"visual": {
+"type": "icon",
+"args": [
+"houses"
+]
+},
+"cap": "We count every home.",
+"nar": "CBIO is a way of working. The letters stand for Census-Based, Impact-Oriented. These are big words. Here is what they mean.\nCensus-based means we count every home. A team goes to every house in the area. They write down who lives there. They check the blood pressure of each adult aged 35 or older who agrees. No home is left out.\nThink about the man who works all day and never goes to a clinic. Think about the woman who feels well and does not know her blood pressure is high. Think about the family that is very poor. We count them too. They are part of our work."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "We check that health gets better",
+"visual": {
+"type": "icon",
+"args": [
+"heart"
+]
+},
+"cap": "Is blood pressure under control?",
+"nar": "Impact-oriented means we check if our work is helping.\nWe ask simple questions. How many of our neighbors have had a blood pressure check? How many of those with high blood pressure are getting care? How many now have it under control?\nUnder control means the numbers have come down to a safe level.\nEach visit you record helps to answer these questions. Later lessons will show you how.\nWhen more of your neighbors have their blood pressure under control, you will know your work made a difference."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Why we visit homes",
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"cap": "Visits build trust and bring help.",
+"nar": "In CBIO, we do not wait for people to come to us. We go to them. We visit homes again and again, on a plan.\nHome visits do three good things.\nOne. They build trust. The family gets to know you. You get to know the family.\nTwo. They bring help to the home. You check blood pressure. You ask about medicine. You share a lesson. You send a person to the clinic when the tablet tells you to.\nThree. They help us learn what has changed. Someone has stopped the medicine. Someone was taken to hospital. Someone has moved away. Nothing is missed."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Why do we visit homes?",
+"why": "We visit homes so that no one is missed. Visits build trust, bring help, and tell us what has changed.",
+"opts": [
+{
+"t": "So that no one with high blood pressure is missed",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Because the clinic is closed",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "To count how much money each family has",
+"ok": false,
+"icon": "money"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Why do we visit homes?",
+"nar": "Here is a question about what you just heard.\nWhy do we visit homes? Tap one answer.\nThe first answer is: so that no one with high blood pressure is missed. The second answer is: because the clinic is closed. The third answer is: to count how much money each family has."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The three parts of the work",
+"visual": {
+"type": "cascade",
+"args": [
+"CBIO: every home counted and checked ; Plus Care Groups ; Plus the clinic"
+]
+},
+"cap": "The work has three parts.",
+"nar": "Now, what is the plus?\nThe work has three parts.\nThe first part is CBIO itself. That is what you just learned. We count every home. We visit homes. We check that health gets better.\nThe second part is Care Groups.\nThe third part is the clinic.\nLet us look at Care Groups and the clinic."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Care Groups and Neighbor Groups",
+"visual": {
+"type": "scene",
+"args": [
+"caregroup"
+]
+},
+"cap": "Leader Neighbors teach their neighbors.",
+"nar": "A Leader Neighbor is a volunteer. Her neighbors chose her. A Leader Neighbor can be a woman or a man.\nIn the Ghana project, each Leader Neighbor has about 26 homes near her own home. These homes are her Neighbor Group.\nAbout seven Leader Neighbors form a Care Group. They meet their Trainer two times a month. In the meeting they learn one lesson. For example, they learn how to use less salt.\nThen each Leader Neighbor teaches the same lesson to her neighbors. So one meeting reaches many homes.\nSome homes have a person with high blood pressure or diabetes, or a person at risk. In Ghana, that is about 11 or 12 of the 26 homes. These neighbors come to a group lesson every month. The Leader Neighbor also visits each of them at home every month.\nThe other homes get a short visit about three times a year. The Leader Neighbor checks blood pressure again."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "The clinic",
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; nurse"
+]
+},
+"cap": "The clinic finds out and treats.",
+"nar": "The third part is the clinic.\nYou are not a nurse. You check blood pressure, you share lessons and you refer. To refer means to send a person to the clinic.\nYou never tell a person, \"You have high blood pressure.\" You say, \"Your reading is high today. The clinic needs to check it.\"\nYou never tell a person to change a medicine or to stop a medicine. For that, the person goes to the health worker.\nAt the clinic, a health worker checks again. The health worker says if the person has the condition and gives medicine.\nThen your work goes on. You help the person take the medicine every day and keep every clinic visit."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check the three parts",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What does a Leader Neighbor do?",
+"why": "A Leader Neighbor learns a lesson in her Care Group. Then she teaches it to her neighbors and visits them at home. She does not give medicine.",
+"opts": [
+{
+"t": "She teaches and visits the families near her home",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "She gives out medicine",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "She works in the hospital",
+"ok": false,
+"icon": "clinic"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Who says that a person has high blood pressure?",
+"why": "The Leader Neighbor checks and refers. The health worker at the clinic checks again and says if the person has the condition.",
+"opts": [
+{
+"t": "The health worker at the clinic",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "The Leader Neighbor",
+"ok": false,
+"icon": "volunteer"
+},
+{
+"t": "The neighbors",
+"ok": false,
+"icon": "group"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What does a Leader Neighbor do?",
+"nar": "Here are two questions about the three parts.\nFirst question. What does a Leader Neighbor do? Tap one answer.\nThe first answer is: she teaches and visits the families near her home. The second answer is: she gives out medicine. The third answer is: she works in the hospital.\nSecond question. Who says that a person has high blood pressure? Tap one answer.\nThe first answer is: the health worker at the clinic. The second answer is: the Leader Neighbor. The third answer is: the neighbors."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a family says they are not sick and asks why you visit?",
+"a": "Say that you visit every home, sick or well, because high blood pressure is quiet and many people have it and feel fine. Say that you are not a nurse. Ask if you may come in. If they say not today, thank them and come back another day."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"talk"
+]
+},
+"cap": "What if a family asks why you came?",
+"nar": "Sometimes things are hard in the field. Here is one example.\nWhat if a family says: we are not sick, so why do you visit us?\nYou can say this. We visit every home, sick or well. High blood pressure is quiet. Many people have it and feel fine. A check takes a few minutes. I am not a nurse. I check, I share lessons, and I send people to the clinic when it is needed.\nSpeak kindly. Ask if you may come in. If they say not today, thank them, and come back another day."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "In CBIO, which homes are counted?",
+"why": "Census-based means every home is counted. No home is left out.",
+"opts": [
+{
+"t": "Every home in our area",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Only homes near the clinic",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "Only homes where someone is sick",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "What do home visits build between you and the family?",
+"why": "Home visits build trust. The family gets to know you, and you get to know the family.",
+"opts": [
+{
+"t": "Trust",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Debt",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Fear",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Why can a person have high blood pressure and not know it?",
+"why": "High blood pressure usually has no signs. That is why we check every adult aged 35 or older.",
+"opts": [
+{
+"t": "It is quiet. The person feels well",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "The person does not want to know",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "The clinic keeps it secret",
+"ok": false,
+"icon": "clinic"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What are the three parts of the work?",
+"why": "The work is CBIO, with Care Groups and the clinic.",
+"opts": [
+{
+"t": "CBIO, Care Groups and the clinic",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "A hospital, a school and a market",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "A phone, a radio and a car",
+"ok": false,
+"icon": "phone"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "In the Ghana project, which homes does a Leader Neighbor visit every month?",
+"why": "Homes with a person in care or at risk get a visit every month. The other homes get a visit about three times a year.",
+"opts": [
+{
+"t": "Homes with a person who has high blood pressure or diabetes, or who is at risk",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Every home in the city",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Only her own home",
+"ok": false,
+"icon": "house"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "A neighbor's reading is high. What do you say?",
+"why": "You explain the reading in plain words and refer. You do not name a disease and you do not advise on medicine.",
+"opts": [
+{
+"t": "\"Your reading is high today. The clinic needs to check it.\"",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "\"You have high blood pressure. Take two tablets.\"",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "\"Nothing. I keep it secret.\"",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Who leads a Care Group of Leader Neighbors?",
+"why": "Each Trainer leads one Care Group. In Ghana a Care Group has about seven Leader Neighbors.",
+"opts": [
+{
+"t": "The Leader Neighbor Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "The doctor at the hospital",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "The chief",
+"ok": false,
+"icon": "leader"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Listen and tap.",
+"nar": "Now a short check. You will hear four questions. Tap one answer for each. To pass, you need most answers right on the first try. If you do not pass, you can try again."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Well done. You finished lesson one.",
+"nar": "Well done. You have finished the first lesson.\nRemember three things. We count every home. We visit homes on a plan. We check that health gets better.\nYour Trainer or your Promoter has a page for this module. Ask to see it.\nIn your next lesson, you will learn about your team: who supports you, and whom you support."
+}
+],
+"module": 1,
+"title": "What CBIO+ is",
+"paths": [
+"T",
+"L"
+],
+"kind": "chw",
+"words": 1167
+}

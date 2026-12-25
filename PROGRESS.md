@@ -26,9 +26,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
 | m01-l1 | What CBIO is | M N | checked | none |
-| m01-l2 | What CBIO+ adds: Care Groups and a strong link to the clinic | M N | not started | none |
-| m01-l3 | How CBIO+ differs from other approaches | M N | not started | none |
-| m01-c1 | What CBIO+ is | T L | not started | none |
+| m01-l2 | What CBIO+ adds: Care Groups and a strong link to the clinic | M N | checked | none |
+| m01-l3 | How CBIO+ differs from other approaches | M N | checked | none |
+| m01-c1 | What CBIO+ is | T L | checked | none |
 
 ### Module 2: The evidence (Level 1)
 

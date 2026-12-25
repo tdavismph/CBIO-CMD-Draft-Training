@@ -1,0 +1,709 @@
+{
+"id": "m01-l3",
+"comps": [
+"1.6",
+"1.7",
+"1.8"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 01 (Henry Perry), 04:23 to 08:38 (three types of public health practice) and 34:20 (use for noncommunicable diseases such as hypertension).",
+"CBIO Lecture Transcripts, Lecture 03 (Ari Johnson, Muso), 06:16 to 13:44 (where responsibility begins; learning from patients; proactive door-to-door case finding; removal of fees at the point of care).",
+"CBIO Lecture Transcripts, Lecture 08, 23:18 to 26:13 (elite capture; reaching every home counters it).",
+"CBIO Lecture Transcripts, Lecture 10, 05:56 (Tom Davis: visiting people who do not come to meetings).",
+"CBIO Lecture Transcripts, Lecture 15 (slides by Ira Stollak, read by Henry Perry), 01:16 (\"everyone counts and everyone is counted\"), 07:14 (most projects show coverage), 09:19 to 10:42 (CBIO as a complement to health facilities).",
+"CBIO Lecture Transcripts, Lecture 16, 07:27 to 09:50 (health workers measuring blood pressure at home in Bangladesh; a study in Nepal).",
+"Ghana project narrative, version 8, sections 2, 3, 4.2, 4.3 and 4.7. IGHA handover deck, December 2026, slides 5, 6 and 9 (WHO figures as quoted there; what differs from maternal and child health CBIO+)."
+],
+"unverified": [
+"The list of features of \"a typical clinic-based program\" in the sorting activity was written for this course from contrasts made in Lectures 01, 03, 10 and 15. No source lists these features side by side. Many programs do some of the things placed under CBIO+.",
+"\"Hypertension is the leading preventable cause of death and disability in the world today\" is Dr. Perry's statement in Lecture 16 at 08:35. It was not checked against a published source.",
+"The figures for the African Region (fewer than half of adults with high blood pressure diagnosed, fewer than one in five controlled) are quoted in the handover deck from WHO AFRO, 2026. The WHO page was not checked.",
+"The three levels of results are given in the lectures for maternal and child health (services, coverage, deaths). The cardiometabolic examples (people in care, blood pressure under control, strokes and deaths) are the course's own wording, from the reports of the CMD Register."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Three kinds of public health work",
+"Where responsibility begins",
+"Coverage and impact",
+"Working with health facilities",
+"What changes when the work is with adults"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you learned the three parts of CBIO+ for cardiometabolic disease: the CBIO foundation, Care Groups and the link to the clinic. You followed Mr. Mensah from a raised reading at the census to blood pressure under control.\nMany countries already have clinics that treat high blood pressure and diabetes, and many have community health workers. So a fair question is: what is different about CBIO+? This lesson answers it.\nYou will learn about three kinds of public health work, and where CBIO fits. You will compare CBIO+ with a typical program that waits for patients, on a few plain points. You will see how CBIO+ works with health facilities. And you will see what changes when the method moves from mothers and children, where it began, to adults with long-term conditions."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "Program A reports: \"Our clinic saw 2,400 patients with high blood pressure and gave out medicine at every visit.\" Program B reports: \"We know every household. Of 1,365 adults aged 35 or older, 1,297 were measured. 480 have high blood pressure, 350 of them are on treatment, and 190 have it under control.\" Which report tells you more about whether adults are being protected?",
+"why": "Services are needed, but a count of visits does not show what happened to the people who never came. Program B knows every adult, so it can see who has been found, who is treated and who is under control.",
+"opts": [
+{
+"t": "Program B, because it counts the whole population and shows how many are still not treated or not controlled",
+"ok": true
+},
+{
+"t": "Program A, because seeing many patients always means fewer strokes",
+"ok": false
+},
+{
+"t": "Program A, because giving out medicine is the same thing as blood pressure under control",
+"ok": false
+},
+{
+"t": "Neither, because control can only be measured by a national survey",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; houses"
+]
+},
+"nar": "Try this first. Two programs work in similar parts of a city. Read what each one reports at the end of the year, and decide which report tells you more about whether adults are being protected from strokes."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Three kinds of public health work",
+"points": [
+"All three are needed",
+"The community-oriented kind is the weakest",
+"CBIO strengthens it"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Disease-oriented: One disease or condition, Planned from the top, Example: an immunization campaign",
+"",
+"Services-oriented: Basic services for those who need them, Clinics and health workers, Example: primary health care",
+"",
+"Community-oriented: Works with the community on its own health, The weakest of the three, CBIO belongs here"
+]
+},
+"nar": "Dr. Perry learned from Dr. John Wyon that there are three kinds of public health work.\nThe first is disease-oriented. It aims to control one disease or condition. Immunization campaigns and programs against tuberculosis or HIV are examples. This kind of work is usually planned from the top and paid for by donors, and the community has a small part in it.\nThe second is services-oriented. It aims to get basic services to the people who need them. Primary health care is an example. Community health workers are an important part of it.\nThe third is community-oriented. It aims to work with communities to help them improve their own health. CBIO is one form of this.\nDr. Wyon compared the three to the legs of a stool. A stool needs all three legs. If one is weak, the stool is weak. Dr. Perry says that across the world the disease-oriented leg is strong, the services leg is weaker, and the community-oriented leg is very weak.\nHe is clear that the three do not compete. A country needs campaigns and it needs services. It also needs the third leg. A stronger community-oriented leg makes the other two work better."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Where does responsibility begin?",
+"points": [
+"Most systems start caring when a patient arrives",
+"A census-based program is responsible for everyone"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Begins at the clinic door: Cares for those who arrive, Does not see those who never come, Counts patients treated",
+"",
+"Begins at the household: Responsible for everyone in the area, Goes to find those in need, Counts results for the whole population"
+]
+},
+"nar": "Dr. Ari Johnson leads Muso, an organization in Mali. In the CBIO lectures he asks a question. When does the responsibility of a health system begin?\nMost health systems act as if it begins when a patient walks through the clinic door. Staff measure themselves by how well they care for the patients who come. Dr. Johnson calls this a passive approach. It fails the patients who never reach the door, and those who reach it too late. He tells of a child who died because the family could not afford the fees and the clinic was many miles away.\nHe says CBIO points to a different answer. Responsibility begins when the health worker walks through the family's door, or as soon as someone needs care, wherever they are. A census-based program is responsible for everyone in its area. It judges itself by results for the whole population, and it cares most for the people who would otherwise be missed.\nHis team then asked patients and neighbors to describe every obstacle between them and care. The people did not name one disease as their problem. They named fees they could not pay, distances they could not travel, and services without trained staff or supplies. From this, Muso built a system in which community health workers go door to door looking for sick people, and fees at the point of care were removed."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Everyone counts, and no one is left out",
+"points": [
+"Reaching every home is a matter of fairness",
+"Meetings and clinics miss the poorest",
+"Leaders matter, and so do quiet voices"
+],
+"visual": {
+"type": "scene",
+"args": [
+"village"
+]
+},
+"nar": "A phrase runs through the CBIO lectures: everyone counts, and everyone is counted.\nA program that waits for people to come will serve those who find it easiest to come. Dr. Tom Davis describes who stays away from meetings and clinics. They are often the people in the poorest households. They have less money for transport and less freedom to leave their work or their home. With high blood pressure there is a second reason. A person who feels well sees no reason to go. A program that goes to every home reaches both.\nDr. Perry adds a warning about what he calls elite capture. This happens when a few people with influence steer a program's benefits toward themselves. In many communities a small number of people make most decisions. He says programs must work with community leaders. They must also make sure that people whose voices are seldom heard take part. Visiting every home, and giving the people in every home a chance to speak, is one protection against elite capture.\nThe Ghana project gives an example of the same principle. Many of its volunteers come from Salvation Army congregations. The project area also has many Muslim households. The plan states that every household is served whatever its faith, and that screening is never tied to attending a church.\nSo in CBIO+, reaching every household is more than a way to collect data. It is how the program keeps its promise to treat every household as equally important."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Coverage and impact",
+"points": [
+"Most programs report services",
+"A census makes coverage possible",
+"CBIO+ also measures the change in health"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Level 1: services counted (visits made, readings taken) ; Level 2: coverage (share of all adults aged 35 or older who were measured) ; Level 3: results in health (share with blood pressure under control; strokes and deaths)"
+]
+},
+"nar": "Programs can report results at three levels.\nThe first level is services counted. How many visits were made? How many blood pressure readings were taken?\nThe second level is coverage. Coverage is the share of the people who need a service who received it. To know it, you must know how many people need the service. A census gives that number. \"We measured 1,297 adults\" is a count. \"We measured 95 percent of the adults aged 35 or older in our area\" is coverage.\nThe third level is the change in health itself. For high blood pressure the first sign is control: the share of people with the condition whose blood pressure is now below 140 over 90. Behind it are the events the project wants to prevent, which are strokes, heart attacks and deaths.\nThe slides of Ira Stollak, shown in the lectures, state the difference. Most projects use monitoring and evaluation to show changes in coverage. They can rarely show that health changed. A CBIO program can, because it knows every household and its visitors report what happens in each one.\nA word of caution for small projects. In an area of a few thousand people, strokes and deaths in one year are few, and the number can rise or fall by chance. So a cardiometabolic disease project reports the care cascade as its main result, and records every serious event so that the team can learn from each one. Module 13 covers events, and Module 18 covers how to read the numbers."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Working with health facilities",
+"points": [
+"CBIO+ does not replace clinics and hospitals",
+"It brings people to the clinic when they need it",
+"It helps people stay on treatment"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; handshake"
+]
+},
+"nar": "Does CBIO+ compete with clinics and hospitals? No. It works with them, and it needs them.\nStollak's slides describe CBIO as a complement to efforts to strengthen health facilities. A complement is something that completes another thing. Two effects are named.\nFirst, CBIO and Care Groups increase the use of facility services when they are needed. In a cardiometabolic disease project, visitors find people with raised readings and refer them. They teach the warning signs of a stroke and a heart attack, so that people go at once. A clinic that used to wait for patients now has a community sending them at the right time.\nSecond, they prevent disease. Less salt, more movement and medicine taken every day mean fewer strokes and fewer people arriving with kidney failure. Facilities with few staff and supplies then have fewer serious cases to treat.\nThe Ghana narrative makes a point that applies in many places. The clinics there can already confirm, treat and follow these patients, and the national health insurance covers the medicines. What is missing is finding the people, and helping them change habits and stay on treatment at home. That is the part the project adds.\nThe partnership runs both ways. A referral helps only if the clinic receives the person well and has medicine to give. For this reason the health service is involved from the start. Module 6 covers how, and Module 16 covers the clinic in detail."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "From mothers and children to adults",
+"points": [
+"The method follows the priorities, whatever they are",
+"High blood pressure: found and followed at home",
+"The Ghana project is the first test for these conditions"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Stays the same: Census of every household, Home visits on a schedule, Care Groups, Local priorities, Measured results",
+"",
+"Changes in the Ghana project: Visits go by risk, Volunteers measure blood pressure, Volunteers get a modest stipend, Blood tests are done by nurses, Clinic staff use the same Register"
+]
+},
+"nar": "CBIO began with the health of mothers and children. The method itself is not tied to one health problem. It asks which conditions are most frequent, serious, and preventable or treatable in this population. When the answer changes, the program's work changes.\nDr. Perry gives high blood pressure as the clearest example. A person with high blood pressure usually feels well and does not know they have it. A worker who goes from home to home can measure the blood pressure of every adult, find those in whom it is high, and help them start and stay on treatment, following a plan supervised by doctors. He describes workers doing this in Bangladesh and a study of it in Nepal. He says high blood pressure is now the leading preventable cause of death and disability in the world.\nThe need is large. The World Health Organization reports that in the African Region fewer than half of the adults with high blood pressure have been diagnosed, and fewer than one in five have it under control.\nThe Ghana project is the first to apply CBIO+ to cardiometabolic disease. Its handover notes list what stays the same and what differs. The census, the home visits, the Care Groups and the measured results stay. Four things differ. Visits go by risk, as you saw in the last lesson. The work of a Leader Neighbor (Care Group Volunteer) is heavier and more clinical, so it carries a modest stipend. Anything that involves blood is done by a nurse and not by a volunteer. And the clinic staff use the same register as the volunteers.\nYour project may make other choices. The questions to answer are the same."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: CBIO+ or a program that waits for patients?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"1.7"
+],
+"q": "Sort each feature: CBIO+, or a typical program that waits for patients?",
+"why": "CBIO+ starts from a known population, goes to homes, measures everyone, sets local priorities and counts results for the whole population. A program that waits for patients and reports only services cannot see who it is missing.",
+"cats": [
+"CBIO+",
+"Program that waits for patients"
+],
+"items": [
+[
+"The program lists every household in a defined area and is responsible for all of them.",
+0
+],
+[
+"Visitors go to homes on a schedule, without waiting to be called.",
+0
+],
+[
+"Every adult aged 35 or older is offered a blood pressure check, including those who feel well.",
+0
+],
+[
+"Success is judged by the share of all adults with the condition who have it under control.",
+0
+],
+[
+"Priorities are set from local data and from what the community says.",
+0
+],
+[
+"Responsibility begins when a person comes to the clinic.",
+1
+],
+[
+"Reports show the number of patients seen and the medicine given out.",
+1
+],
+[
+"A person who stops coming for medicine is not followed up.",
+1
+],
+[
+"Nobody knows how many adults in the area have never been measured.",
+1
+]
+]
+}
+],
+"nar": "Now practise. Each card describes a feature of a program. Decide whether it describes CBIO+ or a typical program that waits for patients at the clinic. Drag each card to its group, or tap the card and then tap the group.\nA note of caution. Real programs differ. Many good programs do some of the things on the CBIO+ side. The exercise is about the method, and what sets it apart."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: a clinic manager's question",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"1.6"
+],
+"q": "The clinic manager's question",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You are presenting CBIO+ to the staff of the clinic that will receive referrals. The clinic manager speaks first.",
+"who": "Clinic manager",
+"say": "\"We already treat high blood pressure and diabetes here. If your volunteers go house to house measuring blood pressure, will they start treating people themselves?\"",
+"ch": [
+[
+"Say that volunteers will manage most cases at home, so the clinic will be less crowded.",
+"a"
+],
+[
+"Explain that volunteers only measure, counsel and refer, and that confirming the condition and treating it stay with her staff.",
+"b"
+],
+[
+"Say that the project is run by an organization, so the question does not concern the clinic.",
+"c"
+]
+]
+},
+"a": {
+"id": "a",
+"end": "bad",
+"title": "This is not what CBIO+ does.",
+"text": "The manager hears that you plan a parallel service by people who are not trained to treat. Volunteers never diagnose and never advise on medicine."
+},
+"c": {
+"id": "c",
+"end": "bad",
+"title": "The manager is offended, with reason.",
+"text": "The clinic is a partner from the start. A project that sets itself apart has nowhere to send the people it finds."
+},
+"b": {
+"id": "b",
+"ctx": "The manager nods and asks a second question.",
+"who": "Clinic manager",
+"say": "\"Then my nurses will have more patients, not fewer. In the first months you could send us hundreds. What do we gain?\"",
+"ch": [
+[
+"Say that more patients means more reports, which donors like to see.",
+"b1"
+],
+[
+"Say that you will agree with her how many new patients the clinic can take each week, that patients will be supported at home to take their medicine, and that her staff will see each patient's home readings in the same register.",
+"b2"
+]
+]
+},
+"b1": {
+"id": "b1",
+"end": "bad",
+"title": "This misses her concern.",
+"text": "She is thinking about her staff's workload and her patients, not about reports."
+},
+"b2": {
+"id": "b2",
+"end": "good",
+"title": "You have a partner.",
+"text": "You described CBIO+ as a complement to her clinic. Referrals are paced to what the clinic can manage. Patients who are followed at home come back for review and take their medicine. And her staff gain information that clinic records alone cannot give."
+}
+}
+},
+{
+"type": "flip",
+"comp": [
+"1.1"
+],
+"q": "Recall Module 1. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What does \"census-based\" mean?",
+"Every household in the program area is listed and takes part",
+"Not a sample, and not only the people who come for services."
+],
+[
+"What does a cardiometabolic disease project add to the CBIO foundation?",
+"Care Groups and a strong link to the clinic",
+"The foundation is the census, the register and home visits."
+],
+[
+"What is the first step of the CBIO cycle?",
+"Building trust between the program and the community",
+"The census, the diagnosis and the plan all depend on it."
+],
+[
+"Which households get a home visit every month in the Ghana project?",
+"Those with a person in care or at risk",
+"The others get a screening visit about three times a year."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How well could you explain CBIO+ to a colleague today?",
+"why": "",
+"levels": [
+"Not yet",
+"With my notes open",
+"In my own words",
+"With examples from my own area",
+"Well enough to teach it"
+],
+"tips": [
+"Go through the three lessons of this module again. Listen to the voice and read the words together.",
+"Use the job aid for this module as your notes. Then try once with the job aid closed.",
+"Explain CBIO+ to one colleague this week. Ask which part was not clear, and look at that part again.",
+"Write down two examples from your area and bring them to the team study session.",
+"Offer to lead the team study session for this module. The study guide is with the printable materials."
+]
+}
+],
+"nar": "Here is a second practice. The manager of the local clinic asks you a direct question. Choose your answers and see where they lead. If an answer does not work out, go back and try another."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if someone says, \"Our clinic already has a hypertension program, so we already do this\"?",
+"a": "Ask three questions. Does the program have a list of every household? Has every adult been offered a blood pressure check, including those who never come to the clinic? Does anyone visit a patient who stops coming for medicine? If any answer is no, CBIO+ would add something."
+},
+{
+"q": "What if a donor funds only one disease?",
+"a": "Disease-oriented work is one of the three legs and is needed. A CBIO+ program can carry a single-disease activity to every household very well. Explain that the census, the visits and the register also show what else is harming people in the area, and report that honestly."
+},
+{
+"q": "What if people say that high blood pressure is a disease of the rich, and not a problem here?",
+"a": "Use local data. In the plans for the Ghana project, the estimate for poor urban areas is that close to half of adults have high blood pressure and most do not know it. Your census will give the figure for your own area, and that figure is the best answer."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Here are three situations you may meet when you explain CBIO+ to others. Open each box."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "blank",
+"comp": [
+"1.7"
+],
+"q": "In Dr. Wyon's picture of three kinds of public health work, which kind is CBIO?",
+"why": "CBIO is a form of community-oriented public health: working with communities to help them improve their own health. Dr. Perry says this is the weakest of the three legs worldwide.",
+"fields": [
+{
+"pre": "CBIO is community-",
+"post": "public health.",
+"ans": [
+"oriented",
+"orientated"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "According to Dr. Ari Johnson, when does a census-based program's responsibility for a person begin?",
+"why": "Most systems act as if responsibility begins at the clinic door. A census-based program is responsible for everyone in its area, including those who never reach the door.",
+"opts": [
+{
+"t": "As soon as the person needs care, wherever they are",
+"ok": true
+},
+{
+"t": "When the person arrives at the clinic",
+"ok": false
+},
+{
+"t": "When the person pays the registration fee",
+"ok": false
+},
+{
+"t": "When the district office adds the person to its records",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "Which statement is true of CBIO+ and not of a program that only waits for patients?",
+"why": "A program that knows every household can see its own gaps. Treating patients, employing workers and reporting are common to most programs.",
+"opts": [
+{
+"t": "It can say which adults in its area have never had their blood pressure measured",
+"ok": true
+},
+{
+"t": "It treats people with high blood pressure who come to the clinic",
+"ok": false
+},
+{
+"t": "It employs health workers who have been trained",
+"ok": false
+},
+{
+"t": "It reports its services to the health service",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "What is \"elite capture\"?",
+"why": "Dr. Perry warns that a few influential people can take control of decisions. Reaching every home and hearing the people in every home helps prevent it.",
+"opts": [
+{
+"t": "A few people with influence steering a program's benefits toward themselves",
+"ok": true
+},
+{
+"t": "Hiring only the best-educated people in a community as its health workers",
+"ok": false
+},
+{
+"t": "Recording the names of community leaders first when the census is carried out",
+"ok": false
+},
+{
+"t": "Collecting data on the richest households before the others are visited",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"1.7"
+],
+"q": "Match each level of result to its example.",
+"why": "Counting services shows effort. Coverage shows how much of the whole population was reached. The third level shows whether health itself changed.",
+"pairs": [
+[
+"Services counted",
+"The number of home visits made last month"
+],
+[
+"Coverage",
+"The share of all adults aged 35 or older in the area whose blood pressure was measured"
+],
+[
+"Change in health",
+"The share of people with high blood pressure who now have it under control"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "How does CBIO+ relate to health facilities?",
+"why": "The lectures describe CBIO as a complement to health facilities. It raises the right use of services and lowers the load of preventable disease.",
+"opts": [
+{
+"t": "It works with them: it sends people to the clinic when needed and helps them stay on treatment",
+"ok": true
+},
+{
+"t": "It replaces them: care is given at home visits, so that people no longer need to travel to a clinic",
+"ok": false
+},
+{
+"t": "It competes with them: people who are visited at home take their health problems to the program instead",
+"ok": false
+},
+{
+"t": "It works apart from them: the program reports to its funder, and the clinic to the health service",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "Why does a CBIO+ project on high blood pressure need a clinic that works well?",
+"why": "CBIO+ finds people who need care and refers them. The clinic must then confirm and treat, so the partnership runs both ways.",
+"opts": [
+{
+"t": "Volunteers only measure and refer, and a referral helps only if the person is received, confirmed and treated",
+"ok": true
+},
+{
+"t": "The clinic has the trained staff and the records that are needed to carry out the census and to draw the map",
+"ok": false
+},
+{
+"t": "All blood pressure readings must be taken in a clinic, so volunteers bring every adult there once a month",
+"ok": false
+},
+{
+"t": "Volunteers are paid by the clinic, and a clinic that does not work well cannot pay them on time",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "Which of these is an effect of Care Groups that helps the clinic?",
+"why": "Care Groups change practices in the home. Less preventable disease means a clinic with few resources has fewer serious cases to treat.",
+"opts": [
+{
+"t": "People take their medicine every day and use less salt, so fewer arrive with a stroke or another serious problem",
+"ok": true
+},
+{
+"t": "Volunteers take over part of the nurses' clinical work, so that the nurses have more time for serious cases",
+"ok": false
+},
+{
+"t": "People stop using the clinic for review visits, so that its staff have fewer people to see each week",
+"ok": false
+},
+{
+"t": "Volunteers record every clinic visit that people make, so the clinic no longer needs to keep its own records",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.8"
+],
+"q": "In the Ghana project, which of these stays the same as in a CBIO+ project for mothers and children?",
+"why": "The census, home visits, Care Groups and measured results stay. In Ghana, visits go by risk, Leader Neighbors receive a modest stipend, and blood tests are done by nurses.",
+"opts": [
+{
+"t": "A census of every household at the start",
+"ok": true
+},
+{
+"t": "Every household is visited every month",
+"ok": false
+},
+{
+"t": "Volunteers receive no payment of any kind",
+"ok": false
+},
+{
+"t": "Volunteers do every test, including blood tests",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.8"
+],
+"q": "Why can the CBIO method be used for high blood pressure and diabetes?",
+"why": "The method follows the epidemiological and community priorities. When they change, the program's work changes.",
+"opts": [
+{
+"t": "It starts by asking which conditions are most frequent, serious, and preventable or treatable in the population, whatever they are",
+"ok": true
+},
+{
+"t": "It was first designed for the diseases of adults, and was only later adapted for other needs",
+"ok": false
+},
+{
+"t": "It uses the same list of priority diseases in every country, and that list already includes the main diseases of adults",
+"ok": false
+},
+{
+"t": "It works only where clinics are already strong, and in such places the health problems of adults are the ones that remain",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.8"
+],
+"q": "Why is home-to-home work well suited to high blood pressure?",
+"why": "Dr. Perry's example: a visitor who goes to every home can measure every adult, find those with raised readings and help them start and stay on treatment.",
+"opts": [
+{
+"t": "Most people with high blood pressure feel well and do not know they have it, so they do not come to a clinic by themselves",
+"ok": true
+},
+{
+"t": "Blood pressure can only be measured correctly in a person's own home",
+"ok": false
+},
+{
+"t": "Clinics are not allowed to treat high blood pressure",
+"ok": false
+},
+{
+"t": "High blood pressure spreads from one household member to another",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "You have finished Module 1. You can explain what CBIO is, what CBIO+ adds, and how it differs from other approaches. The job aid for Module 1 has a side-by-side table you can use when you explain CBIO+ to a colleague or a clinic manager. The team study guide has questions to discuss with your colleagues.\nModule 2 looks at the evidence. What have CBIO and Care Group projects achieved, and what is known about community work on high blood pressure and diabetes?"
+}
+],
+"module": 1,
+"title": "How CBIO+ differs from other approaches",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1870
+}
