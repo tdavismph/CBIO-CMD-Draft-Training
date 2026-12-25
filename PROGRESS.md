@@ -45,9 +45,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m03-l1 | Does CBIO+ fit your setting? | M | not started | none |
-| m03-l2 | What you need to start | M | not started | none |
-| m03-l3 | How to phase a CBIO+ project | M | not started | none |
+| m03-l1 | Does CBIO+ fit your setting? | M | checked | none |
+| m03-l2 | What you need to start | M | checked | none |
+| m03-l3 | How to phase a CBIO+ project | M | checked | none |
 
 ### Module 4: Staffing (Level 1)
 

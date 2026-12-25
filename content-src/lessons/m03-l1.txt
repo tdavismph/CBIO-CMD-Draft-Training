@@ -1,0 +1,225 @@
+comps: 3.1, 3.2, 3.3
+source: Sillan D. The CBIO Methodology: A Trainer's Guide. 2004. Module 1, Session C, "Is CBIO right for you?" (settings where a census-based system is feasible; settings listed as appropriate and not appropriate; factors in successful implementation) and Session D, "CBIO resources required" (long-term commitment of at least 5 to 10 years).
+source: CBIO Lecture Transcripts, Lecture 04 (Henry Perry), 19:01 (conclusions and objections of the 1993 expert panel) and Lecture 05 (Ramiro Llanque), 10:36 to 12:40 (answers to common objections).
+source: CBIO Lecture Transcripts, Lecture 01, 22:09 (home visitation once thought laughable) and Lecture 09, 05:37 (CBIO is complex and takes several years).
+source: Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper, November 2024. "Discussion" (never applied in a population over 140,000; a minimum of 5 to 10 years for full effect; poor fit with short-term donor funding) and the Kenya section (work through Ministry of Health facilities).
+source: Lessons m02-l1 and m02-l2 (results; programs at scale).
+unverified: The 2004 trainer's guide lists a setting as "not appropriate" where the Ministry of Health's local program is a viable presence and where there is high cooperation with the government. Later projects, such as the one in Kisii County, Kenya, work through Ministry of Health facilities. The lesson reports both and asks the learner to weigh need, not the mere presence of government services. Reviewers should confirm this reading.
+unverified: The four case studies in the practice were written for this course. The trainer's guide has its own case studies (Handout 6), which were not used.
+unverified: "At least five years" is used as the minimum commitment. The trainer's guide says "more than 5 years" in one place and "at least 5 to 10 years" in another; the working paper says 5 to 10 years for the full effect.
+source: Ghana project narrative, version 8, sections 2, 6 and 7 (why this catchment; an 18-month demonstration; clinical care absorbed by existing facilities and health insurance; sustainability through the corps). IGHA handover deck, December 2026, slides 4, 5 and 13.
+unverified: The Ghana project runs for 18 months, which is far shorter than the five to ten years the trainer's guide asks for. The lesson presents it as a demonstration that tests the method on a new problem, and says what a short project can and cannot show. Whether this framing is right is for the project lead to confirm.
+unverified: The trainer's guide of 2004 lists a city neighborhood where people move constantly as a poor fit. The Ghana project is in a city. The lesson says that the census and the Register's records of moves will show how stable the population is. No figure on how often households move in the project area was available.
+unverified: The four settings in the practice and the answers given to objections about high blood pressure were written for this course.
+
+== intro | Welcome to Module 3
+V: icon | guide
+* The conditions CBIO+ needs
+* Settings where it fits, and where it does not
+* Common objections and honest answers
+N: Welcome to Module 3. This module is for coordinators and managers. It will help you decide whether CBIO+ is right for your organization and your area, what you need before you start, and in what order to begin.
+In Module 2 you saw the evidence. Programs that reached every household cut deaths of young children by a third to a half. Trials of home visits by community workers lowered blood pressure. You also learned to judge such claims with care.
+Good evidence does not mean the approach fits every place. CBIO+ asks a great deal of an organization. A manager should know what she is taking on before she commits staff and communities to it.
+In this lesson you will learn the four conditions CBIO+ needs. You will look at settings where it fits well and where it fits badly. And you will practise answering the objections that officials, donors and colleagues most often raise.
+The Ghana project is used as the example. It is a short demonstration, and you will see what that means for the four conditions.
+
+== try | Try it first
+V: icon | question
+N: Try this first. An organization has a grant for 18 months. It wants to use it to start a full CBIO+ project on high blood pressure in a new area: census, Care Groups, home visits and referral. What is your first reaction?
+MCQ[3.2]: An organization has funding for 18 months and wants to start a full CBIO+ project in a new area. What is the soundest first reaction?
++ Eighteen months is too short for CBIO+ unless there is a realistic plan for the years after
+- Eighteen months is plenty for CBIO+, since the census and the baseline take only a few weeks
+- The length of the funding does not matter for CBIO+ if the staff are trained and committed
+- The project should go ahead, and skip the census and the baseline in order to save time
+! CBIO+ takes months to set up and several years to show its full effect. High blood pressure and diabetes last for life, so people who start treatment need support for years. A project that ends after 18 months must say from the start who will carry the work on. The Ghana project runs for 18 months as a demonstration, and this lesson looks at how it answers that question.
+
+== teach | Four conditions
+V: steps | A clearly defined and fairly stable population ; A commitment of at least five years ; Funding that is secure for that time ; The health service involved from the start
+* Defined, stable population
+* Long commitment
+* Secure funding
+* Government involved
+N: Four conditions make CBIO+ possible. If one is missing, think hard before starting.
+One. A clearly defined and fairly stable population. The method measures health in a known group of people. If households come and go every few months, the census is soon out of date and the register cannot be trusted.
+Two. A long commitment. The trainer's guide by Donna Sillan says the organization should expect to stay in the community for at least five to ten years. The working paper on CBIO says the same: the approach needs five to ten years before its full effect is seen. Trust, the first step of the cycle, cannot be hurried.
+Three. Secure funding. Most of the expense is people: salaries, training and supervision. The guide warns that when funding is cut, or stops and starts, the system breaks down and workers lose heart.
+Four. The health service involved from the start. Referrals go to its clinics. Its staff may supervise the workers: in Ghana the Promoters (nurse supervisors) are nurses of the health service. And it is the body most likely to carry the work on when a project ends. You will study this in the next lesson and in Module 6.
+The Ghana project meets the first and fourth conditions and, as a demonstration, only part of the second and third. Its narrative says so plainly: 18 months is enough to see blood pressure control after six to twelve months of treatment, and no more. What it shows will decide whether a longer program follows.
+
+== teach | Where it fits well
+V: scene | village
+* People who are not reached by services
+* A condition that is common, serious and treatable
+* A clinic that can treat those who are found
+* A partner ready to stay for years
+N: Where does CBIO+ fit best? The trainer's guide gives a short list for maternal and child health. It fits isolated communities. It fits very poor families who live far from health facilities. And it fits places where complete government services are unlikely to arrive for many years.
+The first sites were on the high plateau of Bolivia, in the mountains of Guatemala, in rural Liberia and in rural Kenya.
+For high blood pressure and diabetes the same reasoning leads to a different map. The people who are missed are not only those who live far away. They are people who feel well and have never been measured, wherever they live. The narrative of the Ghana project gives its reasons for choosing a poor area of a city. High blood pressure is very common there: close to half of adults in the estimates used for planning. Most do not know they have it. And clinics that can confirm and treat are already nearby, with medicines covered by the national health insurance. What is missing is finding the people and supporting them at home.
+The guide also lists kinds of project where a census of the whole population is feasible. One is a long-term project by an organization committed to stay more than five years. Another is a stable community: one that will not be scattered by war or by clearing of housing.
+Notice what these have in common. In each, someone is able to know the whole population and keep knowing it.
+
+== teach | Where it fits badly
+V: icon | warning
+* Short projects with no plan for what follows
+* Populations that move constantly
+* Very large areas from the first day
+* Places with no working clinic to refer to
+N: The guide is just as clear about poor fits.
+A short-term program is a poor fit. You saw why in the opening problem.
+A highly mobile population is a poor fit. The guide asks whether it is a good use of resources to follow every arrival and departure in a city neighborhood where people move all the time. It compares such a population to a river, which is never the same water twice. This matters for any project in a city. Parts of a city are settled, with families who have lived there for many years. Other parts change every few months. Find out which kind your area is before you commit. The census and the register's record of moves will then show you how stable it really is.
+A very large program is a poor fit as a starting point. The full method has never been used in a population above 140,000. Projects begin small and grow. The Ghana project begins with about 4,550 people.
+For cardiometabolic disease there is one more poor fit: a place with no clinic that can treat. Finding hundreds of people with raised blood pressure and sending them to a clinic with no medicine does harm. It wastes their time and money, and it teaches them that a referral is worth nothing.
+The guide's list from 2004 also names places where government services are already strong. Read this with care. It does not mean CBIO+ should stay away from good clinics. The question to ask is whether people are being missed, and whether harm that could be prevented is still happening.
+
+== teach | What helps a project succeed
+V: icon | handshake ; leader
+* Committed leadership that stays
+* Strong community leadership and participation
+* Tight management and supervision
+* Enough staff or volunteers, fully funded
+N: The trainer's guide asked experienced people what made some CBIO projects thrive. Their answers are useful as a mirror for your own organization.
+Leadership. Successful projects had a committed leader who believed in the approach and stayed.
+A long view. The organization and the community were both in it for the long haul. The organization was respected locally, and it followed its own purpose instead of chasing each new grant.
+Strong community leadership, and a high degree of community participation.
+Management and supervision that left no gaps. The guide's phrase is water-tight.
+Enough people. Large numbers of staff or volunteers were available, and the budget was enough to hire and keep them.
+Skills. Staff could read and write well enough to keep records, and the organization had the know-how to run the system.
+Dr. Perry adds a plain summary in the lectures. CBIO is complex. It takes several years to carry out well. It needs dedicated staff and strong leadership. He also says it is highly motivating for those who take part, staff and community members alike.
+
+== teach | Objection: it is too expensive and too complex
+V: icon | scale
+* In 1993 an expert panel found the approach promising, with doubts
+* The doubts: expense, scale, paid home visitors, complexity
+* Answers come from what has happened since
+N: You will meet objections. Many were raised as early as 1993, when an expert panel reviewed the work in Bolivia. The panel found the approach promising and worth testing elsewhere. Dr. Perry reports that it also had doubts. Here are the doubts and how you might answer them.
+"It is too expensive." The panel compared the full program with single low-priced actions. For high blood pressure the comparison today would be a screening day at a market. Your answer: a screening day finds people and then loses them. It does not know who was missed, and it does not follow anyone home. Treatment for life needs contact for life. Ramiro Llanque of the Bolivian program makes a related point: because resources are limited, knowing who is most at risk lets you focus them. The Ghana project does this by visiting monthly only the households with a person in care or at risk. And because the clinics and the medicines already exist, the project pays only for the part that is missing. Module 5 lets you work out the budget for your own project before you commit.
+"It is too complex and takes too long." This is partly true, and you should say so. The answer is to start small, build the system step by step, and keep the amount of data to what is used. In Ghana, the tablet app carries much of the complexity. It tells the Leader Neighbor (Care Group Volunteer) which questions to ask and when to refer. The next lesson shows what else is needed.
+
+== teach | Objection: it cannot be scaled, and visits intrude
+V: icon | houses ; talk
+* Scale: every home is visited across whole countries
+* Volunteers measuring blood pressure: shown to work in trials
+* Intrusion: families use visits to raise their concerns
+N: "It cannot be done at scale." The panel thought it was not practical to expand. Since then, as you saw in Module 2, visiting every home has been done across Bangladesh and Ethiopia and for decades in Brazil and Costa Rica. Be honest about the limit: the full method, with its repeated community diagnosis, has not yet been used at that scale.
+"Volunteers should not be measuring blood pressure." This is a fair concern, and the answer has three parts. Community workers with short training measured blood pressure reliably in the trials in South Asia and Nepal. In the Ghana design, volunteers measure and refer only. They do not diagnose and do not advise on medicine. Anything that involves blood is done by a nurse. And supervisors watch the technique with a checklist.
+"Paying volunteers creates expense and dependency." Dr. Perry recalls that in the early 1980s people found routine home visits laughable because of the staff they needed. Care Group projects showed that volunteers can share the work for a few hours a week. The Ghana project pays a modest stipend because the work is heavier. Whether volunteers continue at a lower rate that local sources can pay is one of the things it will test.
+"Home visits are intrusive." Ramiro Llanque answers from experience. For health staff, a visit is a chance to learn how a family lives. For the family, it is a chance to raise concerns. Visits are made with permission. In Ghana the person is asked for consent at the census and again at the first home visit, and may stop the visits at any time. Module 6 covers how to ask.
+
+== practice | Practice: does it fit?
+N: Now practise. Here are four settings. For each one, decide whether CBIO+ for cardiometabolic disease is a good fit, and read the reason.
+MCQ[3.2]: Setting 1. A settled, poor part of a city. Most families have lived there for many years. A survey suggests that four adults in ten have high blood pressure and most do not know it. A mission clinic nearby treats high blood pressure, and the national insurance covers the medicines. A church organization has worked there for decades and plans to stay. Is CBIO+ a good fit?
++ Yes. The population is stable and in need, a clinic can treat, and the organization is committed for the long term.
+- No. People in cities already know their blood pressure.
+- No. A population that is this stable is already known, and needs no census.
+- Yes, but only if a new hospital is built first.
+! A stable population, a common untreated condition, a working clinic and a committed partner are the conditions the approach needs.
+
+MCQ[3.2]: Setting 2. A city neighborhood of temporary shelters. Most families stay less than six months, and the land may be cleared next year. Is CBIO+ a good fit?
++ No. The population changes too fast to keep a census and a register that can be trusted.
+- Yes. The shelters are close together, so home visits are quick and cost little.
+- Yes. A census and house numbers will persuade the families to stay where they are.
+- No. Families who live in cities do not accept home visits.
+! The trainer's guide warns against trying to follow a population that moves like a river. Dense housing does help visiting, but the method needs a population that can be known over years.
+
+MCQ[3.2]: Setting 3. A rural district where one health center serves 30 villages. It has had no blood pressure medicine for six months, and the nearest hospital is three hours away. A donor offers funds to screen every adult. Is CBIO+ a good fit now?
++ Not yet. People who are found would have nowhere to be treated. The supply of medicine has to be solved first, or with the project.
+- Yes. Screening always helps, even if nobody can be treated.
+- Yes. Volunteers can advise people on which medicine to buy.
+- No. Rural people do not get high blood pressure.
+! A project that finds people must be able to link them to treatment. Assess the clinic before the census. Module 16 shows how.
+
+MCQ[3.2]: Setting 4. A town where a recent survey shows that nine adults in ten with high blood pressure are already on treatment and most are controlled. A donor offers funds for two years of "community mobilization". Is CBIO+ a good fit?
++ No. Need is low and the time is short. A lighter activity suits this grant better.
+- Yes. Any funding that a donor offers should be used to begin CBIO+.
+- Yes. Where control is already high, a rise is easier to measure.
+- No. Towns cannot be mapped and numbered.
+! Where services already reach nearly everyone, the extra effort buys little, and two years is too short for the full method.
+
+== practice | Practice: the devil's advocate
+N: Here is a second practice. A senior colleague plays the devil's advocate. That means she argues against your proposal on purpose, to test it. Choose your answers. If one does not work out, go back and try another.
+SCEN[3.3]: The devil's advocate
+# start: You have proposed CBIO+ for your organization's next program on high blood pressure and diabetes. A senior colleague tests you. :: Senior colleague :: "We could run screening days at ten markets for the same effort and measure five times as many people. Why spend it on visiting homes?"
+> Say that screening days do not work. -> a
+> Say that screening days find people, but they cannot tell who was missed and do not follow anyone home; treatment for life needs regular contact, and a census shows what share of all adults we have reached. -> b
+> Say that the donor prefers CBIO+, so the question is settled. -> c
+# a (bad): This is too strong, and she knows it. :: Screening days do find people with raised readings. The weakness is what happens afterwards. Attacking them outright loses the argument.
+# c (bad): This avoids the question. :: A proposal that rests only on a donor's wishes will not convince your own colleagues.
+# b: She nods, and tries another line. :: Senior colleague :: "Experts said in 1993 that this could not be scaled up and takes too long. And nobody has shown it works for blood pressure. Has anything changed?"
+> Say that the experts were simply wrong about everything. -> b1
+> Say that visiting every home now runs across whole countries; that trials show community workers can lower blood pressure with home visits; that CBIO+ itself is untested on this problem, which is why we start with a small demonstration and measure it. -> b2
+> Say that evidence does not matter to our organization. -> b3
+# b1 (bad): This is not accurate. :: The panel found the approach promising, and some of its doubts were fair. The method is complex and slow to start.
+# b3 (bad): This will not satisfy her. :: Leaders and donors care whether an approach works and can grow. There is an honest answer, so give it.
+# b2 (good): She is satisfied. :: You granted what is true: the method is complex, and it has not yet been tested on high blood pressure. You answered what has changed: home visiting at national scale, and trials of community workers. And you said how you would begin: small, and measured.
+
+== whatif | What if?
+V: icon | question
+N: Here are three situations managers face when they weigh this decision. Open each box.
+W: What if our funding is for 18 months but we hope for more? || Be honest with the community about what is certain. Plan so that what is built can continue without you. The Ghana project gives one pattern: treatment stays with existing clinics and the health insurance, so it does not stop when the project ends; local congregations are asked to carry volunteer recognition; and the stipend steps down in the last months to a level that local sources could keep paying. Lesson 3 of this module and Module 19 return to this.
+W: What if part of our population is stable and part moves often? || Agree a clear rule for who counts as a resident, and apply it the same way everywhere. Module 7 covers this. Record every move in the register. If most households stay less than a year, the method will not work well there.
+W: What if a leader in our organization wants CBIO+ mainly because a donor likes it? || Use the four conditions as a checklist together. The trainer's guide names "following the money" as the opposite of what successful projects did. A project begun for that reason is the kind that ends when the grant ends.
+
+== check | Knowledge check
+draw: 5
+N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
+MATCH[3.1]: Match each of the four conditions to the reason for it.
+A clearly defined and fairly stable population => A census cannot follow people who move in and out all the time
+A commitment of at least five years => The full effect takes five to ten years to see
+Funding that is secure for that time => Most of the expense is staff, training and supervision, so cuts break the system
+The health service involved from the start => Referrals go to its clinics, and it is the body most likely to continue the work
+! CBIO+ needs all four: a population it can list and follow, enough years, steady funding, and the government as a partner from the first day.
+
+BLANK[3.1]: How long a commitment does CBIO+ need from the organization?
+? At least ___ years. = 5
+! The trainer's guide and the working paper both give five to ten years. Trust and measured results take time. A shorter demonstration, such as the one in Ghana, can test the method but must plan who carries the work on.
+
+MCQ[3.1]: Why is involving the health service one of the four conditions?
++ Referrals go to its clinics, and it is the body most likely to continue the work
+- The health service must carry out the census itself, and only it may number the houses in an area
+- Only the health service may train volunteers, and its certificate is needed by each
+- Projects are not allowed to keep a register unless a government officer signs it
+! The health service receives the people CBIO+ refers and is the most likely long-term home for the work.
+
+BLANK[3.2]: According to the trainer's guide, which setting is a poor fit for a census-based approach?
+? A highly ___ population, where people move in and out all the time. = mobile
+! The guide compares a constantly changing population to a river. The census and the register cannot be kept true.
+
+MCQ[3.2]: An area has clinics that treat high blood pressure, but most adults have never been measured and half of those given medicine have stopped. What does this tell you about fit?
++ CBIO+ may fit well, because people are being missed and the need is real
+- CBIO+ cannot be used in an area where clinics exist
+- The clinics are not wanted, and should be replaced by home visits
+- The area has clinics, and so it has no need of any program
+! The test is whether people are missed and preventable harm continues, not whether clinics are present. A working clinic is in fact a condition for this kind of project.
+
+MCQ[3.3]: The 1993 expert panel found the CBIO approach promising. Which of these was one of its doubts?
++ That it was too expensive compared with single low-priced interventions
+- That it reached too many households for the health services to cope with
+- That it measured deaths more accurately than a program has any need to do
+- That communities came to depend on it and asked for more than it could give
+! Dr. Perry reports four doubts: expense, difficulty of scaling up, the use of paid home visitors, and complexity.
+
+MCQ[3.3]: A colleague says, "Home visits are intrusive." Which answer comes from the experience of the Bolivian program?
++ Visits are made with permission, and families use them to raise their own concerns, which builds trust
+- Families have no right to refuse a visit once their leaders have agreed, so the question does not arise
+- Visits are kept so short that families hardly notice them, and no questions are asked about private matters
+- Only wealthy families object to visits, and they are not the families that the program most needs to reach
+! Ramiro Llanque describes visits as a chance for staff to learn how families live and for families to express their concerns.
+
+MCQ[3.3]: A donor says, "This cannot work at scale." What is an accurate answer?
++ Visiting every home runs across whole countries, such as Bangladesh and Ethiopia, though the full method has not yet been used above 140,000 people
+- The full method, with census, registers and yearly diagnosis, already covers several whole countries, among them Bangladesh and Ethiopia
+- Neither home visiting nor the full method has been tried anywhere above the size of a single district, so the question cannot be answered
+- Scale is not important for a method of this kind, which is meant for small projects of committed organizations and not for whole countries
+! Give both parts: what has been shown at national scale, and the honest limit.
+
+MCQ[3.3]: What is the best answer to "It is too complex"?
++ Agree that it is complex, and explain that the project will start small, build step by step, and collect only data it will use
+- Deny that it is complex, and explain that trained staff can set up the census, the registers and the visits without difficulty
+- Agree that it is complex, and promise that the whole system will be set up and working in every community within one month
+- Agree that it is complex, and explain that a larger grant would allow the project to hire the staff who can manage it
+! Dr. Perry says plainly that CBIO is complex and takes several years. An honest answer with a plan is more convincing than a denial.
+
+== jobaid | Job aid
+V: icon | book
+N: You can now list the four conditions, judge whether a setting fits, and answer the common objections. The job aid for Module 3 has the four conditions as a checklist and a table of objections with answers.
+In the next lesson you will look at what you need in order to start: people, training, supervision, management and materials. You will also complete a readiness check for your own organization.

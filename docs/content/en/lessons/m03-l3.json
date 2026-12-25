@@ -1,0 +1,583 @@
+{
+"id": "m03-l3",
+"comps": [
+"3.7"
+],
+"sources": [
+"Handover note of 22 December 2026: Module 3 sets out three sequences (CBIO foundation first, Care Groups first, or all together) with trade-offs, without prescribing one.",
+"Ira Stollak's comments on the course outline (20 November 2026): comments 38 and 39 (set up the Care Group staff cascade; \"start this after one year, after all formative research is done and the basic CBIO system is in place?\"), comments 17, 18 and 26 (formative research up front; the KPC after the census; risk of formative research overload).",
+"Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper, November 2024. Box, \"The emergence of Care Groups as CBIO lite\" (Care Groups are quicker to implement: no complete census, no mapping, no community diagnosis).",
+"CBIO Lecture Transcripts, Lecture 01, 27:42 (Care Groups as \"CBIO-lite\") and Lecture 07, 05:23 to 08:33 (exploring and piloting on a small scale before expanding).",
+"Ghana work plan of 14 December 2026 (set-up February to June 2027; census with baseline survey in March and April; groups formed and volunteers trained in April to June; field work from July; referral pathway and clinic slots agreed in May and June; paced referrals in the first three months). Ghana project narrative, version 8, sections 4.2 and 7."
+],
+"unverified": [
+"No source document sets out these three sequences or compares them. The trade-offs in this lesson are reasoned from the sources listed and from Ira Stollak's comments, which were phrased as questions. The whole lesson needs review by Ira Stollak and Tom Davis.",
+"The three case studies in the practice, and the \"best\" answer for each, were written for this course. Reviewers may judge a different sequence better for a case.",
+"The statement that the link to the clinic must be agreed before the census, in every sequence, is the course's own reasoning from the Ghana plan, in which census readings lead to referrals from the first week."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Three ways to order the work",
+"What each one gains and risks",
+"Where the clinic comes in",
+"Choosing for your own setting"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you listed what a CBIO+ project needs: people, training, supervision, management, materials and time to set up. You learned why the health service is a partner from the first day, and you made a readiness check for your own organization.\nCBIO+ for cardiometabolic disease has three parts: the CBIO foundation, Care Groups and the link to the clinic. A project does not have to start everything on the same day. This lesson sets out three ways to order the work. For each one you will see what is gained and what is risked.\nNo single order is right for every place. The course does not prescribe one. The Ghana project starts the parts together, and you will see how. Your task is to understand the trade-offs well enough to choose for your own setting, and to explain your choice.\nThe sources say less on this subject than on most others in the course. Where the lesson reasons beyond them, the source notes say so."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A manager wants to start with Care Groups alone because it is faster. What is the main thing she gives up at the start?",
+"why": "Care Groups list the households they serve, teach, and can measure. Without the census and the baseline, the program does not yet know the whole population, how many adults have raised blood pressure, or which households need a monthly visit.",
+"opts": [
+{
+"t": "A full picture of every household and a baseline, so she cannot yet tell who has never been measured or what has changed",
+"ok": true
+},
+{
+"t": "The ability to teach, since lessons can only be chosen after a census and a baseline",
+"ok": false
+},
+{
+"t": "Any contact with community leaders, since Care Groups are formed without asking them",
+"ok": false
+},
+{
+"t": "The chance to measure blood pressure at all, since volunteers cannot be trained to do it",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first. Think back to Module 1. Volunteers in Care Groups can start teaching quite quickly. The full census, the map and the community diagnosis take months. A manager says, \"Then we should always start with Care Groups. It is faster.\" What might she be giving up?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Three sequences",
+"points": [
+"Foundation first",
+"Care Groups first",
+"All together"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Foundation first: Trust, map, census, baseline, plan; Referrals from the census begin; Care Groups after some months",
+"",
+"Care Groups first: Trust, list households, form groups; Teaching and measuring begin early; Census and diagnosis added later",
+"",
+"All together: Trust, census and baseline; Volunteers chosen and trained during set-up; Visits and group lessons begin together"
+]
+},
+"nar": "Here are the three sequences in outline.\nThe first is the CBIO foundation first. The project builds trust, maps the area, carries out the census and the baseline studies, makes the community diagnosis and writes its plan. People found with raised readings at the census are checked again and referred. Care Groups are added later, when the basic system is running.\nThe second is Care Groups first. The project builds trust, lists households, and forms Care Groups. Teaching begins within a few months, and volunteers measure blood pressure as they go. The full census, the map and the community diagnosis are added afterwards.\nThe third is all together. The project carries out the census and baseline, and during the same months it chooses and trains its volunteers and their trainers. Home visits and group lessons then begin at about the same time.\nIn every sequence, trust comes first. That does not change. In every sequence the health service and community leaders are met before any household is visited. And in a cardiometabolic disease project one more thing holds in every sequence: the clinic must be ready before the first blood pressure is measured. You will see why later in this lesson."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Sequence one: the foundation first",
+"points": [
+"The plan rests on local data from the start",
+"The team learns one system at a time",
+"People who are found wait longer for support at home"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Trust and agreements ; Map and census, with blood pressure for every adult ; Baseline: care cascade and household survey ; Community diagnosis and plan ; Re-checks and referrals ; Later: Care Groups and monthly visits"
+]
+},
+"nar": "Take the foundation first.\nWhat is gained? The program knows its whole population before it acts. The census gives a list of every household and a blood pressure reading for every adult who agrees. The baseline gives the starting care cascade. A survey of habits can then use the census list to choose its sample, which Ira Stollak points out makes the survey smaller and less costly. The community diagnosis tells the program which problems to work on. So when Care Groups begin, their lessons can be aimed at what matters most locally, and each volunteer can be given the right households. Staff also learn one system well before a second is added.\nIra Stollak's comments on this course raise this option as a question. Should Care Groups start after one year, once the research is done and the basic system is in place?\nWhat is risked? Time, and something more serious. The census finds people with raised readings. If Care Groups come a year later, those people are referred and then left without support at home for a year. Many will stop treatment. The paid team carries the whole load of re-checks. Donors and communities see activity but few results. And there is a danger the lectures name: so much studying at the start that the team is worn out before services begin. Ira Stollak calls this research overload.\nThis order suits an organization with secure funding for many years that is new to both CBIO and Care Groups. If you choose it, keep the gap between the census and the first home visits as short as you can."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Sequence two: Care Groups first",
+"points": [
+"Households are reached within months",
+"Volunteers measure as they visit",
+"No baseline, and no list of everyone"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Trust and agreements ; List households and choose volunteers ; Form Care Groups and train on blood pressure ; Lessons, measuring and referral ; Later: full census, map, community diagnosis"
+]
+},
+"nar": "Now Care Groups first. Dr. Perry calls Care Groups on their own \"CBIO-lite\".\nWhat is gained? Speed, and reach. The working paper on CBIO says the Care Group approach is much easier and quicker to put in place than the full CBIO approach. No complete census is needed, no map, and no community diagnosis. Within a few months volunteers are visiting, teaching and measuring. Changes in habits can appear sooner. For an organization whose funding is short or uncertain, this may be the only sound way to begin.\nWhat is risked? The program acts before it has the full picture. It has a list of the households it serves, and no list of everyone else. It has no baseline. Without a first reading for every adult, it cannot say what share of adults have been measured, and it cannot sort households into those that need a monthly visit and those that need screening. Each volunteer must then visit and measure all her households before the pattern is known, which is a heavy first task. Lessons are chosen from national priorities, and may miss a local problem. And adding the census later means going back over ground the volunteers have already covered, which communities may question.\nThis order suits an organization that already knows Care Groups, or one that must show results early in order to earn longer funding. If you choose it, have each volunteer make a complete list of her households and measure every adult aged 35 or older in the first two months. That gives a simple baseline."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Sequence three: all together, as in Ghana",
+"points": [
+"The parts support each other from the start",
+"The heaviest load on staff and managers",
+"Needs strong leadership and full funding"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Months 1 and 2: approvals, hiring, equipment, community entry, enumerators trained ; Months 2 and 3: census with baseline survey ; Months 3 to 5: groups formed, Trainers and Leader Neighbors chosen and trained, clinic places agreed ; From month 6: group lessons, home visits, screening and supervision together"
+]
+},
+"nar": "The third sequence starts everything together. The Ghana work plan shows what this looks like for a small project.\nThe first five months are set-up. In the first two, the project gets its approvals, hires its coordinator, buys equipment, meets community leaders and trains the enumerators. The census follows, with the baseline survey done at the same visits. As soon as the census closes, the Register divides the households into Neighbor Groups. The Leader Neighbor Trainers (Care Group Promoters) are chosen and trained. Each Neighbor Group then elects its Leader Neighbor (Care Group Volunteer). The clinic and the Promoters (nurse supervisors) agree on the referral pathway. From the sixth month, group lessons, home visits, blood sugar screening and supervision all run together.\nWhat is gained? The parts help each other from the first day. The census list is used at once to form the groups, so no household is left out. People found at the census get support at home within a few months. Nothing has to be added later to a system that staff have grown used to.\nWhat is risked? Load. In the same months, managers must train census workers, Trainers and volunteers, set up the register, and run a survey. This is where the warning signs from the last lesson are most likely to appear: staff buried in forms, data unused, leaders left behind. The trainer's guide says the method needs management with no gaps. That is most true here.\nThis order suits an organization with experienced leadership, full funding for the period, and a partner who has done it before. The Ghana team has a mentor of this kind: a Kenyan organization that has run CBIO+ since 2018 hosts a study visit and gives advice afterwards.\nWhichever order you choose, Dr. Perry's advice from the last lesson applies. Try it first in a small area, learn, and then expand."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Where the clinic comes in",
+"points": [
+"The clinic must be ready before the first reading",
+"Agree the pathway and the number of new patients a week",
+"Spread the first referrals over several months"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; handshake"
+]
+},
+"nar": "In a project for mothers and children, the birthing center is usually the last part to be added. In a cardiometabolic disease project the link to the clinic is the opposite. It has to come first, in every sequence.\nThe reason is simple. The first blood pressure reading is taken at the census, or at the first visit of a volunteer. From that day the project is finding people who need a clinic. A person with a warning sign or a very high reading must be sent at once. A project that measures before the clinic is ready has nowhere to send them.\nSo three things are settled before any measuring begins.\nOne. The clinic has been assessed. It has staff who treat these conditions, medicine in stock, and a way for people to pay, such as health insurance. Module 16 shows how to assess a clinic.\nTwo. The pathway is agreed. Who is sent the same day, who within days, and who at a routine pace. How the referral is recorded. How the clinic reports back.\nThree. The pace is agreed. The Ghana plan gives a pattern. Urgent cases are referred straight from the census. The highest readings are checked again by a nurse within a week. Lower raised readings wait for the Leader Neighbor's first visit, and about a third of households are followed up in each of the first three months. The clinic sets aside a number of places each week for these new patients.\nA full agreement on every detail can take months. The minimum before the first reading is a place to send urgent cases and a named person at the clinic."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Choosing for your setting",
+"points": [
+"Six questions to guide the choice",
+"Write down your reasons"
+],
+"visual": {
+"type": "steps",
+"args": [
+"How long is funding secure? ; How experienced is the team? ; How soon must results be shown? ; How much is already known about the area? ; What does the community expect? ; How many new patients can the clinic take?"
+]
+},
+"nar": "How do you choose? Six questions help.\nHow long is your funding secure? With many secure years, you can afford the slower start of the foundation first. With two years or less, a sequence that reaches households early may be the only way to help people in time.\nHow experienced is your team? A team new to all of this should think hard before starting everything together, unless it has a mentor. A team that has run Care Groups before can add the foundation with less strain.\nHow soon must you show results? If longer funding depends on early results, a sequence that reaches households in the first months has an advantage. Be honest about what those early results are: people found and started on treatment, not yet strokes prevented.\nHow much is already known about the area? If recent, local data exist on blood pressure and on habits, less is lost by starting before your own diagnosis.\nWhat does the community expect? Leaders who have waited years for help may not welcome many months of counting. Leaders who have seen projects arrive and leave may value a careful start. Ask them.\nHow many new patients can the clinic take? This sets the speed of everything else. If the clinic can take ten new patients a week, there is no gain in finding two hundred in a month.\nThen write down your choice and your reasons. Conditions change, and a written reason lets you, and those who follow you, judge later whether to change course."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: choose a sequence",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Case 1. An organization new to CBIO and to Care Groups has secure funding for seven years in a settled part of a town. Nothing is known locally about how common high blood pressure is. The district health officer supports a careful start, and the clinic can take a steady flow of new patients. Which sequence fits best?",
+"why": "Long, secure funding allows a careful start. The team is new and needs to learn one system at a time. Local data are lacking, so the diagnosis should shape the lessons. The gap before home support begins should still be kept short.",
+"opts": [
+{
+"t": "The CBIO foundation first, adding Care Groups within some months of the census",
+"ok": true
+},
+{
+"t": "Care Groups first, with the census added in year four",
+"ok": false
+},
+{
+"t": "All parts together, in the first three months",
+"ok": false
+},
+{
+"t": "Screening days first, and the census after one year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Case 2. An organization has run Care Groups elsewhere for years. Here it has two years of funding, and a donor who may extend it if households are reached in the first year. A recent survey of the same city gives figures on blood pressure and salt use. Which sequence fits best?",
+"why": "The team knows Care Groups, time is short, and local data already exist. Starting with Care Groups reaches households quickly. Listing and measuring at the start gives a simple baseline. The plan for what follows the two years still matters.",
+"opts": [
+{
+"t": "Care Groups first, with every volunteer listing and measuring her households at the start, and the census added if funding is extended",
+"ok": true
+},
+{
+"t": "The CBIO foundation first, with a full census and community diagnosis, and no home visits until year two",
+"ok": false
+},
+{
+"t": "A new clinic building first, since a building is the quickest result to show a donor",
+"ok": false
+},
+{
+"t": "No project at all, because two years is too short for any sequence, even for an organization with experience",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Case 3. A partner organization has run CBIO+ for years in another country and will host a study visit and give advice. Funding is secure for the planned period. A clinic nearby treats high blood pressure and has agreed to set aside places each week for new patients. The team has a tablet register that forms the groups from the census list. Which sequence fits best?",
+"why": "An experienced mentor, secure funding and a ready clinic make it possible to carry the load of starting the parts together. A small area limits the risk. This is close to the Ghana plan.",
+"opts": [
+{
+"t": "All together, in one small area, with the clinic pathway agreed before the census",
+"ok": true
+},
+{
+"t": "Care Groups only, across the whole city at once, with no census at any stage",
+"ok": false
+},
+{
+"t": "The CBIO foundation only for the first three years, with Care Groups after that",
+"ok": false
+},
+{
+"t": "The CBIO foundation first, with the clinic left until the last year",
+"ok": false
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"3.7"
+],
+"q": "Is each statement a gain or a risk of starting with Care Groups first?",
+"why": "Care Groups first gains speed and reach. It risks acting without the full picture of the population and its priorities.",
+"cats": [
+"Gain of Care Groups first",
+"Risk of Care Groups first"
+],
+"items": [
+[
+"Households are reached within a few months.",
+0
+],
+[
+"Volunteers begin teaching and measuring early.",
+0
+],
+[
+"It can be started without a full census or map.",
+0
+],
+[
+"There is no baseline for the whole population.",
+1
+],
+[
+"There is no list of households outside the groups.",
+1
+],
+[
+"The census must be added later over ground already covered.",
+1
+]
+]
+}
+],
+"nar": "Now practise. Read each case and choose the sequence that fits it best. There is room for judgment, and the feedback explains the reasoning."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the census finds far more people with raised readings than the clinic can see?",
+"a": "This is likely, and it is better to plan for it than to be surprised. Send urgent cases at once. Check other raised readings again on a second day, because many will be lower. Book the rest into the places the clinic has agreed, over several months. Tell each person when their turn will come and what to do if they feel unwell before then."
+},
+{
+"q": "What if we started with Care Groups and now want to add the census?",
+"a": "Explain to leaders and volunteers why: to find the households no one is reaching and to measure change. Use the volunteers' household lists as a starting point, and have the census workers visit every door."
+},
+{
+"q": "What if we started everything together and staff are overwhelmed?",
+"a": "Slow down before quality is lost. Reduce the data collected to what is used. Hold new activities, such as extra studies, until the core system runs well. Ask your mentor for help. It is better to pause one part than to do three parts badly."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Here are three situations that arise once a sequence is chosen. Open each box."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What are the three sequences this lesson sets out?",
+"why": "The course sets out these three orders with their trade-offs and does not prescribe one.",
+"opts": [
+{
+"t": "The CBIO foundation first, Care Groups first, or all together",
+"ok": true
+},
+{
+"t": "Census first, survey first, or hospital first",
+"ok": false
+},
+{
+"t": "Year one, year two, or year three",
+"ok": false
+},
+{
+"t": "Managers first, nurses first, or volunteers first",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"3.7"
+],
+"q": "In all three sequences, what comes first?",
+"why": "Trust is the first step of the CBIO cycle in every sequence.",
+"fields": [
+{
+"pre": "Building",
+"post": ", and meeting community leaders and the health service.",
+"ans": [
+"trust"
+],
+"why": ""
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"3.7"
+],
+"q": "Match each sequence to a main point about it.",
+"why": "Each sequence has a gain and a risk. Whichever is chosen, trust and the first meetings with leaders and the health service come first.",
+"pairs": [
+[
+"The CBIO foundation first",
+"The program knows its whole population and its local priorities before it chooses what to teach"
+],
+[
+"Care Groups first",
+"A quick start, with no need for a complete census, a map or a community diagnosis beforehand"
+],
+[
+"All parts together",
+"Fits an organization with experienced leadership, full funding and a partner who has done it before"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What is a main risk of starting with the CBIO foundation and adding Care Groups much later?",
+"why": "High blood pressure needs treatment for life. A long gap between finding people and supporting them at home loses many of them.",
+"opts": [
+{
+"t": "People found at the census are referred and then left without support at home, and many stop treatment",
+"ok": true
+},
+{
+"t": "The program will have no list of households, and so it cannot tell who is missed",
+"ok": false
+},
+{
+"t": "Volunteers will be overworked in the first month, when all of them begin teaching at once",
+"ok": false
+},
+{
+"t": "The health service will be left out until the census and the baseline are finished",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A project starts with Care Groups alone. What does it lack until the census is done?",
+"why": "Volunteers teach and measure from the start. Without the census, the program cannot see the households no one is reaching or say what share of adults have been measured.",
+"opts": [
+{
+"t": "A list of every household in the area, and a baseline for the whole population",
+"ok": true
+},
+{
+"t": "Any way to teach, since lessons need a census first",
+"ok": false
+},
+{
+"t": "Any way to measure blood pressure in the households in groups",
+"ok": false
+},
+{
+"t": "Any regular contact with the households that are in the groups",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Which sequence does the Ghana work plan follow?",
+"why": "The Ghana plan has five months of set-up and then starts group lessons, home visits, screening and supervision together.",
+"opts": [
+{
+"t": "All together: census and baseline, then groups formed and volunteers trained, then lessons and visits from the sixth month",
+"ok": true
+},
+{
+"t": "Care Groups first, with the census in the second year",
+"ok": false
+},
+{
+"t": "The foundation first, with Care Groups after three years",
+"ok": false
+},
+{
+"t": "No fixed order: each Leader Neighbor decides",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "In a cardiometabolic disease project, when must the link to the clinic be in place?",
+"why": "The census or the first visit will find people who need a clinic at once. At the least, there must be a place to send urgent cases and a named person at the clinic.",
+"opts": [
+{
+"t": "Before the first blood pressure is measured, because urgent cases can be found from the first day",
+"ok": true
+},
+{
+"t": "After the first year, when the number of patients is known",
+"ok": false
+},
+{
+"t": "Only at the end, when the project hands over",
+"ok": false
+},
+{
+"t": "It is not needed if volunteers are well trained",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "The census finds 400 adults with a raised reading. The clinic can take 15 new patients a week. What does the Ghana plan suggest?",
+"why": "Pacing protects the clinic and the patients. A second reading on another day also means that only people whose pressure is still raised are referred.",
+"opts": [
+{
+"t": "Send urgent cases at once, check the others again on another day, and book those still raised into the clinic's places over several months",
+"ok": true
+},
+{
+"t": "Send all 400 to the clinic in the first week, so that nobody waits",
+"ok": false
+},
+{
+"t": "Refer nobody until the clinic has hired more staff",
+"ok": false
+},
+{
+"t": "Ask the volunteers to start people on medicine while they wait",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A manager has chosen a sequence. What should she do with her reasons?",
+"why": "Conditions change. A written reason lets the team and its successors judge later whether to change course.",
+"opts": [
+{
+"t": "Write them down, so that the choice can be reviewed when conditions change",
+"ok": true
+},
+{
+"t": "Keep them to herself, so that staff do not question the choice later",
+"ok": false
+},
+{
+"t": "Rewrite them to match whatever sequence the donor says it prefers",
+"ok": false
+},
+{
+"t": "Nothing, since a sequence cannot be changed once it has been chosen",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "You have finished Module 3. You can list the conditions CBIO+ needs, judge fit, answer objections, name the resources required, recognize warning signs, and choose an order of work. The job aid for Module 3 has a one-page table of the three sequences, with the gains and risks of each and the six questions for choosing.\nModule 4 is about people: who does what in a CBIO+ project, and how many of each you need."
+}
+],
+"module": 3,
+"title": "How to phase a CBIO+ project",
+"paths": [
+"M"
+],
+"kind": "std",
+"words": 1939
+}

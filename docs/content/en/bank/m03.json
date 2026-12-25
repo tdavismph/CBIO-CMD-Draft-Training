@@ -1,0 +1,799 @@
+[
+{
+"type": "match",
+"comp": [
+"3.1"
+],
+"q": "Match each of the four conditions to the reason for it.",
+"why": "CBIO+ needs all four: a population it can list and follow, enough years, steady funding, and the government as a partner from the first day.",
+"pairs": [
+[
+"A clearly defined and fairly stable population",
+"A census cannot follow people who move in and out all the time"
+],
+[
+"A commitment of at least five years",
+"The full effect takes five to ten years to see"
+],
+[
+"Funding that is secure for that time",
+"Most of the expense is staff, training and supervision, so cuts break the system"
+],
+[
+"The health service involved from the start",
+"Referrals go to its clinics, and it is the body most likely to continue the work"
+]
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"3.1"
+],
+"q": "How long a commitment does CBIO+ need from the organization?",
+"why": "The trainer's guide and the working paper both give five to ten years. Trust and measured results take time. A shorter demonstration, such as the one in Ghana, can test the method but must plan who carries the work on.",
+"fields": [
+{
+"pre": "At least",
+"post": "years.",
+"ans": [
+"5"
+],
+"why": ""
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.1"
+],
+"q": "Why is involving the health service one of the four conditions?",
+"why": "The health service receives the people CBIO+ refers and is the most likely long-term home for the work.",
+"opts": [
+{
+"t": "Referrals go to its clinics, and it is the body most likely to continue the work",
+"ok": true
+},
+{
+"t": "The health service must carry out the census itself, and only it may number the houses in an area",
+"ok": false
+},
+{
+"t": "Only the health service may train volunteers, and its certificate is needed by each",
+"ok": false
+},
+{
+"t": "Projects are not allowed to keep a register unless a government officer signs it",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"3.2"
+],
+"q": "According to the trainer's guide, which setting is a poor fit for a census-based approach?",
+"why": "The guide compares a constantly changing population to a river. The census and the register cannot be kept true.",
+"fields": [
+{
+"pre": "A highly",
+"post": "population, where people move in and out all the time.",
+"ans": [
+"mobile"
+],
+"why": ""
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.2"
+],
+"q": "An area has clinics that treat high blood pressure, but most adults have never been measured and half of those given medicine have stopped. What does this tell you about fit?",
+"why": "The test is whether people are missed and preventable harm continues, not whether clinics are present. A working clinic is in fact a condition for this kind of project.",
+"opts": [
+{
+"t": "CBIO+ may fit well, because people are being missed and the need is real",
+"ok": true
+},
+{
+"t": "CBIO+ cannot be used in an area where clinics exist",
+"ok": false
+},
+{
+"t": "The clinics are not wanted, and should be replaced by home visits",
+"ok": false
+},
+{
+"t": "The area has clinics, and so it has no need of any program",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "The 1993 expert panel found the CBIO approach promising. Which of these was one of its doubts?",
+"why": "Dr. Perry reports four doubts: expense, difficulty of scaling up, the use of paid home visitors, and complexity.",
+"opts": [
+{
+"t": "That it was too expensive compared with single low-priced interventions",
+"ok": true
+},
+{
+"t": "That it reached too many households for the health services to cope with",
+"ok": false
+},
+{
+"t": "That it measured deaths more accurately than a program has any need to do",
+"ok": false
+},
+{
+"t": "That communities came to depend on it and asked for more than it could give",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "A colleague says, \"Home visits are intrusive.\" Which answer comes from the experience of the Bolivian program?",
+"why": "Ramiro Llanque describes visits as a chance for staff to learn how families live and for families to express their concerns.",
+"opts": [
+{
+"t": "Visits are made with permission, and families use them to raise their own concerns, which builds trust",
+"ok": true
+},
+{
+"t": "Families have no right to refuse a visit once their leaders have agreed, so the question does not arise",
+"ok": false
+},
+{
+"t": "Visits are kept so short that families hardly notice them, and no questions are asked about private matters",
+"ok": false
+},
+{
+"t": "Only wealthy families object to visits, and they are not the families that the program most needs to reach",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "A donor says, \"This cannot work at scale.\" What is an accurate answer?",
+"why": "Give both parts: what has been shown at national scale, and the honest limit.",
+"opts": [
+{
+"t": "Visiting every home runs across whole countries, such as Bangladesh and Ethiopia, though the full method has not yet been used above 140,000 people",
+"ok": true
+},
+{
+"t": "The full method, with census, registers and yearly diagnosis, already covers several whole countries, among them Bangladesh and Ethiopia",
+"ok": false
+},
+{
+"t": "Neither home visiting nor the full method has been tried anywhere above the size of a single district, so the question cannot be answered",
+"ok": false
+},
+{
+"t": "Scale is not important for a method of this kind, which is meant for small projects of committed organizations and not for whole countries",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "What is the best answer to \"It is too complex\"?",
+"why": "Dr. Perry says plainly that CBIO is complex and takes several years. An honest answer with a plan is more convincing than a denial.",
+"opts": [
+{
+"t": "Agree that it is complex, and explain that the project will start small, build step by step, and collect only data it will use",
+"ok": true
+},
+{
+"t": "Deny that it is complex, and explain that trained staff can set up the census, the registers and the visits without difficulty",
+"ok": false
+},
+{
+"t": "Agree that it is complex, and promise that the whole system will be set up and working in every community within one month",
+"ok": false
+},
+{
+"t": "Agree that it is complex, and explain that a larger grant would allow the project to hire the staff who can manage it",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "According to the trainer's guide, what is the largest resource CBIO needs?",
+"why": "The guide calls CBIO labor-intensive. Most of the expense is salaries, training and supervision.",
+"opts": [
+{
+"t": "People: front-line workers or volunteers, supervisors and managers",
+"ok": true
+},
+{
+"t": "Vehicles: motorbikes for supervisors and a car for the manager",
+"ok": false
+},
+{
+"t": "Computers: tablets for the census and a server for the data",
+"ok": false
+},
+{
+"t": "Buildings: an office, a store and a training room",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "What decides how many families one front-line worker can cover?",
+"why": "Ratios vary widely between scattered mountain hamlets and crowded towns. Work out a realistic number for your own area.",
+"opts": [
+{
+"t": "The distance between houses, the terrain, and how the worker travels",
+"ok": true
+},
+{
+"t": "A fixed international standard of households for each worker",
+"ok": false
+},
+{
+"t": "The age of the worker, and how long she has been in the post",
+"ok": false
+},
+{
+"t": "The number of forms and registers that the project uses",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "Who needs training in a CBIO+ project?",
+"why": "The guide says training begins at the grass roots and goes all the way up to the Ministry of Health level, and continues with regular sessions.",
+"opts": [
+{
+"t": "Every level, from front-line workers up to Ministry of Health staff",
+"ok": true
+},
+{
+"t": "Only the front-line workers, since they alone meet the families",
+"ok": false
+},
+{
+"t": "Only the managers, who then pass on what the others need to know",
+"ok": false
+},
+{
+"t": "Only the people who enter data, since errors come from them",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"3.4"
+],
+"q": "About how long does the trainer's guide estimate it takes to put the system in place?",
+"why": "The guide says the system can be in place within about a year, with a first workshop to review deaths at the end of that year.",
+"fields": [
+{
+"pre": "About one",
+"post": ".",
+"ans": [
+"year"
+],
+"why": ""
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "What does the trainer's guide advise about computers?",
+"why": "Computers add training and support needs and can distance data from the community. A warning sign in the guide is a specialist \"reinventing the wheel\".",
+"opts": [
+{
+"t": "The system must also be able to work with paper and pencil, and the community must be able to see its own data",
+"ok": true
+},
+{
+"t": "Never use any electronic tool, because communities cannot read a screen and the data are lost when it fails",
+"ok": false
+},
+{
+"t": "Buy the most advanced system available at the start, so that it will not need to be replaced as the project grows",
+"ok": false
+},
+{
+"t": "Have a specialist write new software for each project, so that it fits the project's own forms and indicators exactly",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"3.5"
+],
+"q": "What does it mean to \"flip the pyramid\" of information?",
+"why": "Many projects spend most of their time collecting. The guide advises the reverse.",
+"fields": [
+{
+"pre": "Spend the least time collecting data, more time analyzing it, and the most time",
+"post": "it.",
+"ans": [
+"using",
+"use"
+],
+"why": ""
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.5"
+],
+"q": "Many people who were referred have dropped out of sight. What follows from the trainer's guide?",
+"why": "People drop out of sight when workers rely on word of mouth. A list of everyone who is due lets each person be followed to the end.",
+"opts": [
+{
+"t": "A list of every open referral, followed at each meeting until it is closed, and an outside check of the register",
+"ok": true
+},
+{
+"t": "Waiting for each person to report back to the clinic, and adding a reminder at every Care Group meeting",
+"ok": false
+},
+{
+"t": "Estimating how many went from last year's figure, and entering that number in the report",
+"ok": false
+},
+{
+"t": "Stopping the follow-up until the next survey, which will find the people who were missed",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.5"
+],
+"q": "Which of these is an early warning sign that a project is going wrong?",
+"why": "Without leaders at the table, the first step of the cycle, trust and partnership, has failed. The other three are healthy signs.",
+"opts": [
+{
+"t": "Community leaders do not come to feedback meetings and have no part in setting priorities",
+"ok": true
+},
+{
+"t": "Staff ask many questions during their training, and want more practice before they begin",
+"ok": false
+},
+{
+"t": "The first census finds more households than expected, and the plan must be changed",
+"ok": false
+},
+{
+"t": "The district health officer asks to see the project's data and to attend a review",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.6"
+],
+"q": "Why should the health service be involved from the start?",
+"why": "Referrals depend on government facilities. Where the approach has lasted, as in Montero and Kisii County, the government took on part of the support.",
+"opts": [
+{
+"t": "Its facilities receive referrals, and it is the most likely body to continue the work",
+"ok": true
+},
+{
+"t": "So that the project need not meet the community leaders itself",
+"ok": false
+},
+{
+"t": "Because the Ministry must pay the salaries of all project staff",
+"ok": false
+},
+{
+"t": "Because only Ministry staff are allowed to visit families at home",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.6"
+],
+"q": "Which is the best example of involving the health service from the start?",
+"why": "Involvement means planning together and sharing information throughout, not informing the government at the end.",
+"opts": [
+{
+"t": "Meeting the district team before work begins, agreeing roles, and sharing data regularly",
+"ok": true
+},
+{
+"t": "Sending the district a full final report, with all the data, when the project ends",
+"ok": false
+},
+{
+"t": "Asking the district for vehicles and fuel at the start, and for nothing else",
+"ok": false
+},
+{
+"t": "Running the project quietly, so as not to add to the work of government staff",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What are the three sequences this lesson sets out?",
+"why": "The course sets out these three orders with their trade-offs and does not prescribe one.",
+"opts": [
+{
+"t": "The CBIO foundation first, Care Groups first, or all together",
+"ok": true
+},
+{
+"t": "Census first, survey first, or hospital first",
+"ok": false
+},
+{
+"t": "Year one, year two, or year three",
+"ok": false
+},
+{
+"t": "Managers first, nurses first, or volunteers first",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"3.7"
+],
+"q": "In all three sequences, what comes first?",
+"why": "Trust is the first step of the CBIO cycle in every sequence.",
+"fields": [
+{
+"pre": "Building",
+"post": ", and meeting community leaders and the health service.",
+"ans": [
+"trust"
+],
+"why": ""
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "match",
+"comp": [
+"3.7"
+],
+"q": "Match each sequence to a main point about it.",
+"why": "Each sequence has a gain and a risk. Whichever is chosen, trust and the first meetings with leaders and the health service come first.",
+"pairs": [
+[
+"The CBIO foundation first",
+"The program knows its whole population and its local priorities before it chooses what to teach"
+],
+[
+"Care Groups first",
+"A quick start, with no need for a complete census, a map or a community diagnosis beforehand"
+],
+[
+"All parts together",
+"Fits an organization with experienced leadership, full funding and a partner who has done it before"
+]
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What is a main risk of starting with the CBIO foundation and adding Care Groups much later?",
+"why": "High blood pressure needs treatment for life. A long gap between finding people and supporting them at home loses many of them.",
+"opts": [
+{
+"t": "People found at the census are referred and then left without support at home, and many stop treatment",
+"ok": true
+},
+{
+"t": "The program will have no list of households, and so it cannot tell who is missed",
+"ok": false
+},
+{
+"t": "Volunteers will be overworked in the first month, when all of them begin teaching at once",
+"ok": false
+},
+{
+"t": "The health service will be left out until the census and the baseline are finished",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A project starts with Care Groups alone. What does it lack until the census is done?",
+"why": "Volunteers teach and measure from the start. Without the census, the program cannot see the households no one is reaching or say what share of adults have been measured.",
+"opts": [
+{
+"t": "A list of every household in the area, and a baseline for the whole population",
+"ok": true
+},
+{
+"t": "Any way to teach, since lessons need a census first",
+"ok": false
+},
+{
+"t": "Any way to measure blood pressure in the households in groups",
+"ok": false
+},
+{
+"t": "Any regular contact with the households that are in the groups",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Which sequence does the Ghana work plan follow?",
+"why": "The Ghana plan has five months of set-up and then starts group lessons, home visits, screening and supervision together.",
+"opts": [
+{
+"t": "All together: census and baseline, then groups formed and volunteers trained, then lessons and visits from the sixth month",
+"ok": true
+},
+{
+"t": "Care Groups first, with the census in the second year",
+"ok": false
+},
+{
+"t": "The foundation first, with Care Groups after three years",
+"ok": false
+},
+{
+"t": "No fixed order: each Leader Neighbor decides",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "In a cardiometabolic disease project, when must the link to the clinic be in place?",
+"why": "The census or the first visit will find people who need a clinic at once. At the least, there must be a place to send urgent cases and a named person at the clinic.",
+"opts": [
+{
+"t": "Before the first blood pressure is measured, because urgent cases can be found from the first day",
+"ok": true
+},
+{
+"t": "After the first year, when the number of patients is known",
+"ok": false
+},
+{
+"t": "Only at the end, when the project hands over",
+"ok": false
+},
+{
+"t": "It is not needed if volunteers are well trained",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "The census finds 400 adults with a raised reading. The clinic can take 15 new patients a week. What does the Ghana plan suggest?",
+"why": "Pacing protects the clinic and the patients. A second reading on another day also means that only people whose pressure is still raised are referred.",
+"opts": [
+{
+"t": "Send urgent cases at once, check the others again on another day, and book those still raised into the clinic's places over several months",
+"ok": true
+},
+{
+"t": "Send all 400 to the clinic in the first week, so that nobody waits",
+"ok": false
+},
+{
+"t": "Refer nobody until the clinic has hired more staff",
+"ok": false
+},
+{
+"t": "Ask the volunteers to start people on medicine while they wait",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A manager has chosen a sequence. What should she do with her reasons?",
+"why": "Conditions change. A written reason lets the team and its successors judge later whether to change course.",
+"opts": [
+{
+"t": "Write them down, so that the choice can be reviewed when conditions change",
+"ok": true
+},
+{
+"t": "Keep them to herself, so that staff do not question the choice later",
+"ok": false
+},
+{
+"t": "Rewrite them to match whatever sequence the donor says it prefers",
+"ok": false
+},
+{
+"t": "Nothing, since a sequence cannot be changed once it has been chosen",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+}
+]
