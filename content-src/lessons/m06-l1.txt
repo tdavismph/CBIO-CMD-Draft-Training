@@ -1,0 +1,255 @@
+comps: 6.1, 6.2
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4, "Establish a Relationship between the Program and the Community" (pp. 21 to 25): time needed, false expectations, the guiding question, a first shared task, and "Identify and make contact with key individuals and organizations".
+source: CBIO Lecture Transcripts, Lecture 08, 00:04 to 16:19: Ramiro Llanque (Bolivia), Henry Perry, Kevin Kayandu (KIKOP, Kenya) and Mario Valdez (Guatemala) on building trust.
+source: CBIO Lecture Transcripts, Lecture 05, 31:08 to 36:43: KIKOP staff on asking permission, community dialogues, the Ministry of Health's doubt about mortality figures, and involving the government from the first day.
+source: CBIO Lecture Transcripts, Lecture 01: trust is the first step of the CBIO cycle.
+source: Zoom meeting of 25 November 2026: Ira Stollak reports Mario Valdez's view that community entry is worth more than everything else combined.
+unverified: The table of actions that build trust and actions that damage it was assembled for this lesson from the lecture passages and the manual. The "damage" column states the opposite of advice given by the speakers. Only the broken promise is described by a speaker as a cause of lasting harm.
+unverified: The order in which to contact people (district health office and local administration, then community leaders, then other organizations, then community members in assembly) is a reading of the manual's three levels and of the Kenya team's practice. The manual lists whom to contact and does not fix an order.
+unverified: The lesson says the manual's chart can be drawn as a simple table with four columns. The manual names the "Audience and Actor Identification Chart" and the questions to ask, and does not show the chart.
+source: Ghana project narrative, version 8, section 4.7 (congregations as partners; service open to every household regardless of faith). Ghana work plan of 14 December 2026 (community-entry meetings with corps officers, the assembly member, the local chief, and imams and other Muslim leaders; census timed after Ramadan; consent asked at the census and again at the first home visit). CMD Register counselling pages on herbal remedies and on medicine bought from sellers (titles only).
+unverified: The examples of what a cardiometabolic disease project asks of a household (blood pressure, waist, medicines, a neighbor who will know the result) were written for this lesson.
+unverified: Herbalists and medicine sellers are listed among the people to meet. The Ghana documents do not say that the project plans to meet them. The suggestion is the course's own, by analogy with the manual's advice to meet traditional healers.
+unverified: The opening case, the scenario with a community leader and the emergency example (signs of a stroke) were written for this lesson.
+
+== intro | Welcome and recap
+V: icon | guide
+* Modules 3 to 5 were about deciding and planning
+* Module 6 begins the work in the community
+* This lesson: why trust comes first, and whom to meet
+* Trust is step one of the CBIO cycle
+N: Welcome to Module 6. In Modules 3 to 5 you decided whether CBIO plus fits your setting, built a staffing structure, and prepared a budget. All of that was done at a desk.
+Module 6 begins the work in the community. It has four lessons. This one explains why trust comes before everything else, what builds it and what damages it, and whom you should meet first. The next lessons cover the first meetings, the health service and other partners, and written agreements and health committees.
+You met the idea in Module 1. The CBIO cycle has seven steps, and the first is to build a relationship of trust between the program and the community. The census is the second step, not the first.
+Mario Valdez has led this work in Guatemala for many years. His colleagues report his view in one sentence: this step is worth more than all the others combined. Without it, you will not get anywhere.
+
+== try | Try it first
+V: icon | question
+N: Try this first. A wrong answer costs nothing.
+A new project has funding. The manager wants to show progress quickly. In the first month she sends twelve enumerators into a crowded part of a city with tablets and blood pressure machines. They knock on doors and begin to ask who lives in each house, how old each person is, and whether they may measure blood pressure and waist. No meeting has been held with the leaders of the area. What is likely to happen?
+MCQ[6.1]: Enumerators begin a census, with measurements, and no meeting with local leaders. What is likely to happen?
++ Many households refuse or give incomplete answers, leaders feel passed over, and rumors start about why strangers are measuring people
+- Households answer fully and truthfully, because the questions are about their own health
+- Leaders are pleased that the project did not take up their time
+- Nothing changes, since a census does not depend on leaders
+! A stranger who asks to list a household and to measure the people in it has not earned a yes. Families protect themselves by refusing or by giving safe answers. Leaders who were not asked feel passed over. The census is then incomplete, and the damage lasts.
+
+== teach | Why trust comes first
+V: steps | Trust ; A true census ; Home visits that are welcome ; Readings and events that are reported ; Results the community believes
+* Everything that follows depends on what families are willing to tell you
+* "The moment you don't build trust, that is the end of the project"
+* Trust is built at the pace of the community
+N: Think about what CBIO plus asks of a household. It asks who lives in the house, and how old they are. It asks to wrap a cuff round an arm and a tape round a waist. It asks whether a person has been told they have high blood pressure or diabetes, and whether they take their medicine. It asks to come back again and again. A neighbor will know the answers. Later it asks the family to change long habits with salt, sugar and food.
+A household agrees to this only for people it trusts. So every later step rests on this one. A census taken without trust is not a true census. A home visit without trust is an intrusion. A person tells a Leader Neighbor (Care Group Volunteer) that he has stopped his tablets only if he believes she will keep it private and will not scold him.
+Kevin Kayandu, who works with the CBIO plus program in Kenya, puts it in one sentence. The moment you do not build trust, that is the end of the project.
+Trust cannot be hurried. It is built at the pace of the community, not the pace of the grant. The Ghana work plan gives an example. The project area has many Muslim households. The census was planned to start after the fasting month of Ramadan, so that people who are fasting are not asked to give time and to be measured. A project that respects the community's calendar has begun to earn its place.
+
+== teach | Do not assume they need you
+V: icon | talk ; leader
+* Communities are the experts on their own problems
+* Go to them, listen, and learn
+* Ask yourself: do these communities want to work with us?
+N: The first rule comes from Kevin Kayandu. Do not assume that the community needs you.
+Communities are the experts on their own problems. They know what troubles them and what has been tried before. Many have seen projects arrive with promises and leave after two years. They have reason to be careful.
+So the first visits are for listening. Go to the community. Sit with the elders, the chiefs, the religious leaders, the women and men of the area and the people whose opinion others follow. Ask what worries them about the health of their families. Ask what has worked and what has failed. Say little about your own plan until you have heard them.
+The manual gives a question to keep in mind through all of these early meetings. Do these communities really want to partner with our program? The answer has to come from the community's own representatives, and it has to be a clear yes. A polite silence is not a yes.
+The manual also asks for honesty with yourself. Look hard at what your program can really offer. If it cannot offer what the community most wants, say so. It is better to learn this in the first month than in the second year.
+One more caution from the manual. The people who come forward first are not always the right people to work with. Take time to learn who truly speaks for the community.
+
+== teach | Go to the people, and work through those who live there
+V: scene | village
+* "To live with them, to suffer with them, to solve the problem with them"
+* Most staff cannot live in the community
+* So recruit and support people who already live there
+N: Ramiro Llanque directs the program in Bolivia. Many years ago he worked on an outbreak of cholera. At first his team tried to control it from a distance, by sending messages. People kept dying. The team then understood that they had to go to the communities, stay with the families, and fight the problem beside them.
+He gives the lesson he took from it. To live with them, to suffer with them, to solve the problem with them, side by side with the community.
+Dr. Perry accepts that most program staff cannot do this. Doctors and nurses rarely agree to live for years in a remote village. He gives the example of a well-known project at Jamkhed in India. It first hired trained nurses to live in the villages. They did not stay. The project then turned to women who already lived there, and trained them as health workers. Thirty years later many were still at work.
+So Dr. Perry gives a practical meaning to "live with the people". Recruit people who already live in the community: volunteers, community workers and leaders. Give them training, support and encouragement. They are already trusted, and they will still be there when the project's staff have moved on.
+In Guatemala the area is so remote that health workers do live in the communities. Mario Valdez says that even then, trust takes time.
+
+== teach | What builds trust
+V: compare | Builds trust: Listening before proposing; Asking permission before each activity; Keeping every promise; Sharing your data with the community; Joining the community's own meetings; Helping in an emergency || Damages trust: Starting work before leaders are met; Promising what you cannot give; Taking data away and never returning; Calling people to your meetings only; Working only with those who came forward first; Ignoring a family in crisis
+* Ask permission, every time
+* Promise only what you can give
+* Share what you learn
+N: Here is what the teams in Kenya, Bolivia and Guatemala say builds trust.
+Ask permission. The Kenya team asks the leaders for permission before every activity, not only at the start. A family is asked before each visit.
+Do not promise what you cannot give. Kevin Kayandu calls this very key. Once you promise something and do not deliver it, people remind you again and again, and the problem never ends. The manual says the same: guard against raising false hopes in the early meetings.
+Share your data. The Kenya team shares what it collects with the community. It goes further and involves the community in collecting it. Local leaders help draw the map and act as guides for the census. The data are then more complete, and the community believes them.
+Join the community's own meetings. The Kenya team does not call people to project meetings. It takes part in the assemblies the community already holds. There, people speak about what has changed for their families, and others hear it from a neighbor.
+Share your difficulties too. The team tells the community what is going badly, and they look for answers together.
+Bring in the men. In Kenya, volunteers ask whether the husband is at home, and include him.
+The right-hand side of the screen shows the opposite of each. Every item there has been done by a project somewhere, usually in a hurry.
+
+== teach | When a family is in crisis
+V: icon | road ; clinic
+* Help a family reach care in an emergency, even if it is outside your plan
+* The community will remember what you did
+* Begin with a need the community itself names
+N: Dr. Perry adds something that he says is not written in the method, and is critical to trust.
+When a family or a community faces a serious health problem, the program does what it can to respond. A man's face droops and he cannot lift his arm. A woman has crushing pain in her chest. A child is very sick. The program may have no service for this. It may still be able to help the family reach a hospital. That can take a great deal of time and effort. The teams in Bolivia and Guatemala have a long history of doing it.
+Ramiro Llanque explains why it matters. A program that talks only about prevention, and is absent when someone is in danger, will not be believed.
+In a cardiometabolic disease project this is close to the core of the work. Volunteers are taught the warning signs of a stroke and a heart attack, and the Register tells them to refer the person the same day. The eleventh monthly lesson in Ghana is about emergencies, and each household makes a plan for one.
+So expect emergencies, and decide beforehand what your staff and volunteers may do. Know the nearest clinic and hospital and how to reach them at night. Know who can go with the person. A project that helped one family in its worst hour is welcomed by the whole neighborhood.
+The same principle applies to smaller needs. If the community's first worry is the cost of medicine or the wait at the clinic, take it seriously, even though it is not on your list.
+
+== teach | Whom to meet: make a list
+V: icon | clipboard ; group
+| Person or group | What they care about | What they may fear | How to involve them |
+| Elected local representative | | | |
+| Chief or traditional leader | | | |
+| Religious leaders of every faith | | | |
+| Clinic staff | | | |
+| Herbalists and medicine sellers | | | |
+| Other organizations | | | |
+N: Before the first formal meeting, make a list. The manual calls it an audience and actor identification chart. It can be a simple table.
+In the first column, write every person and group who has a say in the community, and every possible ally. Include local leaders, traditional and formal. Include the people Kevin Kayandu calls gatekeepers: elders, chiefs and those whose opinion others follow. Include religious leaders, teachers and leaders of women's and men's groups. Include other organizations working in the area.
+For a project on high blood pressure and diabetes, add two groups that are easy to forget. One is the people who already sell remedies: herbalists, and the sellers of medicines in small shops. Many people with high blood pressure buy from them. The other is the staff of every clinic that people in the area use.
+In the next columns, write what each one cares about, what each may fear from the project, and how each could be involved.
+A herbalist or a medicine seller may fear losing customers. A clinic nurse may fear a flood of new patients. A local politician may wish to claim the project. A religious leader may wonder whether the project favors another faith. None of these is an enemy. Each is a person whose concern you need to understand before you speak to them.
+The Ghana work plan lists the people to meet before the census: the officers of the local Salvation Army congregations, the elected assembly member, the local chief, and imams and other Muslim leaders. The Muslim leaders were added because much of the area is Muslim, and every household must be reached.
+
+== teach | In what order
+V: steps | The district health office and the local administration ; The leaders of each community, formal and traditional ; Other organizations working in the area ; The community in its own assembly ; Households, with a guide from the community
+* Begin with those whose permission is needed
+* Meet leaders before members, and members before households
+* No household is visited before its leaders have agreed
+N: In what order should you make contact? The sources list whom to meet. They do not fix an order, and customs differ. The order on the screen is a sensible one to start from.
+First, the district health office and the local administration. Their permission is needed, and the Kenya team advises involving the government at every step from the first day.
+Second, the leaders of each community, formal and traditional. Meet them privately before any public meeting. A leader who first hears of the project in front of his people has been shown disrespect.
+Third, other organizations working in the area. They may become allies. They also know what has been tried.
+Fourth, the community in its own assembly. The leaders invite you. You do not call the meeting. The next lesson covers what to say there.
+Fifth, the households. Enumerators and volunteers go from door to door only after the leaders and the community have agreed, and where possible with a guide from the community.
+In every sequence of work in Module 3, this came first. Whatever the customs of your area, hold to one rule. No household is visited before its leaders have been asked.
+
+== practice | Practice: builds trust or damages it?
+V: icon | question
+N: Sort each action. Does it build trust, or damage it? Then put the first contacts in order.
+SORT[6.1]: Does each action build trust or damage it?
+@ Builds trust | Damages trust
+A: Asking the leaders' permission before each new activity
+A: Showing the community the results of the census
+A: Telling the assembly what the project cannot offer
+A: Helping a family reach the hospital at night
+A: Taking part in the community's own assembly
+B: Promising a clinic in order to win support
+B: Starting the census before the leaders are met
+B: Working only with the first people who offer to help
+B: Keeping the project's difficulties secret
+! Trust grows from permission, honesty, shared information and help in a crisis. It is damaged by haste, by promises that cannot be kept, and by passing over the people who speak for the community.
+ORDER[6.2]: Put these first contacts in a sensible order.
+1. The district health office and the local administration
+2. The leaders of each community, in private
+3. Other organizations working in the area
+4. The community in its own assembly
+5. Households, with a guide from the community
+! Begin with those whose permission is needed. Meet leaders before a public meeting, and hold the public meeting before any household is visited.
+
+== practice | Practice: a first conversation
+V: scene | meeting
+N: A coordinator meets a community leader for the first time. Choose what she says. If an answer does not work out, go back and try another.
+SCEN[6.1]: The first conversation with a leader
+# start: You have been introduced to an elder who leads a neighborhood of about three hundred households. He has seen two projects come and go. He offers you a seat and waits. :: Elder :: "You have come to see me. What is it that you want from us?"
+> Explain the project in full: the census, the measurements, the home visits, the tablets and the surveys -> plan
+> Say that you have come first to listen, and ask what worries him most about the health of the adults in the neighborhood -> listen
+> Promise that the project will bring free medicine for everyone -> promise
+# plan (bad): He listens politely :: You speak for twenty minutes. He thanks you and says he will think about it. He has learned what you want. You have learned nothing about his neighborhood. He has heard such speeches before.
+# promise (bad): He is pleased, for now :: The elder tells people that free medicine is coming. Your budget has no medicine. In six months he will remind you of your words in front of everyone, and he will be right.
+# listen: The elder tells you that two men he knew had strokes last year, both younger than he is, and that the last project wrote down names and was never seen again. :: Elder :: "They wrote our names in a book and took the book away. What will you do with yours?"
+> Say that the information belongs to the project and cannot be shared -> keep
+> Say that the results will be brought back and shown to him and to the community, that no person's readings will be shown to others, and ask how he would like the results presented -> share
+# keep (bad): The conversation cools :: He nods and changes the subject. You have confirmed what he feared. He will not stop the project, and he will not help it.
+# share (good): He begins to advise you :: You listened first, you made no promise you cannot keep, and you offered to return what you learn while protecting each person's privacy. He tells you which days people are at home, and offers to introduce you to the imam and to the women's leader.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations that arise in the first weeks.
+W: What if a leader asks what the community will receive? || Answer honestly. Say what the program will do and what it will not do. If you do not yet know, say that you will find out, and come back with the answer on the day you name.
+W: What if two leaders in the same community are rivals? || Meet each of them. Do not let the project become the property of one. Ask the district office and people who know the area how such matters are usually settled, and take your time.
+W: What if your funder wants the census started this month? || Explain that a census without trust gives wrong numbers, and that the months spent on entry are part of the method. Show the timeline from Module 3. Start the entry work at once, so that the time is used.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[6.1]: Why does trust come before the census?
++ Households answer truthfully and agree to be measured only for people they trust
+- The census is not allowed by law until trust is certified
+- Tablets cannot be used where leaders have not agreed
+- Trust makes the census cheaper to print
+! Questions about a household, and measurements of the body, are agreed to only for people a family trusts.
+
+BLANK[6.1]: Complete Kevin Kayandu's sentence.
+? "The moment you don't build ___, that is the end of the project." = trust
+! Every later step depends on what families are willing to tell you and allow.
+
+MCQ[6.1]: What is the first rule Kevin Kayandu gives for entering a community?
++ Do not assume that the community needs you
+- Arrive with a complete plan and present it
+- Begin with the households that are easiest to reach
+- Start measuring at once, to show that you are serious
+! Communities are the experts on their own problems. The first visits are for listening.
+
+BLANK[6.1]: What should a project ask for before each activity in a community?
+? ___ from the leaders and the people concerned. = permission / consent / agreement
+! The Kenya team asks permission before every activity, not only at the start.
+
+MCQ[6.1]: A man in the project area suddenly cannot speak clearly and one arm is weak. The project has no emergency service. What does this lesson advise?
++ Do what you can to help the family reach a hospital at once
+- Tell the family to wait, and raise it at the next Care Group meeting
+- Explain that the project only does prevention
+- Measure his blood pressure three times and come back tomorrow
+! These are warning signs of a stroke. A program that is absent when someone is in danger will not be believed, and in this project same-day referral is part of the work.
+
+MCQ[6.1]: Most program staff cannot live in the communities they serve. What practical meaning does Dr. Perry give to "live with the people"?
++ Recruit and support people who already live there, as volunteers, workers and leaders
+- Visit each community for a week once a year, and sleep in a family's home
+- Hire nurses from elsewhere, and require them to move in
+- Hold all meetings by telephone
+! People who already live in the community are trusted, and they will still be there when the project's staff have moved on. In Ghana the Leader Neighbors are elected from among their own neighbors.
+
+MCQ[6.1]: Which action damages trust?
++ Promising free medicine that the project cannot provide
+- Listening before proposing
+- Bringing the results back to the community
+- Joining the community's own meetings
+! A broken promise is remembered for years. Promise only what you can give.
+
+MCQ[6.1]: The Ghana census was planned to start after Ramadan. What principle does this show?
++ Trust is built at the pace and on the calendar of the community, not of the grant
+- A census can only be done in certain months of the year
+- Muslim households are left out of the census
+- Enumerators do not work in the first quarter of the year
+! Many households in the area would be fasting. Respecting the community's calendar is part of earning its trust.
+
+MCQ[6.2]: Which group is easy to forget when listing the people to meet for a project on high blood pressure?
++ Herbalists and sellers of medicines, from whom many people already buy remedies
+- The project's own enumerators
+- The funder's accountant
+- Children under five
+! People who already sell remedies have influence and may fear losing customers. Understand their concern before the project begins.
+
+MCQ[6.2]: What do the columns of the chart of people to meet hold?
++ Who they are, what they care about, what they may fear, and how to involve them
+- Their age, the size of their house, and their blood pressure
+- Their name, their salary and their telephone number
+- Only their name
+! The chart helps you understand each person's concern before you speak to them.
+
+MCQ[6.2]: In what order should first contacts be made?
++ Those whose permission is needed first, then community leaders, then the community as a whole, then households
+- Households first, then leaders if a problem arises
+- The funder first, then nobody else
+- Any order, since everyone will hear in the end
+! No household is visited before its leaders have agreed. Customs differ, so ask local people what order is right.
+
+MCQ[6.2]: In the Ghana project many volunteers come from Christian congregations. Why did the plan add meetings with Muslim leaders?
++ Much of the area is Muslim, and a census-based project must reach every household whatever its faith
+- Muslim leaders asked to be paid
+- The clinic is owned by a mosque
+- The law requires it for every project
+! Coverage must be universal, and no check or visit is tied to attending a church.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 6 has the table of what builds trust and what damages it, the chart of people to meet, and the order of first contacts.
+In the next lesson you will prepare and lead the first meetings with community leaders and with the community's assembly.

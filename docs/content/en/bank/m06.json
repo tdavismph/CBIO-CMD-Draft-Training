@@ -1,0 +1,690 @@
+[
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Why does trust come before the census?",
+"why": "Questions about a household, and measurements of the body, are agreed to only for people a family trusts.",
+"opts": [
+{
+"t": "Households answer truthfully and agree to be measured only for people they trust",
+"ok": true
+},
+{
+"t": "The census is not allowed by law until trust is certified",
+"ok": false
+},
+{
+"t": "Tablets cannot be used where leaders have not agreed",
+"ok": false
+},
+{
+"t": "Trust makes the census cheaper to print",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.1"
+],
+"q": "Complete Kevin Kayandu's sentence.",
+"why": "Every later step depends on what families are willing to tell you and allow.",
+"fields": [
+{
+"pre": "\"The moment you don't build",
+"post": ", that is the end of the project.\"",
+"ans": [
+"trust"
+],
+"why": ""
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "What is the first rule Kevin Kayandu gives for entering a community?",
+"why": "Communities are the experts on their own problems. The first visits are for listening.",
+"opts": [
+{
+"t": "Do not assume that the community needs you",
+"ok": true
+},
+{
+"t": "Arrive with a complete plan and present it",
+"ok": false
+},
+{
+"t": "Begin with the households that are easiest to reach",
+"ok": false
+},
+{
+"t": "Start measuring at once, to show that you are serious",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.1"
+],
+"q": "What should a project ask for before each activity in a community?",
+"why": "The Kenya team asks permission before every activity, not only at the start.",
+"fields": [
+{
+"pre": "",
+"post": "from the leaders and the people concerned.",
+"ans": [
+"permission",
+"consent",
+"agreement"
+],
+"why": ""
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A man in the project area suddenly cannot speak clearly and one arm is weak. The project has no emergency service. What does this lesson advise?",
+"why": "These are warning signs of a stroke. A program that is absent when someone is in danger will not be believed, and in this project same-day referral is part of the work.",
+"opts": [
+{
+"t": "Do what you can to help the family reach a hospital at once",
+"ok": true
+},
+{
+"t": "Tell the family to wait, and raise it at the next Care Group meeting",
+"ok": false
+},
+{
+"t": "Explain that the project only does prevention",
+"ok": false
+},
+{
+"t": "Measure his blood pressure three times and come back tomorrow",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Most program staff cannot live in the communities they serve. What practical meaning does Dr. Perry give to \"live with the people\"?",
+"why": "People who already live in the community are trusted, and they will still be there when the project's staff have moved on. In Ghana the Leader Neighbors are elected from among their own neighbors.",
+"opts": [
+{
+"t": "Recruit and support people who already live there, as volunteers, workers and leaders",
+"ok": true
+},
+{
+"t": "Visit each community for a week once a year, and sleep in a family's home",
+"ok": false
+},
+{
+"t": "Hire nurses from elsewhere, and require them to move in",
+"ok": false
+},
+{
+"t": "Hold all meetings by telephone",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Which action damages trust?",
+"why": "A broken promise is remembered for years. Promise only what you can give.",
+"opts": [
+{
+"t": "Promising free medicine that the project cannot provide",
+"ok": true
+},
+{
+"t": "Listening before proposing",
+"ok": false
+},
+{
+"t": "Bringing the results back to the community",
+"ok": false
+},
+{
+"t": "Joining the community's own meetings",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "The Ghana census was planned to start after Ramadan. What principle does this show?",
+"why": "Many households in the area would be fasting. Respecting the community's calendar is part of earning its trust.",
+"opts": [
+{
+"t": "Trust is built at the pace and on the calendar of the community, not of the grant",
+"ok": true
+},
+{
+"t": "A census can only be done in certain months of the year",
+"ok": false
+},
+{
+"t": "Muslim households are left out of the census",
+"ok": false
+},
+{
+"t": "Enumerators do not work in the first quarter of the year",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.2"
+],
+"q": "Which group is easy to forget when listing the people to meet for a project on high blood pressure?",
+"why": "People who already sell remedies have influence and may fear losing customers. Understand their concern before the project begins.",
+"opts": [
+{
+"t": "Herbalists and sellers of medicines, from whom many people already buy remedies",
+"ok": true
+},
+{
+"t": "The project's own enumerators",
+"ok": false
+},
+{
+"t": "The funder's accountant",
+"ok": false
+},
+{
+"t": "Children under five",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.2"
+],
+"q": "What do the columns of the chart of people to meet hold?",
+"why": "The chart helps you understand each person's concern before you speak to them.",
+"opts": [
+{
+"t": "Who they are, what they care about, what they may fear, and how to involve them",
+"ok": true
+},
+{
+"t": "Their age, the size of their house, and their blood pressure",
+"ok": false
+},
+{
+"t": "Their name, their salary and their telephone number",
+"ok": false
+},
+{
+"t": "Only their name",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.2"
+],
+"q": "In what order should first contacts be made?",
+"why": "No household is visited before its leaders have agreed. Customs differ, so ask local people what order is right.",
+"opts": [
+{
+"t": "Those whose permission is needed first, then community leaders, then the community as a whole, then households",
+"ok": true
+},
+{
+"t": "Households first, then leaders if a problem arises",
+"ok": false
+},
+{
+"t": "The funder first, then nobody else",
+"ok": false
+},
+{
+"t": "Any order, since everyone will hear in the end",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.2"
+],
+"q": "In the Ghana project many volunteers come from Christian congregations. Why did the plan add meetings with Muslim leaders?",
+"why": "Coverage must be universal, and no check or visit is tied to attending a church.",
+"opts": [
+{
+"t": "Much of the area is Muslim, and a census-based project must reach every household whatever its faith",
+"ok": true
+},
+{
+"t": "Muslim leaders asked to be paid",
+"ok": false
+},
+{
+"t": "The clinic is owned by a mosque",
+"ok": false
+},
+{
+"t": "The law requires it for every project",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.3"
+],
+"q": "Who calls the first public meeting?",
+"why": "A first meeting is prepared with the leaders, not for them. Use the community's own meeting where there is one.",
+"fields": [
+{
+"pre": "The",
+"post": "of the community. You are their guest.",
+"ans": [
+"leaders",
+"leader"
+],
+"why": ""
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "Only men come to the first meeting. What should you do?",
+"why": "Women and men are both concerned, and changes in cooking pass through the hands of whoever cooks. Everyone concerned must be heard before the community can be said to agree.",
+"opts": [
+{
+"t": "Ask the leaders how the women can be reached, and meet them where they already gather",
+"ok": true
+},
+{
+"t": "Cancel the work there, and choose a community where women attend",
+"ok": false
+},
+{
+"t": "Ask the men to tell the women, and to answer on their behalf",
+"ok": false
+},
+{
+"t": "Go ahead, since the project is about adults in general",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "Why should a project in an area with several faiths hold its meetings in more than one kind of place?",
+"why": "A census-based project must reach every household. The place of a meeting sends a message about who is welcome.",
+"opts": [
+{
+"t": "If every meeting is in one faith's hall, other households may conclude that the project is not for them",
+"ok": true
+},
+{
+"t": "The law forbids meetings in religious buildings",
+"ok": false
+},
+{
+"t": "Halls are too small for any meeting",
+"ok": false
+},
+{
+"t": "People listen better outdoors",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "A woman asks whether the project will bring medicine. It will not. What do you say?",
+"why": "Promise only what you can give. An honest no, with a clear account of what the project does, builds trust.",
+"opts": [
+{
+"t": "Say honestly that it will not, and explain where treatment comes from and what the project does",
+"ok": true
+},
+{
+"t": "Say yes, to keep her support, and hope that a donor will provide",
+"ok": false
+},
+{
+"t": "Say that the question will be answered later",
+"ok": false
+},
+{
+"t": "Change the subject to the census",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"6.3"
+],
+"q": "Match each concern to an honest answer.",
+"why": "Each answer says what is true, including what the project cannot do.",
+"pairs": [
+[
+"\"What will we receive?\"",
+"Say what the project does and does not bring"
+],
+[
+"\"Why measure people who feel well?\"",
+"These conditions are quiet, and a check is the only way to know"
+],
+[
+"\"Will you pay our volunteers?\"",
+"Say what is planned, before anyone is chosen"
+],
+[
+"\"Who will see my readings?\"",
+"The volunteer and the staff who need them, never the neighbors"
+],
+[
+"\"Will you leave like the last project?\"",
+"Say how long the funding lasts, and that treatment stays with the clinic"
+]
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "Which is the fifth of the seven parts of the five-minute talk?",
+"why": "Saying what the project cannot offer, before anyone asks, prevents false hopes.",
+"opts": [
+{
+"t": "What we can offer, and what we cannot",
+"ok": true
+},
+{
+"t": "A list of every form the project uses",
+"ok": false
+},
+{
+"t": "The history of the organization",
+"ok": false
+},
+{
+"t": "The names of the donors",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "When choosing where to begin, which community gives the approach its best chance?",
+"why": "The manual gives four points: need, leadership and a history of working together, volunteers available, and easy access.",
+"opts": [
+{
+"t": "One with many people at risk, clear leadership, people willing to serve as volunteers, and easy access for frequent visits",
+"ok": true
+},
+{
+"t": "The one furthest from the office",
+"ok": false
+},
+{
+"t": "The one whose leader asks for payment",
+"ok": false
+},
+{
+"t": "The one with the fewest adults, so the work is lighter",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "At the door of a household, what comes straight after the greeting and your name?",
+"why": "The person needs to know who you are and on whose word you come, before any question.",
+"opts": [
+{
+"t": "Who you work with, and that the leaders of the community have agreed to the work",
+"ok": true
+},
+{
+"t": "Wrapping the cuff round the person's arm",
+"ok": false
+},
+{
+"t": "Asking for the person's age",
+"ok": false
+},
+{
+"t": "Opening the tablet at the census page",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "A person agrees to be listed in the census but does not want her blood pressure measured. What do you do?",
+"why": "Agreeing to be listed is not the same as agreeing to be measured. Each permission is asked for separately.",
+"opts": [
+{
+"t": "Record her as listed, do not measure, thank her, and tell her she may change her mind later",
+"ok": true
+},
+{
+"t": "Explain that listing and measuring cannot be separated",
+"ok": false
+},
+{
+"t": "Measure quickly before she can object",
+"ok": false
+},
+{
+"t": "Remove the whole household from the census",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"6.9"
+],
+"q": "What is the last of the seven parts of the five-minute talk?",
+"why": "The talk ends with a question, and then the speaker listens.",
+"fields": [
+{
+"pre": "A",
+"post": ": do you want to work with us?",
+"ans": [
+"question"
+],
+"why": ""
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.9"
+],
+"q": "A household says no to a visit. What do you do?",
+"why": "Do not argue and do not press. A household that was pressed will warn others.",
+"opts": [
+{
+"t": "Thank them, leave, and tell the person who supervises you",
+"ok": true
+},
+{
+"t": "Explain again, more firmly, until they agree",
+"ok": false
+},
+{
+"t": "Ask the neighbors to persuade them",
+"ok": false
+},
+{
+"t": "Write that nobody was at home",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]
