@@ -1,0 +1,690 @@
+[
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is a Care Group?",
+"why": "The volunteers are the Care Group. Their neighbors are the households they serve.",
+"opts": [
+{
+"t": "A group of about 10 to 15 volunteers who meet regularly with a paid worker, each responsible for a small number of nearby households",
+"ok": true
+},
+{
+"t": "A group of about 10 to 15 patients who meet regularly at the clinic to collect medicine and to hear a health talk",
+"ok": false
+},
+{
+"t": "A committee of about 10 to 15 community members, chosen by the leaders, that meets to manage the health center",
+"ok": false
+},
+{
+"t": "All the households of a neighborhood, which meet once a month with a paid worker to hear a lesson together",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "In the cascade, who teaches the households?",
+"why": "The Trainer teaches the Leader Neighbors. The Leader Neighbors teach their neighbors.",
+"opts": [
+{
+"t": "The Leader Neighbor, each to her own neighbors",
+"ok": true
+},
+{
+"t": "The Promoter, at a monthly meeting",
+"ok": false
+},
+{
+"t": "The coordinator, at the yearly assembly",
+"ok": false
+},
+{
+"t": "The clinic nurse, when patients come to her",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What do Care Groups share with CBIO?",
+"why": "Several features of CBIO were built into Care Groups.",
+"opts": [
+{
+"t": "The aim of reaching every household, and the reporting of events such as deaths",
+"ok": true
+},
+{
+"t": "A hospital to which patients are referred, and a census",
+"ok": false
+},
+{
+"t": "The payment of volunteers, and a list of all households",
+"ok": false
+},
+{
+"t": "Nothing. The two approaches have different aims",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.2"
+],
+"q": "In the manual's criteria, what is the largest number of households for one volunteer?",
+"why": "Many programs find that 10 to 12 works best. In Ghana a Leader Neighbor has about 26 households, with monthly contact for about 12 and for 15 at most.",
+"fields": [
+{
+"pre": "No more than",
+"post": "households.",
+"ans": [
+"15"
+],
+"why": ""
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"15.2"
+],
+"q": "Match each Care Group criterion to its standard.",
+"why": "A program that keeps to these standards, and records attendance and events, can call itself a Care Group program.",
+"pairs": [
+[
+"Volunteers in one Care Group",
+"6 to 16"
+],
+[
+"Length of a Care Group meeting",
+"No more than two hours"
+],
+[
+"Contact with each household",
+"At least once a month, and better twice"
+],
+[
+"Who chooses the volunteers",
+"The people they will serve, or local leaders"
+]
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"15.2"
+],
+"q": "In the manual's criteria, what is the largest number of Care Groups for one paid worker?",
+"why": "About 150 volunteers is as many as she can know and be trusted by.",
+"fields": [
+{
+"pre": "No more than",
+"post": "Care Groups.",
+"ans": [
+"9"
+],
+"why": ""
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.2"
+],
+"q": "Why is the number of households for each volunteer limited?",
+"why": "Above 15, quality falls and volunteers reasonably ask for pay.",
+"opts": [
+{
+"t": "A person can keep close ties with about 10 to 15 others, and beyond that the work becomes a job",
+"ok": true
+},
+{
+"t": "A small number saves paper, and makes the registers quicker to fill in",
+"ok": false
+},
+{
+"t": "The registers have 15 lines to a page, one line for each household",
+"ok": false
+},
+{
+"t": "A larger number would bring volunteers together too often to meet",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A program has groups of 12 volunteers with 10 households each, meeting every two weeks for two hours. It keeps no record of attendance or of deaths and other events. Does it meet the criteria?",
+"why": "Without records no one knows who is missed.",
+"opts": [
+{
+"t": "Not yet. Attendance and events must be recorded",
+"ok": true
+},
+{
+"t": "Yes. It meets them all",
+"ok": false
+},
+{
+"t": "No. The groups are too large",
+"ok": false
+},
+{
+"t": "No. It meets too often",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A program has groups of 10 volunteers, each with 14 households within a short walk, chosen by their neighbors, meeting twice a month for 90 minutes with a flip chart and practice, with records kept. Is it a Care Group program?",
+"why": "Size, closeness, choice by neighbors, regular short meetings, participation and records are all in place.",
+"opts": [
+{
+"t": "Yes. It meets the main criteria",
+"ok": true
+},
+{
+"t": "No, 14 households is too many",
+"ok": false
+},
+{
+"t": "No, 90 minutes is too short",
+"ok": false
+},
+{
+"t": "No, volunteers must be chosen by staff",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A visitor says, \"Care Groups failed in my district.\" What should you ask first?",
+"why": "Programs that keep the name and drop the criteria do not get the results.",
+"opts": [
+{
+"t": "What was actually done: how many households for each volunteer, how large the groups were, and how often they met",
+"ok": true
+},
+{
+"t": "Who the funder was, how much it gave, how long the project ran, and which organization carried it out",
+"ok": false
+},
+{
+"t": "Whether the volunteers were paid, how much they were paid, and whether payment came on time each month",
+"ok": false
+},
+{
+"t": "Nothing. If Care Groups failed in a whole district, the approach does not suit that country",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "In Ghana a Leader Neighbor has about 26 households. How does the design keep her close contacts inside the manual's limit of 15?",
+"why": "Visits go where the risk is. The criterion of monthly contact is not met for the screening households, and the design says so.",
+"opts": [
+{
+"t": "Only the households with a person in care or at risk, about 12 and 15 at most, are visited every month; the others are visited about three times a year",
+"ok": true
+},
+{
+"t": "She visits all 26 every month, in shorter visits",
+"ok": false
+},
+{
+"t": "She visits only the 15 nearest",
+"ok": false
+},
+{
+"t": "It does not. The limit is ignored",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A design differs from the Care Group criteria in two ways. What should the program do?",
+"why": "An adaptation is honest when it is stated. Watch for tired volunteers, thin contact, and visits that stop when the money does.",
+"opts": [
+{
+"t": "State the differences and the reasons, and watch for the troubles the criteria were written to prevent",
+"ok": true
+},
+{
+"t": "Hide the differences, so that the name can be kept",
+"ok": false
+},
+{
+"t": "Drop the name Care Group at once",
+"ok": false
+},
+{
+"t": "Nothing. Criteria do not matter",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "1,560 households, 26 for each Leader Neighbor. How many Leader Neighbors?",
+"why": "1,560 / 26 = 60.",
+"fields": [
+{
+"label": "Leader Neighbors",
+"ans": 60.0,
+"tol": 0.0,
+"unit": "Leader Neighbors"
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "60 Leader Neighbors, 7 in a Care Group. How many Care Groups, rounded up?",
+"why": "60 / 7 = 8.6, so 9 groups.",
+"fields": [
+{
+"label": "Care Groups",
+"ans": 9.0,
+"tol": 0.0,
+"unit": "groups"
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "1,000 households, 24 for each Leader Neighbor. How many Leader Neighbors, rounded up?",
+"why": "1,000 / 24 = 41.7, so 42. Always round up.",
+"fields": [
+{
+"label": "Leader Neighbors",
+"ans": 42.0,
+"tol": 0.0,
+"unit": "Leader Neighbors"
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "540 households are expected on monthly visits. There are 30 Leader Neighbors. How many monthly households for each, on average?",
+"why": "540 / 30 = 18. That is above the limit of 15. The area needs more Leader Neighbors with smaller groups.",
+"fields": [
+{
+"label": "Monthly households for each",
+"ans": 18.0,
+"tol": 0.5,
+"unit": "households"
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "Why is each result rounded up?",
+"why": "Rounding down breaks a ceiling for someone.",
+"opts": [
+{
+"t": "Part of a volunteer or part of a group does not exist, and rounding down would leave households without one",
+"ok": true
+},
+{
+"t": "A larger number makes the budget larger",
+"ok": false
+},
+{
+"t": "The manual prefers even numbers",
+"ok": false
+},
+{
+"t": "It should not be. Results are rounded down",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "Why must a program on high blood pressure give every household to a volunteer, when many Care Group programs serve only some households?",
+"why": "This is also why there are two kinds of contact: monthly visits where the risk is, and screening visits for everyone else.",
+"opts": [
+{
+"t": "The condition can be in any home, and most people who have it do not look ill",
+"ok": true
+},
+{
+"t": "The funder requires it",
+"ok": false
+},
+{
+"t": "Volunteers prefer larger groups",
+"ok": false
+},
+{
+"t": "There is no reason. It is a mistake",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "After the census, the check shows 18 monthly households for each Leader Neighbor. What should the plan do?",
+"why": "Fifteen is a ceiling. With 20 households in a group in place of 26, the same area gives about 14 monthly households each.",
+"opts": [
+{
+"t": "Form more Neighbor Groups, so that each is smaller",
+"ok": true
+},
+{
+"t": "Keep the plan and hope",
+"ok": false
+},
+{
+"t": "Tell Leader Neighbors to visit only 15",
+"ok": false
+},
+{
+"t": "Stop the screening visits",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "In the manual's number 6.2.H.4, what is \"H\"?",
+"why": "Paid worker 6, her second group, volunteer H, neighbor 4. Programs that work on paper use this number on every report.",
+"opts": [
+{
+"t": "The volunteer's letter within her Care Group",
+"ok": true
+},
+{
+"t": "The house number",
+"ok": false
+},
+{
+"t": "The health center",
+"ok": false
+},
+{
+"t": "The month",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "In the CMD Register, what tells you who is responsible for a household?",
+"why": "The house number says where the household is. The groups say who visits it and who supports her.",
+"opts": [
+{
+"t": "Its Neighbor Group, which has one Leader Neighbor, and its Care Group, which has one Trainer",
+"ok": true
+},
+{
+"t": "Its house number alone",
+"ok": false
+},
+{
+"t": "The date of the census",
+"ok": false
+},
+{
+"t": "The color of its door",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "A Leader Neighbor leaves. What happens to her households?",
+"why": "Until the group has chosen, her Trainer sees the Priority households.",
+"opts": [
+{
+"t": "Her group chooses another Leader Neighbor, who takes over the households and their records",
+"ok": true
+},
+{
+"t": "They are removed from the project",
+"ok": false
+},
+{
+"t": "They are shared among all the other Leader Neighbors by the tablet",
+"ok": false
+},
+{
+"t": "They wait for the next census",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "Why should fixed groups be changed rarely?",
+"why": "The Register asks for the PIN again, shows which households would move, and records who changed what.",
+"opts": [
+{
+"t": "Each change moves households away from a neighbor they have come to trust",
+"ok": true
+},
+{
+"t": "The tablet cannot change them",
+"ok": false
+},
+{
+"t": "Changes are against the law",
+"ok": false
+},
+{
+"t": "Leader Neighbors are paid for each change",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "A group chooses a man as its Leader Neighbor. What does the Register check?",
+"why": "A woman's waist should be measured by a woman. Encourage a balance of women and men.",
+"opts": [
+{
+"t": "Whether a neighboring group has a woman Leader Neighbor who can measure women's waists",
+"ok": true
+},
+{
+"t": "Whether he is over 60",
+"ok": false
+},
+{
+"t": "Whether he owns a phone",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]

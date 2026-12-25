@@ -1,0 +1,241 @@
+comps: 15.1, 15.2, 15.3
+source: Food Security and Nutrition Network Social and Behavioral Change Task Force. Care Groups: A Training Manual for Program Design and Implementation. Washington, DC: Technical and Operational Performance Support Program, 2014. Lesson 2 (definition, the cascade, history, evidence, advantages) and Lesson 3 with Handouts 2 and 3 (the criteria and the reason for each).
+source: CBIO Lecture Transcripts, Lecture 10 (Henry Perry, Tom Davis, Alma Dominguez, Ann Carubo, Barbara Muffoletto): Care Groups as part of CBIO+; what Care Groups share with CBIO; experience in Guatemala and Kenya. Lecture 04, 23:45: volunteers work three to four hours a week.
+source: Ghana project narrative, version 8, work plan of 14 December 2026, and CMD Register (build 0.64): Neighbor Groups of about 26 households, of which 11 or 12 (15 at most) are on monthly visits; Leader Neighbors chosen by the adults aged 35 or older of their own Neighbor Group, with a modest stipend and a tablet; seven Trainers, each with one Care Group of about seven Leader Neighbors, meeting twice a month for 90 to 120 minutes; two Promoters (nurses) who supervise the Trainers; a monthly lesson taught by each Leader Neighbor to the people in care and their families; attendance and events recorded in the Register.
+unverified: The Care Groups manual was read through a reading tool, in parts and in paraphrase. Figures to check against the manual: 10 to 15 volunteers in a group in its definition and 6 to 16 in its criteria; no more than 15 households for a volunteer; no more than nine groups for a promoter; at least 24 organizations in 21 countries; nine Care Group projects compared with 58 others; an average estimated fall of 30 percent in deaths of children under five in 13 projects; volunteers chosen by mothers 2.7 times more likely to stay.
+unverified: The manual lists required and suggested criteria. This lesson groups them under headings for teaching. The grouping was made for the course.
+unverified: The section that sets the Ghana design beside the criteria (where it meets them and where it differs: 26 households for each Leader Neighbor with monthly contact for about 12; a stipend for Leader Neighbors; one Care Group for each Trainer; volunteers who are neighbors and need not be patients) is the course's own reading. The reasons given for the differences are taken from the Ghana narrative where it states them (a heavier and more clinical task; the wish to visit most often where risk is highest). Whether the Ghana design should still be called a Care Group program is for the project lead to say. For review.
+unverified: The evidence for Care Groups reported in the manual comes from projects on the health of mothers and children. No evidence yet exists for Care Groups in work on high blood pressure and diabetes. The lesson says so.
+unverified: The three programs in the practice and the cases in the knowledge check are invented.
+
+== intro | Welcome
+V: icon | guide
+* A module in eight lessons
+* How one lesson reaches every household
+* The criteria that make a Care Group
+* How the Ghana design fits the criteria
+N: Welcome to Module 15. This module is about Care Groups. It is for coordinators and nurses. Leader Neighbor Trainers and Leader Neighbors have three lessons of their own.
+You met Care Groups in Level 1. They are the first "plus" in CBIO plus. Dr. Perry calls them CBIO Lite, because they bring regular contact with every household at little cost.
+This module follows the Care Groups training manual of 2014, in eight lessons. This first lesson covers what a Care Group is, how one lesson reaches every household, and the criteria that a program must meet to be called a Care Group program. It then sets the Ghana design beside those criteria.
+A note on names. The manual speaks of a Care Group Volunteer, and of a promoter, who is the paid worker that leads a Care Group. In the Ghana project the volunteer is the Leader Neighbor (Care Group Volunteer), and the worker who leads the Care Group is the Leader Neighbor Trainer (Care Group Promoter). The nurse who supervises the Trainers is the Promoter (nurse supervisor). This module uses the Ghana names.
+One more note. Care Groups were made for programs on the health of mothers and children, and all the evidence for them comes from that work. Their use for high blood pressure and diabetes is new.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project trains one volunteer in each neighborhood. Each volunteer gives a health talk to the whole neighborhood once a month. Is this a Care Group program?
+MCQ[15.3]: One volunteer in each neighborhood gives a monthly health talk to everyone. Is this a Care Group program?
++ No. There is no group of volunteers meeting to learn together, and no volunteer has her own small set of households
+- Yes. It uses volunteers who are chosen locally, as a Care Group program does
+- Yes. The talks are held every month, which meets the rule on how often to meet
+- Yes, as long as the talks use picture pages and each one ends with a commitment
+! A Care Group is a group of volunteers who meet regularly, each responsible for a small number of nearby households.
+
+== teach | What a Care Group is
+V: cascade | Program staff write the lesson ; Promoters teach the Trainers ; Each Trainer teaches her Care Group ; Each Leader Neighbor teaches her own neighbors ; Every household
+* A group of about 10 to 15 volunteers, in the manual
+* They meet every two weeks with a paid worker
+* Each volunteer then teaches her own neighbors
+N: A Care Group is a group of about ten to fifteen volunteers from the community, who meet regularly with a paid worker to learn and to be supported.
+Each volunteer is responsible for a small number of households close to her own. The manual says never more than fifteen. The people of those households are her neighbor group.
+The work moves in a cascade. Program staff prepare a lesson. Supervisors teach it to the paid workers. Every two weeks, each paid worker teaches it to her Care Group. In the following days each volunteer passes it to her households, by a small group meeting, by home visits, or both.
+So one lesson reaches every household within about two weeks.
+The numbers multiply quickly. The manual gives an example. Thirty paid workers, each with six Care Groups of ten volunteers, each volunteer with twelve neighbors. That is one thousand eight hundred volunteers and more than twenty-one thousand households, reached by thirty paid staff.
+The approach was developed in Mozambique in 1995 by Dr. Pieter Ernst and World Relief. The manual reports that at least twenty-four organizations in twenty-one countries have used it.
+In Ghana the cascade has the same four steps. The Promoters, who are nurses, teach the Trainers. Each Trainer teaches her Care Group of about seven Leader Neighbors. Each Leader Neighbor teaches the month's lesson to the people in care in her Neighbor Group and their families, and carries it into her home visits.
+
+== teach | What Care Groups share with CBIO
+V: compare | CBIO: Every household is listed, Every household is visited, Events are recorded, Data guide the work || Care Groups: Every household belongs to a volunteer, Every household is reached on a schedule, Volunteers report events, Reports show who is missed
+* The aim is every household, not the easiest ones
+* Volunteers report what happens in their households
+* The census tells you which households to assign
+N: Care Groups and CBIO fit together, and that is no accident. Tom Davis learned CBIO in Bolivia before he worked with Care Groups in Mozambique, and built several of its features into them.
+Both aim at every household. The manual says to aim for all the households in the target group, and not to settle for the eighty in a hundred who are easiest to reach.
+Both record events. In the manual's programs, volunteers report pregnancies, births and deaths at each meeting. In this work, Leader Neighbors report strokes, hospital stays, deaths and moves, as you saw in Module 13.
+Both use what they learn. In Mozambique, deaths reported by volunteers were followed by verbal autopsies, which showed that caregivers did not know the danger signs. The lessons were changed.
+In a CBIO plus program, the census does part of the Care Group's work for it. You already have the list of households and the map. Assigning households to volunteers becomes simple. In Ghana the Register draws the Neighbor Groups from the census.
+The manual also reports evidence. Nine Care Group projects were compared with fifty-eight other child survival projects, and did better on nearly every measure of behavior. Across thirteen Care Group projects in eight countries, the estimated fall in deaths of children under five averaged thirty percent.
+That evidence is about mothers and children. Whether the same structure changes what adults eat, and whether they take medicine every day, is what projects like Ghana's are set up to find out.
+
+== teach | The criteria: people and size
+V: steps | Volunteers teach their peers: people like themselves ; Chosen by the people they serve, or by local leaders ; No more than 15 households each ; Households within about 45 minutes' walk ; 6 to 16 volunteers in a group ; No more than 9 groups for one paid worker
+| Criterion | Why |
+| Chosen by their neighbors | In Mozambique, volunteers chosen by mothers were far more likely to stay |
+| No more than 15 households | A person can keep close ties with about 10 to 15 others. Above 15, quality falls and volunteers ask for pay |
+| 6 to 16 in a group | Fewer than 6 gives thin discussion. More than 16 leaves too little time for each |
+| No more than 9 groups for a paid worker | She can know and be trusted by about 150 people |
+N: Not every program with volunteers is a Care Group program. The manual sets criteria, agreed by the organizations that use the approach. Take them in two parts. First, people and size. These are the manual's criteria, in the manual's terms.
+Volunteers teach their peers. In the manual's programs, a mother teaches mothers like herself.
+Volunteers are chosen by the people they will serve, or by local leaders. In a study in Mozambique, volunteers chosen by the mothers were nearly three times as likely to serve for the whole project.
+Each volunteer has no more than fifteen households. The manual gives two reasons. A person can keep close ties with about ten to fifteen others. And a worker with thirty households or more is doing a job, and will rightly want to be paid. Many programs find that ten to twelve works best.
+The households are close by. The volunteer should not walk more than about forty-five minutes to the furthest.
+A Care Group has six to sixteen volunteers. With fewer than six, discussion is thin. With more than sixteen, there is no time for each to speak and to practise.
+One paid worker leads no more than nine groups. That is about a hundred and fifty volunteers, as many as she can know by name and be trusted by.
+
+== teach | The criteria: contact and content
+V: steps | Every household contacted at least monthly, better twice ; Aim for all households. At least 80 of 100 each month ; Attendance is recorded ; Volunteers report vital events ; Lessons use pictures and participation ; Meetings last no more than two hours ; Paid workers and volunteers are supervised at least monthly ; Volunteers and the people they serve are treated with respect
+* Most behaviors promoted aim to reduce deaths
+* Short meetings respect a volunteer's time
+* What is not counted cannot be kept up
+N: The second part is contact and content.
+Each volunteer contacts each of her households at least once a month, and better twice.
+The program aims to reach every household in the target group, and it measures this. At least eighty of every hundred should be reached each month.
+Attendance at Care Group meetings is recorded. Attendance below seventy in a hundred is a sign that something is wrong.
+Volunteers report vital events.
+Most of the behaviors promoted are those that reduce deaths.
+Lessons use pictures, usually a flip chart, and methods in which people take part: stories, practice, discussion. A talk is not enough.
+Meetings last no more than two hours. The manual explains that short meetings respect a volunteer's time, bring better attendance, and bring fewer requests for pay.
+Paid workers and volunteers are supervised at least once a month.
+And the organization fosters respect for the volunteers and for the people they serve. In one study, every volunteer asked said that she had gained the respect of other women.
+The manual adds some suggestions: study the barriers to key behaviors, as in Module 11; measure results each year; and avoid a wide gap in schooling between the paid workers and the volunteers.
+
+== teach | Why the criteria matter
+V: icon | warning
+| When a program | What tends to happen |
+| Gives a volunteer 30 households to visit each month | Visits become rare and hurried. She asks for pay, or leaves |
+| Lets groups grow to 25 | A few speak. No one practises |
+| Appoints volunteers from the office | Neighbors do not accept them, and they drop out |
+| Skips the records | No one knows which households are missed |
+| Gives talks without practice | People know more and do the same as before |
+N: Why insist on the criteria? Because the results reported for Care Groups came from programs that met them.
+When a program keeps the name and drops the criteria, the results go too.
+Give a volunteer thirty households to visit every month, and visits become rare and hurried. She is now doing a job, and she will ask to be paid for it, or leave.
+Let a group grow to twenty-five, and a few people do all the talking. No one practises teaching the lesson.
+Appoint volunteers from the office, and their neighbors may not accept them.
+Skip the records, and no one knows which households were missed.
+Replace practice with a talk, and people will know more and do the same as before.
+So before you call your program a Care Group program, check it against the list. And when a visitor tells you that Care Groups did not work somewhere, ask what was actually done there.
+The criteria leave much room to adapt. The content of the lessons, the name of each role, who the volunteers are, and whether they meet their neighbors in groups or at home are all for the program to decide.
+
+== teach | The Ghana design beside the criteria
+V: compare | Meets the criteria: Leader Neighbors chosen by their neighbors; Households close by, in one Neighbor Group; About 7 Leader Neighbors in a Care Group; Meetings twice a month, two hours or less; Attendance and events recorded; Lessons with pictures and practice; Supervision every month || Differs from the criteria: 26 households for each Leader Neighbor, with monthly contact for about 12; Leader Neighbors receive a modest stipend; Each Trainer has one Care Group, not up to nine; The Leader Neighbor is a neighbor, and need not have the condition
+* Check your own design against the list in the same way
+* Where you differ, know why, and watch what happens
+* An adaptation is honest when it is stated
+N: Now set the Ghana design beside the criteria. It meets most of them, and it differs in four ways. You should know both lists.
+What it meets. Leader Neighbors are chosen by the adults of their own Neighbor Group. Their households are close by. A Care Group has about seven Leader Neighbors, inside the range of six to sixteen. Care Groups meet twice a month, for two hours or less. Attendance and events are recorded in the Register. Lessons use a flipchart and practice. And each level is supervised every month.
+Where it differs.
+First, households. A Leader Neighbor has about 26, which is above the ceiling of 15. But she does not visit all 26 every month. About 11 or 12, and 15 at most, are on monthly visits, because a person in them is in care or at risk. The other 15 or so are visited about three times a year. So the number she keeps close contact with stays inside the manual's limit. The criterion of monthly contact with every household is not met for the screening households, and this is by design: visits go where the risk is.
+Second, pay. The manual warns that volunteers with too much work ask for pay, and that pay is hard to keep up. Ghana gives each Leader Neighbor a modest stipend from the start. The reason given is that the work is heavier and more clinical than in other Care Group programs: she measures blood pressure, uses a tablet and follows referrals. The project lowers the stipend in its last months, to see whether the work continues at a level that local sources could pay.
+Third, the Trainer. In the manual, one paid worker leads up to nine Care Groups. In Ghana each Trainer has one, and spends the rest of her time coaching her Leader Neighbors on home visits. This gives closer support, and it costs more for each household.
+Fourth, peers. In the manual, a mother teaches mothers. In Ghana, a Leader Neighbor is an adult of the same Neighbor Group, aged 35 or older, who need not have high blood pressure or diabetes.
+Each difference was chosen for a reason, and each has a risk. A design that differs from the criteria should say so, and should watch for the trouble that the criteria were written to prevent: tired volunteers, thin contact, and visits that stop when the money does.
+
+== practice | Practice: the criteria
+V: icon | question
+N: Sort each feature. Does it meet the manual's criteria, or break them?
+SORT[15.2]: Meets the Care Group criteria, or breaks them?
+@ Meets the criteria | Breaks the criteria
+A: Each volunteer has 12 households near her home to contact each month
+A: Groups of 11 volunteers meet every two weeks for 90 minutes
+A: Volunteers report deaths and other events at each meeting
+A: Volunteers were chosen by the neighbors they serve
+B: Each volunteer has 40 households to visit each month, across three neighborhoods
+B: One paid worker leads 14 groups
+B: Meetings last four hours, with a lecture
+B: No record is kept of who attended
+! No more than 15 nearby households in close contact, 6 to 16 volunteers in a group, no more than 9 groups for a paid worker, meetings of two hours or less, attendance and events recorded.
+MCQ[15.1]: How does one lesson reach every household?
++ Staff teach the paid workers, each of them teaches her Care Group, and each volunteer teaches her own households within about two weeks
+- Staff teach the nurse, and each household comes to the health center to hear the lesson within about a month
+- Staff record the lesson, a radio program repeats it each evening, and volunteers remind their households to listen
+- Staff teach the paid workers, and each of them visits every household in her area herself within about two weeks
+! This is the cascade. One paid worker could never reach every household twice a month herself.
+
+== practice | Practice: is it a Care Group program?
+V: scene | meeting
+N: A partner organization asks you to review its plan for a project on high blood pressure. It calls the plan a Care Group program. Choose what you say.
+SCEN[15.3]: A partner's plan
+# start: The plan: 20 paid workers, each with 12 groups of 20 volunteers. Each volunteer is to visit 25 households every month. Groups meet monthly for half a day. Volunteers are named by the project's field officers. :: The partner's manager :: "It is the Care Group model, made more efficient. We reach more households with fewer staff."
+> "It keeps the name, and four of the criteria are broken: households for each volunteer, group size, groups for each paid worker, and who chooses the volunteers. Let us go through what each one protects." -> explain
+> "It looks efficient. Go ahead." -> ahead
+# ahead (bad): The name without the results :: Within a year, half the volunteers have left, and those who stay ask for pay. Meetings are lectures to twenty tired people. Coverage is not known, since no one could keep the records. The partner reports that Care Groups do not work.
+# explain: You explain that with 25 households to visit every month a volunteer has a job, that in a group of 20 no one practises, and that one worker cannot know 240 volunteers. :: The partner's manager :: "If we halve the households for each volunteer, we need twice the volunteers. Where would they come from?"
+> "From the same neighbors. Or do as Ghana does: keep about 25 households for each volunteer, and visit monthly only the dozen where someone is in care or at risk. Then form groups of about ten volunteers, chosen by their neighbors, and give each paid worker no more than nine groups." -> good
+> "Then keep 25 monthly visits for each volunteer, and pay each a little." -> pay
+# pay (bad): A job at a volunteer's pay :: Twenty-five monthly visits with readings and counselling is a job. A small payment does not make it possible in a few hours a week. Visits are hurried, readings are skipped, and when the money stops, so do the visits.
+# good (good): A plan that can be kept up :: The partner redraws the plan: volunteers chosen by their neighbors, about a dozen households in close contact for each, groups of ten, eight groups for each paid worker, meetings of two hours every two weeks. It begins in half the area and plans to extend when the first groups are working.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if many more households than expected need monthly visits? || Then each volunteer's close contacts rise above 15, and the design is under strain. Form more Neighbor Groups, so that each is smaller. Fifteen is a ceiling for close contact, not a target.
+W: What if our Ministry of Health already has community health workers with 100 households each? || They can take the paid worker's role and lead Care Groups, if their other duties allow. The volunteers beneath them make it possible to reach every household. In Ghana the Trainers are stipended workers at about the level of the health service's community volunteers.
+W: What if a group has 18 volunteers and does not want to divide? || Explain why size matters: each person needs time to practise. Offer to let friends stay together in the two new groups, and let the group decide how to divide.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[15.1]: What is a Care Group?
++ A group of about 10 to 15 volunteers who meet regularly with a paid worker, each responsible for a small number of nearby households
+- A group of about 10 to 15 patients who meet regularly at the clinic to collect medicine and to hear a health talk
+- A committee of about 10 to 15 community members, chosen by the leaders, that meets to manage the health center
+- All the households of a neighborhood, which meet once a month with a paid worker to hear a lesson together
+! The volunteers are the Care Group. Their neighbors are the households they serve.
+MCQ[15.1]: In the cascade, who teaches the households?
++ The Leader Neighbor, each to her own neighbors
+- The Promoter, at a monthly meeting
+- The coordinator, at the yearly assembly
+- The clinic nurse, when patients come to her
+! The Trainer teaches the Leader Neighbors. The Leader Neighbors teach their neighbors.
+MCQ[15.1]: What do Care Groups share with CBIO?
++ The aim of reaching every household, and the reporting of events such as deaths
+- A hospital to which patients are referred, and a census
+- The payment of volunteers, and a list of all households
+- Nothing. The two approaches have different aims
+! Several features of CBIO were built into Care Groups.
+BLANK[15.2]: In the manual's criteria, what is the largest number of households for one volunteer?
+? No more than ___ households. = 15
+! Many programs find that 10 to 12 works best. In Ghana a Leader Neighbor has about 26 households, with monthly contact for about 12 and for 15 at most.
+MATCH[15.2]: Match each Care Group criterion to its standard.
+Volunteers in one Care Group => 6 to 16
+Length of a Care Group meeting => No more than two hours
+Contact with each household => At least once a month, and better twice
+Who chooses the volunteers => The people they will serve, or local leaders
+! A program that keeps to these standards, and records attendance and events, can call itself a Care Group program.
+BLANK[15.2]: In the manual's criteria, what is the largest number of Care Groups for one paid worker?
+? No more than ___ Care Groups. = 9
+! About 150 volunteers is as many as she can know and be trusted by.
+MCQ[15.2]: Why is the number of households for each volunteer limited?
++ A person can keep close ties with about 10 to 15 others, and beyond that the work becomes a job
+- A small number saves paper, and makes the registers quicker to fill in
+- The registers have 15 lines to a page, one line for each household
+- A larger number would bring volunteers together too often to meet
+! Above 15, quality falls and volunteers reasonably ask for pay.
+MCQ[15.3]: A program has groups of 12 volunteers with 10 households each, meeting every two weeks for two hours. It keeps no record of attendance or of deaths and other events. Does it meet the criteria?
++ Not yet. Attendance and events must be recorded
+- Yes. It meets them all
+- No. The groups are too large
+- No. It meets too often
+! Without records no one knows who is missed.
+MCQ[15.3]: A program has groups of 10 volunteers, each with 14 households within a short walk, chosen by their neighbors, meeting twice a month for 90 minutes with a flip chart and practice, with records kept. Is it a Care Group program?
++ Yes. It meets the main criteria
+- No, 14 households is too many
+- No, 90 minutes is too short
+- No, volunteers must be chosen by staff
+! Size, closeness, choice by neighbors, regular short meetings, participation and records are all in place.
+MCQ[15.3]: A visitor says, "Care Groups failed in my district." What should you ask first?
++ What was actually done: how many households for each volunteer, how large the groups were, and how often they met
+- Who the funder was, how much it gave, how long the project ran, and which organization carried it out
+- Whether the volunteers were paid, how much they were paid, and whether payment came on time each month
+- Nothing. If Care Groups failed in a whole district, the approach does not suit that country
+! Programs that keep the name and drop the criteria do not get the results.
+
+MCQ[15.3]: In Ghana a Leader Neighbor has about 26 households. How does the design keep her close contacts inside the manual's limit of 15?
++ Only the households with a person in care or at risk, about 12 and 15 at most, are visited every month; the others are visited about three times a year
+- She visits all 26 every month, in shorter visits
+- She visits only the 15 nearest
+- It does not. The limit is ignored
+! Visits go where the risk is. The criterion of monthly contact is not met for the screening households, and the design says so.
+
+MCQ[15.3]: A design differs from the Care Group criteria in two ways. What should the program do?
++ State the differences and the reasons, and watch for the troubles the criteria were written to prevent
+- Hide the differences, so that the name can be kept
+- Drop the name Care Group at once
+- Nothing. Criteria do not matter
+! An adaptation is honest when it is stated. Watch for tired volunteers, thin contact, and visits that stop when the money does.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the criteria on one page, with the reason for each.
+In the next lesson you will work out how many Leader Neighbors, Care Groups and Trainers an area needs.

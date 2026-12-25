@@ -1,0 +1,237 @@
+comps: 15.4, 15.5
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 2 (the cascade and its ratios), Lesson 5 with Handouts 1 and 5 and Flip chart 1 (organizing communities into groups; walking distances; the numbering system) and Lesson 17 (planning).
+source: CMD Register, build 0.64, and CBIO+ CMD Register Training, lessons 5.5 "Setting the Neighbor Groups", 5.6 "Care Group areas", 5.7 "Recording the Leader Neighbors", 5.8 "Changes after fixing", 2.8a "Where the group meets, and the nurse's visit" and 3.2 "Confirming new households": groups proposed from the census locations and balanced by adults aged 35 or older; a single household moved to the group next door on the map; fixed groups changed only by the Administrator after typing the PIN again, with a list of the households that would move and a record of who changed what; Care Group areas that are joined up, one for each Trainer; the Leader Neighbor chosen by each group from its adults aged 35 or older; the warning when a man is chosen and no neighboring group has a woman Leader Neighbor; meeting places on the map.
+source: Ghana work plan of 14 December 2026 and narrative, version 8: about 1,264 households, 48 Leader Neighbors, 7 Trainers, 2 Promoters; Trainers chosen before the Leader Neighbors are elected; elections in each Neighbor Group; a Leader Neighbor's monthly list of 11 or 12 households and 15 at most.
+source: CBIO+ Budget Calculator, Cardiometabolic type; lessons m04-l2, m05-l1 and m07-l4 of this course.
+unverified: The manual was read through a reading tool, in parts and in paraphrase. To check: a neighbor group formed by gathering women who live close together and elect one; a volunteer's walk of no more than 45 minutes; five to nine groups for a full-time promoter; four to six promoters for a supervisor; the form of the number (promoter, group, volunteer letter, neighbor number).
+unverified: The second check in the calculation (households expected on monthly visits, divided by Leader Neighbors, must not exceed 15) was written for the course from the Ghana limit. The share of households expected on monthly visits comes from each project's own baseline; the figures in the examples are invented.
+unverified: How the Ghana Trainers are chosen is not described in the documents seen, beyond a line in the work plan. The lesson says that the project chooses them with the Promoters, and gives the manual's advice on what to look for.
+unverified: The advice on what an election meeting should explain (the work, the hours, the stipend and how long it lasts, that a woman is needed for waist measurements) was written for this lesson. Module 15, lesson 3 covers the stipend.
+unverified: All figures in the practice and the knowledge check are invented.
+
+== intro | Welcome back
+V: icon | guide
+* How many Leader Neighbors, Care Groups and Trainers?
+* Forming Neighbor Groups from the census
+* Who is responsible for each household, and how that is kept up to date
+N: Welcome back. In the last lesson you learned the criteria for a Care Group program, and saw the Ghana design beside them. In this lesson you turn a design into numbers and names on a list.
+You will work out how many Leader Neighbors (Care Group Volunteers), Care Groups, Leader Neighbor Trainers (Care Group Promoters) and Promoters (nurse supervisors) an area needs. You will see how Neighbor Groups are formed from the census and the map, and how each group chooses its own Leader Neighbor. And you will learn how a program keeps track of who is responsible for each household.
+You met part of this in Module 4 and in Module 7. Here it is brought together. Keep paper and a pencil beside you.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A census finds 1,300 households in a project area. Each Leader Neighbor will have 26 of them. How many Leader Neighbors are needed?
+CALC[15.4]: 1,300 households. Each Leader Neighbor has 26. How many Leader Neighbors?
+? Leader Neighbors = 50 ~ 0 | Leader Neighbors
+! 1,300 divided by 26 is 50.
+
+== teach | Whom the Leader Neighbors serve
+V: compare | Mothers of young children: Pregnant women and mothers of children under two, Fewer volunteers needed, The manual's lessons are written for this group || Every household: All households in the area, More volunteers needed, Needed where the condition can be in any home
+* Decide first who is to be reached
+* The census gives the count
+* Households move between the monthly list and the screening list
+N: Before any arithmetic, decide whom the volunteers are to serve.
+Many Care Group programs serve pregnant women and mothers of children under two. The manual's lessons are written for this group.
+A program on high blood pressure and diabetes has to serve every household. The condition can be in any home, and most people who have it do not look ill. So every household is given to a Leader Neighbor.
+That changes the numbers. A Care Group program for mothers might serve one household in four. This one serves all four.
+It is the reason for the two kinds of contact that you met in Module 14. A Leader Neighbor could not visit 26 households every month in a few hours a week. She visits every month the dozen or so where someone is in care or at risk, and the others about three times a year.
+Your census gives the count. This is one more use of the list you made in Module 7.
+The two lists are not fixed. A household moves to the monthly list when a raised reading is found, and may move back when a person is found to be well. The Register moves them. What stays fixed is who is responsible: every household in a Neighbor Group belongs to its Leader Neighbor, whichever list it is on.
+
+== teach | The calculation
+V: formula | Households, divided by households for each Leader Neighbor, gives Leader Neighbors. Leader Neighbors, divided by the size of a Care Group, gives Care Groups and Trainers. Always round up. Then check the monthly lists
+| Step | Example |
+| Households in the census | 1,264 |
+| Divided by 26 for each Leader Neighbor | 48.6, so 49 Leader Neighbors |
+| Divided by 7 Leader Neighbors in a Care Group | 7 Care Groups, each with one Trainer |
+| Divided by 4 Trainers for each Promoter | 1.75, so 2 Promoters |
+| Check: 600 monthly households, divided by 49 | About 12 each. Under the limit of 15 |
+* Round up at each step
+* Then check each figure against the criteria
+* The check on monthly lists matters most
+N: The calculation has three divisions and a check. After each division, round up, because part of a volunteer or part of a group does not exist.
+Take the Ghana figures as an example. The census is expected to find about 1,264 households.
+One. Divide by the number of households each Leader Neighbor will have. With 26 each, that is 48.6. Round up to 49. The Ghana plan has 48, and lets a few groups run a little above 26.
+Two. Divide by the number of Leader Neighbors in a Care Group. With seven, that is seven Care Groups. In Ghana each Care Group has its own Trainer, so seven Trainers are needed. The manual allows a full-time paid worker five to nine groups. A program that gave each Trainer two groups would need half as many Trainers, and each would have less time to coach.
+Three. Divide by the number of Trainers for each Promoter. The manual suggests four to six paid workers for each supervisor. With four, seven Trainers need two Promoters.
+Now the check, which matters most. How many households will be on monthly visits? You will know only after the census and the first second readings. Suppose it is 600. Divide by the number of Leader Neighbors: 600 divided by 49 is about 12. That is under the limit of 15.
+If the answer were 18, the design would not work. You would need more Leader Neighbors with smaller groups. Twenty households each, in place of 26, would bring 18 down to about 14.
+One caution. These are averages. The real groups are formed on the map, where one compound has four adults aged 35 or older and the next has fourteen.
+
+== teach | Forming the Neighbor Groups
+V: steps | 1. Finish the census and its call-backs ; 2. Let the Register propose groups, balanced by adults aged 35 or older ; 3. Look at the map and correct what a stranger could not know ; 4. Fix the groups ; 5. Join them into Care Group areas, one for each Trainer ; 6. Each group meets and chooses its Leader Neighbor ; 7. Agree the place and day of meetings
+* Neighbors, not friends from across the area
+* Balanced by the people to be followed
+* The group chooses. The program does not
+N: Now form the groups. The manual gathers women who live close together and asks them to choose one of themselves. With a census and a map, the same thing is done in seven steps. In Ghana the Administrator does the first five in the Register.
+One. Finish the census and its call-backs. Groups formed from an incomplete count will be uneven.
+Two. Let the Register propose the groups. It uses the location of each household, so that the households of a group stand together. It balances the groups by the number of adults aged 35 or older, so that each Leader Neighbor has about the same number of people to follow.
+Three. Look at the proposal on the map, with someone who knows the area. A tablet does not know that a drain cannot be crossed in the rains, or that two compounds are one extended family. Move a household to the group next door where it belongs there. Keep a compound whole where you can.
+Four. Fix the groups.
+Five. Join the Neighbor Groups into Care Group areas, one for each Trainer. An area should be joined up, so that the Trainer can walk from one of her groups to the next. The Register can suggest areas.
+Six. Call the adults of each Neighbor Group together. Explain what a Leader Neighbor does, how many hours it takes, and what she will and will not receive. Then the group chooses one of its own adults aged 35 or older. The program does not choose for them. It may suggest what to look for: a person who is respected, willing, discreet, and has the time. The person need not have high blood pressure or diabetes.
+Seven. With each group, agree where and when it will meet. The meeting place is marked on the map.
+One practical point belongs to step six. A woman's waist should be measured by a woman. When a group chooses a man, the Register warns if no neighboring group has a woman Leader Neighbor. Say this at the meeting, and encourage a balance of women and men across the area.
+
+== teach | Who is responsible for whom
+V: formula | In the manual: paid worker number . Care Group number . volunteer letter . neighbor number
+| In the manual's programs | In the CMD Register |
+| 3 is paid worker number 3 | Each Trainer has one Care Group, with a number and a color on the map |
+| 3.2 is her second Care Group | Each Neighbor Group has a number |
+| 3.2.D is volunteer D in that group | Each Neighbor Group has one Leader Neighbor, by name |
+| 3.2.D.7 is the seventh neighbor of volunteer D | Each household has a house number, and a square on the map |
+* Any report must be traceable to a person
+* On paper, a four-part number does this
+* In the Register, the groups and the map do it
+N: A program of this kind soon has dozens of volunteers and more than a thousand households. Someone must be able to say, for any household, who visits it, and who supports that person.
+The manual does this with a number in four parts, separated by points. The first part is the number of the paid worker. The second is the number of the Care Group among her groups. The third is a letter for the volunteer. The fourth is the number of the neighbor. So three, point two, point D, point seven is the seventh neighbor of volunteer D, in the second Care Group of worker number three. Programs that work on paper write these numbers on every register and report.
+The CMD Register holds the same four levels in another form. Each Care Group has a number and its own color on the map, and belongs to one Trainer. Each Neighbor Group has a number, and one Leader Neighbor. Each household has a house number and a square on the map.
+The use is the same in both. When a report shows that one Leader Neighbor reached only half of her monthly households, the Promoter knows at once which Trainer to ask and which homes to visit. In the Register, she sets the Reports page to one Care Group, or opens the map and chooses one Leader Neighbor.
+You saw in Module 7 that a household has two addresses. Its house number says where it is. Its Neighbor Group and Care Group say who is responsible for it. The first never changes. The second can.
+
+== teach | Keeping the structure up to date
+V: steps | A new household: it joins the group where it stands ; A raised reading: the household moves to the monthly list ; A monthly list above 15: the group is too heavy ; A Leader Neighbor leaves: her group chooses another ; Each year: look at the whole picture
+* Change the groups rarely
+* Every change moves households from one volunteer to another
+* The Register shows who would move, and records who changed what
+N: The structure will not stay as you drew it.
+A new household arrives. It joins the Neighbor Group in which it stands, and its Trainer confirms it. You saw this in Module 7.
+A raised reading is found. The household moves from the screening list to the monthly list. Nothing else changes.
+A Leader Neighbor's monthly list grows beyond 15. Her group is now too heavy. In the short term her Trainer gives her more support. If it lasts, the Administrator moves a few households to the group next door, or a new Neighbor Group is formed and chooses its own Leader Neighbor.
+A Leader Neighbor moves away or stops. Her group meets and chooses another, who takes over her households and their records. Until then, her Trainer sees the Priority households.
+Once a year, look at the whole picture. Which Leader Neighbors have too many households on monthly visits, or very few? Has one part of the area filled with new rooms?
+Change the groups rarely. Every change takes a household away from a neighbor it has come to trust and gives it to another. That is why the Register guards this step. Only the Administrator can change fixed groups, and only after typing the sign-in PIN again. The Register shows which households would move before anything is saved, and it keeps a list of who changed what, and when.
+
+== practice | Practice: the calculation
+V: icon | chart
+N: Your census finds 2,080 households. You plan 26 for each Leader Neighbor, 8 Leader Neighbors in a Care Group with one Trainer for each group, and 5 Trainers for each Promoter.
+CALC[15.4]: 2,080 households. 26 for each Leader Neighbor. 8 Leader Neighbors in a Care Group, one Trainer for each. 5 Trainers for each Promoter.
+? Leader Neighbors = 80 ~ 0 | Leader Neighbors
+? Care Groups and Trainers = 10 ~ 0 | Trainers
+? Promoters = 2 ~ 0 | Promoters
+! 2,080 / 26 = 80 Leader Neighbors. 80 / 8 = 10 Care Groups, with 10 Trainers. 10 / 5 = 2 Promoters.
+CALC[15.4]: In the same area, the baseline suggests that 1,120 households will be on monthly visits. How many is that for each of the 80 Leader Neighbors?
+? Monthly households for each Leader Neighbor = 14 ~ 0.5 | households
+! 1,120 / 80 = 14. That is under the limit of 15, with little room. Some groups will be over it. Check each one.
+MCQ[15.4]: A plan gives 90 Leader Neighbors and 5 Care Groups. What is wrong?
++ 90 divided by 5 is 18 in a group, which is above 16. At least 6 groups are needed
+- Nothing is wrong. Eighteen in a group is within the limit
+- There are too many groups. Ninety should form 3 groups of 30
+- The division is the wrong one
+! Check every result against the criteria: 6 to 16 volunteers in a group.
+
+== practice | Practice: forming and changing groups
+V: icon | clipboard
+N: Four questions on forming groups and keeping them up to date.
+MCQ[15.5]: By what does the Register balance the Neighbor Groups when it proposes them?
++ By the number of adults aged 35 or older
+- By the number of buildings
+- By the size of each household's rent
+- By the number of children
+! Adults aged 35 or older are the people a Leader Neighbor will follow, so the work is shared most evenly this way.
+MCQ[15.5]: The Register's proposal puts three households of one compound in a different group from the other five. What should the Administrator do before fixing the groups?
++ Look at the map with someone who knows the area, and move households so that the compound stays whole where possible
+- Fix the groups as proposed, since the tablet is exact
+- Ask each household which Leader Neighbor it prefers
+- Remove the compound from the project
+! A tablet does not know what a neighbor knows. Correct the proposal before it is fixed.
+MCQ[15.5]: Who chooses the Leader Neighbor of a Neighbor Group?
++ The adults of that group, from among themselves
+- The Trainer
+- The clinic
+- The Administrator, from the census list
+! The group chooses. The program may suggest what to look for.
+MCQ[15.5]: A report shows that one Leader Neighbor visited only half of her monthly households. How does the Promoter find out who supports her?
++ The Neighbor Group belongs to one Care Group, and that Care Group has one Trainer
+- She asks every Trainer in turn
+- She cannot find out
+- She asks the clinic
+! Any report must be traceable to a person. The groups and the map do this in the Register, as the four-part number does on paper.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a Neighbor Group cannot agree on a Leader Neighbor? || Give it time, and do not choose for it. Ask what people want in a Leader Neighbor. Two candidates can share the work for a trial month, after which the group decides.
+W: What if the person chosen cannot read well? || Ask what the work needs. In Ghana the Leader Neighbor uses a tablet and types readings, so she must read numbers and short lines. The counselling pages have pictures and can be shown in local languages. If the group's choice cannot manage the tablet after training, talk with the group openly. Do not replace its choice behind its back.
+W: What if the calculation gives more Leader Neighbors than the budget allows? || Begin in part of the area and extend later, as Module 3 advised. Do not raise the monthly households for each Leader Neighbor above the ceiling to make the numbers fit.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+CALC[15.4]: 1,560 households, 26 for each Leader Neighbor. How many Leader Neighbors?
+? Leader Neighbors = 60 ~ 0 | Leader Neighbors
+! 1,560 / 26 = 60.
+
+CALC[15.4]: 60 Leader Neighbors, 7 in a Care Group. How many Care Groups, rounded up?
+? Care Groups = 9 ~ 0 | groups
+! 60 / 7 = 8.6, so 9 groups.
+
+CALC[15.4]: 1,000 households, 24 for each Leader Neighbor. How many Leader Neighbors, rounded up?
+? Leader Neighbors = 42 ~ 0 | Leader Neighbors
+! 1,000 / 24 = 41.7, so 42. Always round up.
+
+CALC[15.4]: 540 households are expected on monthly visits. There are 30 Leader Neighbors. How many monthly households for each, on average?
+? Monthly households for each = 18 ~ 0.5 | households
+! 540 / 30 = 18. That is above the limit of 15. The area needs more Leader Neighbors with smaller groups.
+
+MCQ[15.4]: Why is each result rounded up?
++ Part of a volunteer or part of a group does not exist, and rounding down would leave households without one
+- A larger number makes the budget larger
+- The manual prefers even numbers
+- It should not be. Results are rounded down
+! Rounding down breaks a ceiling for someone.
+
+MCQ[15.4]: Why must a program on high blood pressure give every household to a volunteer, when many Care Group programs serve only some households?
++ The condition can be in any home, and most people who have it do not look ill
+- The funder requires it
+- Volunteers prefer larger groups
+- There is no reason. It is a mistake
+! This is also why there are two kinds of contact: monthly visits where the risk is, and screening visits for everyone else.
+
+MCQ[15.4]: After the census, the check shows 18 monthly households for each Leader Neighbor. What should the plan do?
++ Form more Neighbor Groups, so that each is smaller
+- Keep the plan and hope
+- Tell Leader Neighbors to visit only 15
+- Stop the screening visits
+! Fifteen is a ceiling. With 20 households in a group in place of 26, the same area gives about 14 monthly households each.
+
+MCQ[15.5]: In the manual's number 6.2.H.4, what is "H"?
++ The volunteer's letter within her Care Group
+- The house number
+- The health center
+- The month
+! Paid worker 6, her second group, volunteer H, neighbor 4. Programs that work on paper use this number on every report.
+
+MCQ[15.5]: In the CMD Register, what tells you who is responsible for a household?
++ Its Neighbor Group, which has one Leader Neighbor, and its Care Group, which has one Trainer
+- Its house number alone
+- The date of the census
+- The color of its door
+! The house number says where the household is. The groups say who visits it and who supports her.
+
+MCQ[15.5]: A Leader Neighbor leaves. What happens to her households?
++ Her group chooses another Leader Neighbor, who takes over the households and their records
+- They are removed from the project
+- They are shared among all the other Leader Neighbors by the tablet
+- They wait for the next census
+! Until the group has chosen, her Trainer sees the Priority households.
+
+MCQ[15.5]: Why should fixed groups be changed rarely?
++ Each change moves households away from a neighbor they have come to trust
+- The tablet cannot change them
+- Changes are against the law
+- Leader Neighbors are paid for each change
+! The Register asks for the PIN again, shows which households would move, and records who changed what.
+
+MCQ[15.5]: A group chooses a man as its Leader Neighbor. What does the Register check?
++ Whether a neighboring group has a woman Leader Neighbor who can measure women's waists
+- Whether he is over 60
+- Whether he owns a phone
+- Nothing
+! A woman's waist should be measured by a woman. Encourage a balance of women and men.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the calculation with its check, the seven steps for forming groups, and the list of what changes and who may change it.
+In the next lesson you will look at each role, and at what keeps volunteers at work.
