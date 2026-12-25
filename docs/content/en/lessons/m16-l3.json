@@ -1,0 +1,885 @@
+{
+"id": "m16-l3",
+"comps": [
+"16.4"
+],
+"sources": [
+"World Health Organization. HEARTS technical package for cardiovascular disease management in primary health care: its six modules (healthy-lifestyle counselling; evidence-based treatment protocols; access to essential medicines and technology; risk-based management; team-based care; systems for monitoring).",
+"World Health Organization. Service Availability and Readiness Assessment (SARA): a facility survey that checks, item by item, whether the staff, guidelines, equipment, tests and medicines for a service are present on the day of the visit.",
+"Stollak I. The Community Birthing Center: definition and description (Curamericas Global, January 2018; project document), section 4.4.4: an assessment of the facility before adapting it, done jointly by clinic staff and community representatives, followed by a plan and a budget, repeated yearly with quarterly checks.",
+"Ghana project narrative, version 8, and work plan of 14 December 2026: treatment stays with existing clinics under the national health insurance; medicines are covered and the laboratory test that confirms diabetes is not, at that level of clinic; the planning estimates of people to be found (about 240 newly identified with high blood pressure and about 59 with diabetes); referrals paced over the first three months; clinic staff record in the same Register; the census records whether each household's insurance card is active.",
+"CBIO+ Project Budget Calculator, Cardiometabolic tab (calculator dated 25 December 2026): a line for strengthening the clinic for high blood pressure and diabetes. CMD Register, build 0.64: the list of reasons for not going to the facility; pulse surveys; reports of medicine out of stock."
+],
+"unverified": [
+"The assessment in five groups (people, equipment, medicines, tests, the way through the clinic) and its questions were written for this course, on the pattern of SARA and of the birthing center assessment. They are not a validated tool. The national treatment protocol decides which medicines and tests a clinic at each level should have; the lesson names none. For review by a clinician and the Ghana Health Service.",
+"A study in Ghana that adapted SARA to score clinics' readiness for high blood pressure and diabetes (Global Heart, 2024) was seen in a search result only and was not read. It is not quoted.",
+"The costs of a clinic visit to a family are given in hours and working days, in invented examples. No amounts of money are given. What insurance covers changes; check it locally.",
+"The advice that screening should wait where no facility within reach can treat is the course's own, following the usual principle that screening is justified only where treatment is available. For review by the project lead.",
+"The clinic in the practice and its findings are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Why assess the clinic before the first referral",
+"What a clinic needs, in five groups",
+"What a visit costs a family",
+"How many people will come, and when"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. The census will find people with raised blood pressure who have never been treated. Each of them will be sent to a clinic. This lesson is about what they will find when they arrive.\nA referral is a promise. It says: go there, and someone will help you. If the person goes and finds no nurse, a broken machine or an empty shelf, the promise is broken. The person does not go again, and the neighbors hear of it.\nSo before the first referral, the project and the clinic look together at what the clinic can offer. You will learn what to look at, how to count what a visit costs a family, how to estimate how many people will come, and how to turn what you find into a plan."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "240 adults to refer, spread evenly over 12 weeks. How many new people a week?",
+"why": "240 / 12 = 20 new people a week, on top of the clinic's usual work. Can the clinic see them? That is the question this lesson teaches you to ask.",
+"fields": [
+{
+"label": "New people each week",
+"ans": 20.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA project expects its census to find about 240 adults with raised blood pressure who are not in care. It plans to spread their referrals evenly over 12 weeks. About how many new people should the clinic expect each week?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why assess first",
+"points": [
+"A referral is a promise",
+"The first visits set the clinic's name in the neighborhood",
+"The assessment is done with the clinic, not to it"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Refer first, find out later: People arrive on any day; No one expects them; The machine is broken or the shelf is empty; They do not return",
+"",
+"Assess first, then refer: The clinic knows how many will come; A day and a person are named; Gaps are filled before the census; The first visits go well"
+]
+},
+"nar": "The Ghana project starts from a judgement about its clinics: they are able to treat, and what is missing is finding people and keeping them in care. That may be right. It should still be checked, and in another country it may be wrong.\nThree reasons to look before you refer.\nA referral is a promise, and the project makes it in the clinic's name.\nThe first visits matter most. The first twenty people who go will tell the next two hundred what happened.\nAnd numbers change a clinic. A clinic that treats thirty people with high blood pressure may do it well. The same clinic with two hundred more may run out of medicine in a month.\nThe method comes from the community birthing center. Before a clinic was adapted, it was assessed against a written list. The document advises that staff of the clinic and representatives of the community do this together. Then a plan and a budget are written for what is missing. The assessment is repeated each year, with a short check every quarter.\nThe spirit matters as much as the list. This is not an inspection. The people in charge of the clinic are partners who will carry the treatment for years after the project ends. Ask to do it with them."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What good care needs",
+"points": [
+"The World Health Organization's package for clinics is called HEARTS",
+"Six parts, one for each letter",
+"Use it as a map of what to look for"
+],
+"visual": {
+"type": "steps",
+"args": [
+"H: counselling on healthy living ; E: a written treatment protocol that staff follow ; A: medicines and working equipment ; R: care that fits each person's risk ; T: a team, so that the doctor does not do everything ; S: records that are reviewed"
+]
+},
+"nar": "What does a clinic need in order to treat high blood pressure and diabetes well? The World Health Organization has a package for primary care clinics, called HEARTS. Its name is made from its six parts.\nH. Counselling on healthy living: salt, food, movement, tobacco and alcohol.\nE. A written treatment protocol, based on evidence, that every clinician follows. The same reading leads to the same step, whoever is on duty.\nA. Access to the medicines and the equipment: tablets on the shelf, and a machine that works.\nR. Care that fits each person's risk. A person who has had a stroke, or who has both conditions, is managed more closely.\nT. Team-based care. Nurses and other staff do much of the work, so that everything does not wait for one doctor.\nS. Systems for monitoring: each person's readings are recorded, and someone looks at how many are under control.\nSet these six beside the community's work and you can see how the two halves fit. The Leader Neighbors (Care Group Volunteers) already carry much of the first letter, and the Register carries much of the last. The middle four belong to the clinic. Those are what the assessment looks at most closely."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What to look at, in five groups",
+"points": [
+"On the day of the visit, not \"usually\"",
+"See it, do not only ask",
+"Ask about the last three months as well"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"Group",
+"Look for",
+"How to check"
+],
+[
+"People",
+"Who treats these conditions, on which days, and who covers an absence",
+"Ask, and look at the duty list"
+],
+[
+"Equipment",
+"A blood pressure machine that works, with cuffs in more than one size. A blood sugar meter and strips. A scale",
+"See each one used"
+],
+[
+"Medicines",
+"The medicines the national protocol names for each condition, in stock today",
+"Go to the shelf and count"
+],
+[
+"Tests",
+"Blood sugar, and the laboratory tests the protocol asks for: where, and who pays",
+"Ask, and follow one sample"
+],
+[
+"The way through",
+"How a referred person is received, how long it takes, where a reading is told, how the next date is given",
+"Follow one person from the door"
+]
+],
+"nar": "An assessment is a walk through the clinic with a list. The World Health Organization has a survey for this, called the Service Availability and Readiness Assessment. It checks, item by item, whether what a service needs is present on the day of the visit. This course suggests five groups for these two conditions.\nPeople. Who treats high blood pressure and diabetes here? On which days? What happens when that person is away? Have staff been trained on the national protocol?\nEquipment. Is there a blood pressure machine that works, with cuffs in more than one size? A cuff that is too small reads too high on a large arm. Is there a blood sugar meter, with strips that have not expired? A scale?\nMedicines. Which medicines does the national protocol name for each condition at this level of clinic? Is each one on the shelf today? How many days was each out of stock in the last three months?\nTests. Where is blood sugar confirmed? Which laboratory tests does the protocol ask for, where are they done, and who pays? In Ghana the test that confirms diabetes is not covered by the health insurance at that level of clinic, so the project pays for it.\nThe way through the clinic. Follow one person from the door. Where do they wait? How long? Where is the reading told, and who hears it? Is a date given for the next visit, and is it written down?\nTwo rules make the answers true. Ask about today, not about what is usual. And see for yourself: ask to see the machine take a reading, and go to the shelf."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "What a visit costs a family",
+"points": [
+"Free medicine does not make a free visit",
+"Time is the largest cost for people who earn by the day",
+"The census shows who has no active card"
+],
+"visual": {
+"type": "steps",
+"args": [
+"The insurance card: is it active, and what does renewing it cost? ; The journey there and back ; The hours of waiting, and the earnings lost ; Tests that insurance does not cover ; Medicine bought outside when the clinic has none ; The time of the person who comes along"
+]
+},
+"table": [
+[
+"One review visit",
+"A long morning",
+"A fixed, short session"
+],
+[
+"Hours away from work, with the journey",
+"6",
+"2"
+],
+[
+"Visits in a year",
+"12",
+"12"
+],
+[
+"Hours in a year",
+"72",
+"24"
+],
+[
+"Working days of 8 hours",
+"9",
+"3"
+]
+],
+"nar": "The medicine may be covered by insurance. The visit is still not free.\nCount what one visit costs a family.\nThe insurance card. Is it active? The census records this for each household, so the project knows how many people in care have no cover. What does it cost to renew, and where?\nThe journey, there and back.\nThe waiting. For someone who earns by the day, a morning in a queue is a morning's income.\nTests that insurance does not cover.\nMedicine bought at a private pharmacy, when the clinic has none.\nAnd the time of whoever comes along.\nLook at the table. It counts only time. A review visit that takes six hours with the journey, twelve times a year, takes seventy-two hours. That is nine working days. If the clinic keeps a fixed session and the visit takes two hours, the year's visits take three working days.\nNothing in this table is medical. Yet the difference between nine days and three may decide whether a trader or a driver stays in care.\nAsk people. A pulse survey can ask everyone in care how long the last visit took and what they paid. Set the answers beside the reasons that people give for not going.\nSome of these costs the project can reduce. Some belong to the clinic. Some can be met by the community. The Ghana plan asks congregations to help members keep their insurance active."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "How many will come, and when",
+"points": [
+"Tell the clinic the number before the census",
+"Spread the referrals, and agree the days",
+"Replace the estimate with real counts week by week"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Adults to be measured, times the share expected to be raised, times the share not yet in care, gives the people to refer. Divide by the weeks over which you spread them"
+]
+},
+"table": [
+[
+"Ghana's planning estimate",
+""
+],
+[
+"Adults aged 35 or older",
+"1,365"
+],
+[
+"Expected to be measured (95 percent)",
+"1,297"
+],
+[
+"Expected to have raised blood pressure (37 percent)",
+"480"
+],
+[
+"Of these, not yet identified (about half)",
+"240"
+],
+[
+"Spread over the first 12 weeks",
+"20 a week"
+]
+],
+"nar": "The clinic's first question will be: how many people are you sending us?\nYou can answer before the census, with an estimate. Take the adults to be measured. Multiply by the share expected to have raised blood pressure. Multiply by the share of those who are not yet in care.\nThe Ghana plan gives its own figures. About 1,365 adults aged 35 or older. About 1,297 measured. About 480 with raised blood pressure, of whom about half, 240, have not been identified before. It expects about 59 people newly found with diabetes as well. These are planning estimates. The baseline will replace them.\nThen decide when they come. If 240 people arrive in two weeks, the clinic is overwhelmed and the first visits go badly. The Ghana plan paces them. A raised reading must be confirmed on a second day before a routine referral, and the households are followed up over the first three months, about a third each month. Routine referrals are placed into appointment times agreed with the clinic.\nEmergencies and prompt referrals are never paced. They go at once.\nTwo more numbers help the clinic. The people already in care, who will now be asked to come back regularly. And the reviews: each person started on treatment returns, so the weekly number grows through the year even after the new referrals slow.\nOnce the census starts, give the clinic real counts each week from the Register."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "From the assessment to a plan",
+"visual": {
+"type": "steps",
+"args": [
+"List each gap ; Decide who can fill it: the health service, the project, or the community ; Write it into the agreement, with a name and a date ; Check again every quarter ; Assess fully every year"
+]
+},
+"table": [
+[
+"Gap found",
+"Who might fill it"
+],
+[
+"No cuff for large arms",
+"The project, from its line for clinic support"
+],
+[
+"Medicine often out of stock",
+"The health service and its supply chain. The project reports each gap"
+],
+[
+"No fixed day for referred people",
+"The clinic, with the Promoter"
+],
+[
+"The confirming test is not covered",
+"The project, for its duration. A longer answer is needed"
+],
+[
+"Lapsed insurance cards",
+"Families, with help from congregations"
+]
+],
+"nar": "An assessment that ends in a report has changed nothing. It should end in a short plan.\nList each gap. Beside each, write who can fill it.\nSome belong to the health service: staff, the supply of medicine, the protocol.\nSome the project can fill. The Budget Calculator has a line for strengthening the clinic for these two conditions. It can pay for a cuff, a meter, a short training. It should not pay for what the health service must carry in the long run, unless it is agreed who takes over.\nSome belong to the community: companions for the journey, help with insurance.\nWrite the plan into the agreement with the clinic, which you met in Module 6, with a name and a date beside each line.\nThen keep looking. The Register helps between assessments. Every report of medicine out of stock is counted. Every referral shows whether the person was seen, and how soon. A pulse survey shows how long people wait. When those figures move, go back to the clinic.\nThe Promoter (nurse supervisor) is the natural person to lead this. She belongs to the health service and works with the project. The last lesson of this module returns to the plan."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: who can fill the gap?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"16.4"
+],
+"q": "Who is best placed to fill each gap?",
+"why": "Staff, supply and the clinic's own timetable belong to the health service. A cuff, a companion and a test that the project has agreed to pay for can come from the project or the community. Write down who takes over each of these later.",
+"cats": [
+"The health service or the clinic",
+"The project or the community"
+],
+"items": [
+[
+"The medicine for high blood pressure runs out most months",
+0
+],
+[
+"Only one clinician treats these conditions, and no one covers her leave",
+0
+],
+[
+"Referred people are seen at any hour, among the child clinic",
+0
+],
+[
+"The clinic has no blood pressure cuff for large arms",
+1
+],
+[
+"People have no one to go with them on a first visit",
+1
+],
+[
+"The test that confirms diabetes is not covered, and people cannot pay",
+1
+]
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A census will measure 2,000 adults. The project expects 35 percent to have raised blood pressure, and half of those not to be in care. It will spread their referrals over 14 weeks. How many people are there to refer, and how many each week?",
+"why": "2,000 x 0.35 = 700 with raised blood pressure. Half of 700 is 350. 350 / 14 = 25 a week.",
+"fields": [
+{
+"label": "People to refer",
+"ans": 350.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "New people each week",
+"ans": 25.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A review visit takes 5 hours with the journey. A person has 12 visits a year. How many working days of 8 hours is that, to one decimal place?",
+"why": "5 x 12 = 60 hours. 60 / 8 = 7.5 working days.",
+"fields": [
+{
+"label": "Working days in a year",
+"ans": 7.5,
+"tol": 0.1,
+"unit": "days"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "An assessment has found these gaps. Sort each by who is best placed to fill it."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: read an assessment",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which finding most threatens the people who will be started on treatment?",
+"why": "A person started on treatment who finds no medicine one month in three will stop. Take this to the people in charge of supply before the first referral.",
+"opts": [
+{
+"t": "The medicine was out of stock for 31 of the last 90 days",
+"ok": true
+},
+{
+"t": "The protocol on the wall is dated 2017",
+"ok": false
+},
+{
+"t": "The bench in the waiting area is shared",
+"ok": false
+},
+{
+"t": "The nurse works on Tuesdays and Thursdays only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "The project expects to refer about 20 new people a week to this clinic. What should be agreed first?",
+"why": "One nurse on two days a week is the limit on everything else. Pace the referrals to the sessions she can give.",
+"opts": [
+{
+"t": "Which sessions the nurse will keep for referred people, and who covers when she is away",
+"ok": true
+},
+{
+"t": "A new building for the clinic, paid for by the project",
+"ok": false
+},
+{
+"t": "That Leader Neighbors will treat people at home on the other days",
+"ok": false
+},
+{
+"t": "Nothing. Twenty a week is a small number",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which gap could the project's line for clinic support reasonably fill before the census?",
+"why": "Small items of equipment and supplies. What the health service must carry in the long run needs a longer answer.",
+"opts": [
+{
+"t": "A cuff for large arms, and blood sugar strips that are in date",
+"ok": true
+},
+{
+"t": "The nurse's salary for the next ten years",
+"ok": false
+},
+{
+"t": "The district's supply of medicine",
+"ok": false
+},
+{
+"t": "The cost of every family's insurance for life",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"Clinic B, assessed in March",
+"Finding"
+],
+[
+"Staff",
+"One nurse treats these conditions, on Tuesdays and Thursdays"
+],
+[
+"Blood pressure machine",
+"Works. One cuff, standard size"
+],
+[
+"Blood sugar meter",
+"Present. Strips expired in January"
+],
+[
+"Medicines for high blood pressure",
+"In stock today. Out of stock for 31 days of the last 90"
+],
+[
+"Written protocol",
+"On the wall, dated 2017"
+],
+[
+"Way through",
+"People wait on a shared bench. Readings are called from the door"
+],
+[
+"Last visit, by pulse survey",
+"Half of those asked waited more than four hours"
+]
+],
+"nar": "Here are the findings for one clinic. Answer the questions."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the people in charge of the clinic do not want to be assessed?",
+"a": "Do not call it an assessment. Ask for help in planning: \"We expect to send you about twenty people a week. What would you need in order to receive them?\" Walk through the answer together. The same questions get asked."
+},
+{
+"q": "What if the assessment shows that the clinic cannot treat these conditions at all?",
+"a": "Do not refer people there. Ask the district which facility can, and assess that one. Count what the longer journey will cost families. If no facility within reach can treat, screening should wait: finding people who cannot be treated does harm."
+},
+{
+"q": "What if medicine runs out after people have been started?",
+"a": "The Leader Neighbor records it and the Promoter asks at the dispensary the same day or within three days, depending on the medicine. Every such report is counted. Take the count to the clinic and the district each month. Lesson 5 covers this."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A census will measure 1,500 adults. The project expects 40 percent to have raised blood pressure, and half of those not to be in care. How many people are there to refer?",
+"why": "1,500 x 0.40 = 600. Half of 600 is 300.",
+"fields": [
+{
+"label": "People to refer",
+"ans": 300.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "300 people are to be referred, spread evenly over 12 weeks. How many new people each week?",
+"why": "300 / 12 = 25 a week, on top of the clinic's usual work.",
+"fields": [
+{
+"label": "New people each week",
+"ans": 25.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A review visit takes 4 hours with the journey. A person has 6 visits a year. How many working days of 8 hours is that?",
+"why": "4 x 6 = 24 hours, which is 3 working days.",
+"fields": [
+{
+"label": "Working days in a year",
+"ans": 3.0,
+"tol": 0.1,
+"unit": "days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Why assess the clinic before the first referral?",
+"why": "If people arrive and find no nurse or no medicine, they do not go again.",
+"opts": [
+{
+"t": "A referral is a promise, and the first visits decide what the neighborhood hears",
+"ok": true
+},
+{
+"t": "The funder asks for a report with photographs",
+"ok": false
+},
+{
+"t": "So that the project can take over the clinic",
+"ok": false
+},
+{
+"t": "To find fault with the nurses before work begins",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Who should carry out the assessment?",
+"why": "The people in charge of the clinic are partners who will carry the treatment for years.",
+"opts": [
+{
+"t": "Staff of the clinic and representatives of the community, together with the project",
+"ok": true
+},
+{
+"t": "An outside inspector, without warning the clinic",
+"ok": false
+},
+{
+"t": "The Leader Neighbors, during their home visits",
+"ok": false
+},
+{
+"t": "The funder's auditor, once the project has ended",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "In the package called HEARTS, what does the letter A stand for?",
+"why": "H, healthy-lifestyle counselling. E, evidence-based protocols. A, access to medicines and technology. R, risk-based management. T, team-based care. S, systems for monitoring.",
+"opts": [
+{
+"t": "Access to essential medicines and equipment",
+"ok": true
+},
+{
+"t": "Assessment of the building's age",
+"ok": false
+},
+{
+"t": "Attendance of staff at meetings",
+"ok": false
+},
+{
+"t": "Advertising of the clinic's services",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "When checking medicines, which question gives the truest answer?",
+"why": "Ask about today, and see for yourself. Then ask about the recent past.",
+"opts": [
+{
+"t": "Is it on the shelf today, and how many days was it out of stock in the last three months?",
+"ok": true
+},
+{
+"t": "Do you usually have the medicines that people need?",
+"ok": false
+},
+{
+"t": "Would you say that supply is good here?",
+"ok": false
+},
+{
+"t": "Has the district promised to send more?",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Why look for cuffs in more than one size?",
+"why": "A wrong cuff can send a person for treatment that is not needed.",
+"opts": [
+{
+"t": "A cuff that is too small reads too high on a large arm",
+"ok": true
+},
+{
+"t": "A large cuff is more comfortable to wear",
+"ok": false
+},
+{
+"t": "Small cuffs wear out more quickly",
+"ok": false
+},
+{
+"t": "The colour of the cuff shows the reading",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "The medicine is covered by insurance. Which cost to a family remains?",
+"why": "For someone who earns by the day, time is often the largest cost.",
+"opts": [
+{
+"t": "The journey, the hours of waiting, and tests that insurance does not cover",
+"ok": true
+},
+{
+"t": "Nothing remains. A covered medicine makes the visit free",
+"ok": false
+},
+{
+"t": "Only the price of the tablets themselves",
+"ok": false
+},
+{
+"t": "Only the clinician's salary",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "How does the census help the project see who may be unable to use the clinic?",
+"why": "The Register can count the people in care who have no active cover.",
+"opts": [
+{
+"t": "It records whether each household's insurance card is active",
+"ok": true
+},
+{
+"t": "It records each family's income",
+"ok": false
+},
+{
+"t": "It records how far each person can walk",
+"ok": false
+},
+{
+"t": "It does not help with this",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which referrals are never paced or delayed?",
+"why": "A warning sign or a very high reading goes at once. Only routine referrals are spread out.",
+"opts": [
+{
+"t": "Emergency and prompt referrals",
+"ok": true
+},
+{
+"t": "Routine referrals after two raised readings",
+"ok": false
+},
+{
+"t": "Referrals of people already seen in the last 30 days",
+"ok": false
+},
+{
+"t": "All referrals are paced in the same way",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "An assessment finds five gaps. What should it end in?",
+"why": "Then check every quarter, and assess fully every year.",
+"opts": [
+{
+"t": "A short plan in the agreement, with a name and a date beside each gap",
+"ok": true
+},
+{
+"t": "A long report sent to the funder",
+"ok": false
+},
+{
+"t": "A complaint to the district about the clinic",
+"ok": false
+},
+{
+"t": "A decision to stop the project",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "The project could pay for a nurse's salary to fill a gap. What does this lesson advise?",
+"why": "Small equipment and supplies are easy to give. Running costs need an owner before the project ends.",
+"opts": [
+{
+"t": "Agree first who will take the cost over, since the health service must carry it in the long run",
+"ok": true
+},
+{
+"t": "Pay it, and say nothing about what happens later",
+"ok": false
+},
+{
+"t": "Never spend project money inside a clinic",
+"ok": false
+},
+{
+"t": "Ask the families to pay the nurse",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "No facility within reach can treat these conditions. What follows?",
+"why": "Ask the district which facility can treat, assess it, and count the cost of the journey.",
+"opts": [
+{
+"t": "Screening should wait until treatment is available, since finding people who cannot be treated does harm",
+"ok": true
+},
+{
+"t": "Screen anyway, and tell people to pray",
+"ok": false
+},
+{
+"t": "Let Leader Neighbors start treatment at home",
+"ok": false
+},
+{
+"t": "Refer everyone to a private pharmacy",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 16 has the five groups of the assessment with their questions, the costs of a visit to a family, and the calculation of how many people to expect.\nIn the next lesson you will follow a referral from the home to the clinic and back."
+}
+],
+"module": 16,
+"title": "Assessing the local clinic and what care costs a family",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1644
+}

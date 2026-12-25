@@ -1132,7 +1132,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1644,
+"audio": [],
+"bankModule": 16
 },
 {
 "id": "m16-l4",
@@ -2436,5 +2440,5 @@
 ]
 }
 },
-"version": "16a142dcd6"
+"version": "85549ad011"
 }

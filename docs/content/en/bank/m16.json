@@ -817,5 +817,409 @@
 "M",
 "N"
 ]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A census will measure 1,500 adults. The project expects 40 percent to have raised blood pressure, and half of those not to be in care. How many people are there to refer?",
+"why": "1,500 x 0.40 = 600. Half of 600 is 300.",
+"fields": [
+{
+"label": "People to refer",
+"ans": 300.0,
+"tol": 0.5,
+"unit": "people"
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "300 people are to be referred, spread evenly over 12 weeks. How many new people each week?",
+"why": "300 / 12 = 25 a week, on top of the clinic's usual work.",
+"fields": [
+{
+"label": "New people each week",
+"ans": 25.0,
+"tol": 0.5,
+"unit": "people"
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "A review visit takes 4 hours with the journey. A person has 6 visits a year. How many working days of 8 hours is that?",
+"why": "4 x 6 = 24 hours, which is 3 working days.",
+"fields": [
+{
+"label": "Working days in a year",
+"ans": 3.0,
+"tol": 0.1,
+"unit": "days"
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Why assess the clinic before the first referral?",
+"why": "If people arrive and find no nurse or no medicine, they do not go again.",
+"opts": [
+{
+"t": "A referral is a promise, and the first visits decide what the neighborhood hears",
+"ok": true
+},
+{
+"t": "The funder asks for a report with photographs",
+"ok": false
+},
+{
+"t": "So that the project can take over the clinic",
+"ok": false
+},
+{
+"t": "To find fault with the nurses before work begins",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Who should carry out the assessment?",
+"why": "The people in charge of the clinic are partners who will carry the treatment for years.",
+"opts": [
+{
+"t": "Staff of the clinic and representatives of the community, together with the project",
+"ok": true
+},
+{
+"t": "An outside inspector, without warning the clinic",
+"ok": false
+},
+{
+"t": "The Leader Neighbors, during their home visits",
+"ok": false
+},
+{
+"t": "The funder's auditor, once the project has ended",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "In the package called HEARTS, what does the letter A stand for?",
+"why": "H, healthy-lifestyle counselling. E, evidence-based protocols. A, access to medicines and technology. R, risk-based management. T, team-based care. S, systems for monitoring.",
+"opts": [
+{
+"t": "Access to essential medicines and equipment",
+"ok": true
+},
+{
+"t": "Assessment of the building's age",
+"ok": false
+},
+{
+"t": "Attendance of staff at meetings",
+"ok": false
+},
+{
+"t": "Advertising of the clinic's services",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "When checking medicines, which question gives the truest answer?",
+"why": "Ask about today, and see for yourself. Then ask about the recent past.",
+"opts": [
+{
+"t": "Is it on the shelf today, and how many days was it out of stock in the last three months?",
+"ok": true
+},
+{
+"t": "Do you usually have the medicines that people need?",
+"ok": false
+},
+{
+"t": "Would you say that supply is good here?",
+"ok": false
+},
+{
+"t": "Has the district promised to send more?",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Why look for cuffs in more than one size?",
+"why": "A wrong cuff can send a person for treatment that is not needed.",
+"opts": [
+{
+"t": "A cuff that is too small reads too high on a large arm",
+"ok": true
+},
+{
+"t": "A large cuff is more comfortable to wear",
+"ok": false
+},
+{
+"t": "Small cuffs wear out more quickly",
+"ok": false
+},
+{
+"t": "The colour of the cuff shows the reading",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "The medicine is covered by insurance. Which cost to a family remains?",
+"why": "For someone who earns by the day, time is often the largest cost.",
+"opts": [
+{
+"t": "The journey, the hours of waiting, and tests that insurance does not cover",
+"ok": true
+},
+{
+"t": "Nothing remains. A covered medicine makes the visit free",
+"ok": false
+},
+{
+"t": "Only the price of the tablets themselves",
+"ok": false
+},
+{
+"t": "Only the clinician's salary",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "How does the census help the project see who may be unable to use the clinic?",
+"why": "The Register can count the people in care who have no active cover.",
+"opts": [
+{
+"t": "It records whether each household's insurance card is active",
+"ok": true
+},
+{
+"t": "It records each family's income",
+"ok": false
+},
+{
+"t": "It records how far each person can walk",
+"ok": false
+},
+{
+"t": "It does not help with this",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which referrals are never paced or delayed?",
+"why": "A warning sign or a very high reading goes at once. Only routine referrals are spread out.",
+"opts": [
+{
+"t": "Emergency and prompt referrals",
+"ok": true
+},
+{
+"t": "Routine referrals after two raised readings",
+"ok": false
+},
+{
+"t": "Referrals of people already seen in the last 30 days",
+"ok": false
+},
+{
+"t": "All referrals are paced in the same way",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "An assessment finds five gaps. What should it end in?",
+"why": "Then check every quarter, and assess fully every year.",
+"opts": [
+{
+"t": "A short plan in the agreement, with a name and a date beside each gap",
+"ok": true
+},
+{
+"t": "A long report sent to the funder",
+"ok": false
+},
+{
+"t": "A complaint to the district about the clinic",
+"ok": false
+},
+{
+"t": "A decision to stop the project",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "The project could pay for a nurse's salary to fill a gap. What does this lesson advise?",
+"why": "Small equipment and supplies are easy to give. Running costs need an owner before the project ends.",
+"opts": [
+{
+"t": "Agree first who will take the cost over, since the health service must carry it in the long run",
+"ok": true
+},
+{
+"t": "Pay it, and say nothing about what happens later",
+"ok": false
+},
+{
+"t": "Never spend project money inside a clinic",
+"ok": false
+},
+{
+"t": "Ask the families to pay the nurse",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "No facility within reach can treat these conditions. What follows?",
+"why": "Ask the district which facility can treat, assess it, and count the cost of the journey.",
+"opts": [
+{
+"t": "Screening should wait until treatment is available, since finding people who cannot be treated does harm",
+"ok": true
+},
+{
+"t": "Screen anyway, and tell people to pray",
+"ok": false
+},
+{
+"t": "Let Leader Neighbors start treatment at home",
+"ok": false
+},
+{
+"t": "Refer everyone to a private pharmacy",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
 }
 ]
