@@ -89,11 +89,11 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 |---|---|---|---|---|
 | m07-l1 | Mapping the project area | M N | checked | none |
 | m07-l2 | Numbering households | M N | checked | none |
-| m07-l3 | The census: scope, measurements and the interview | M N | not started | none |
-| m07-l4 | The census in the CMD Register, checks and updates | M N | not started | none |
-| m07-c1 | The census and your list of households | T L | not started | none |
-| m07-c2 | Your Neighbor Group on the map, and a new household | L | not started | none |
-| m07-c3 | Your Care Group area, and confirming new households | T | not started | none |
+| m07-l3 | The census: scope, measurements and the interview | M N | checked | none |
+| m07-l4 | The census in the CMD Register, checks and updates | M N | checked | none |
+| m07-c1 | The census and your list of households | T L | checked | none |
+| m07-c2 | Your Neighbor Group on the map, and a new household | L | checked | none |
+| m07-c3 | Your Care Group area, and confirming new households | T | checked | none |
 
 ### Module 8: Baseline (Level 2)
 

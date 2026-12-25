@@ -218,7 +218,7 @@ MCQ[1.8]: Why can the CBIO method be used for high blood pressure and diabetes?
 ! The method follows the epidemiological and community priorities. When they change, the program's work changes.
 
 MCQ[1.8]: Why is home-to-home work well suited to high blood pressure?
-+ Most people with high blood pressure feel well and do not know they have it, so they do not come to a clinic by themselves
++ People with high blood pressure usually feel well, and many do not know they have it, so they do not come to a clinic by themselves
 - Blood pressure can only be measured correctly in a person's own home
 - Clinics are not allowed to treat high blood pressure
 - High blood pressure spreads from one household member to another

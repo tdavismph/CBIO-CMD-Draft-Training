@@ -1,0 +1,181 @@
+comps: 7.1, 7.9
+source: CBIO+ CMD Register Training, lessons 2.10 "The map" (the outline of the Neighbor Group; orange and green squares; opening a household from the map; the words the census team wrote) and 2.11 "Adding a new household" (Add a household; the place decides the group; the household waits for the Trainer).
+source: CMD Register, build 0.64 (README): a Leader Neighbor's map shows her own households, colored by how often they are visited, and never by condition.
+source: Lessons m07-l1 and m07-l4 of this course.
+unverified: The advice on when a newcomer is added (when the family has come to live in the group, not when it is visiting) was written for this lesson. The Ghana documents do not set a waiting time. For review.
+unverified: The advice not to let neighbors look at the map on the tablet was written for this lesson.
+unverified: The three "what if" answers were written for this lesson.
+
+== intro | Welcome
+V: icon | guide
+C: Your map, and a new household.
+N: Hello again. I am your guide.
+Last time, you learned about the census and your list of households.
+Today you will learn two things. How to read the map of your Neighbor Group in the tablet. And how to add a household that is new.
+This lesson is for Leader Neighbors (Care Group Volunteers).
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: A new family moves in.
+N: First, try a question. It is fine to get it wrong.
+A new family has come to live in a room in your Neighbor Group. They were not here at the census. What do you do? Tap one answer.
+The first answer is: nothing, because they are not on the list. The second answer is: add them in the tablet, so that they are counted too.
+MCQ[7.9]: A new family has come to live in your Neighbor Group. What do you do?
++ {houses} Add them in the tablet, so that they are counted too
+- {cross} Nothing, because they are not on the list
+! Add them. Everyone who lives in your group counts. The list must grow when a family comes.
+
+== teach | Your map
+V: scene | map
+C: The line shows your group.
+N: Touch the tab called Map.
+You see a map of streets and buildings. Around some of them is a line. The line shows your Neighbor Group. The homes inside the line are yours.
+Each small square is one of your households.
+You can make the map bigger with the plus button. You can make it smaller with the minus button. You can move it with your finger.
+When the map is bigger, you see the names of streets. You see letters for places everyone knows. M is a mosque. C is a church. S is a school.
+
+== teach | Orange and green
+V: icon | calendar ; house
+C: Orange: every month. Green: about three times a year.
+N: The squares have two colors.
+An orange square is a household you visit every month.
+A green square is a household you visit for screening, about three times a year. Screening means checking the blood pressure of people who feel well.
+The color tells you how often you visit. That is all it tells.
+The map does not show who has high blood pressure. It does not show who has diabetes. This is on purpose, to keep each family's health private.
+Even so, keep your map to yourself. Do not let neighbors look at it over your shoulder.
+
+== practice | Check what you heard
+V: icon | question
+C: What does orange mean?
+N: Here is a question.
+On your map, one square is orange. What does that mean? Tap one answer.
+The first answer is: you visit that household every month. The second answer is: someone there is very sick. The third answer is: the family said no.
+MCQ[7.1]: On your map, a square is orange. What does that mean?
++ {calendar} You visit that household every month
+- {warning} Someone there is very sick
+- {cross} The family said no
+! Orange means a visit every month. Green means a visit about three times a year. The color does not show who is sick.
+
+== teach | From the map to the door
+V: icon | house ; road
+C: Touch a square. Open the household.
+N: Touch any square on the map. A card comes up under the map.
+Touch Open the household.
+Now you see that household's page. It has a small map of the house. It has the words the census team wrote to help find the door. For example: yellow house beside the borehole, first door.
+If the tablet has a connection, a button can open directions to the house.
+This helps most in your first weeks, and when you visit a home you do not know well.
+If the words are wrong, or the square is in the wrong place, tell your Trainer.
+
+== teach | A new household: first steps
+V: icon | houses ; person
+C: Add a household.
+N: Now the second thing. A family may come to live in your group after the census. Here is how to add it.
+First, visit the family. Greet them. Say who you are, as you learned in the last module. Ask if they will be part of the project.
+Add a family that has come to live here. Do not add a family that is only visiting for a short time.
+Then, in the tablet, touch the tab called Households. Touch the blue button, Add a household.
+Type the name of the head of the household. Choose man or woman. Type the age.
+
+== teach | Where the home is
+V: icon | house ; check
+C: Stand at the door. Say how to find it.
+N: Next, the tablet needs to know where the home is.
+Stand at the door of the home. Touch Record the location of this house. Wait for the tablet to find the place.
+Then write how to find the door. Write it so that another person could find it. For example: room behind the tailor's shop, green door.
+Under the small map, the tablet tells you which Neighbor Group the place is in.
+If it is your group, the household will join your group.
+If the place is in another Leader Neighbor's group, the household is passed to that Leader Neighbor. That is right. Each Leader Neighbor visits the homes closest to her.
+Touch Save and add the adults. Then add the other adults who live there.
+
+== teach | It waits for your Trainer
+V: icon | group ; check
+C: Your Trainer confirms it.
+N: After you save, you see a yellow note. It says the new household is waiting for the Trainer to confirm it.
+Your Trainer looks at each new household. She checks that it is a real household, in the place shown. Then she confirms it.
+Why this second look? So that no household is added two times. And so that no household is put in the wrong group.
+You do not need to wait to be kind. You can greet the family and tell them about the Neighbor Group meeting.
+When your Trainer has confirmed the household, it is on your list like the others. You will check the blood pressure of its adults aged 35 or older at your first visit, if they agree.
+
+== practice | Check what you heard
+V: icon | question
+C: Where do you stand?
+N: Here are two questions.
+You are adding a new household. Where do you stand when you record the location? Tap one answer.
+The first answer is: at the door of the home. The second answer is: at your own home, later in the evening.
+MCQ[7.9]: Where do you stand when you record the location of a new household?
++ {house} At the door of the home
+- {sun} At your own home, later in the evening
+! Stand at the door. Then the square is in the right place, and the home goes to the right group.
+MCQ[7.9]: You have saved a new household. What happens next?
++ {group} It waits for your Trainer to confirm it
+- {cross} It is removed after one day
+! Your Trainer checks it and confirms it. Then it is on your list.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a family on your list moves away? || Tell your Trainer at your next meeting. Do not just stop visiting. The tablet has a way to record that a household has moved. You will learn it in a later lesson.
+W: What if the tablet says the new home is in another group? || Save it anyway. The household is passed to the Leader Neighbor of that group. Tell the family that another Leader Neighbor will visit them.
+W: What if you are not sure the family will stay? || Ask them kindly how long they plan to live here. If they have come to live here, add them. If they are visiting, do not add them. If you are not sure, ask your Trainer.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[7.1]: What does the line on your map show?
++ {houses} Your Neighbor Group
+- {road} The road to the clinic
+- {money} The homes that pay
+! The line goes around your Neighbor Group. The homes inside it are yours.
+
+MCQ[7.1]: What does a green square mean?
++ {calendar} A household you visit about three times a year
+- {heart} A household where everyone is healthy for certain
+- {cross} An empty house
+! Green means a screening visit about three times a year. It does not tell you who is healthy.
+
+MCQ[7.1]: Does the map show who has high blood pressure?
++ {handshake} No. It shows only how often you visit
+- {heart} Yes, in orange
+- {warning} Yes, in red
+! The map never shows who has a condition. This keeps each family's health private.
+
+MCQ[7.1]: You touch a square, then Open the household. What helps you find the door?
++ {talk} The words the census team wrote
+- {money} The price of the house
+- {cross} Nothing
+! The household page has a small map and words such as: yellow house beside the borehole, first door.
+
+MCQ[7.9]: Which button do you touch to add a new family?
++ {houses} Add a household
+- {phone} Open in a maps app
+- {cross} Not a household here
+! On the Households tab, touch the blue button, Add a household.
+
+MCQ[7.9]: What decides which Neighbor Group a new household joins?
++ {house} The place where the home stands
+- {talk} The Leader Neighbor the family likes best
+- {money} The rent the family pays
+! The tablet finds the group from the place. Each Leader Neighbor visits the homes closest to her.
+
+MCQ[7.9]: A cousin is staying with a family for two weeks. Do you add the cousin's household?
++ {cross} No. A visitor is not added
+- {houses} Yes, at once
+- {calendar} Yes, after two days
+! Add families who have come to live here. A visitor is not added.
+
+MCQ[7.9]: Who confirms a new household that you add?
++ {group} Your Trainer
+- {clinic} The clinic
+- {person} The family's landlord
+! Your Trainer checks that it is a real household in the place shown, and confirms it.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember. The line on the map is your group. Orange is every month. Green is about three times a year. The map does not show who is sick.
+And remember how to add a family. Visit them. Touch Add a household. Stand at the door. Say how to find it. Save. Your Trainer confirms it.
+You can practise this in the Register Training, in the lessons called The map and Adding a new household. Ask your Trainer to show you.

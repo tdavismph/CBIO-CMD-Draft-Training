@@ -1,0 +1,275 @@
+comps: 7.3, 7.4, 7.5, 7.6
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5 (pp. 29 to 35): the purpose of the census; "everyone counts, and everyone is counted"; the five tasks; the interview sequence; whom to interview; documents; the rule for residents; the calendar of local events; review of forms each day.
+source: Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: ask whether each member lives in the home or is visiting; return later or the next day if nobody is home.
+source: Ghana work plan of 14 December 2026 and project narrative, version 8: every household registered and every adult listed; adults aged 35 or older asked for consent, measured (blood pressure, height, waist) and asked the risk questions; children counted only; enumerators in pairs; one call-back for each adult aged 35 or older who was away; consent recorded at the census and again at the first home visit; the census reading counts as the first of the two occasions needed before a referral.
+source: CBIO+ CMD Register Training, lessons E.1 to E.4 (the pair; the eight choices under "What did you find?"; who may answer; the words read before the interview; Yes, Census only or No; the questions; the measurements; the words read after a reading; call-backs; refusals).
+source: CMD Register, build 0.64 (README): thresholds used at the census (raised at 140/90 or more; a nurse re-checks 160/100 or more; 180/110 or more, a warning sign, or a raised reading in pregnancy leads to a referral).
+source: CBIO Lecture Transcripts, Lecture 05, 34:15 (KIKOP, Kenya): families who move in and out; Henry Perry's advice to register newcomers after six months.
+source: World Health Organization, Hypertension fact sheet (25 September 2025): an estimated 44% of adults with hypertension are unaware that they have the condition.
+unverified: The statement that poor technique can change a blood pressure reading by ten points or more is general clinical teaching and is not taken from a project source. For clinical review.
+unverified: The comparison of a census that only lists people with one that also measures them was reasoned for this lesson. No source compares them. The estimate of minutes for each adult measured is the course's own and is not from the Ghana documents. For review.
+unverified: The lesson says that an adult who answers "Census only" is listed and is not measured or visited afterwards. The Register Training names the three answers and does not spell out what "Census only" does. For review against the Register.
+unverified: The six-month rule for newcomers is advice given to one project in Kenya. The manual says each project sets its own rule from how much people move.
+unverified: The age of 35 is Ghana's choice. The lesson says other projects may choose another age, which is the course's own statement.
+unverified: The scenario on choosing a scope is invented.
+unverified: Clinical content (measurement technique, thresholds, words said after a reading) follows the Register and the Ghana narrative and has not had clinical review.
+
+== intro | Welcome and recap
+V: icon | guide
+* The map is drawn and each household can be found
+* This lesson: the census itself
+* Its scope, its questions, its measurements and the interview
+* What to do when things do not go to plan
+N: The area has a boundary and a map, and each household can be given a number and a place. Now the team goes to every door.
+A census is a visit to every household to record who lives there. The manual gives its purpose. The census enrolls a defined population. It gives the program a full list of the people it serves. From that list come the totals against which everything else is measured.
+In a project on high blood pressure and diabetes, the census can do a second job at the same visit. It can measure. In the Ghana project, every adult aged 35 or older who agrees has blood pressure, height and waist measured at the door. So on the day the census ends, the project knows how many adults it serves, and it also has a first reading for most of them.
+In this lesson you will learn how the scope of a census is chosen, what is asked, what is measured, how the interview runs, and what to do when the door does not open.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project will work on high blood pressure in adults. To save time, the coordinator proposes that the census pairs go only to the houses where the neighbors or the clinic say someone has high blood pressure.
+What is wrong with this?
+MCQ[7.3]: A project on high blood pressure proposes to visit only the houses where someone is known to have it. What is wrong?
++ Many people with high blood pressure do not know they have it, so the people the project most needs to find are in the houses it would skip
+- Nothing. It saves time and reaches the people who need care
+- It is wrong only because the clinic's list may be out of date
+- The neighbors might be offended
+! High blood pressure usually has no symptoms. The World Health Organization estimates that 44 of every 100 adults who have it do not know. A census that goes only to known cases finds nobody new, and it gives no total to measure against. Everyone counts, and everyone is counted.
+
+== teach | The census in five tasks
+V: steps | Plan the work ; Train the teams and their supervisors ; Map the area and number the households ; Gather the information, door by door ; Add up the results
+* The first three are done before any interview
+* This lesson covers the fourth
+* The next lesson covers recording, checking and adding up
+N: The manual divides the census into five tasks.
+One. Plan the work: who will do it, when, at what time of day, and with what forms or tablets.
+Two. Train the teams and their supervisors.
+Three. Map the area and number the households. You have done this in the last two lessons.
+Four. Gather the information, door by door.
+Five. Add up the results, so that the figures can be used.
+Before any of this, the manual asks for meetings with the community's leaders, so that families know the teams are coming and why. In Ghana these meetings are held in the weeks before the census, with church and mosque leaders, the assembly member and the chief.
+Who does the census? Projects differ. In some, the volunteers and their supervisors do it, and get to know their households as they go. In Ghana, paid survey workers called enumerators do it, in six pairs, under a Survey supervisor. The reason is the measuring. A census that measures every adult needs people who are trained and checked in taking blood pressure, and it has to be finished in a few weeks. The Leader Neighbors (Care Group Volunteers) are elected only after the census, from the Neighbor Groups that the census makes possible.
+
+== teach | Setting the scope
+V: compare | List only: Every household visited; Every person listed; A short interview; Tells you how many adults you serve || List and measure: Every household visited; Every person listed; Adults of the chosen age measured; Tells you also how many have a raised reading, and who
+* Both go to every door
+* They differ in what is done at the door
+* The choice belongs to each project
+N: How much should the census do? The choice belongs to each project. Three questions settle it.
+First, who is listed? Ghana lists every adult who lives in the household, with name, age and sex. Children under 18 are counted and not listed by name. A project that also works with children would list them.
+Second, who is asked the health questions and measured? Ghana chose adults aged 35 or older. Below that age, high blood pressure and diabetes are less common, and measuring every adult would take longer for fewer cases found. Another project may choose 30, or 40, or all adults. Follow your country's guidelines.
+Third, what is measured at the census, and what is left for later? Ghana measures blood pressure, height and waist. It does not test blood sugar at the census. A blood test needs a nurse, supplies and safe disposal of sharps. The census asks the questions that show who is at higher risk of diabetes, and the nurses test those people later.
+Measuring at the census costs time. Allow about ten to fifteen minutes for each adult measured, on top of the listing. It buys three things. The project has its baseline on the day the census ends. Adults with a very high reading are found weeks or months before the first home visit. And the census reading counts as the first of the two occasions needed before a person is referred, so the first home visit can be the second.
+A project with few trained people may choose to list only, and to measure at the first round of home visits. That is a sound choice too. What no project may do is skip the door.
+
+== teach | What is asked
+V: icon | register ; family
+* The place, the household, and every adult who lives there
+* For adults of the chosen age: what a health worker has already told them
+* A phone number, only if the person agrees
+N: What does the census ask? Here is the Ghana form, as the CMD Register shows it.
+First, the place. The location is recorded at the door, with a description in words.
+Then the household. The name of its head. Every adult who lives there, with name, age and sex, and whether each is at home now or out. Whether the household's health insurance card is active. And the number of children under 18.
+Adults who are out are listed too. The person who answers gives their names and ages, and they are marked as out.
+Then, for each adult aged 35 or older who is at home and agrees, a short set of questions. Has a health worker ever told you that you have high blood pressure? If yes, are you taking medicine for it now? Have you been told you have diabetes? Have you had a stroke, or a heart attack? Does a parent, brother or sister have diabetes? Has anyone ever said your sugar was high? A woman under 50 is asked whether she is pregnant, because a raised reading in pregnancy is handled differently.
+An adult who agrees to take part is also asked for a phone number, whether the project may send messages, and whether those messages may mention blood pressure or sugar. Many phones are shared by a family, so each person answers this for themselves.
+Notice what the questions do. They separate three groups: people already in care, people who were told once and are not treated, and people who have never been told. The readings then show a fourth group: people with a raised reading who did not know. Module 8 turns these groups into the project's baseline.
+Keep the form short. Every question that is added is asked more than a thousand times.
+
+== teach | What is measured
+V: steps | Seat the person and let them rest for five minutes ; Back supported, feet flat, legs not crossed, bare arm at heart level ; No talking during the reading ; Two readings, one to two minutes apart ; Then height and waist
+* The method is the same at every door
+* The tablet averages the readings
+* A woman's waist is measured by a woman
+N: Three things are measured: blood pressure, height and waist.
+Blood pressure is the one that most depends on method. A reading taken on a person who has just climbed the stairs, or who is talking, or whose arm hangs down, can be wrong by ten points or more. That is enough to put a healthy person on a list, or to miss a person who needs care.
+So the method is the same at every door. The person sits and rests for five minutes. The back is supported, the feet are flat on the floor, and the legs are not crossed. The cuff goes on a bare arm, held at the level of the heart. Nobody talks during the reading. Two readings are taken, one to two minutes apart. If the two differ by a lot, a third is taken. The Register works out the average.
+The five minutes of rest are not lost. The pair asks the questions about the household first, while the person sits.
+Height is measured once, at the census, with a portable measure. Waist is measured with a tape. Height and waist are used later in the diabetes risk score.
+Measure with respect. Ask before touching. Measure the waist in private where possible. A woman's waist should be measured by a woman. The Ghana pairs are formed with this in mind.
+The device matters as well. Use an automated monitor that has been validated, which means tested against a standard and shown to be accurate. Use the right size of cuff. Module 10 covers equipment.
+
+== teach | Dates, ages, and who is a resident
+V: icon | calendar ; family
+* Age decides who is measured, so take care with it
+* Ask for a card. If there is none, use a calendar of local events
+* Decide beforehand who counts as a resident
+N: Two questions need special care.
+The first is age. In Ghana a person of 35 is measured and a person of 34 is not. A wrong age puts a person in the wrong group.
+The manual says to ask for documents that identify each person, and to check ages and names against them. In Ghana a health insurance card or a national identity card shows the date of birth. If there is no document and the person is unsure, the manual describes a calendar of local events. This is a list of events that everyone remembers, with their years: an election, a flood, the year a market burned. The enumerator asks, "Were you born before or after that?", and narrows the age down.
+When doubt remains about whether a person is 35, measure. A reading on a person of 33 does no harm. A missed reading on a person of 36 may.
+The second is who counts as a resident. The manual says each project decides, and applies its rule the same way everywhere. The trainer's guide says to ask whether each person lives in the home or is visiting.
+A workable rule: a resident is a person who usually sleeps in this household. A visitor is not listed. A person who works away and comes home each month is listed, and marked as out if absent. A house help who lives in is a resident of this household. One who goes home each night is a resident of her own.
+A city adds one more question. Tenants move often. The Kenya team asked Dr. Perry what to do about families who move in and out, and his advice was to register newcomers after six months. Your project may set another period. Module 13 covers moves after the census.
+
+== teach | The interview, step by step
+V: steps | Record the place, and what you found at the door ; Greet, and read the words on the page ; Ask whether the household agrees ; List the household ; Ask each adult aged 35 or older whether they will take part ; Ask the questions and measure ; Read the words about the result ; Check, thank, and save
+* Only an adult who lives there answers for the household
+* Agreement comes before any question, and each adult decides for themselves
+* The words about a result are read as written
+N: Here is the interview in eight steps, as a Ghana pair does it. One person asks and measures. The other types.
+One. Before knocking, record the location and describe the place. Then record what you found at the door.
+Two. Greet the family and introduce yourselves. The Register shows the words to say. They explain who the pair works with, what will be asked and measured, and that the family may say no. Read them as they are written. Every household then hears the same thing.
+Three. Ask whether the household agrees. Only an adult aged 18 or older who lives there can answer for the household. A visitor cannot. A child is never asked.
+Four. List the household: its head, every adult who lives there, the insurance card, and the number of children.
+Five. Ask each adult aged 35 or older, "Would you agree to take part?" There are three answers. Yes. Census only, which means the person is listed and is not measured. Or No. One person's answer does not bind another. A husband cannot agree or refuse for his wife.
+Six. Ask the questions and take the measurements.
+Seven. Tell the person the result. The Register shows the average and the words to say. Read them as written.
+Eight. Check the page before you leave, thank the family, and save. Say what happens next: that volunteers from the community will be chosen and will visit.
+Agreement is recorded at the census and asked again at the first home visit. A person may change the answer at any time.
+
+== teach | After a raised reading
+V: icon | heart ; warning
+* The enumerator reads the words on the tablet and adds nothing
+* One raised reading is not a diagnosis
+* A very high reading, a warning sign, or a raised reading in pregnancy leads to a referral
+N: Most census questions are easy. The hard moment comes when a reading is raised and the person asks, "Am I sick?"
+An enumerator is not a nurse. She must not say "you have high blood pressure". One raised reading is not a diagnosis. She must not say "it is nothing" either. So the Register gives her the words, and she reads them as written. She never adds advice of her own.
+What the words say depends on the reading. These are the Ghana project's rules. They follow the Register, and they are marked for clinical review.
+A reading of 140 over 90 or more is raised. If it is raised and below 160 over 100, the person is told that a volunteer from the project will visit in the coming months to check it again.
+At 160 over 100 or more, the person is told that a nurse from the project will come to check it again. The Promoter (nurse supervisor) does this.
+At 180 over 110 or more, or when the person has a warning sign such as chest pain, weakness on one side or trouble speaking, or when a pregnant woman has a raised reading, the Register makes a referral and tells the pair what to do. The pair does not leave such a person without telling the supervisor.
+The same care applies to a normal reading. The person is told it is normal today, and that a volunteer will check again later in the year.
+One more point. The census creates a duty. A project that measures a thousand people and finds two hundred raised readings must be ready to follow them up. Do not measure at the census unless the nurses, the volunteers and the clinic will be in place within weeks. Module 16 covers the agreement with the clinic.
+
+== teach | When things do not go to plan
+V: icon | warning ; house
+* Every door is recorded, with what was found
+* An adult aged 35 or older who is out gets one more visit
+* A refusal is respected and recorded
+N: No census goes entirely to plan. The Register lists what a pair may find at a door, and each has an answer.
+Nobody is home. Record it, with the best time to come back. Ask a neighbor when the family is usually there. The house goes to the pair's Call-backs list.
+Only children are home. Do not ask a child the questions, and do not go inside. Ask when an adult will return, and record the house for a call-back.
+An adult is home and cannot talk now, or the only adult at home is too ill to answer. Agree a time and come back.
+The family refuses. Taking part is the family's choice. Thank them and leave. The refusal is recorded, so that the house is not counted as missed. It needs no second visit. Tell the supervisor, who may ask a community leader to explain the project. Nobody is pressed.
+The building is vacant, or is not a home. Record that too.
+The interview is done, and one adult aged 35 or older is out. Complete the household for those at home. Record the best time to come back. The household is saved, and it also goes to the Call-backs list for one more visit to measure the person who was out.
+Plan for call-backs. In a city, many adults leave before seven in the morning and return after dark. Men of working age are the people most often missed, and they are the people least likely to have had their blood pressure checked. A census that works only from nine to three will measure the old and miss the working. Ghana's pairs work in shifts of three hours, and some shifts are in the evening and at weekends.
+
+== practice | Practice: which scope?
+V: icon | scale
+N: Read the case and choose a scope for the census. There is room for judgment. The feedback explains the reasoning.
+SCEN[7.3]: Three hundred and fifty households, and four nurses' days
+# start: You coordinate a small project on high blood pressure in a district town. There are 350 households. You have ten volunteers, who have not yet been trained to measure blood pressure. The health center can lend a nurse for four days. Home visits will start in two months. :: District health officer :: "Tell me how you will do the census, and when I will have the first figures."
+> List every household and adult now, with the volunteers; measure at the first round of home visits, after the volunteers are trained and checked -> listonly
+> Have the untrained volunteers measure blood pressure at the census anyway, to get the figures sooner -> untrained
+> Ask the nurse to measure everyone at the health center on her four days, and skip the door-to-door visits -> center
+# listonly (good): A sound choice for this project :: The census gives the list and the totals within weeks. The baseline readings come two months later, taken by people who have been trained and checked. Tell the district officer both dates. A project with paid enumerators and a longer preparation, like Ghana's, can measure at the census itself.
+# untrained (bad): Figures nobody can trust :: Readings taken without training are often wrong by ten points or more. Healthy people are told their reading is raised. People who need care are missed. The baseline cannot be compared with anything later.
+# center (bad): The people who come are not the population :: People who feel unwell, and people with time to spare, will come. Working adults will not. You will have readings and no denominator, which is the total number of people against which the readings are compared. A census goes to every door.
+
+== practice | Practice: the interview and its problems
+V: icon | question
+N: Put the steps of the interview in order. Then match each problem to what the pair should do.
+ORDER[7.5]: Put the steps of the census interview in order.
+1. Record the place and what you found at the door
+2. Greet the family and read the words on the page
+3. Ask whether the household agrees
+4. List the household and its adults
+5. Ask each adult aged 35 or older whether they will take part
+6. Ask the questions and measure
+7. Read the words about the result
+8. Check the page, thank the family and save
+! Agreement comes before any question, and each adult decides for themselves. The person rests while the household is listed, so the reading is taken after five minutes of sitting.
+MATCH[7.6]: Match each problem to what the pair should do.
+Nobody is home => Record it with the best time to come back
+Only a ten-year-old is at home => Do not ask the child; come back when an adult is there
+A man of 58 is at work => Complete the household for those at home, and return once to measure him
+A cousin is staying for two weeks => Apply the rule for residents. A visitor is not listed
+A woman is not sure whether she is 34 or 36 => Ask for a card; if doubt remains, measure
+The family says no => Thank them, record a refusal and tell the supervisor
+! Each problem has a set answer. Pairs that learn these before the census lose less time and make fewer mistakes at the door.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three more situations from the field.
+W: What if a husband says his wife does not need to be measured? || Each adult answers for themselves. Ask her, politely and in his presence if need be. If she says no, record No. If he will not let her answer, do not argue at the door. Record what happened and tell the supervisor.
+W: What if a neighbor offers to answer for an absent family? || Do not fill in the form from a neighbor's account. Ask the neighbor only when the family is usually at home, and record a call-back.
+W: What if a person asks the enumerator what medicine to take? || The enumerator gives no advice. She reads the words on the page, says that a volunteer or a nurse will come, and for a person who is already in care says to keep going to the clinic.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+BLANK[7.3]: Complete the manual's phrase about the census.
+? Everyone counts, and everyone is ___. = counted
+! The census goes to every household, so that the program knows the whole population it serves.
+
+MCQ[7.3]: Why does a project on high blood pressure go to every door, and not only to the homes of people known to have it?
++ Many people with high blood pressure have never been told, and the census must also give the total to measure against
+- Because the funder pays for each door
+- Because known cases are already cured
+- Because the clinic's records are secret
+! The people the project most needs to find are those who do not know.
+
+MCQ[7.3]: In the Ghana census, which adults are measured?
++ Adults aged 35 or older who agree
+- Every person in the household, including children
+- Only adults who say they feel unwell
+- Only adults already told that they have high blood pressure
+! Every adult is listed. Adults aged 35 or older who agree are asked the health questions and measured. Children are counted only. Another project may choose another age.
+
+MCQ[7.4]: Which of these is NOT done at the Ghana census?
++ A finger-prick test of blood sugar
+- Two blood pressure readings
+- Height and waist
+- Questions about what a health worker has already told the person
+! Blood is handled by the nurses, later. The census asks the questions that show who is at higher risk of diabetes.
+
+MCQ[7.4]: Why are adults who are out still listed at the census?
++ So that the total is complete and the pair knows whom to come back for
+- So that they can be fined for being absent
+- Because the tablet will not save a household with one adult
+- They are not listed
+! The person who answers gives their names and ages, and they are marked as out.
+
+MCQ[7.4]: How should a person sit for a blood pressure reading?
++ Rested for five minutes, back supported, feet flat, legs not crossed, arm at heart level, not talking
+- Standing, straight after walking to the door
+- Lying down with the arm above the head
+- Any way that is comfortable, while answering the questions
+! Method changes the number. The same method is used at every door.
+
+MCQ[7.5]: Who may answer the census questions for a household?
++ An adult aged 18 or older who lives there
+- The oldest child at home
+- A neighbor who knows the family well
+- Any visitor who is present
+! A child is never asked, and a visitor or neighbor cannot answer for the household.
+
+MCQ[7.5]: An enumerator finds a reading of 150 over 94 in a woman who feels well and has never been told she has high blood pressure. What does the enumerator do?
++ Reads the words the Register shows, and adds no advice of her own
+- Tells her she has high blood pressure and should buy medicine
+- Tells her it is nothing to worry about
+- Says nothing about the reading
+! One raised reading is not a diagnosis. She is told that someone from the project will come to check it again.
+
+MCQ[7.5]: A man agrees to the census for his household. Does that mean his wife, aged 40, will be measured?
++ No. She is asked herself, and may say Yes, Census only or No
+- Yes. The head of the household decides for everyone
+- Yes, unless she is pregnant
+- No. Women are not measured at the census
+! Each adult answers for themselves.
+
+MCQ[7.6]: The interview is complete, and a man of 58 who lives in the household is at work. What happens?
++ The household is saved for those at home, and the pair returns once to measure him
+- The whole household is done again from the start
+- He is removed from the list
+- His wife's reading is recorded for him
+! One call-back is made for each adult aged 35 or older who was away.
+
+BLANK[7.6]: A family refuses the census. Why is the refusal recorded?
+? So that the house is not counted as ___. = missed
+! A refusal needs no second visit. The pair thanks the family and tells the supervisor.
+
+MCQ[7.6]: Why should some census shifts be in the evening or at the weekend?
++ Working adults are out during the day, and they are the people least likely to have been measured before
+- Blood pressure is more accurate at night
+- Enumerators are paid more in the evening
+- Families refuse less often after dark
+! A census that works only in the middle of the day measures the old and misses the working.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 7 has the three questions that set the scope, the eight steps of the interview, the way to seat a person for a reading, and the table of problems at the door. The materials for this module include a role play of a census interview for your team.
+In the next lesson you will see how the census is recorded and checked in the CMD Register, how the households are divided into groups, and how the census is kept up to date.

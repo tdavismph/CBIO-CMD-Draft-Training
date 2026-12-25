@@ -1,0 +1,277 @@
+comps: 7.7, 7.8, 7.9
+source: CBIO+ CMD Register Training, lessons E.1 to E.5 (the Enumerator's pages), S.4 (the boundary), 5.3 (the census while it is under way: households completed, adults listed, share of adults aged 35 or older measured, call-backs waiting; the table by pair; locations within 15 metres; readings ending in 0), 5.5 to 5.8 (Neighbor Groups, Care Group areas, the Leader Neighbor chosen by each group, households waiting to be placed, the list of changes made), 2.11 and 3.2 (adding and confirming a new household).
+source: CMD Register, build 0.64 (README): works without a connection; example data.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5 (pp. 30 to 36): the census team and its roles; the planning table; training topics; review of all forms by the supervisor each day; tabulation in teams; the yearly roll call.
+source: Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: one supervisor for every two teams; returning the information to the community.
+source: Ghana work plan of 14 December 2026: twelve enumerators in six pairs, paid for each shift of three hours; self-paced lessons in the Register Training, then two days of training in person; the census from mid-March to mid-April 2027; one Survey supervisor.
+source: CBIO+ Project Budget Calculator, Cardiometabolic tab: census enumeration planned at 10 households for each person-day.
+source: CBIO Lecture Transcripts, Lecture 05, 34:15 (KIKOP, Kenya): families who move in and out; newcomers registered after six months.
+unverified: The planning rule (households, divided by pairs times households a day for each pair, gives working days; then add days for call-backs) and the pace of 8 households a day for each pair were chosen for this lesson. The Ghana documents give the number of pairs and the dates and do not state a pace. The Budget Calculator's figure of 10 households for each person-day comes from censuses that do not measure. Test the pace in a few households first. For review.
+unverified: The share of days to add for call-backs (about one day in five) was chosen for the exercise. No source gives a figure.
+unverified: The Ghana plan has one Survey supervisor for six pairs, with the Register's reports for each pair. The manual advises one supervisor for every two teams. The lesson reports both.
+unverified: The advice to visit a few households again as a check, and to re-measure a few adults, is drawn from the manual's general guidance on spot checks. The Ghana documents do not describe it for the census.
+unverified: How often to go round every household again has not been decided for this course. In the CMD Register every household is visited at least about three times a year, and the lesson says that these visits keep the list current. Whether a separate sweep for missed households is also needed is for review.
+unverified: The names of buttons and tabs are taken from the Register Training for build 0.64. The Register changes often, and names may differ.
+
+== intro | Welcome and recap
+V: icon | guide
+* Last lesson: scope, questions, measurements and the interview
+* This lesson: the census on a tablet, planning, checking, and what follows
+* From the census to Neighbor Groups and Care Groups
+* Keeping the census up to date
+N: In the last lesson you learned how the scope of a census is set, what is asked and measured, and how the interview runs.
+This lesson has five parts. First, how a census is recorded in the CMD Register. Second, how to plan a census: how many people, for how many days. Third, how the work is checked each day. Fourth, what the census is turned into: the Neighbor Groups, the Care Group areas and the elected Leader Neighbors (Care Group Volunteers). Fifth, how the census is kept up to date.
+The Ghana project is the example throughout. A project that uses paper forms, or another app, does the same five things with other tools.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project has 1,200 households to visit. It has twelve enumerators, who work in six pairs. An enumerator is a person who goes from door to door to collect the census. Each pair can complete about eight households in a day, because the adults are measured as well as listed.
+How many working days will the first visits take, before any return visits?
+CALC[7.8]: 1,200 households, 6 pairs, about 8 households a day for each pair. How many working days for the first visits?
+? Working days = 25 ~ 0.5 | days
+! 6 pairs x 8 households = 48 households a day. 1,200 / 48 = 25 working days. Return visits come on top.
+
+== teach | The Register and the census
+V: icon | phone ; map
+LINK: Open the CMD Register Training | https://tdavismph.github.io/CMD-Register-Training/
+* An app for a tablet that holds the census, the map, the visits, referrals and reports
+* Each kind of worker sees only the pages for their work
+* It works without a connection, and sends its records when it has one
+N: The CMD Register is an app for a tablet. It holds the census, the map, the home visits, the referrals and the reports of a project on high blood pressure and diabetes. This course uses it for its examples. A project may use another tool, or paper.
+Each kind of worker has their own pages. An Enumerator has two main tabs: Census, where households are recorded, and Call-backs, where the houses to visit again are listed. The Survey supervisor has the census map and the checks on each pair. The Administrator sets up the map, the users and, after the census, the groups.
+The Register works without a connection. Records are kept on the tablet and sent when a connection returns. In a city this matters less for distance than for cost and for the places inside buildings where the signal fails.
+The Register has its own training, the CBIO plus CMD Register Training. Its lessons are short and are done in the Register itself, with example data. Nothing a learner enters there is kept. This course links to those lessons and does not repeat them. The lessons for Enumerators are numbered E.1 to E.5. Coordinators and nurses should do at least E.2, which follows one interview from the door to the end.
+
+== teach | At the door, on the tablet
+V: steps | Start a new household ; Record the location at the door ; Describe the place in words ; Choose what you found ; Read the words, and record whether they agree ; List the household ; For each adult aged 35 or older: questions, then measurements ; Read the words about the result, and save
+* The location is recorded at the door, not from the street
+* Every door gets an entry, even when nobody is home
+* Houses to visit again appear under Call-backs
+N: Here is what a pair does at each door, following the Register Training.
+The pair touches Start a new household. One of them stands at the door and records the location. Standing at the door matters. A location recorded from the street may fall on the neighbor's compound.
+The pair describes the place in a few words, and chooses what it found from the list under "What did you find?"
+If an adult who lives there can talk, the Register shows the words to say. The pair reads them and touches They agree, or They do not agree.
+Then the household is listed: its head, each adult with age and sex, here now or out, the insurance card, and the number of children.
+For each adult aged 35 or older who agrees, the pages follow in order: the questions, then the two readings, height and waist. The Register shows the average and the words to say. The pair reads them.
+Last, the pair touches Finish this household. If an adult aged 35 or older is out, the page says so and asks for the best time to come back. The household is saved, and it appears under Call-backs.
+The Register checks as the pair goes. A page with a gap is marked in red and cannot be passed. A house outside the red line is labelled "Outside the project area: ask the supervisor".
+
+== teach | Plan the census
+V: formula | Households, divided by pairs times households a day for each pair, gives working days. Then add days for return visits
+* Estimate the households from the map
+* Test the pace in a few households before you fix the dates
+* Plan the hours around when adults are at home
+N: A census needs a plan. The manual gives a table of what to work out. Here are its main lines.
+How many households are to be visited? Before the census you have an estimate, from the map or from the local authority.
+How long does one household take? A census that only lists takes a few minutes at each door. A census that measures takes far longer: five minutes of rest, two readings, height and waist for each adult aged 35 or older. Allow half an hour for a household with two such adults, and then the walk to the next door.
+How many households can one pair complete in a day? This lesson uses eight, for a pair that works two shifts. Treat it as a starting figure. The Budget Calculator plans the census at ten households for each person in a day, a figure taken from censuses that do not measure. Test your own pace in a few households before you fix the dates.
+Then the formula. Households, divided by pairs times households a day for each pair, gives the working days for first visits. Add days for return visits. One extra day for every five is a reasonable start.
+Ghana's plan: about 1,260 households, six pairs paid for each shift of three hours, and about five weeks from mid-March to mid-April, with a pause for Easter. The dates were chosen with care. The area is largely Muslim, and the census starts after the fast of Ramadan has ended, because people who are fasting are tired by day and busy at sunset.
+Plan the hours as well as the days. The last lesson explained why some shifts must be in the evening and at weekends.
+And plan supervision. The manual advises one supervisor for every two teams. Ghana has one Survey supervisor for six pairs, helped by the Register's daily report on each pair.
+
+== teach | Train the teams
+V: steps | Roles of each person ; Why the census is done ; Greeting, manners and confidence ; The pages of the Register, one by one ; Measuring: blood pressure, height and waist, practised and checked ; The household test, the resident rule and the problems at the door ; Practice in pairs, then in a few real households
+* Every pair learns the same rules with the same examples
+* Each enumerator is checked on measuring before the census starts
+* End with real households, then begin at once
+N: What should the training cover? The manual gives three subjects. This course adds measuring and practice.
+The first is roles. Each person knows what he or she is responsible for.
+The second is purpose. The pairs learn the basics of CBIO plus, and above all why the census goes to every door. An enumerator who understands the purpose can explain it at the door.
+The third is conduct: greeting, manners, and keeping what is heard in confidence. An enumerator will learn who in a compound has had a stroke and who takes medicine. None of it is repeated to anyone.
+Then the tool. In Ghana the enumerators first do the Register Training's lessons on their own, at their own speed. Two days in person follow.
+Measuring needs the most practice. Each enumerator takes blood pressure on several people while a nurse watches, and repeats it until the method is right every time: the rest, the seat, the arm, the cuff, the silence. Each is checked on height and waist in the same way. Nobody goes to the field unchecked.
+The pairs also practice the rules of the last two lessons: who shares a pot, who is a resident, who may answer, and what to do when the door does not open.
+End the training in a few real households, outside the project area if possible. Then begin at once, while it is fresh. The Ghana census starts the day after the training ends.
+
+== teach | Check the work every day
+V: steps | The supervisor reviews the day's records the same day ; Gaps and mistakes are corrected at once, by going back ; Call-backs are counted and closed ; The map is compared with the records ; The readings themselves are checked
+* Mistakes are cheapest to correct on the day they are made
+* The Register shows the work of each pair
+* Readings that end in 0 too often are a warning
+N: A census is checked while it is under way, not at the end.
+The manual gives the main rule. The supervisor reviews all forms by the end of each day. Mistakes are corrected at once. A record that is incomplete is finished by going back to the house.
+The Register makes this review quick. The Census page shows four large figures: households completed, adults listed, the share of adults aged 35 or older who were measured, and call-backs waiting. A table shows the work of each pair.
+Watch four things.
+The count. A pair that has recorded far fewer households than its streets hold has missed doors, or has not made its call-backs.
+The share measured. If only six in ten adults aged 35 or older have been measured, find out why. Are they out, or are they refusing? The answer changes the plan for the next week.
+The locations. The Register shows how many of a pair's locations were accurate to within 15 metres. Poor locations mean that the pair is recording from the street, or not waiting for the tablet to find its position.
+The readings. The table shows how often a pair's readings end in 0. A machine shows every last digit about equally often, so readings ending in 0 should be about one in ten. If a pair has three in ten, someone is rounding, or writing numbers down without reading the screen.
+Add two checks that no tablet can do. Walk with each pair for part of a shift in the first days, and watch a reading being taken. And go back to a few households chosen at random. Ask whether the pair came, whether the person sat and rested, and whether the result was explained. Measure a few adults again.
+
+== teach | Add up, and give the results back
+V: icon | chart ; group
+* Count households, adults, and adults aged 35 or older
+* Count how many were measured and how many readings were raised
+* The results go back to the community first
+N: When the last call-back is closed, add up the results.
+With paper forms, the manual describes how. The same people who collected the data do the counting, in pairs. One reads out and the other makes tick marks on a large table. With the Register, the totals are worked out for you. The thinking is still yours.
+Count the households and the adults. Count the adults aged 35 or older, because they are the people the project will follow. Count how many of them were measured. Count how many said they had already been told of high blood pressure or diabetes, how many of those take medicine, and how many readings were raised.
+Module 8 teaches how to turn these counts into a baseline. One caution belongs here. A raised reading at the census is one reading on one day. It is not a diagnosis, and the share of adults with a raised reading at the census is not the same as the share who have high blood pressure. Say "had a raised reading".
+Then give the results back. The trainer's guide says the information is returned to the community. Hold a meeting. Show the totals: so many households, so many adults, so many measured, about so many in every hundred with a raised reading. Show no names and no houses. The people present gave the answers. They are entitled to hear them before any funder does.
+In Ghana this meeting has a second purpose. It prepares the next step, which is the election of the Leader Neighbors.
+
+== teach | From the census to the groups
+V: steps | Close the call-backs ; Set the Neighbor Groups, balanced by adults aged 35 or older ; Join them into Care Group areas ; Each Neighbor Group chooses its Leader Neighbor ; Record the choice
+* The census decides how many volunteers are needed and where
+* Groups are balanced by the people to be followed, not by houses
+* Each group chooses its own volunteer
+N: The census is the base for the structure of the whole project. In the Register this takes four steps, done by the Administrator on the Neighbor Groups page.
+First, wait for the call-backs. The groups are best set when the count is complete.
+Second, set the Neighbor Groups. A Neighbor Group is the set of neighboring households that one Leader Neighbor visits. The Register proposes the groups from the locations recorded at the census. It balances them so that each has about the same number of adults aged 35 or older. This is better than balancing by households. A group of old compounds may hold twice as many adults to follow as a group of rooms let to young workers. Households outside the boundary are left out. The Administrator looks at the proposal on the map, moves a household to the group next door where a wall or a busy road divides neighbors, and then fixes the groups.
+Third, join the Neighbor Groups into Care Group areas, one for each Leader Neighbor Trainer (Care Group Promoter). The Register can suggest areas that are joined up, so that a Trainer can walk from one of her groups to the next.
+Fourth, each Neighbor Group chooses its Leader Neighbor, from the adults aged 35 or older who live in the group. The person chosen does not need to have high blood pressure or diabetes. The Administrator records the choice. A woman's waist should be measured by a woman, so the Register warns when a group chooses a man and no neighboring group has a woman Leader Neighbor. Module 15 covers the election.
+Once the groups are fixed, changing them moves households from one Leader Neighbor to another. So the Register asks the Administrator to type the sign-in PIN again before any change, shows which households would move, and records who changed what and when.
+
+== teach | Keep the census up to date
+V: steps | Every household is visited at least about three times a year ; New households: added by the Leader Neighbor or the Trainer ; Households that leave: recorded as moved ; Deaths: recorded as they happen ; Adults who reach the age of 35: measured from then on
+* A census begins to age on the day it is finished
+* The visits themselves keep the list current
+* A new household waits until the Trainer confirms it
+N: A census begins to age on the day it is finished. People die. Tenants leave and others arrive. New rooms are built. A person of 34 becomes 35.
+Most of this is caught by the routine work. In the Ghana project no household is left unvisited for long. Households on the monthly list are seen every month. Every other household is seen for screening about three times a year. So a Leader Neighbor learns of a change within a few months at most.
+New households. A Leader Neighbor or a Trainer adds a new household in the Register with Add a household: the name, sex and age of its head, the location, and how to find the place. The place decides the Neighbor Group. The new household then waits for the Trainer to confirm it. This second look stops a household from being added twice, or added in the wrong group. A household that lies in another Trainer's area goes to the Administrator to be placed.
+Households that leave, and deaths. These are recorded as they happen. Module 13 teaches how.
+The manual describes a yearly roll call, in which every family card is checked. Where every household is visited three times a year or more, the visits do this work. Even so, ask once a year: is there a building in my group that I have never entered? Each project should decide how it will look for households that were missed.
+Decide, too, when a newcomer is registered. The Kenya team registers families after six months. A city project may choose a shorter time, because a tenant with high blood pressure should not wait half a year.
+
+== practice | Practice: one household in the Register Training
+V: icon | phone ; clipboard
+LINK: Open the CMD Register Training | https://tdavismph.github.io/CMD-Register-Training/
+N: This practice uses the Register Training, which runs the Register with example data. Nothing you enter is kept. If you cannot open it now, read the steps and return to them later.
+Open the Register Training with the button on this slide. Choose the role of Enumerator. Do lesson E.2, "Interviewing each adult". Then do lesson E.3, "Call-backs, refusals and empty houses".
+If you are a coordinator, also choose the role of Administrator and do lesson 5.3, "Census progress".
+When you have finished, write a short note in the box: what you recorded, what happened to the adult who was out, and one thing you would explain carefully to a pair in training. Then compare your note with the model answer.
+ASSIGN[7.7]: Write a short note on what you did in the Register Training and what you saw.
+min: 50
+= A good note says that the learner worked as an Enumerator, started a new household, described the place, chose what was found at the door, read the words and recorded that the household agreed, listed the adults and the children, recorded one woman's answers and her two readings, height and waist, and read her the words about her result. It says that the adult who was out put the household on the Call-backs list, with the best time to return. It says that a house with nobody home also went to Call-backs, and that a refusal and a vacant building did not. It names at least one point to stress in training, for example standing at the door when recording the location, reading the words as written, letting the person rest before the reading, each adult answering for themselves, or adding no advice after a raised reading.
+- I worked as an Enumerator in the example data
+- I described the place and chose what was found at the door
+- I recorded that the household agreed, and listed its adults and children
+- I recorded the health questions and the measurements for one adult
+- I saw what happens when an adult aged 35 or older is out
+- I saw which doors go to the Call-backs list and which do not
+- I named a point to stress when training enumerator pairs
+
+== practice | Practice: plan and check
+V: icon | clipboard
+N: This practice is for coordinators. Plan a census, then judge what a supervisor finds.
+CALC[7.8|M]: A project has 1,920 households and 16 enumerators working in 8 pairs. Each pair completes about 8 households a day. Add one extra day for every five working days, for return visits.
+? Working days for first visits = 30 ~ 0.5 | days
+? Days added for return visits = 6 ~ 0.5 | days
+? Supervisors, at one for every two pairs = 4 ~ 0.5 | supervisors
+! 8 x 8 = 64 households a day. 1,920 / 64 = 30 working days. One extra day for every five gives 6 days. Eight pairs at one supervisor for every two is 4.
+MCQ[7.8|M]: After a week, the Register's table shows that one pair's blood pressure readings end in 0 four times in ten. The other pairs are near one in ten. What should the supervisor do first?
++ Go out with that pair, watch them take readings, and see whether numbers are being rounded or written without reading the screen
+- Praise the pair for neat figures
+- Delete all of the pair's households
+- Wait until the end of the census and compare again
+! Readings that end in 0 far more often than one in ten mean that someone is rounding. Watch the pair the same week, correct the method, and decide with the coordinator whether some adults need to be measured again.
+FLIP[7.1]: Recall Module 7. Say each answer aloud before you turn the card.
+A house is missing from the map. What follows? => It is likely to be missing from the census, the visit lists and every result the project reports => So the map is checked against the census records and corrected.
+What is the test for one household? => The people who share food from the same pot => In a compound, each such group has its own record.
+What must happen before the first census question is asked? => The words on the page are read, and the household is asked whether it agrees => Then each adult aged 35 or older decides for themselves.
+What does an enumerator say after a raised reading? => The words the Register shows, and nothing more => One raised reading is not a diagnosis.
+POLL: How ready are you to plan a census of your own area?
+- Not yet => Go through the four lessons again with the job aid, one step at a time.
+- I could plan the map and the numbering => Agree the boundary and the hard cases with the local leaders.
+- I could plan the pairs and the days => Work out the pairs, the days and the supervisors for your number of households, as in this lesson.
+- I could train the census pairs => Use the interview practice of lesson 3 with your team, and have a nurse check each person's measuring.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three problems that arise when a census is recorded on tablets.
+W: What if a tablet has no signal? || The Register works without a connection. Records stay on the tablet and are sent when a connection returns. Connect each tablet at the end of every day, so that the supervisor sees the day's work.
+W: What if the recorded location of a household is wrong? || Tell the Survey supervisor or the Administrator. A wrong location can put the household in the wrong Neighbor Group. The description in words helps to find the right place and correct it.
+W: What if a pair splits up to go faster? || Do not allow it. One asks and measures while the other types, and two people check each other. A person working alone makes more mistakes and is less safe.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[7.7]: Where does the pair stand when it records the location of a household?
++ At the door of the household
+- In the street, where the signal is better
+- At the supervisor's office
+- Anywhere inside the red line
+! A location recorded from the street may fall on the neighbor's compound.
+
+BLANK[7.7]: Where do houses that need another visit appear in the Register?
+? Under the tab called ___. = Call-backs | Call backs | Callbacks
+! A house with nobody home, or with an adult aged 35 or older who was out, goes to the Call-backs list with the best time to return.
+
+MCQ[7.7]: What happens in the Register when a household is recorded outside the red line?
++ It is labelled "Outside the project area: ask the supervisor", and it can still be recorded
+- The tablet refuses to save it
+- It is deleted at the end of the day
+- It is given to the nearest Leader Neighbor
+! The Register warns. The supervisor decides.
+
+MCQ[7.7]: Which doors does a pair record?
++ Every door visited, with what was found
+- Only doors where an interview was completed
+- Only doors where someone has high blood pressure
+- Only doors where an adult aged 35 or older lives
+! Nobody home, a refusal and a vacant building are all recorded, so that no door is counted as missed.
+
+CALC[7.8|M]: A project has 960 households and 5 pairs of enumerators. Each pair completes about 8 households a day. How many working days do the first visits take?
+? Working days = 24 ~ 0.5 | days
+! 5 x 8 = 40 households a day. 960 / 40 = 24 working days.
+
+MCQ[7.8|M]: Why does a census that measures need more days than a census that only lists?
++ Each adult measured must rest, have two readings, and have height and waist taken
+- Tablets are slower than paper
+- Measured households must be visited twice by rule
+- Enumerators who measure work shorter weeks
+! Allow about half an hour for a household with two adults aged 35 or older. Test the pace before fixing the dates.
+
+MCQ[7.8|M]: When should the supervisor review the census records?
++ By the end of each day
+- Once, when the census is finished
+- Once a week
+- Only when a pair asks
+! Mistakes are cheapest to correct on the day they are made, while the pair is still nearby.
+
+MCQ[7.8]: In the Register's table for each pair, what do many readings ending in 0 suggest?
++ Numbers are being rounded, or written without reading the screen
+- The machines are of high quality
+- The people measured are healthier
+- The pair is working fast
+! Readings ending in 0 should be about one in ten.
+
+MCQ[7.8]: The Register shows that only 55 of every 100 adults aged 35 or older listed so far have been measured. What does the coordinator need to find out first?
++ Whether the others were out or refused, because the answer decides what to change
+- Which pair is slowest
+- Whether the tablets are charged
+- Nothing. Fifty-five in a hundred is enough
+! If adults are out, change the hours and make the call-backs. If they refuse, ask the leaders to explain the project again.
+
+MCQ[7.9]: By what are the Neighbor Groups balanced when the Register proposes them?
++ By the number of adults aged 35 or older in each group
+- By the number of buildings
+- By the size of the area in square metres
+- By the number of children
+! Adults aged 35 or older are the people the Leader Neighbor will follow, so the work is shared most evenly this way.
+
+MCQ[7.9]: A Leader Neighbor adds a new household in the Register. What happens next?
++ It waits for the Trainer to confirm it
+- It is on her monthly list at once
+- The Enumerators return to do a census interview
+- Nothing. New households are not added after the census
+! The Trainer's second look stops a household from being added twice or in the wrong group.
+
+BLANK[7.9]: Complete the sentence.
+? A census begins to ___ on the day it is finished. = age
+! People move, die and grow older. The routine visits keep the list current.
+
+MCQ[7.9]: Who chooses the Leader Neighbor of a Neighbor Group in the Ghana project?
++ The members of the group, from the adults aged 35 or older who live in it
+- The Survey supervisor, from the enumerators
+- The clinic, from its patients
+- The Register, at random
+! The group chooses. The Administrator records the choice.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 7 has the steps at the door on a tablet, the planning formula, the daily checks, the four steps from the census to the groups, and the ways a census is kept up to date.
+You have finished the lessons of Module 7. Next comes unit test 2, which covers Modules 5 to 7. After that, Module 8 uses the census to describe where the community stands at the start.

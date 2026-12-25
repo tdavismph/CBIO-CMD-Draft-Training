@@ -1,0 +1,535 @@
+{
+"id": "m07-c3",
+"comps": [
+"7.1",
+"7.9"
+],
+"sources": [
+"CBIO+ CMD Register Training, lesson 3.2 \"Confirming new households\" (the card New households to confirm; Confirm; Confirm and pass to another Leader Neighbor; households in another Trainer's area go to the Administrator; Not a household here), lesson 2.11 \"Adding a new household\", and lessons 5.5 and 5.6 (Neighbor Groups and Care Group areas).",
+"CMD Register, build 0.64 (README): a Trainer's map shows the households of her Care Group, with a selector for one Leader Neighbor.",
+"Ghana work plan of 14 December 2026 (seven Trainers; each has one Care Group of about seven Leader Neighbors; a Leader Neighbor serves about 26 households).",
+"Lessons m07-l1 and m07-l4 of this course."
+],
+"unverified": [
+"The advice to go and look at the door before confirming a household that the Trainer does not know was written for this lesson. The Register Training says the Trainer checks that it is a real household in the place shown.",
+"The advice to tell the Promoter when one Neighbor Group has grown well beyond the others (the lesson says more than about 30 households) was written for this lesson. The Ghana documents give a target of about 26 and do not say when a group should be divided. For review.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Your Care Group area, and new households.",
+"nar": "Hello again. I am your guide.\nLast time, you learned about the census and the list of households.\nToday is for Leader Neighbor Trainers (Care Group Promoters). You will learn two things. How to read the map of your Care Group area. And how to confirm a new household that one of your Leader Neighbors (Care Group Volunteers) has added.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "A Leader Neighbor has added a household you do not know. What do you do first?",
+"why": "Check first. Ask the Leader Neighbor, or go and look. Your check keeps the list true.",
+"opts": [
+{
+"t": "Check that it is a real household in the place shown",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "Confirm it at once, to save time",
+"ok": false,
+"icon": "check"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A new household to confirm.",
+"nar": "First, try a question. It is fine to get it wrong.\nOne of your Leader Neighbors has added a new household. The tablet asks you to confirm it. You do not know this family. What do you do first? Tap one answer.\nThe first answer is: confirm it at once, to save time. The second answer is: check that it is a real household in the place shown."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Your Care Group area",
+"visual": {
+"type": "scene",
+"args": [
+"map"
+]
+},
+"cap": "Several Neighbor Groups make your area.",
+"nar": "After the census, the project made Neighbor Groups. Each Neighbor Group has one Leader Neighbor.\nThen the Neighbor Groups were joined into areas. Each area has one Trainer. Your area is called your Care Group area.\nIn Ghana, a Trainer has about seven Leader Neighbors. Each has about 26 households. So your area has about 180 households.\nThe groups in your area lie next to each other. You can walk from one to the next.\nAll of these households are in your care. Your Leader Neighbors visit them. You help your Leader Neighbors to do it well."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Your map",
+"visual": {
+"type": "icon",
+"args": [
+"houses ; group"
+]
+},
+"cap": "One map for your whole Care Group.",
+"nar": "Touch the tab called Map.\nYou see the households of your whole Care Group. Each square is one household.\nYou can choose one Leader Neighbor from the list above the map. Then you see only her households, with the line around her Neighbor Group.\nOrange squares are households visited every month. Green squares are households visited for screening, about three times a year.\nThe map does not show who has high blood pressure or diabetes. It shows only how often a household is visited.\nUse the map before you go out. If you are going to watch a home visit, you can see where the home is. You can plan to see two Leader Neighbors who live close together on the same day."
+},
+{
+"id": "s05",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "You want to see only one Leader Neighbor's households on your map. What do you do?",
+"why": "Choose her name. The map then shows her households and the line around her Neighbor Group.",
+"opts": [
+{
+"t": "Choose her name from the list above the map",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "Ask her to lend you her tablet",
+"ok": false,
+"icon": "phone"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "One Leader Neighbor's households.",
+"nar": "Here is a question.\nYou want to see only the households of one Leader Neighbor on your map. What do you do? Tap one answer.\nThe first answer is: choose her name from the list above the map. The second answer is: ask her to lend you her tablet."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Why lists change",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; houses"
+]
+},
+"cap": "People come. People go.",
+"nar": "The census was done once. But people keep moving.\nA family leaves. Another family takes the room. Someone builds new rooms in a compound.\nYour Leader Neighbors see these changes first, because they live there.\nWhen a new family comes to live in a Neighbor Group, the Leader Neighbor adds it in the tablet. You can add a household too, in the same way.\nEvery new household then comes to you. It waits until you confirm it.\nYou are the second pair of eyes. Without you, the same family could be added two times. Or a family could be put in the wrong group."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Confirm a new household",
+"visual": {
+"type": "icon",
+"args": [
+"check ; house"
+]
+},
+"cap": "Is it real? Is it in the right place?",
+"nar": "Touch the tab called My Care Group. Find the card called New households to confirm.\nFor each new household, ask two things.\nIs it real? Is there a family that has come to live there? Ask the Leader Neighbor. If you do not know the place, go and look.\nIs it in the right place? Look at the small map. Is the square where the home really is?\nIf both answers are yes, and the home lies in the group of the Leader Neighbor who added it, touch Confirm.\nThe household then joins her list. She will check the blood pressure of its adults aged 35 or older at her first visit, if they agree."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "When it lies in another group",
+"visual": {
+"type": "icon",
+"args": [
+"houses ; volunteer"
+]
+},
+"cap": "A home belongs to the group where it stands.",
+"nar": "Sometimes a Leader Neighbor adds a household that stands in another Leader Neighbor's group.\nThere is one rule. A household belongs to the Neighbor Group in which it lies. This way, each Leader Neighbor visits homes that are close together.\nThe tablet shows you this. The button reads: Confirm and pass to, with the name of the other Leader Neighbor. Touch it. The household goes to her list.\nTell both Leader Neighbors, so that nobody is surprised. Ask the first one to bring the second to the door and introduce her.\nIf the home lies in another Trainer's area, you cannot place it. It goes to the Administrator, who places it."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Not a household here",
+"visual": {
+"type": "icon",
+"args": [
+"cross ; warning"
+]
+},
+"cap": "Use this button with care.",
+"nar": "There is one more button. It reads: Not a household here.\nThis button removes the entry. Use it only when there is no such household in that place. For example, a household was added by mistake. Or it was added two times.\nDo not use it for a family that said no to visits. That family is still a household.\nDo not use it for a home in the wrong group. Pass that one to the right Leader Neighbor.\nIf you are not sure, do not touch it. Ask your Promoter (nurse supervisor)."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "A new household stands in the group of another of your Leader Neighbors. What do you do?",
+"why": "A household belongs to the group where it stands. Pass it on, and tell both Leader Neighbors.",
+"opts": [
+{
+"t": "Confirm it and pass it to the Leader Neighbor of that group",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "Keep it with the one who added it",
+"ok": false,
+"icon": "person"
+},
+{
+"t": "Remove it",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "When do you touch Not a household here?",
+"why": "The button removes the entry. Use it only for a mistake.",
+"opts": [
+{
+"t": "Only when there is no such household in that place",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "When a family says no to visits",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "When the home is in another group",
+"ok": false,
+"icon": "houses"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The home is in another group.",
+"nar": "Here are two questions.\nA Leader Neighbor has added a household. The map shows that it stands in the group of another of your Leader Neighbors. What do you do? Tap one answer.\nThe first answer is: confirm it and pass it to the Leader Neighbor of that group. The second answer is: keep it with the one who added it. The third answer is: remove it."
+},
+{
+"id": "s11",
+"sec": "teach",
+"title": "Keep the groups fair",
+"visual": {
+"type": "icon",
+"args": [
+"scale ; group"
+]
+},
+"cap": "Is one group growing too big?",
+"nar": "When the groups were made, each had about the same number of adults to follow.\nOver time this can change. Many new rooms may be built in one group. That Leader Neighbor may now have far more households than the others.\nWatch for this. A Leader Neighbor gives about six hours a week. If she has too many households, her visits become short, or they stop.\nIf one group has grown well beyond the others, for example to more than about 30 households, tell your Promoter. Only the Administrator can change the groups. You bring the news."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if two Leader Neighbors both say a household is theirs?",
+"a": "Look at the map. The household belongs to the group in which it stands. Explain the rule kindly to both. If the square is in the wrong place, ask for it to be corrected."
+},
+{
+"q": "What if a Leader Neighbor never adds any new households?",
+"a": "Ask her at your next coaching visit. Walk part of her group with her and look at the doors. In a busy area, some families will have come since the census."
+},
+{
+"q": "What if you confirmed a household by mistake?",
+"a": "Tell your Promoter the same week. Do not leave it. A wrong entry gives a Leader Neighbor a visit that cannot be made, and it makes the reports wrong."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What is your Care Group area?",
+"why": "Your area is made of the Neighbor Groups of your Leader Neighbors.",
+"opts": [
+{
+"t": "The Neighbor Groups of your Leader Neighbors, joined together",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "The clinic and its yard",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "Your own home",
+"ok": false,
+"icon": "house"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What does your map show?",
+"why": "It shows the households and how often each is visited. It never shows who has a condition.",
+"opts": [
+{
+"t": "The households of your whole Care Group",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "What each family earns",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Who has high blood pressure",
+"ok": false,
+"icon": "heart"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "Where do you find new households that wait for you?",
+"why": "Each new household waits on that card until you confirm it.",
+"opts": [
+{
+"t": "On the My Care Group tab, on the card New households to confirm",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "At the clinic",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "In a text message",
+"ok": false,
+"icon": "phone"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "What two things do you check before you confirm?",
+"why": "Is it real? Is it in the right place? Then confirm.",
+"opts": [
+{
+"t": "That it is a real household, and that it is in the place shown",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "That the family can pay, and that it has a phone",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "That someone is sick, and that they take medicine",
+"ok": false,
+"icon": "heart"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "Which rule decides the Neighbor Group of a household?",
+"why": "Each Leader Neighbor visits homes close together. So the place decides.",
+"opts": [
+{
+"t": "It belongs to the group in which it lies",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "It belongs to the Leader Neighbor who found it first",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "The family chooses",
+"ok": false,
+"icon": "person"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "A new household lies in another Trainer's area. Who places it?",
+"why": "A household in another Trainer's area goes to the Administrator.",
+"opts": [
+{
+"t": "The Administrator",
+"ok": true,
+"icon": "clipboard"
+},
+{
+"t": "The Leader Neighbor",
+"ok": false,
+"icon": "volunteer"
+},
+{
+"t": "Nobody. It is removed",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "A family said no to visits. Do you touch Not a household here?",
+"why": "That button is only for an entry made by mistake.",
+"opts": [
+{
+"t": "No. They are still a household",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "Yes, after one month",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "One Leader Neighbor now has many more households than the others. What do you do?",
+"why": "Only the Administrator can change the groups. You bring the news to your Promoter.",
+"opts": [
+{
+"t": "Tell your Promoter",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Remove some households from her list",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember. Your area is the Neighbor Groups of your Leader Neighbors. Before you confirm a new household, ask: is it real, and is it in the right place? A household belongs to the group where it stands. Use Not a household here only for a mistake.\nYou can practise this in the Register Training, in the lesson called Confirming new households."
+}
+],
+"module": 7,
+"title": "Your Care Group area, and confirming new households",
+"paths": [
+"T"
+],
+"kind": "chw",
+"words": 1101
+}

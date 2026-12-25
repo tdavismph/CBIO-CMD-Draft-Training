@@ -162,7 +162,7 @@
 "map ; question"
 ]
 },
-"nar": "The boundary deserves care. Everyone inside it is the program's responsibility. Everyone outside it is not.\nUse limits that people already know. In a village this may be a river or a road. In a city it is more often a main street, a drain, a railway line, or the area served by a clinic. Agree the line with the community's leaders and with the district health office, because the district may also use the figures.\nThere will be doubtful cases. A compound has one gate on your side of the street and another on the far side. A row of shops has people sleeping in the back rooms. A new block of rooms has gone up since the last map.\nThe sources do not say how to settle these. Here is a sensible way. Ask the leaders on both sides. Decide by one rule, for example that a household belongs to the area in which its door stands. Apply the rule the same way everywhere. Write it down, with the date.\nThen keep to the line. A team that adds a few houses beyond the boundary because a family asked has changed the population that everything else is measured against.\nIn the Ghana project the Survey supervisor walks the edge of the area with a tablet and marks a point at each corner or bend. The Register joins the points into a red line that then appears on every map. The census teams do not have to wait. They start in the middle of the area while the edge is being walked."
+"nar": "The boundary deserves care. Everyone inside it is the program's responsibility. Everyone outside it is not.\nUse limits that people already know. In a village this may be a river or a road. In a city it is more often a main street, a drain, a railway line, or the area served by a clinic. Agree the line with the community's leaders and with the district health office, because the district may also use the figures.\nThere will be doubtful cases. A compound has one gate on your side of the street and another on the far side. A row of shops has people sleeping in the back rooms. A new block of rooms has gone up since the last map.\nThe sources do not say how to settle these. Here is a sensible way. Ask the leaders on both sides. Decide by one rule, for example that a household belongs to the area in which its door stands. Apply the rule the same way everywhere. Write it down, with the date.\nThen keep to the line. A team that adds a few houses beyond the boundary because a family asked has changed the population that everything else is measured against.\nIn the Ghana project the Survey supervisor walks the edge of the area with a tablet and marks a point at each corner or bend. The Register joins the points into a red line that then appears on every map. In the Ghana plan this is done in the two weeks before the census. If the line is not finished in time, the census teams do not have to wait. They start in the middle of the area while the edge is being walked."
 },
 {
 "id": "s08",
@@ -640,5 +640,5 @@
 "N"
 ],
 "kind": "std",
-"words": 1987
+"words": 2009
 }

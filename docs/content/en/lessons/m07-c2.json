@@ -1,0 +1,516 @@
+{
+"id": "m07-c2",
+"comps": [
+"7.1",
+"7.9"
+],
+"sources": [
+"CBIO+ CMD Register Training, lessons 2.10 \"The map\" (the outline of the Neighbor Group; orange and green squares; opening a household from the map; the words the census team wrote) and 2.11 \"Adding a new household\" (Add a household; the place decides the group; the household waits for the Trainer).",
+"CMD Register, build 0.64 (README): a Leader Neighbor's map shows her own households, colored by how often they are visited, and never by condition.",
+"Lessons m07-l1 and m07-l4 of this course."
+],
+"unverified": [
+"The advice on when a newcomer is added (when the family has come to live in the group, not when it is visiting) was written for this lesson. The Ghana documents do not set a waiting time. For review.",
+"The advice not to let neighbors look at the map on the tablet was written for this lesson.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Your map, and a new household.",
+"nar": "Hello again. I am your guide.\nLast time, you learned about the census and your list of households.\nToday you will learn two things. How to read the map of your Neighbor Group in the tablet. And how to add a household that is new.\nThis lesson is for Leader Neighbors (Care Group Volunteers).\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "A new family has come to live in your Neighbor Group. What do you do?",
+"why": "Add them. Everyone who lives in your group counts. The list must grow when a family comes.",
+"opts": [
+{
+"t": "Add them in the tablet, so that they are counted too",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Nothing, because they are not on the list",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A new family moves in.",
+"nar": "First, try a question. It is fine to get it wrong.\nA new family has come to live in a room in your Neighbor Group. They were not here at the census. What do you do? Tap one answer.\nThe first answer is: nothing, because they are not on the list. The second answer is: add them in the tablet, so that they are counted too."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Your map",
+"visual": {
+"type": "scene",
+"args": [
+"map"
+]
+},
+"cap": "The line shows your group.",
+"nar": "Touch the tab called Map.\nYou see a map of streets and buildings. Around some of them is a line. The line shows your Neighbor Group. The homes inside the line are yours.\nEach small square is one of your households.\nYou can make the map bigger with the plus button. You can make it smaller with the minus button. You can move it with your finger.\nWhen the map is bigger, you see the names of streets. You see letters for places everyone knows. M is a mosque. C is a church. S is a school."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Orange and green",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; house"
+]
+},
+"cap": "Orange: every month. Green: about three times a year.",
+"nar": "The squares have two colors.\nAn orange square is a household you visit every month.\nA green square is a household you visit for screening, about three times a year. Screening means checking the blood pressure of people who feel well.\nThe color tells you how often you visit. That is all it tells.\nThe map does not show who has high blood pressure. It does not show who has diabetes. This is on purpose, to keep each family's health private.\nEven so, keep your map to yourself. Do not let neighbors look at it over your shoulder."
+},
+{
+"id": "s05",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "On your map, a square is orange. What does that mean?",
+"why": "Orange means a visit every month. Green means a visit about three times a year. The color does not show who is sick.",
+"opts": [
+{
+"t": "You visit that household every month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Someone there is very sick",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "The family said no",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What does orange mean?",
+"nar": "Here is a question.\nOn your map, one square is orange. What does that mean? Tap one answer.\nThe first answer is: you visit that household every month. The second answer is: someone there is very sick. The third answer is: the family said no."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "From the map to the door",
+"visual": {
+"type": "icon",
+"args": [
+"house ; road"
+]
+},
+"cap": "Touch a square. Open the household.",
+"nar": "Touch any square on the map. A card comes up under the map.\nTouch Open the household.\nNow you see that household's page. It has a small map of the house. It has the words the census team wrote to help find the door. For example: yellow house beside the borehole, first door.\nIf the tablet has a connection, a button can open directions to the house.\nThis helps most in your first weeks, and when you visit a home you do not know well.\nIf the words are wrong, or the square is in the wrong place, tell your Trainer."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "A new household: first steps",
+"visual": {
+"type": "icon",
+"args": [
+"houses ; person"
+]
+},
+"cap": "Add a household.",
+"nar": "Now the second thing. A family may come to live in your group after the census. Here is how to add it.\nFirst, visit the family. Greet them. Say who you are, as you learned in the last module. Ask if they will be part of the project.\nAdd a family that has come to live here. Do not add a family that is only visiting for a short time.\nThen, in the tablet, touch the tab called Households. Touch the blue button, Add a household.\nType the name of the head of the household. Choose man or woman. Type the age."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Where the home is",
+"visual": {
+"type": "icon",
+"args": [
+"house ; check"
+]
+},
+"cap": "Stand at the door. Say how to find it.",
+"nar": "Next, the tablet needs to know where the home is.\nStand at the door of the home. Touch Record the location of this house. Wait for the tablet to find the place.\nThen write how to find the door. Write it so that another person could find it. For example: room behind the tailor's shop, green door.\nUnder the small map, the tablet tells you which Neighbor Group the place is in.\nIf it is your group, the household will join your group.\nIf the place is in another Leader Neighbor's group, the household is passed to that Leader Neighbor. That is right. Each Leader Neighbor visits the homes closest to her.\nTouch Save and add the adults. Then add the other adults who live there."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "It waits for your Trainer",
+"visual": {
+"type": "icon",
+"args": [
+"group ; check"
+]
+},
+"cap": "Your Trainer confirms it.",
+"nar": "After you save, you see a yellow note. It says the new household is waiting for the Trainer to confirm it.\nYour Trainer looks at each new household. She checks that it is a real household, in the place shown. Then she confirms it.\nWhy this second look? So that no household is added two times. And so that no household is put in the wrong group.\nYou do not need to wait to be kind. You can greet the family and tell them about the Neighbor Group meeting.\nWhen your Trainer has confirmed the household, it is on your list like the others. You will check the blood pressure of its adults aged 35 or older at your first visit, if they agree."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "Where do you stand when you record the location of a new household?",
+"why": "Stand at the door. Then the square is in the right place, and the home goes to the right group.",
+"opts": [
+{
+"t": "At the door of the home",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "At your own home, later in the evening",
+"ok": false,
+"icon": "sun"
+}
+],
+"fixed": [
+0,
+1
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "You have saved a new household. What happens next?",
+"why": "Your Trainer checks it and confirms it. Then it is on your list.",
+"opts": [
+{
+"t": "It waits for your Trainer to confirm it",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "It is removed after one day",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Where do you stand?",
+"nar": "Here are two questions.\nYou are adding a new household. Where do you stand when you record the location? Tap one answer.\nThe first answer is: at the door of the home. The second answer is: at your own home, later in the evening."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a family on your list moves away?",
+"a": "Tell your Trainer at your next meeting. Do not just stop visiting. The tablet has a way to record that a household has moved. You will learn it in a later lesson."
+},
+{
+"q": "What if the tablet says the new home is in another group?",
+"a": "Save it anyway. The household is passed to the Leader Neighbor of that group. Tell the family that another Leader Neighbor will visit them."
+},
+{
+"q": "What if you are not sure the family will stay?",
+"a": "Ask them kindly how long they plan to live here. If they have come to live here, add them. If they are visiting, do not add them. If you are not sure, ask your Trainer."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What does the line on your map show?",
+"why": "The line goes around your Neighbor Group. The homes inside it are yours.",
+"opts": [
+{
+"t": "Your Neighbor Group",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "The road to the clinic",
+"ok": false,
+"icon": "road"
+},
+{
+"t": "The homes that pay",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What does a green square mean?",
+"why": "Green means a screening visit about three times a year. It does not tell you who is healthy.",
+"opts": [
+{
+"t": "A household you visit about three times a year",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "A household where everyone is healthy for certain",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "An empty house",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Does the map show who has high blood pressure?",
+"why": "The map never shows who has a condition. This keeps each family's health private.",
+"opts": [
+{
+"t": "No. It shows only how often you visit",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Yes, in orange",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "Yes, in red",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "You touch a square, then Open the household. What helps you find the door?",
+"why": "The household page has a small map and words such as: yellow house beside the borehole, first door.",
+"opts": [
+{
+"t": "The words the census team wrote",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "The price of the house",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "Which button do you touch to add a new family?",
+"why": "On the Households tab, touch the blue button, Add a household.",
+"opts": [
+{
+"t": "Add a household",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Open in a maps app",
+"ok": false,
+"icon": "phone"
+},
+{
+"t": "Not a household here",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "What decides which Neighbor Group a new household joins?",
+"why": "The tablet finds the group from the place. Each Leader Neighbor visits the homes closest to her.",
+"opts": [
+{
+"t": "The place where the home stands",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "The Leader Neighbor the family likes best",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "The rent the family pays",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "A cousin is staying with a family for two weeks. Do you add the cousin's household?",
+"why": "Add families who have come to live here. A visitor is not added.",
+"opts": [
+{
+"t": "No. A visitor is not added",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes, at once",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Yes, after two days",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "Who confirms a new household that you add?",
+"why": "Your Trainer checks that it is a real household in the place shown, and confirms it.",
+"opts": [
+{
+"t": "Your Trainer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "The clinic",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "The family's landlord",
+"ok": false,
+"icon": "person"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember. The line on the map is your group. Orange is every month. Green is about three times a year. The map does not show who is sick.\nAnd remember how to add a family. Visit them. Touch Add a household. Stand at the door. Say how to find it. Save. Your Trainer confirms it.\nYou can practise this in the Register Training, in the lessons called The map and Adding a new household. Ask your Trainer to show you."
+}
+],
+"module": 7,
+"title": "Your Neighbor Group on the map, and a new household",
+"paths": [
+"L"
+],
+"kind": "chw",
+"words": 993
+}

@@ -1,0 +1,188 @@
+comps: 7.1, 7.9
+source: CBIO+ CMD Register Training, lesson 3.2 "Confirming new households" (the card New households to confirm; Confirm; Confirm and pass to another Leader Neighbor; households in another Trainer's area go to the Administrator; Not a household here), lesson 2.11 "Adding a new household", and lessons 5.5 and 5.6 (Neighbor Groups and Care Group areas).
+source: CMD Register, build 0.64 (README): a Trainer's map shows the households of her Care Group, with a selector for one Leader Neighbor.
+source: Ghana work plan of 14 December 2026 (seven Trainers; each has one Care Group of about seven Leader Neighbors; a Leader Neighbor serves about 26 households).
+source: Lessons m07-l1 and m07-l4 of this course.
+unverified: The advice to go and look at the door before confirming a household that the Trainer does not know was written for this lesson. The Register Training says the Trainer checks that it is a real household in the place shown.
+unverified: The advice to tell the Promoter when one Neighbor Group has grown well beyond the others (the lesson says more than about 30 households) was written for this lesson. The Ghana documents give a target of about 26 and do not say when a group should be divided. For review.
+unverified: The three "what if" answers were written for this lesson.
+
+== intro | Welcome
+V: icon | guide
+C: Your Care Group area, and new households.
+N: Hello again. I am your guide.
+Last time, you learned about the census and the list of households.
+Today is for Leader Neighbor Trainers (Care Group Promoters). You will learn two things. How to read the map of your Care Group area. And how to confirm a new household that one of your Leader Neighbors (Care Group Volunteers) has added.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: A new household to confirm.
+N: First, try a question. It is fine to get it wrong.
+One of your Leader Neighbors has added a new household. The tablet asks you to confirm it. You do not know this family. What do you do first? Tap one answer.
+The first answer is: confirm it at once, to save time. The second answer is: check that it is a real household in the place shown.
+MCQ[7.9]: A Leader Neighbor has added a household you do not know. What do you do first?
++ {house} Check that it is a real household in the place shown
+- {check} Confirm it at once, to save time
+! Check first. Ask the Leader Neighbor, or go and look. Your check keeps the list true.
+
+== teach | Your Care Group area
+V: scene | map
+C: Several Neighbor Groups make your area.
+N: After the census, the project made Neighbor Groups. Each Neighbor Group has one Leader Neighbor.
+Then the Neighbor Groups were joined into areas. Each area has one Trainer. Your area is called your Care Group area.
+In Ghana, a Trainer has about seven Leader Neighbors. Each has about 26 households. So your area has about 180 households.
+The groups in your area lie next to each other. You can walk from one to the next.
+All of these households are in your care. Your Leader Neighbors visit them. You help your Leader Neighbors to do it well.
+
+== teach | Your map
+V: icon | houses ; group
+C: One map for your whole Care Group.
+N: Touch the tab called Map.
+You see the households of your whole Care Group. Each square is one household.
+You can choose one Leader Neighbor from the list above the map. Then you see only her households, with the line around her Neighbor Group.
+Orange squares are households visited every month. Green squares are households visited for screening, about three times a year.
+The map does not show who has high blood pressure or diabetes. It shows only how often a household is visited.
+Use the map before you go out. If you are going to watch a home visit, you can see where the home is. You can plan to see two Leader Neighbors who live close together on the same day.
+
+== practice | Check what you heard
+V: icon | question
+C: One Leader Neighbor's households.
+N: Here is a question.
+You want to see only the households of one Leader Neighbor on your map. What do you do? Tap one answer.
+The first answer is: choose her name from the list above the map. The second answer is: ask her to lend you her tablet.
+MCQ[7.1]: You want to see only one Leader Neighbor's households on your map. What do you do?
++ {volunteer} Choose her name from the list above the map
+- {phone} Ask her to lend you her tablet
+! Choose her name. The map then shows her households and the line around her Neighbor Group.
+
+== teach | Why lists change
+V: icon | calendar ; houses
+C: People come. People go.
+N: The census was done once. But people keep moving.
+A family leaves. Another family takes the room. Someone builds new rooms in a compound.
+Your Leader Neighbors see these changes first, because they live there.
+When a new family comes to live in a Neighbor Group, the Leader Neighbor adds it in the tablet. You can add a household too, in the same way.
+Every new household then comes to you. It waits until you confirm it.
+You are the second pair of eyes. Without you, the same family could be added two times. Or a family could be put in the wrong group.
+
+== teach | Confirm a new household
+V: icon | check ; house
+C: Is it real? Is it in the right place?
+N: Touch the tab called My Care Group. Find the card called New households to confirm.
+For each new household, ask two things.
+Is it real? Is there a family that has come to live there? Ask the Leader Neighbor. If you do not know the place, go and look.
+Is it in the right place? Look at the small map. Is the square where the home really is?
+If both answers are yes, and the home lies in the group of the Leader Neighbor who added it, touch Confirm.
+The household then joins her list. She will check the blood pressure of its adults aged 35 or older at her first visit, if they agree.
+
+== teach | When it lies in another group
+V: icon | houses ; volunteer
+C: A home belongs to the group where it stands.
+N: Sometimes a Leader Neighbor adds a household that stands in another Leader Neighbor's group.
+There is one rule. A household belongs to the Neighbor Group in which it lies. This way, each Leader Neighbor visits homes that are close together.
+The tablet shows you this. The button reads: Confirm and pass to, with the name of the other Leader Neighbor. Touch it. The household goes to her list.
+Tell both Leader Neighbors, so that nobody is surprised. Ask the first one to bring the second to the door and introduce her.
+If the home lies in another Trainer's area, you cannot place it. It goes to the Administrator, who places it.
+
+== teach | Not a household here
+V: icon | cross ; warning
+C: Use this button with care.
+N: There is one more button. It reads: Not a household here.
+This button removes the entry. Use it only when there is no such household in that place. For example, a household was added by mistake. Or it was added two times.
+Do not use it for a family that said no to visits. That family is still a household.
+Do not use it for a home in the wrong group. Pass that one to the right Leader Neighbor.
+If you are not sure, do not touch it. Ask your Promoter (nurse supervisor).
+
+== practice | Check what you heard
+V: icon | question
+C: The home is in another group.
+N: Here are two questions.
+A Leader Neighbor has added a household. The map shows that it stands in the group of another of your Leader Neighbors. What do you do? Tap one answer.
+The first answer is: confirm it and pass it to the Leader Neighbor of that group. The second answer is: keep it with the one who added it. The third answer is: remove it.
+MCQ[7.9]: A new household stands in the group of another of your Leader Neighbors. What do you do?
++ {volunteer} Confirm it and pass it to the Leader Neighbor of that group
+- {person} Keep it with the one who added it
+- {cross} Remove it
+! A household belongs to the group where it stands. Pass it on, and tell both Leader Neighbors.
+MCQ[7.9]: When do you touch Not a household here?
++ {cross} Only when there is no such household in that place
+- {talk} When a family says no to visits
+- {houses} When the home is in another group
+! The button removes the entry. Use it only for a mistake.
+
+== teach | Keep the groups fair
+V: icon | scale ; group
+C: Is one group growing too big?
+N: When the groups were made, each had about the same number of adults to follow.
+Over time this can change. Many new rooms may be built in one group. That Leader Neighbor may now have far more households than the others.
+Watch for this. A Leader Neighbor gives about six hours a week. If she has too many households, her visits become short, or they stop.
+If one group has grown well beyond the others, for example to more than about 30 households, tell your Promoter. Only the Administrator can change the groups. You bring the news.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if two Leader Neighbors both say a household is theirs? || Look at the map. The household belongs to the group in which it stands. Explain the rule kindly to both. If the square is in the wrong place, ask for it to be corrected.
+W: What if a Leader Neighbor never adds any new households? || Ask her at your next coaching visit. Walk part of her group with her and look at the doors. In a busy area, some families will have come since the census.
+W: What if you confirmed a household by mistake? || Tell your Promoter the same week. Do not leave it. A wrong entry gives a Leader Neighbor a visit that cannot be made, and it makes the reports wrong.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[7.1]: What is your Care Group area?
++ {houses} The Neighbor Groups of your Leader Neighbors, joined together
+- {clinic} The clinic and its yard
+- {house} Your own home
+! Your area is made of the Neighbor Groups of your Leader Neighbors.
+
+MCQ[7.1]: What does your map show?
++ {houses} The households of your whole Care Group
+- {money} What each family earns
+- {heart} Who has high blood pressure
+! It shows the households and how often each is visited. It never shows who has a condition.
+
+MCQ[7.9]: Where do you find new households that wait for you?
++ {group} On the My Care Group tab, on the card New households to confirm
+- {clinic} At the clinic
+- {phone} In a text message
+! Each new household waits on that card until you confirm it.
+
+MCQ[7.9]: What two things do you check before you confirm?
++ {check} That it is a real household, and that it is in the place shown
+- {money} That the family can pay, and that it has a phone
+- {heart} That someone is sick, and that they take medicine
+! Is it real? Is it in the right place? Then confirm.
+
+MCQ[7.9]: Which rule decides the Neighbor Group of a household?
++ {house} It belongs to the group in which it lies
+- {talk} It belongs to the Leader Neighbor who found it first
+- {person} The family chooses
+! Each Leader Neighbor visits homes close together. So the place decides.
+
+MCQ[7.9]: A new household lies in another Trainer's area. Who places it?
++ {clipboard} The Administrator
+- {volunteer} The Leader Neighbor
+- {cross} Nobody. It is removed
+! A household in another Trainer's area goes to the Administrator.
+
+MCQ[7.9]: A family said no to visits. Do you touch Not a household here?
++ {cross} No. They are still a household
+- {check} Yes
+- {calendar} Yes, after one month
+! That button is only for an entry made by mistake.
+
+MCQ[7.9]: One Leader Neighbor now has many more households than the others. What do you do?
++ {nurse} Tell your Promoter
+- {cross} Remove some households from her list
+- {sun} Nothing
+! Only the Administrator can change the groups. You bring the news to your Promoter.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember. Your area is the Neighbor Groups of your Leader Neighbors. Before you confirm a new household, ask: is it real, and is it in the right place? A household belongs to the group where it stands. Use Not a household here only for a mistake.
+You can practise this in the Register Training, in the lesson called Confirming new households.
