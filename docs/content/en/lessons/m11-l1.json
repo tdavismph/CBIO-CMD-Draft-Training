@@ -1,0 +1,722 @@
+{
+"id": "m11-l1",
+"comps": [
+"11.1",
+"11.7"
+],
+"sources": [
+"Kittle BL. A Practical Guide to Conducting a Barrier Analysis, second edition. Helen Keller International, 2017. Lessons 2 to 5 and 11, and Annex 5: what a Barrier Analysis is; the Designing for Behavior Change framework; Doers and Non-Doers; the twelve determinants; the seven steps; the sample of 45 and 45; the time and people needed; the Doer/Non-Doer study; what to do when there are almost no Doers.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), p. 106, \"Barrier analysis\" (Davis 2004). Sillan D. CBIO Methodology Trainers Guide (2004), Module 4, Session B.",
+"CBIO Lecture Transcripts, Lecture 03, 11:50 to 12:25 (Mali): patients and community members mapped out the barriers for the team.",
+"Ira Stollak's Zoom meeting transcript, 25 November 2026, 17:35 to 17:37 (Tom Davis): the behavior must be known before it is studied; the baseline studies come first. Ira Stollak's comment 26 on the course outline: do not overload the team with research.",
+"Ghana work plan of 14 December 2026: time is set aside for formative research after the baseline. CMD Register, build 0.65: the lists of reasons a person gives for not going to the clinic and for not taking medicine. Lessons m08-l2 and m10-l4 of this course."
+],
+"unverified": [
+"The Kittle guide was read through a reading tool, in four parts and in paraphrase. Page references, the wording of definitions and the figures for time and staff (about two weeks for one behavior; 15 to 20 interviewers and supervisors; half a day of field work) should be checked against the guide.",
+"The guide's examples are from child health, nutrition, water and agriculture. Every example in this lesson about salt, medicine, clinic visits or physical activity was written for the course. The method has been used for behaviors of adults with long-term conditions, but no such study was read for this lesson.",
+"The four tests for choosing which behaviors to study (matters for the conditions, few do it, the reason is unknown, the team can act on the answer) were written for the course from Tom Davis's remarks and Ira Stollak's comment. For review by Tom Davis, who developed the method.",
+"The remark that the Register's lists of reasons come from Non-Doers only, and so cannot show which reasons set Doers and Non-Doers apart, is the course's own.",
+"The cases in the practice and the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"An add-on module, in four lessons",
+"Why people do, or do not do, a behavior",
+"Doers and Non-Doers",
+"Which behaviors deserve a study"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 11. This is an add-on module, for coordinators, managers and Promoters (nurse supervisors).\nYour home visits and group lessons promote behaviors: taking medicine every day, cooking with less salt, going to the clinic when referred, walking briskly most days. Some people take them up. Many do not. Why?\nThe usual answer is that they do not know enough. So projects teach more. Often that answer is wrong.\nBarrier Analysis is a short survey that finds out what really stands in the way. Tom Davis developed it, and it is now used around the world.\nThis module has four lessons. This one explains what Barrier Analysis is and when to use it. The next three cover the questionnaire, the interviews and coding, and the results."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Eight of ten adults know that salt raises blood pressure. Four of ten cook with less. What should the project do first?",
+"why": "Knowing is not the gap here. Something else stands in the way. Barrier Analysis is one way to find it.",
+"opts": [
+{
+"t": "Find out what stops the people who know and do not do it",
+"ok": true
+},
+{
+"t": "Teach the harm of salt again, more often and to more people",
+"ok": false
+},
+{
+"t": "Give up on this behavior, and choose an easier one",
+"ok": false
+},
+{
+"t": "Tell people that cooking with less salt is the rule",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA survey shows that eight of ten adults know that too much salt raises blood pressure. Only four of ten cook without adding seasoning cubes or extra salt. What should the project do?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Knowing is not doing",
+"points": [
+"Lack of knowledge is usually not the biggest barrier",
+"Planners often guess, and guess wrong",
+"Ask the people themselves"
+],
+"visual": {
+"type": "steps",
+"args": [
+"A behavior is something a person does, that can be seen ; A barrier makes the behavior hard ; An enabler makes it easier ; To change a behavior, lower the barriers and strengthen the enablers"
+]
+},
+"nar": "A behavior is something a person does, that another person could see. Taking a tablet every morning is a behavior. Knowing that high blood pressure can cause a stroke is not.\nBetween knowing and doing there are barriers. A barrier is anything that makes the behavior hard. The tablets may run out before the review date. A husband may say that food without the cube has no taste. The person may simply forget.\nThere are also enablers. An enabler is anything that makes the behavior easier. A daughter who reminds. A neighbor who walks with you each evening.\nThe Barrier Analysis guide makes a point that surprises many planners. Lack of knowledge is usually not the biggest barrier. Yet projects spend most of their effort on teaching benefits.\nPlanners also guess. They sit in an office and decide why people do not do something. A project in Mali learned the other way. Patients and community members mapped out the barriers for the team, and the team built its program on what they said.\nBarrier Analysis is a disciplined way of asking the people themselves."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Doers and Non-Doers",
+"points": [
+"Same questions to both groups",
+"Look for answers that differ",
+"An answer both groups give does not explain the difference"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Doers: People in the group who do the behavior, About 45 are interviewed",
+"",
+"Non-Doers: People in the same group who do not, About 45 are interviewed"
+]
+},
+"nar": "The idea at the heart of the method is simple.\nIn almost every community, some people already do the behavior. They are called Doers. Others, living in the same conditions, do not. They are called Non-Doers.\nBarrier Analysis asks both groups the same questions. Then it looks for the answers that differ.\nSuppose that eight of ten Doers say someone at home reminds them to take their tablet, and only two of ten Non-Doers say so. A reminder at home matters here.\nNow suppose that eight of ten Doers say the medicine prevents a stroke, and eight of ten Non-Doers say the same. Both groups know it. So this knowledge does not explain why one group acts and the other does not. Teaching it again will change little.\nThis is why two groups are needed. If you asked only the Non-Doers, you would not know which of their answers matter.\nThe CMD Register shows the difference. At each visit, a Leader Neighbor (Care Group Volunteer) records the reasons a person gives for not taking medicine, and the reports add them up. That is valuable. But those reasons come only from people who are not taking it. Perhaps many who do take it also find the cost hard, and manage all the same. Only a comparison shows which reasons set the two groups apart.\nThe guide recommends about 45 Doers and 45 Non-Doers. With fewer, important differences can be missed. With many more, the survey finds small differences that are not worth acting on."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What the questions look for",
+"visual": {
+"type": "cascade",
+"args": [
+"Always asked: Can I do it? Who approves? What good comes of it? What bad comes of it? ; Often added: access, reminders, risk, how serious, does it work, divine will, policy, culture"
+]
+},
+"table": [
+[
+"The four that are always studied",
+"The question behind it"
+],
+[
+"Self-efficacy",
+"Can I do this, with what I know and have?"
+],
+[
+"Social norms",
+"Do the people who matter to me approve?"
+],
+[
+"Positive consequences",
+"What good things happen if I do it?"
+],
+[
+"Negative consequences",
+"What bad things happen if I do it?"
+]
+],
+"nar": "What do the questions ask about? They ask about determinants. A determinant is a kind of reason that shapes whether a person does a behavior.\nThe guide lists twelve. Four are studied every time, because they are most often found to matter for health and nutrition behaviors.\nThe first is self-efficacy. It is the person's belief that he or she can do the behavior, with the knowledge, skills and things available now.\nThe second is social norms. Do the people who matter to the person think he or she should do it?\nThe third is positive consequences. What good things does the person expect from doing it?\nThe fourth is negative consequences. What bad things does the person expect?\nEight more can be added: access to what is needed, reminders, how much at risk the person feels, how serious the person thinks the problem is, whether the person believes the behavior works, what the person believes God wants, laws and rules, and culture. The next lesson takes each in turn.\nA short survey with only the first four is called a Doer and Non-Doer study. A Barrier Analysis asks the four, and as many of the other eight as fit."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Seven steps",
+"points": [
+"About two weeks for one behavior",
+"Half a day of interviews",
+"About 15 to 20 interviewers and supervisors"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Write the behavior statement ; 2. Write the screening questions ; 3. Write, translate and test the questionnaire ; 4. Organize the field work ; 5. Interview Doers and Non-Doers ; 6. Code, count and compare the answers ; 7. Use the results to plan activities"
+]
+},
+"nar": "The guide sets out seven steps.\nOne. Write the behavior statement. It says exactly who should do what.\nTwo. Write the screening questions. They sort each person into Doer or Non-Doer.\nThree. Write the questionnaire, translate it and test it.\nFour. Organize the field work. Train interviewers, choose communities, obtain permission, make copies, arrange transport.\nFive. Interview the Doers and the Non-Doers.\nSix. Code the answers, count them, and compare the two groups.\nSeven. Use the results to plan activities.\nHow much work is this? The guide suggests about two weeks in all for one behavior. Translation takes the longest. The interviews themselves can be done in half a day, by a team of about fifteen to twenty interviewers and supervisors. Each interview takes about fifteen to twenty minutes.\nThat is small for a survey. It is still two weeks of a team's attention, for one behavior. So a project cannot study everything.\nWho interviews? Not the person's own Leader Neighbor. People answer more freely to someone who does not visit them each month. The enumerators of the census are one choice."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "When to use it, and when not",
+"visual": {
+"type": "steps",
+"args": [
+"First: the baseline shows where people are lost ; Then: the team chooses priorities and the behaviors that go with them ; Then: the survey shows which behaviors are rare ; Then: Barrier Analysis asks why, for a few of them"
+]
+},
+"table": [
+[
+"Study a behavior when",
+"Do not study it when"
+],
+[
+"It matters for the conditions you want to control",
+"It has little to do with your priorities"
+],
+[
+"Few people do it",
+"Most people already do it"
+],
+[
+"You do not know why",
+"The reason is plain, such as no medicine at the dispensary"
+],
+[
+"You can act on the answer",
+"You could not change your activities anyway"
+]
+],
+"nar": "When should a project do a Barrier Analysis?\nTom Davis puts the order plainly. You need to know what behavior you are studying. So first decide what matters most. The baseline of Module 8 shows where people are lost on the way to control. The team then chooses its priorities and the behaviors that go with them. The survey of Module 10 shows which of those behaviors are rare. Only then does Barrier Analysis ask why.\nNot every behavior deserves a study. Ira Stollak warns against loading a team with research. This course suggests four tests.\nDoes the behavior matter for the conditions you want to control?\nDo few people do it?\nIs the reason unknown? Sometimes it is plain. If the dispensary has had no tablets for two months, you do not need a survey to learn why people are not taking them.\nCan you act on the answer?\nChoose two or three behaviors that pass all four. Study them one at a time. The Ghana plan sets aside time for such studies after the baseline.\nOne more limit. Barrier Analysis needs Doers. If a behavior is so new that almost no one does it, the guide advises another method, such as asking a few households to try the practice and report what happened."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: is it a barrier, an enabler, or neither?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"11.1"
+],
+"q": "Sort each finding about taking medicine every day.",
+"why": "An answer that one group gives far more often than the other points to a barrier or an enabler. An answer both groups give equally does not explain why one group acts.",
+"cats": [
+"Likely a barrier to act on",
+"Likely an enabler to strengthen",
+"Does not explain the difference"
+],
+"items": [
+[
+"Non-Doers far more often say the tablets run out before the review date",
+0
+],
+[
+"Non-Doers far more often say the medicine makes them pass urine at work",
+0
+],
+[
+"Doers far more often say someone at home reminds them",
+1
+],
+[
+"Doers far more often say they keep the tablets beside their toothbrush",
+1
+],
+[
+"Both groups say that the medicine prevents a stroke",
+2
+],
+[
+"Both groups say that the nurse at the clinic is kind",
+2
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Why does Barrier Analysis interview Doers as well as Non-Doers?",
+"why": "Without Doers you cannot tell which of the Non-Doers' answers matter.",
+"opts": [
+{
+"t": "To see which answers differ between the two groups",
+"ok": true
+},
+{
+"t": "To praise the Doers and encourage them to go on",
+"ok": false
+},
+{
+"t": "To double the size of the survey sample",
+"ok": false
+},
+{
+"t": "Because Doers are easier to find and to ask",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "A team asks people with high blood pressure about taking their medicine every day. Sort each finding."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: which behaviors deserve a study?",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"11.7"
+],
+"q": "Six requests",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "The Promoters list six behaviors: going to the clinic within two weeks of a referral (41 percent), taking medicine every day (52 percent), cooking without added seasoning cubes (24 percent), collecting medicine each month (58 percent, and the dispensary has been out of the main medicine for three months), having blood pressure measured in the last year (93 percent since the census), and brisk walking on most days (30 percent).",
+"who": "A Promoter",
+"say": "\"Let us do a Barrier Analysis on all six this quarter.\"",
+"ch": [
+[
+"\"Six studies would take the team out of the field for most of the quarter. Let us choose two or three, by where we are losing the most people.\"",
+"choose"
+],
+[
+"\"Good. Six studies, beginning Monday.\"",
+"all"
+]
+]
+},
+"all": {
+"id": "all",
+"end": "bad",
+"title": "The team stops visiting",
+"text": "Twelve weeks of translation, interviews and counting. Home visits and blood sugar sessions fall behind. The results arrive together, and no one has time to change six sets of lessons."
+},
+"choose": {
+"id": "choose",
+"ctx": "Your baseline shows that most people with high blood pressure are lost at two places: after a referral, and after starting medicine.",
+"who": "The Promoter",
+"say": "\"Then which do we drop? And surely collecting medicine, at 58 percent, needs a study?\"",
+"ch": [
+[
+"\"Measuring is already at 93 percent. For collecting medicine we know the reason: none on the shelf. That goes to the person in charge and the district. We study going to the clinic after a referral, and taking medicine every day, first.\"",
+"good"
+],
+[
+"\"Collecting medicine and measuring first, since those have the clearest figures.\"",
+"wrong"
+]
+]
+},
+"wrong": {
+"id": "wrong",
+"end": "bad",
+"title": "Two studies, little learned",
+"text": "The study on measuring finds almost no Non-Doers to interview. The study on collecting medicine confirms that the shelf was empty. The two places where most people are lost have not been looked at."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "Two studies that can change the program",
+"text": "The team studies the two behaviors tied to the losses it found, one after the other. The empty shelf goes to the clinic and the district. Seasoning cubes and walking are placed next in line."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"review"
+]
+},
+"nar": "You coordinate a project. The baseline survey is in. Your Promoters each want a study. Choose what you do."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if we cannot find 45 Doers?",
+"a": "The guide allows about twice as many Non-Doers, such as 30 Doers and 60 Non-Doers, with the results worked out on its spreadsheet. If there are almost no Doers at all, use another method."
+},
+{
+"q": "What if we have no time for two weeks of study?",
+"a": "Consider the shorter Doer and Non-Doer study, with only the four main determinants. Or ask whether another project nearby has already studied the same behavior among similar people."
+},
+{
+"q": "What if the team is sure it already knows the reason?",
+"a": "Then write the reason down before the study. Teams are often surprised. If the study agrees, you have lost little. If it does not, you have saved months of the wrong lessons."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "What is Barrier Analysis for?",
+"why": "It asks why. The baseline survey counts how many.",
+"opts": [
+{
+"t": "Finding what stops people from doing a behavior, and what helps them",
+"ok": true
+},
+{
+"t": "Counting how many people in an area do a behavior",
+"ok": false
+},
+{
+"t": "Measuring the strokes that a behavior prevents",
+"ok": false
+},
+{
+"t": "Testing what people know about a behavior",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.1"
+],
+"q": "In Barrier Analysis, what name is given to the people in the group who already practise the behavior?",
+"why": "Non-Doers are people in the same group who do not do it.",
+"fields": [
+{
+"pre": "The",
+"post": ".",
+"ans": [
+"Doers | Doer"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Both Doers and Non-Doers say that the medicine prevents a stroke. What does this tell the team?",
+"why": "Look for answers that differ between the groups.",
+"opts": [
+{
+"t": "This knowledge does not explain why one group takes it and the other does not",
+"ok": true
+},
+{
+"t": "The team should teach this more often, since both groups value it",
+"ok": false
+},
+{
+"t": "The survey has failed, since the groups should always differ",
+"ok": false
+},
+{
+"t": "The medicine does not prevent strokes in this area",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.1"
+],
+"q": "About how many people does the guide recommend interviewing?",
+"why": "About 90 interviews in all.",
+"fields": [
+{
+"pre": "About",
+"post": "of them, and the same number of the other group.",
+"ans": [
+"45"
+],
+"why": ""
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"11.1"
+],
+"q": "Match each determinant to the question behind it.",
+"why": "These four determinants are studied every time. The other eight are added where they fit the behavior.",
+"pairs": [
+[
+"Self-efficacy",
+"Can I do this, with what I know and have?"
+],
+[
+"Social norms",
+"Do the people who matter to me approve?"
+],
+[
+"Positive consequences",
+"What good things happen if I do it?"
+],
+[
+"Negative consequences",
+"What bad things happen if I do it?"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "What does the guide say about lack of knowledge?",
+"why": "Planners often put too much effort into teaching benefits.",
+"opts": [
+{
+"t": "It is usually not the biggest barrier",
+"ok": true
+},
+{
+"t": "It is always the main barrier",
+"ok": false
+},
+{
+"t": "It cannot be studied by survey",
+"ok": false
+},
+{
+"t": "It matters only for men",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "The Register already adds up the reasons people give for not taking medicine. What can it not show?",
+"why": "The Register's reasons come from Non-Doers only. People who do take their medicine may face the same difficulty and manage.",
+"opts": [
+{
+"t": "Which reasons set Non-Doers apart from Doers",
+"ok": true
+},
+{
+"t": "How many people gave each reason",
+"ok": false
+},
+{
+"t": "Which medicine was out of stock",
+"ok": false
+},
+{
+"t": "Which Care Group the reasons came from",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Where does Barrier Analysis come in the order of a project's studies?",
+"why": "You need to know which behavior you are studying, and that few people do it.",
+"opts": [
+{
+"t": "After the baseline, the choice of priorities and the survey of behaviors",
+"ok": true
+},
+{
+"t": "Before anything else, in the first week",
+"ok": false
+},
+{
+"t": "At the final evaluation only, to explain the results",
+"ok": false
+},
+{
+"t": "In place of the census, where time is short",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"11.1"
+],
+"q": "Put these steps of a Barrier Analysis in order.",
+"why": "The behavior comes first. Everything else depends on saying exactly who should do what.",
+"steps": [
+"Write the behavior statement",
+"Write the screening questions",
+"Write, translate and test the questionnaire",
+"Interview Doers and Non-Doers",
+"Code, count and compare the answers",
+"Use the results to plan activities"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Nine of ten adults have had their blood pressure measured in the last year. Should the project do a Barrier Analysis on this behavior?",
+"why": "Study behaviors that few people do and that matter for the conditions you want to control.",
+"opts": [
+{
+"t": "No. Most people already do it, and Non-Doers would be hard to find",
+"ok": true
+},
+{
+"t": "Yes. A figure as high as that shows the behavior matters",
+"ok": false
+},
+{
+"t": "Yes. Every behavior that is promoted needs its own study",
+"ok": false
+},
+{
+"t": "Yes, if a funder asks for one",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Few people collect their medicine, and the dispensary has had none for months. What should the team do?",
+"why": "When the reason is plain, act on it.",
+"opts": [
+{
+"t": "Raise the supply with the person in charge. No survey is needed to find the reason",
+"ok": true
+},
+{
+"t": "Do a Barrier Analysis, to find out why people do not come",
+"ok": false
+},
+{
+"t": "Teach the benefits of the medicine again at every visit",
+"ok": false
+},
+{
+"t": "Stop promoting the medicine",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "A team has time for two studies this year. Which pair should it choose?",
+"why": "Matters for the conditions, few do it, the reason is unknown, and the team can act.",
+"opts": [
+{
+"t": "Two rare behaviors at the places where most people are lost",
+"ok": true
+},
+{
+"t": "The two behaviors with the highest figures in the survey",
+"ok": false
+},
+{
+"t": "The two that are easiest to ask about",
+"ok": false
+},
+{
+"t": "The two that its newest member of staff knows best",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Almost no one in the area does a new behavior. What does the guide advise?",
+"why": "One other method asks a few households to try the practice and report back.",
+"opts": [
+{
+"t": "Another method, since Barrier Analysis needs Doers to compare",
+"ok": true
+},
+{
+"t": "Interview Non-Doers only",
+"ok": false
+},
+{
+"t": "Invent the Doers' answers",
+"ok": false
+},
+{
+"t": "Call half of the Non-Doers \"Doers\"",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 11 has the seven steps, the twelve determinants and the four tests for choosing a behavior to study.\nIn the next lesson you will write a behavior statement and look at the questionnaire."
+}
+],
+"module": 11,
+"title": "What Barrier Analysis is and when to use it",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1284
+}

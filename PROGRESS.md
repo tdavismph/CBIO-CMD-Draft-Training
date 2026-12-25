@@ -224,8 +224,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m11-l1 | What Barrier Analysis is and when to use it | M N | not started | none |
-| m11-l2 | The behavior statement and the questionnaire | M N | not started | none |
+| m11-l1 | What Barrier Analysis is and when to use it | M N | checked | none |
+| m11-l2 | The behavior statement and the questionnaire | M N | checked | none |
 | m11-l3 | Interviewing and coding responses | M N | not started | none |
 | m11-l4 | Finding significant determinants and using the results | M N | not started | none |
 

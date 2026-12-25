@@ -1,0 +1,793 @@
+[
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "What is Barrier Analysis for?",
+"why": "It asks why. The baseline survey counts how many.",
+"opts": [
+{
+"t": "Finding what stops people from doing a behavior, and what helps them",
+"ok": true
+},
+{
+"t": "Counting how many people in an area do a behavior",
+"ok": false
+},
+{
+"t": "Measuring the strokes that a behavior prevents",
+"ok": false
+},
+{
+"t": "Testing what people know about a behavior",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.1"
+],
+"q": "In Barrier Analysis, what name is given to the people in the group who already practise the behavior?",
+"why": "Non-Doers are people in the same group who do not do it.",
+"fields": [
+{
+"pre": "The",
+"post": ".",
+"ans": [
+"Doers | Doer"
+],
+"why": ""
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Both Doers and Non-Doers say that the medicine prevents a stroke. What does this tell the team?",
+"why": "Look for answers that differ between the groups.",
+"opts": [
+{
+"t": "This knowledge does not explain why one group takes it and the other does not",
+"ok": true
+},
+{
+"t": "The team should teach this more often, since both groups value it",
+"ok": false
+},
+{
+"t": "The survey has failed, since the groups should always differ",
+"ok": false
+},
+{
+"t": "The medicine does not prevent strokes in this area",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.1"
+],
+"q": "About how many people does the guide recommend interviewing?",
+"why": "About 90 interviews in all.",
+"fields": [
+{
+"pre": "About",
+"post": "of them, and the same number of the other group.",
+"ans": [
+"45"
+],
+"why": ""
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"11.1"
+],
+"q": "Match each determinant to the question behind it.",
+"why": "These four determinants are studied every time. The other eight are added where they fit the behavior.",
+"pairs": [
+[
+"Self-efficacy",
+"Can I do this, with what I know and have?"
+],
+[
+"Social norms",
+"Do the people who matter to me approve?"
+],
+[
+"Positive consequences",
+"What good things happen if I do it?"
+],
+[
+"Negative consequences",
+"What bad things happen if I do it?"
+]
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "What does the guide say about lack of knowledge?",
+"why": "Planners often put too much effort into teaching benefits.",
+"opts": [
+{
+"t": "It is usually not the biggest barrier",
+"ok": true
+},
+{
+"t": "It is always the main barrier",
+"ok": false
+},
+{
+"t": "It cannot be studied by survey",
+"ok": false
+},
+{
+"t": "It matters only for men",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "The Register already adds up the reasons people give for not taking medicine. What can it not show?",
+"why": "The Register's reasons come from Non-Doers only. People who do take their medicine may face the same difficulty and manage.",
+"opts": [
+{
+"t": "Which reasons set Non-Doers apart from Doers",
+"ok": true
+},
+{
+"t": "How many people gave each reason",
+"ok": false
+},
+{
+"t": "Which medicine was out of stock",
+"ok": false
+},
+{
+"t": "Which Care Group the reasons came from",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Where does Barrier Analysis come in the order of a project's studies?",
+"why": "You need to know which behavior you are studying, and that few people do it.",
+"opts": [
+{
+"t": "After the baseline, the choice of priorities and the survey of behaviors",
+"ok": true
+},
+{
+"t": "Before anything else, in the first week",
+"ok": false
+},
+{
+"t": "At the final evaluation only, to explain the results",
+"ok": false
+},
+{
+"t": "In place of the census, where time is short",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "order",
+"comp": [
+"11.1"
+],
+"q": "Put these steps of a Barrier Analysis in order.",
+"why": "The behavior comes first. Everything else depends on saying exactly who should do what.",
+"steps": [
+"Write the behavior statement",
+"Write the screening questions",
+"Write, translate and test the questionnaire",
+"Interview Doers and Non-Doers",
+"Code, count and compare the answers",
+"Use the results to plan activities"
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Nine of ten adults have had their blood pressure measured in the last year. Should the project do a Barrier Analysis on this behavior?",
+"why": "Study behaviors that few people do and that matter for the conditions you want to control.",
+"opts": [
+{
+"t": "No. Most people already do it, and Non-Doers would be hard to find",
+"ok": true
+},
+{
+"t": "Yes. A figure as high as that shows the behavior matters",
+"ok": false
+},
+{
+"t": "Yes. Every behavior that is promoted needs its own study",
+"ok": false
+},
+{
+"t": "Yes, if a funder asks for one",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Few people collect their medicine, and the dispensary has had none for months. What should the team do?",
+"why": "When the reason is plain, act on it.",
+"opts": [
+{
+"t": "Raise the supply with the person in charge. No survey is needed to find the reason",
+"ok": true
+},
+{
+"t": "Do a Barrier Analysis, to find out why people do not come",
+"ok": false
+},
+{
+"t": "Teach the benefits of the medicine again at every visit",
+"ok": false
+},
+{
+"t": "Stop promoting the medicine",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "A team has time for two studies this year. Which pair should it choose?",
+"why": "Matters for the conditions, few do it, the reason is unknown, and the team can act.",
+"opts": [
+{
+"t": "Two rare behaviors at the places where most people are lost",
+"ok": true
+},
+{
+"t": "The two behaviors with the highest figures in the survey",
+"ok": false
+},
+{
+"t": "The two that are easiest to ask about",
+"ok": false
+},
+{
+"t": "The two that its newest member of staff knows best",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Almost no one in the area does a new behavior. What does the guide advise?",
+"why": "One other method asks a few households to try the practice and report back.",
+"opts": [
+{
+"t": "Another method, since Barrier Analysis needs Doers to compare",
+"ok": true
+},
+{
+"t": "Interview Non-Doers only",
+"ok": false
+},
+{
+"t": "Invent the Doers' answers",
+"ok": false
+},
+{
+"t": "Call half of the Non-Doers \"Doers\"",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"11.2"
+],
+"q": "Match each part of a behavior statement to its example.",
+"why": "Read together, the three parts make the statement.",
+"pairs": [
+[
+"The Priority Group",
+"Adults prescribed medicine for high blood pressure"
+],
+[
+"An action verb, in the present",
+"take it"
+],
+[
+"The details: how, when, where, how often",
+"every day"
+]
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "Which of these is a behavior?",
+"why": "A behavior is an action that another person could see.",
+"opts": [
+{
+"t": "Going to the clinic on the review date",
+"ok": true
+},
+{
+"t": "Knowing that the review date matters",
+"ok": false
+},
+{
+"t": "Believing that high blood pressure is serious",
+"ok": false
+},
+{
+"t": "Being aware of the signs of a stroke",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "Who is the Priority Group?",
+"why": "Those who support or block the behavior are the Influencing Group.",
+"opts": [
+{
+"t": "The people who should do the behavior",
+"ok": true
+},
+{
+"t": "The people who approve or disapprove of it",
+"ok": false
+},
+{
+"t": "The staff and volunteers who promote it",
+"ok": false
+},
+{
+"t": "The people chosen to do the interviews",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "For the behavior \"cook the main meal without seasoning cubes\", who is most likely the Priority Group?",
+"why": "The Priority Group is whoever does the action. The person with the condition may be in the Influencing Group, or the other way round.",
+"opts": [
+{
+"t": "The people who cook",
+"ok": true
+},
+{
+"t": "The people with high blood pressure, whoever cooks",
+"ok": false
+},
+{
+"t": "The sellers of seasoning cubes",
+"ok": false
+},
+{
+"t": "The clinic's nurses",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "In the classification table, who is a Doer?",
+"why": "A Non-Doer fails any one condition.",
+"opts": [
+{
+"t": "A person who meets every condition of the behavior statement",
+"ok": true
+},
+{
+"t": "A person who meets at least one condition",
+"ok": false
+},
+{
+"t": "A person who says that the behavior is good",
+"ok": false
+},
+{
+"t": "Anyone the interviewer judges to be doing it",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "Which screening question follows the guide's rules?",
+"why": "Closed, about the person, about a set time, and not leading.",
+"opts": [
+{
+"t": "\"In the last seven days, on how many days did you take your medicine?\"",
+"ok": true
+},
+{
+"t": "\"Do people here take their medicine every day?\"",
+"ok": false
+},
+{
+"t": "\"You always take your tablets, don't you?\"",
+"ok": false
+},
+{
+"t": "\"Why is it important to take medicine daily?\"",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "What does it mean to relax the definition of the behavior?",
+"why": "Relax it only as far as needed. The project still promotes the full behavior.",
+"opts": [
+{
+"t": "To accept a slightly easier version on the day of the study, so that enough Doers are found",
+"ok": true
+},
+{
+"t": "To promote an easier version of the behavior from now on",
+"ok": false
+},
+{
+"t": "To count some Non-Doers as Doers, so the groups are equal",
+"ok": false
+},
+{
+"t": "To drop the screening, and let each person choose a group",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.3"
+],
+"q": "Which determinant asks \"Who approves, and who disapproves?\"",
+"why": "Social norms are about the people who matter to the person.",
+"fields": [
+{
+"pre": "Social",
+"post": ".",
+"ans": [
+"norms | norm"
+],
+"why": ""
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.3"
+],
+"q": "What is self-efficacy?",
+"why": "It is asked with two questions: what makes it easy, and what makes it difficult.",
+"opts": [
+{
+"t": "A person's belief that he or she can do the behavior with what is known and at hand",
+"ok": true
+},
+{
+"t": "A person's belief that the problem is serious",
+"ok": false
+},
+{
+"t": "A person's income, and what it can buy",
+"ok": false
+},
+{
+"t": "The approval of a person's family and neighbors",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.3"
+],
+"q": "\"If you take your medicine every day, how likely is it that you will avoid a stroke?\" Which determinant is this?",
+"why": "Susceptibility asks how likely the problem is. Action efficacy asks whether the behavior prevents it.",
+"opts": [
+{
+"t": "Action efficacy: whether the behavior works",
+"ok": true
+},
+{
+"t": "Susceptibility: whether the person feels at risk",
+"ok": false
+},
+{
+"t": "Cues for action",
+"ok": false
+},
+{
+"t": "Policy",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.3"
+],
+"q": "Which determinants are asked with open questions?",
+"why": "The other eight are mostly closed questions with set answers.",
+"opts": [
+{
+"t": "The four main ones: self-efficacy, social norms, positive and negative consequences",
+"ok": true
+},
+{
+"t": "All twelve of the determinants in the guide's list",
+"ok": false
+},
+{
+"t": "None of them",
+"ok": false
+},
+{
+"t": "Divine will and culture only",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"11.3"
+],
+"q": "What is a cue for action?",
+"why": "The question asks how difficult it is to remember.",
+"fields": [
+{
+"pre": "A",
+"post": "to do the behavior.",
+"ans": [
+"reminder"
+],
+"why": ""
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "With how many people does the guide suggest testing the questionnaire before copying it?",
+"why": "Test in the local language, correct, and then copy.",
+"opts": [
+{
+"t": "Six to ten people from the Priority Group",
+"ok": true
+},
+{
+"t": "Nobody. Testing wastes copies",
+"ok": false
+},
+{
+"t": "All ninety of the sample",
+"ok": false
+},
+{
+"t": "Two members of the staff",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "Why should the interviewer not be the person's own Leader Neighbor?",
+"why": "People often say what they think their visitor hopes to hear.",
+"opts": [
+{
+"t": "People answer more freely to someone who does not visit them each month",
+"ok": true
+},
+{
+"t": "Leader Neighbors cannot read a questionnaire",
+"ok": false
+},
+{
+"t": "The guide forbids volunteers from interviewing",
+"ok": false
+},
+{
+"t": "The Leader Neighbor would finish too quickly",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]
