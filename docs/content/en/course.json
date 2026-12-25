@@ -620,7 +620,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1912,
+"audio": [],
+"bankModule": 10
 },
 {
 "id": "m10-l2",
@@ -629,7 +633,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 14,
+"words": 2062,
+"audio": [],
+"bankModule": 10
 },
 {
 "id": "m10-l3",
@@ -638,7 +646,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1832,
+"audio": [],
+"bankModule": 10
 },
 {
 "id": "m10-l4",
@@ -647,7 +659,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1997,
+"audio": [],
+"bankModule": 10
 }
 ]
 },
@@ -1233,7 +1249,7 @@
 9,
 10
 ],
-"built": false
+"built": true
 },
 "ut4": {
 "title": "Unit test: events and home visits",
@@ -2328,5 +2344,5 @@
 ]
 }
 },
-"version": "7fec7d65c2"
+"version": "f0508435b9"
 }

@@ -1,0 +1,278 @@
+comps: 10.6, 10.7
+source: CBIO Lecture Transcripts, Lecture 08, 1:03:10 to 1:08:34 (Henry Perry): 96 respondents give a confidence interval of plus or minus 10 percent; the Cambodia example of results followed over time.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 6, "Presentation of quantitative results" (plain words and pictures; results compared with national figures; the scoreboard).
+source: CMD Register, build 0.64 (README, build 0.32; `src/kpc.js`) and CBIO+ CMD Register Training, lesson 5.10: each KPC indicator is shown by round with its 95 percent confidence interval (Wilson method); for three measures the figure from home-visit records is set beside the survey's range and marked when it lies outside; the list of indicators, including those where lower is better.
+source: Ira Stollak, comment 26 on the course outline (studies of barriers are chosen carefully and done from time to time, not all at the start) and Zoom meeting of 25 November 2026, 17:36 to 17:41 (the KPC shows which behaviors feed a problem, and its questions can shape the first lessons).
+source: KIKOP (Kisii, Kenya) KPC survey report, Curamericas, 18 August 2018 (the note that respondents may report what they know and not what they do; national surveys may measure a different group).
+unverified: Every figure in the results table is invented for teaching. The Ghana baseline survey had not been done when this lesson was written. The indicators are those of the CMD Register's survey. The ranges were calculated for this lesson by the Wilson method, which is the method the Register uses.
+unverified: The explanation of a confidence interval, the rule that a smaller group gives a wider interval, and the rule of thumb that two results whose intervals overlap cannot be called different were written for the course. They are standard introductory statistics, simplified. For review by a statistician.
+unverified: The four questions for deciding which results call for action (how far from where it should be, how closely tied to strokes and other serious harm, how many people, and whether the reason is known) were written for the course.
+unverified: The reading of the invented results (which call for action, which should be protected) is the course's own, for teaching.
+unverified: The advice that a result on going without medicine because of cost or an empty dispensary calls for work with the clinic and the district, and not for a study of behavior, is the course's own. For review.
+
+== intro | Welcome back
+V: icon | guide
+* How to read one row of a results table
+* What the range beside a percentage means
+* Which results call for action
+* Which behaviors to study further
+N: Welcome back. The interviews are finished and the indicators are worked out. A table of results is in front of you.
+This lesson teaches you to read that table and to decide what to do. You will learn the four numbers in each row. You will learn what the range beside each percentage means, and why some ranges are wider than others. Then you will decide which results call for action, which should be protected, and which behaviors deserve a closer study.
+The table in this lesson is invented. The Ghana survey had not been done when the lesson was written. The indicators are real: they are the ones the CMD Register works out. Treat the figures as practice, and not as facts about any place.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A survey reports that 33 percent of people on treatment for high blood pressure have it under control. That result rests on 36 answers. Eighteen months later, a second survey reports 41 percent, from 90 answers.
+Has control improved?
+MCQ[10.6]: Control among people on treatment was 33 percent (36 answers), and later 41 percent (90 answers). Has it improved?
++ It cannot be said. With so few answers, a difference of eight points may be chance
+- Yes. 41 is more than 33, and both were measured in the same way
+- No. With so few answers, the true figure has probably fallen
+- Yes. It has improved by exactly eight points
+! A result from a sample is an estimate with a range around it. With 36 answers the range runs from about 20 to about 50 percent.
+
+== teach | Four numbers in every row
+V: icon | chart
+| Indicator | Answered | Counted | Percent | 95 percent range |
+| Knows that too much salt can cause health problems | 300 | 243 | 81.0 | 76.2 to 85.0 |
+| Always or often adds salt at the table or in cooking (lower is better) | 300 | 189 | 63.0 | 57.4 to 68.3 |
+| Blood pressure measured by a health worker in the past 12 months | 300 | 138 | 46.0 | 40.4 to 51.7 |
+| Names at least two signs of a stroke | 300 | 72 | 24.0 | 19.5 to 29.1 |
+| Counted as having high blood pressure | 300 | 114 | 38.0 | 32.7 to 43.6 |
+| Of those: previously diagnosed | 114 | 51 | 44.7 | 35.9 to 53.9 |
+| Of those on treatment: controlled | 36 | 12 | 33.3 | 20.2 to 49.7 |
+| Of those prescribed medicine: went without in the past 30 days because of cost or an empty dispensary (lower is better) | 40 | 14 | 35.0 | 22.1 to 50.5 |
+* Answered: the denominator
+* Counted: the numerator
+* Percent: the estimate
+* Range: how sure we can be
+N: This table holds eight results from an invented baseline survey of 300 adults. Each row has four numbers.
+The first is how many people answered. This is the denominator.
+The second is how many of them were counted: those who knew, or did the practice, or received the service. This is the numerator.
+The third is the percentage. Divide the second number by the first and multiply by one hundred.
+The fourth is a range. Leave it for a moment.
+Read the third row aloud. Three hundred adults answered. One hundred and thirty-eight had their blood pressure measured by a health worker in the past twelve months. That is 46 percent.
+Always look at the first number before you trust the third. Go down the first column. Five rows rest on 300 answers. The share previously diagnosed rests on 114. Control rests on 36, and the row on going without medicine on 40. You saw why in lesson two: some questions apply to only part of the sample.
+Notice also the words "lower is better" in two rows. For most indicators a high figure is good news. For added salt and for going without medicine, it is bad news. Read the name of the indicator before you read the number.
+A percentage with no denominator beside it should make you ask a question. Out of how many?
+
+== teach | The range beside the percentage
+V: bars | Knows about salt, 300 answers = 9 ; Measured in the past year, 300 answers = 11 ; Previously diagnosed, 114 answers = 18 ; Controlled, 36 answers = 29 | width of the 95 percent range, in points
+* A sample gives an estimate, not the exact figure
+* The true figure very likely lies inside the range
+* Fewer answers, wider range
+N: Now the fourth number.
+The survey asked a sample, not every adult. If you drew another sample tomorrow, you would get a slightly different percentage. So the percentage is an estimate.
+The range tells you how far the estimate might be from the truth. Its full name is the 95 percent confidence interval. Read it like this. If every adult in the area had been asked, the result would very likely fall inside this range.
+Take the share measured in the past year. The estimate is 46 percent. The range runs from about 40 to about 52. So the honest statement is: fewer than half of adults had their blood pressure measured in the past year, and the true figure is very likely between 40 and 52 percent.
+Now compare the widths. For the results that rest on 300 answers, the range is 9 to 11 points wide. For the share previously diagnosed, with 114 answers, it is 18 points wide. For control, with 36 answers, it is 29 points wide: from about 20 to about 50 percent. Fewer answers give a wider range.
+This is Dr. Perry's figure from another side. Ninety-six answers give a range of about ten points either way.
+The width also depends on the percentage. Results near fifty percent have the widest ranges. Results near zero or one hundred have narrower ones. That is why the salt question, at 81 percent, has a narrower range than the others with 300 answers.
+So what can be said about control at this baseline? Only this: it is low, somewhere between one in five and one in two. That is enough to plan with. It is not enough to quote as "33 percent".
+
+== teach | Comparing two results
+V: compare | Ranges that overlap: Baseline 63 (57 to 68); Later 55 (49 to 61); The difference may be chance || Ranges that do not overlap: Baseline 46 (40 to 52); Later 88 (84 to 91); The change is very likely real
+* Compare ranges, not only percentages
+* Same question, same group, same method
+* A real change can still have other causes
+N: A baseline is there to be compared with something: a later survey, a target, another area, or the national figure.
+Here is a simple rule for comparing two survey results. Look at the ranges. If they overlap, you cannot say that the two results differ. The gap may be chance. If they do not overlap, the difference is very likely real.
+This rule is cautious. A statistician has finer tests, and can sometimes show a real change even where ranges overlap a little. For a coordinator's first reading, the cautious rule is the safe one.
+Take added salt. At the baseline, 63 percent, with a range from 57 to 68. Suppose the later round gives 55 percent, with a range from 49 to 61. The first range begins at 57 and the second ends at 61. They overlap. By the cautious rule, a fall cannot yet be claimed.
+Now take blood pressure measured in the past year. At the baseline, 46 percent, with a range from 40 to 52. Suppose the later round gives 88 percent, with a range from 84 to 91. The ranges are far apart. The change is very likely real. For a project that has sent a volunteer to every door, this is the result one would expect.
+Return to the question at the start. Control was 33 percent, with a range from 20 to 50. Then 41 percent, with a range from about 32 to about 51. The ranges overlap almost completely. Nothing can be claimed from the survey alone. Here the routine records help, because they cover everyone on treatment and not a sample.
+Two more conditions apply. The two surveys must ask the same question of the same group in the same way. And a real change is not yet proof that the program caused it. You met that caution in Module 8.
+The CMD Register uses the range in one more way. For three measures it sets the figure from home-visit records beside the survey's range: blood pressure measured in the past year, control among people on treatment, and medicine taken every day. When the records' figure falls outside the range, the row is marked. The mark does not say which figure is wrong. It tells you to look. The records may be too favorable, or the visits may be reaching different people from the survey.
+
+== teach | Which results call for action
+V: steps | How far is it from where it should be? ; How closely is it tied to strokes and other serious harm here? ; How many people does it concern? ; Do we know why?
+* Protect what is already high
+* Act where a result is poor and tied to serious harm
+* Be careful with answers that people know are "right"
+N: A table of thirty results can freeze a team. Four questions help to sort it. They were written for this course.
+How far is the result from where it should be? How closely is it tied to strokes and other serious harm in this place? How many people does it concern? And do we know why it is poor?
+Try them on the table. What follows is this course's reading of invented figures, for teaching.
+Knowledge about salt stands at 81 percent. It is already high. More lessons that say "salt is harmful" will change little. Yet 63 percent add salt always or often. People know, and they do it. This is the gap between knowledge and practice that lesson one described. The work is on the practice: how to cook with less, and what to use in place of seasoning cubes.
+Fewer than half of adults were measured in the past year. This is far from where it should be, it concerns everyone, and it is the first step of the whole cascade. The project's home checks act on it directly.
+Only 24 in every 100 can name two signs of a stroke. This is poor, and it is tied to serious harm, because a person with a stroke who reaches hospital quickly can be helped. It belongs in the early lessons.
+Of the people prescribed medicine, about one in three went without it in the past month because of cost or an empty dispensary. The range is wide, because only 40 people answered. Even at the low end of the range, it is one in five. This is tied directly to strokes. And the reason is already known: money and supply. It calls for action with the clinic and the district, and for help with health insurance.
+One more caution. Be careful with answers that people know are right. Asked "did you miss any doses this week?", many will say no. This is why the survey also asks to see the medicine.
+
+== teach | Which behaviors to study further
+V: icon | question ; talk
+* The survey says how many. It does not say why
+* Choose one or two behaviors for a closer study
+* Not all at the start. Study others later, when needed
+N: The survey has told you how many people do each thing. It has not told you why.
+Take added salt. Why do six in ten add salt when eight in ten know the harm? Perhaps food without it tastes wrong to the family. Perhaps the person who cooks is not the person who was taught. Perhaps seasoning cubes are not thought of as salt. Perhaps guests expect it. Each reason calls for a different response. Teaching the harm again will not help, because people already know it.
+Finding the reason needs a different kind of study: group discussions, or a short survey that compares people who do the behavior with people who do not. Module 11 covers these. The Ghana plan sets aside time for such a study after the baseline.
+Ira Stollak gives firm advice about them. Choose carefully, and do them from time to time. Do not try to study every poor result at the start. Each study takes interviewers, days and analysis. A team that begins ten studies finishes none.
+So choose one or two behaviors. Use the same four questions. Add a fifth: is the reason unknown? If you already know that the dispensary is out of a medicine, you do not need a study. You need a supply.
+Ira Stollak and Tom Davis point to one more use of the survey. Its questions on behavior can shape your first lessons. If few people can name the signs of a stroke, that becomes an early lesson for the Neighbor Groups and the home visits. The twelve true-or-false statements do the same for beliefs: the statements that most people get wrong show what the lessons must address.
+
+== teach | Giving the results back
+V: icon | flipchart ; group
+* "Of every ten adults, fewer than five were measured last year"
+* Show a few results, with pictures
+* Put the baseline on the scoreboard
+* Share the full table with the health office
+N: The last step is the one from Module 9. Give the results back.
+To the community, show a few results in plain words and pictures, as the manual advises. Of every ten adults, fewer than five had their blood pressure measured last year. Of every ten adults, only two could name two signs of a stroke. Leave the ranges out of a community meeting, and say "about".
+Put each baseline figure on the community scoreboard, beside the target.
+To the district health office and the clinic, give the full table, with denominators and ranges. Point out the row on going without medicine. It is their business as much as yours.
+Compare your results with national figures, but with care. A national survey may cover adults from 18 to 69, while yours covers 35 to 79. High blood pressure rises with age, so your figure will be higher for that reason alone. Different groups give different figures.
+Then update your plan. Each indicator in your implementation plan now has a baseline. Set or adjust each target. And write on the schedule when the next round will be.
+Keep one rule about who sees the interviews themselves. The volunteers, their Trainers and the clinic receive the results for the whole area. They never receive any person's answers.
+
+== practice | Practice: read the table
+V: icon | chart
+| Indicator | Answered | Counted | Percent | 95 percent range |
+| Blood pressure measured by a health worker in the past 12 months | 300 | 138 | 46.0 | 40.4 to 51.7 |
+| Names at least two signs of a stroke | 300 | 72 | 24.0 | 19.5 to 29.1 |
+| Of those with high blood pressure: previously diagnosed | 114 | 51 | 44.7 | 35.9 to 53.9 |
+| Of those on treatment: controlled | 36 | 12 | 33.3 | 20.2 to 49.7 |
+| Too little physical activity (lower is better) | 300 | 96 | ? | 27.0 to 37.5 |
+N: Use the table to answer. The percentage in the last row is left for you to work out.
+CALC[10.6]: 96 of 300 adults had too little physical activity. What is the percentage?
+? Percentage = 32 ~ 0.2 | percent
+! 96 / 300 = 0.32. Times 100 = 32 percent.
+MCQ[10.6]: On how many answers does the result "previously diagnosed" rest?
++ 114
+- 300
+- 51
+- 45
+! 114 adults were counted as having high blood pressure. Of these, 51 had been told before.
+MCQ[10.6]: Which result in the table is the least precise?
++ Controlled, among those on treatment
+- Blood pressure measured in the past 12 months
+- Names at least two signs of a stroke
+- Too little physical activity
+! Fewer answers give a wider range. This one rests on 36 answers and is about 29 points wide.
+MCQ[10.6]: A later survey finds that 50 percent of adults add salt always or often, with a range from 44 to 56. The baseline was 63, with a range from 57 to 68. What can be said?
++ The ranges do not overlap, so the fall is very likely real
+- Nothing can be said from two surveys
+- Added salt has risen
+- The baseline figure was wrong
+! The later range ends at 56 and the baseline range begins at 57. A real change is still not proof of its cause.
+
+== practice | Practice: what to do with the results
+V: scene | review
+N: You are the coordinator. Your team has the table in front of it. Choose what you do.
+SCEN[10.7]: After the survey
+# start: The table shows that 81 in 100 know salt is harmful, 46 in 100 were measured in the past year, 24 in 100 can name two signs of a stroke, and 14 of 40 people prescribed medicine went without it in the past month. :: Your deputy :: "Knowledge about salt is our best result. Let us make it the main message for the year."
+> "It is already high. Let us protect it, and put our effort where the gap is wide and tied to strokes: people going without medicine, and adults who have never been measured." -> gap
+> "Agreed. We will focus the year on teaching that salt is harmful." -> high
+# high (bad): A year on, little has changed :: Knowledge rose from 81 to 84 percent, which is within the range of chance. People still add salt, because they knew the harm already. People on treatment still go without medicine. The effort went where there was least to gain.
+# gap: The team agrees. Then the question of why arises. :: A nurse on the team :: "People are careless with their medicine. We should lecture them at every visit. And we should run studies on the six other poor results."
+> "The survey says they went without because of cost or an empty dispensary. Let us take the figures to the clinic and the district this week, and choose one behavior, added salt, for a short study." -> study
+> "Yes. Begin the lectures, and begin all seven studies now." -> seven
+# seven (bad): Nothing is finished :: Seven studies need more interviewers and days than you have. Three months later none is analyzed. The lectures have begun, and people who cannot pay for their tablets are now also being blamed for it.
+# study (good): You act on what is known, and study what is not :: The clinic confirms that one medicine was out of stock for six weeks. The district agrees to a monthly check of stock, and the volunteers begin to report each empty shelf. The study of salt finds that most households do not count seasoning cubes as salt. That becomes a lesson. Other behaviors will be studied later, one at a time.
+FLIP[10.1]: Recall Module 10. Say each answer aloud before you turn the card.
+What do the letters KPC stand for? => Knowledge, practices and coverage => In this project the survey asks a sample of adults aged 35 to 79.
+How does the KPC differ from the census? => The census goes to every household. The KPC goes to a sample => The census list is what makes a simple random sample possible.
+Why must later rounds use the same questions and method as the baseline? => So that a change in the result is a real change => Otherwise the change may come from the question.
+A behavior is poor and you do not know why. What is the next step? => Choose it for a closer study of the reasons => If you already know a supply is missing, you need the supply and not another study.
+POLL: How ready are you to plan a KPC survey and use its results?
+- Not yet => Go through lesson 1 again: what the survey is, and when to do it.
+- I could choose the indicators and the sample => List your key indicators, and who must answer for each one.
+- I could plan the days and the people => Work out the pair-days for your sample, as in lesson 3.
+- I could read and use the results => Take one results table. State two findings and one action.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a result looks too good to be true? || Ask how it was measured. Was it the person's report, or was it seen or measured? Compare it with your home-visit records and with the national figure. Report it with that caution.
+W: What if the table gives percentages with no denominators? || Ask for them. Without the number who answered, you cannot judge how much weight a result will bear.
+W: What if the baseline shows that a planned priority is already high? || Change the plan. That is what a baseline is for. Move the effort to where the gap is.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+BLANK[10.6]: In a results table, what is the number who answered?
+? The ___. = denominator
+! The number counted is the numerator. Dividing gives the percentage.
+
+CALC[10.6]: 51 of 114 adults with high blood pressure had been told before. What is the percentage, to one decimal place?
+? Percentage = 44.7 ~ 0.2 | percent
+! 51 / 114 = 0.447. Times 100 = 44.7 percent.
+
+MCQ[10.6]: What does a 95 percent confidence interval of 40 to 52 mean?
++ If every adult had been asked, the result would very likely fall between 40 and 52 percent
+- 95 percent of the adults on the list answered, and their results fall between 40 and 52
+- The result may be wrong by anything from 40 to 52 percent, so it should not be used
+- Between 40 and 52 adults were asked this question, and 95 percent of them answered
+! A sample gives an estimate. The range shows how far it may be from the truth.
+
+BLANK[10.6]: Two results have the same percentage. One rests on 300 answers and the other on 36. Which has the wider range?
+? The one with ___ answers. = 36
+! Fewer answers give a wider range.
+
+MCQ[10.6]: A baseline is 46 percent (range 40 to 52). A later survey gives 88 percent (range 84 to 91). What can be said?
++ The ranges do not overlap, so the change is very likely real
+- Nothing can be said from two surveys alone
+- The change is exactly 42 points, with no doubt
+- The program is proven to have caused the change
+! A real change is not yet proof of its cause, but it is more than chance.
+
+MCQ[10.6]: The Register marks a home-visit figure that falls outside the survey's range. What does the mark tell you?
++ To look for the reason: the records may be too favorable, or the visits may reach different people from the survey
+- That the survey is wrong and should be repeated
+- That the records are wrong and should be deleted
+- Nothing. Records and surveys never agree
+! The mark shows a difference larger than chance explains. It does not show which source is right.
+
+MCQ[10.6]: An indicator is marked "lower is better". Which is one of these?
++ Always or often adds salt at the table or in cooking
+- Blood pressure measured in the past 12 months
+- Names at least two signs of a stroke
+- Controlled, among those on treatment
+! Read the name of the indicator before the number. For added salt, a high figure is bad news.
+
+MCQ[10.6]: Why compare your results with national figures with care?
++ The national survey may have measured a different age group or asked in a different way
+- National figures are always less exact than a project's own survey
+- Local figures are always higher, because a project works where needs are greatest
+- A project is not allowed to publish its results beside the national figures
+! A survey of adults aged 35 to 79 will find more high blood pressure than one of adults aged 18 to 69.
+
+MCQ[10.7]: Which result most clearly calls for action?
++ One in three people prescribed medicine went without it last month because of cost or an empty dispensary
+- Eighty-one in a hundred know that salt is harmful
+- A result that has no denominator
+- The highest result in the table
+! Act where the gap is wide and the result is tied to serious harm.
+
+MCQ[10.7]: Eighty-one in a hundred know salt is harmful, and sixty-three in a hundred add it always or often. What does this show?
++ Knowledge is high and practice has not followed, so the work is on the practice and its reasons
+- People were not telling the truth about what they know
+- The survey made an error
+- Salt is not a problem here
+! People may know and still not do. Teaching the harm again will change little.
+
+MCQ[10.7]: A behavior is poor and you do not know why. What is the next step?
++ Choose it for a closer study of the reasons
+- Teach it again, more often
+- Remove it from the indicators
+- Repeat the KPC next month
+! The survey says how many, not why. Module 11 covers the studies that find the reasons.
+
+MCQ[10.7]: What is Ira Stollak's advice on studies of barriers?
++ Choose carefully, and do them from time to time, not all at the start
+- Do one for every indicator, before services begin
+- Never do them. The KPC gives the reasons
+- Leave them to the funder's own researchers
+! Each study takes people, days and analysis.
+
+MCQ[10.7]: The survey shows people go without medicine, and you already know that the dispensary is out of stock. What do you need?
++ The supply, not another study
+- A larger sample next time
+- A new set of questions
+- A second, fuller census
+! Study the reasons you do not know. Act on the ones you do.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 10 has the four numbers in a row, the rule for comparing two results, and the questions for deciding what to act on.
+This is the end of Module 10. Unit test 3 follows. It covers Modules 8, 9 and 10.

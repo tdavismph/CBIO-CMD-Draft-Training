@@ -117,14 +117,14 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 ### Module 10: KPC survey (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut3: not started.
+Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut3: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m10-l1 | What a KPC survey is and when to do it | M | not started | none |
-| m10-l2 | Sampling and the questionnaire | M | not started | none |
-| m10-l3 | Planning and budgeting a KPC survey | M | not started | none |
-| m10-l4 | Reading KPC results and using them | M | not started | none |
+| m10-l1 | What a KPC survey is and when to do it | M | checked | none |
+| m10-l2 | Sampling and the questionnaire | M | checked | none |
+| m10-l3 | Planning and budgeting a KPC survey | M | checked | none |
+| m10-l4 | Reading KPC results and using them | M | checked | none |
 
 ### Module 13: Events (Level 2)
 

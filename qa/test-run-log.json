@@ -78,5 +78,45 @@
   "best": 0,
   "note": "",
   "date": "2026-12-25"
+ },
+ {
+  "id": "ut3",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut3",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut3",
+  "role": "M",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 10,
+  "best": 27,
+  "note": "",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "ut3",
+  "role": "N",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 10,
+  "best": 43,
+  "note": "",
+  "date": "2026-12-25"
  }
 ]

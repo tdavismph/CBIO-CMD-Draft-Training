@@ -1,0 +1,222 @@
+comps: 10.1, 10.2
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5, "Establish a community KPC baseline" (a KPC survey among a representative sample of mothers of young children, as a baseline and again later; the danger of too many questions; group discussions alongside); chapter 6 (illness in the two weeks before the survey).
+source: CBIO Lecture Transcripts, Lecture 08, 58:22 to 1:08:34 (Henry Perry): what household surveys measure well; why they do not suit mortality; cluster samples of 210 or 300; 96 respondents with simple random sampling for plus or minus 10 percent; the mini-KPC of World Relief and the Cambodia example. Lecture 07, 10:03 (a small project that returned to every household).
+source: Ira Stollak, comments 6 and 18 on the course outline (KPC surveys are costly; a KPC after the census allows simple random sampling, a smaller sample and a lower cost) and Zoom meeting of 25 November 2026, 17:35 to 17:41 (which comes first, and how the KPC shows which behaviors to work on).
+source: KPC2000+ Field Guide (Child Survival Technical Support Project and CORE Monitoring and Evaluation Working Group, 2001), as summarized by the SPRING project: https://spring-nutrition.org/publications/tool-summaries/knowledge-practice-and-coverage-survey-kpc-2000-field-guide (a management tool; usable at any point in a project; limits).
+source: KIKOP (Kisii, Kenya) KPC survey report, Curamericas, 18 August 2018: https://old.curamericas.org/wp-content/uploads/2022/06/Kisii-KPC-survey-report-18.08.2018.docx (who was interviewed; the note that mothers may report what they know and not what they do).
+source: CMD Register, build 0.64 (README, builds 0.32 to 0.34 and 0.44) and CBIO+ CMD Register Training, lessons 5.10 "The KPC survey: sample, rounds and results" and 5.11 "Pulse surveys": one adult aged 35 to 79 chosen at random in each sampled household; about 35 minutes; sections on knowledge, twelve true-or-false statements, tobacco and alcohol, food, physical activity, blood pressure and blood sugar history, care for a diagnosed condition, three blood pressure readings and the waist; no blood sugar test; baseline during the census at a fixed interval, 300 interviews by default; later rounds drawn at random from the Register; interviews by the Enumerator pairs only; supervised by the Survey supervisor or the Administrator, not by a Promoter; the report sets three home-visit figures beside the survey's range.
+source: Ghana work plan of 14 December 2026: baseline KPC of about 300 adults during the census; endline KPC in June and July 2028.
+unverified: The KPC2000+ Field Guide was not read in full. Statements about it rest on a published summary. It was written for surveys of mothers of young children; this lesson applies its method to adults.
+unverified: The table comparing the census, the routine records and the KPC survey was written for this lesson.
+unverified: The reason given for choosing the adult at random inside the household (the person who opens the door is more often a woman or an older person) is general survey teaching, written for this lesson.
+unverified: The lesson explains Ghana's choice of 300 interviews, where 96 would measure one indicator in the whole sample, by the smaller groups inside the sample (people with high blood pressure, people on treatment) and by the wish to compare rounds. This is the course's reasoning. The Ghana documents give the number without a reason. For review by a survey specialist.
+unverified: The lesson presents the Register's pulse survey as a quick check between KPC rounds and says that it is not independent, because Leader Neighbors ask it of the people they visit. The comparison with the mini-KPC is the course's own.
+unverified: The statement that knowledge can be high while practice stays low is a general teaching point. In the meeting of 25 November 2026 Tom Davis said that behavior often changes without knowledge changing.
+
+== intro | Welcome
+V: icon | guide
+* Module 9: priorities, indicators and a plan
+* Some indicators cannot come from records
+* Module 10: the survey that measures them
+* This lesson: what it is, and when to do it
+N: Welcome to Module 10. This module is for coordinators and managers.
+In Module 9 you wrote indicators. Some can be worked out from the records your team keeps: visits made, readings taken, referrals completed. Others cannot. Does a family add salt at the table? Does a man know that high blood pressure can be present with no symptoms? Would he take his wife to hospital at once if her face dropped on one side? No register holds the answers. Someone has to go and ask.
+The survey that asks is called a KPC survey. The letters stand for knowledge, practices and coverage. It was developed for programs on the health of mothers and children. The Ghana project uses the same method with adults.
+Module 10 has four lessons. This one explains what a KPC survey measures, how it differs from the census and the routine records, and when to do it. The next covers the sample and the questionnaire. The third covers planning the survey by hand. The fourth covers reading the results.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+Here are four things a coordinator wants to know. Which one can only a household survey tell her?
+MCQ[10.1]: Which of these can only a household survey answer?
++ What share of adults always or often add salt at the table or in cooking
+- How many households there are in the program area today
+- How many home visits the Leader Neighbors made last month
+- How many adults aged 35 or older are on the register today
+! The census counts households and adults. Visit records count visits. Only asking a sample of adults shows what people do at home.
+
+== teach | Knowledge, practices and coverage
+V: steps | Knowledge: what a person knows ; Practices: what a person does ; Coverage: which services reached the person
+| Letter | Example of an indicator |
+| K | Percentage of adults who can name at least two signs of a stroke |
+| P | Percentage of adults who always or often add salt at the table or in cooking |
+| C | Percentage of adults whose blood pressure was measured by a health worker in the past 12 months |
+N: A KPC survey is a household survey of a sample of people. A sample is a part of the group, chosen so that it stands for the whole. In maternal and child health the sample is of mothers of young children. In the Ghana project it is of adults aged 35 to 79.
+It measures three kinds of thing.
+Knowledge is what a person knows. Can the person name two signs of a stroke? Does the person know that treatment for high blood pressure is usually for life?
+Practices are what a person does. Is salt added at the table? How many servings of fruit and vegetables are eaten in a day? How much walking or other activity is done in a week? Is tobacco used?
+Coverage is which services reached the person. Has a health worker measured the blood pressure in the past twelve months? Did a person with a diagnosis visit a clinic in the past three months? Was the medicine at home on the day of the interview?
+The Ghana survey also measures. The interviewer takes three blood pressure readings and the waist. So the survey gives its own figures for the care cascade, taken apart from the home visits.
+The 2005 manual calls the KPC the usual way of collecting survey data in CBIO. Published guidance describes it as a management tool. It is there to help the team decide what to do, and later to estimate what the work achieved.
+Practices matter most. Tom Davis points out that behavior often changes without knowledge changing, and the reverse is also true. A person may know that salt raises blood pressure, and still cook as before.
+
+== teach | Three tools, three questions
+V: icon | clipboard ; chart ; talk
+| | Census | Routine records | KPC survey |
+| Who is covered | Every household | Everyone the volunteers and nurses see | A sample of adults |
+| What it tells you | Who lives where: the denominator. The cascade at the start | Readings, medicine, referrals and events, month by month | What people know and do, and which services reach them |
+| How often | Once, then kept up to date | All the time | At the start, and again later |
+N: You now have three tools. Each answers a different question. You met them in Module 8.
+The census goes to every household. It tells you who lives where. It gives the denominator and, in a project like Ghana's, the cascade at the start.
+The routine records are made at every home visit and at the clinic. They tell you who was seen, what the reading was, who takes medicine and who reached the clinic.
+The KPC survey goes to a sample of adults. It tells you what people know and do, and which services reach them.
+Why not measure strokes and deaths with a survey? Dr. Perry explains this for child deaths, and it holds here. A death is an uncommon event, so a survey would need a very large sample to measure a rate. Practices and coverage are different. Every adult can answer, so a small sample is enough.
+And why not ask the KPC questions at every house, during the census? In a small area a project can. One project in the lectures went back to every household for exactly this. In most areas it would take too long. The Ghana interview takes about 35 minutes. Asked of every adult, it would make the census several times longer. A sample gives an answer that is good enough for decisions, with far less work.
+
+== teach | Who is interviewed
+V: icon | person ; houses
+* One adult aged 35 to 79 in each chosen household
+* Chosen at random by the tablet, not by the interviewer
+* The person answers for themselves
+N: In the Ghana project, the person interviewed is one adult aged 35 to 79 in each household that is chosen. The person answers about themselves.
+Why this age group? The indicators decide. The project works with adults aged 35 or older, so those are the people whose knowledge, habits and care it needs to know. The upper limit of 79 keeps a long interview from the oldest people.
+Why only one adult in a household? People who share a pot resemble one another in what they eat and what they know. A second interview in the same household adds less than an interview in another household.
+Why chosen at random? If the interviewer speaks to whoever opens the door, the sample fills with the people who are at home by day: more women, more older people. Working men would be missing, as they were at the census. So the tablet lists the adults of the right age in the household and picks one by chance. If that person is out, the pair comes back. It does not take the person's sister because she is at home.
+A project with other priorities would choose another group. The rule is the same in every KPC survey. The indicators decide who is asked. The next lesson returns to this.
+
+== teach | When to do it
+V: steps | Baseline: before services begin ; During the project: a quick question on one matter ; Midway, in a longer project ; At the end: the same questions, asked the same way
+* The baseline sets the starting level of each indicator
+* Later rounds use the same questions, so that results can be compared
+* A quick check follows one matter at a time
+N: When is a KPC survey done?
+The manual says it is applied as a baseline and applied again later, to estimate progress toward the objectives. The questions and the method must be the same each time. Otherwise a change in the result may only reflect a change in the question.
+In Ghana the baseline is done during the census, and the second round in the last weeks of the project. A project of three years or more often adds a survey at the middle. The Register allows up to four later rounds.
+Between these, some programs use a mini-KPC. Dr. Perry describes it from World Relief's Care Group projects. Each quarter, a supervisor who is already visiting the area is given a short list of households chosen at random, and asks three or four questions about one indicator. In a project in Cambodia, the results of the mini-KPC matched the trend that the full surveys later confirmed.
+The CMD Register has a tool of a similar kind, called a pulse survey. The Administrator writes one question, such as "How long did you wait at the clinic the last time you went?" For a few weeks, each Leader Neighbor (Care Group Volunteer) asks it at the home visit of every person in care. It is quick and it costs nothing. It is not independent, because the volunteers ask it of the people they visit, and it reaches only people in care. Use it for a quick reading on one matter. Do not use it to judge the project.
+There is a puzzle about the first survey. You need the KPC to choose behaviors to work on, and you need your priorities to choose the KPC questions. Ira Stollak calls it the old chicken and egg. The way through is this. The project's purpose and other people's data point to the broad areas: salt, say, and medicine-taking. The KPC then asks about the behaviors within those areas. Is salt added at the table, or in cooking, or through seasoning cubes? As Tom Davis puts it, that is where the KPC helps you know what to do.
+
+== teach | Why the KPC comes with the census
+V: bars | Simple random sample, drawn from a list = 96 ; Cluster sample, 30 places x 7 = 210 ; Cluster sample, 30 places x 10 = 300 | interviews, for a result within about 10 points
+* The census gives a list of every household
+* With a list, each household can be chosen at random
+* That needs far fewer interviews for the same precision
+N: In CBIO the KPC is done after the census, or with it. Ira Stollak gives the reason, and it saves a great deal of work.
+Most programs have no list of households. They cannot choose people one by one. So they use a cluster sample. They choose thirty places at random, and in each place they interview a cluster of seven or ten people who live near one another. Dr. Perry gives the totals: two hundred and ten interviews, or three hundred.
+Neighbors resemble one another. Ten people in one compound tell you less than ten people scattered across the area. That is why a cluster sample needs more interviews to reach the same precision.
+A CBIO program has something better. The census produces a list of every household. From a list, each household can be chosen at random, on its own. This is called a simple random sample.
+Dr. Perry gives the number. With a simple random sample you need only ninety-six respondents to measure an indicator to within about ten percentage points either way.
+Why, then, does Ghana interview 300? For two reasons, as this course reads it. Many of the survey's questions are answered by only a part of the sample. About four in ten will have high blood pressure, and only some of those will be on treatment. Three hundred interviews leave about a hundred people with high blood pressure, which is enough to say something about them. And the project wants to compare two rounds. A change can be seen only when each round is precise. The fourth lesson explains this.
+So the census buys precision as well as saving work. Three hundred people chosen from a list tell you far more than three hundred chosen in clusters.
+
+== teach | Who asks, and what the survey cannot do
+V: icon | warning ; listen
+* Interviewers should not be the workers whose results are measured
+* Answers are what people say, which may differ from what they do
+* A survey gives numbers. It does not give reasons
+* Too many questions spoil the answers
+N: Two cautions complete the picture.
+The first is about who asks the questions. A Leader Neighbor who asks her own neighbors whether they follow her advice will hear a kind answer. In the Register, KPC interviews are done by the Enumerator pairs only. Leader Neighbors, Leader Neighbor Trainers (Care Group Promoters) and the clinic never receive them. The survey is supervised by the Survey supervisor or the Administrator, and not by a Promoter (nurse supervisor), because it measures the Promoter's own Care Groups.
+The Register's report then sets three survey results beside the figures from home-visit records: blood pressure measured in the past year, control among people on treatment, and medicine taken every day. A large gap between them is a sign that visits are being recorded too generously, or that the visits reach different people from the survey.
+The second is about what a survey can tell you.
+It records what people say. The Kenya team's survey report notes that people may be reporting what they know they should do, and not what they do. Where possible, look. The Ghana interviewer asks to see the medicine, and measures the blood pressure and the waist.
+It gives numbers and not reasons. If six adults in ten add salt at the table, the survey does not say why. Module 11 covers the studies that find the reasons.
+It mostly describes individuals. It says little about the clinic or the community as a whole.
+And it is easily overloaded. The manual warns that there is always a danger of putting too many questions into the KPC, which lowers the quality of the answers and lengthens the analysis. Opinions and preferences are often better gathered in group discussions.
+
+== practice | Practice: which tool?
+V: icon | question
+N: Sort each question by the tool that answers it.
+SORT[10.1]: Census, routine records, or KPC survey?
+@ Census | Routine records | KPC survey
+A: How many adults aged 35 or older live in each Care Group area?
+A: Which households lie inside the boundary?
+B: How many referred people reached the clinic last month?
+B: Which people in care were not visited this month?
+C: What share of adults add salt at the table?
+C: What share of adults can name two signs of a stroke?
+C: What share of people on medicine went without it for lack of money or stock?
+! The census counts everyone. The routine records follow the people who are visited. The KPC asks a sample of adults what they know and do.
+MCQ[10.2]: A program has finished its census. Why can it now use a simple random sample for its KPC?
++ It has a list of every household, so each can be chosen at random
+- Its staff were trained for the census, so they can now be trusted to choose people
+- Its area has now been measured, and a larger area allows a simpler kind of sample
+- The Ministry of Health requires a simple random sample once a census is complete
+! A simple random sample needs a list to draw from. The census provides it.
+MCQ[10.2]: Why does a cluster sample need more interviews than a simple random sample for the same precision?
++ People who live near one another tend to give similar answers, so each adds less information
+- Interviews in a cluster are shorter, so more of them are needed for the same result
+- Clusters are chosen by the community, so extra interviews are added to correct for it
+- Thirty clusters is a large number, and each one must have the same number of people
+! Ten neighbors tell you less than ten people spread across the whole area.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three questions.
+W: What if the funder requires a cluster sample of 300? || Do it as required. You can still use the census list to choose the households within each cluster at random.
+W: What if the census is not finished when the baseline survey is due? || Interview at set intervals as the census proceeds. This is what Ghana does. The Register chooses every so-many-th completed household during the census, and the interview opens when the census record is saved.
+W: What if our area is very small? || Consider asking a short set of questions at every household. One project in the lectures did this. With every household asked, there is no sampling error at all.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+BLANK[10.1]: What do the letters KPC stand for?
+? Knowledge, ___ and coverage. = practices / practice
+! The survey measures what people know, what they do, and which services reach them.
+MCQ[10.1]: Which is an indicator of practice?
++ Percentage of adults who always or often add salt at the table or in cooking
+- Percentage of adults who can name two signs of a stroke
+- Number of households with an adult aged 35 or older in the census
+- Percentage of adults measured by a health worker in the past 12 months
+! A practice is something a person does. Naming signs is knowledge. Being measured by a health worker is coverage.
+MCQ[10.1]: Why is a KPC survey not used to measure rates of stroke or death?
++ These events are uncommon, so a survey would need a very large sample
+- People refuse to answer questions about illness
+- The rules for KPC surveys do not allow such questions
+- A survey gives percentages, and events are counted as rates
+! Dr. Perry explains that measuring mortality by survey needs a far larger sample than visiting every home.
+MATCH[10.1]: Match each tool to what it tells you.
+Census => Who lives where: the denominator
+Routine records => Readings, medicine and referrals for the people who are visited
+KPC survey => What people know and do, and which services reach them
+! The census goes to every household. The records follow those who are visited. The KPC survey goes to a sample of adults.
+MCQ[10.1]: Why must later KPC rounds use the same questions and method as the baseline?
++ So that a change in the result reflects a real change, and not a change in the question
+- To save the cost of printing and translating a new questionnaire
+- Because a question cannot be translated a second time without errors
+- So that the interviewers can learn the questions by heart over time
+! Results can only be compared when they were measured in the same way.
+MCQ[10.1]: In the Ghana survey, how is the person to interview chosen within a household?
++ The tablet picks one adult aged 35 to 79 at random
+- The interviewer speaks to whoever opens the door
+- The head of the household always answers
+- The oldest person is chosen
+! Whoever opens the door is more often a woman or an older person. A random choice keeps working adults in the sample.
+MCQ[10.1]: What does the 2005 manual warn about the KPC questionnaire?
++ Too many questions lower the quality of answers and lengthen the analysis
+- It should include every topic that any partner may ask about later
+- It must take at least two hours, or the answers cannot be trusted
+- It should not be translated, because meaning is lost in translation
+! Keep it to the indicators you will use. Opinions are often better gathered in group discussions.
+MCQ[10.1]: A survey finds that 60 percent of adults add salt at the table. What does it not tell you?
++ Why they do
+- The percentage who do
+- How many adults were asked
+- Which indicator was measured
+! A survey gives numbers and not reasons. Module 11 covers the studies that find reasons.
+BLANK[10.2]: According to Dr. Perry, how many respondents does a simple random sample need to measure an indicator within about 10 percentage points?
+? ___ respondents. = 96
+! A cluster sample needs 210 or 300 for similar precision.
+MCQ[10.2]: What does the census provide that makes simple random sampling possible?
++ A list of every household
+- A larger budget for the survey
+- Vehicles for the interviewers
+- A permit from the Ministry
+! Each household can be drawn at random from the list.
+MCQ[10.2]: Why are KPC interviews in the Register done by Enumerator pairs and not by Leader Neighbors?
++ So that the survey stays independent of the workers whose results it checks
+- Most Leader Neighbors cannot read the questionnaire well enough to ask it
+- Enumerators are paid less, so the survey costs the project less
+- Leader Neighbors do not know the households well enough to find the people
+! A worker asking her own neighbors about her own work will hear kind answers.
+MCQ[10.2]: What is the Register's pulse survey best used for?
++ A quick reading on one matter among people in care, such as waiting time at the clinic
+- Judging whether the project met its targets
+- Replacing the endline KPC survey
+- Measuring strokes in the whole population
+! It is asked by Leader Neighbors of the people they visit, so it is quick and not independent.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 10 has the table of three tools, the points on when to survey, and the two cautions.
+In the next lesson you will see which group answers each question, draw a sample from a list, and shape a questionnaire.

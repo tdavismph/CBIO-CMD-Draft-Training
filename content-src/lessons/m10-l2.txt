@@ -1,0 +1,279 @@
+comps: 10.2, 10.3, 10.8
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5, "Establish a community KPC baseline" (a representative sample; the danger of too many questions).
+source: CBIO Lecture Transcripts, Lecture 08, 58:22 to 1:08:34 (Henry Perry): 96 respondents with simple random sampling for plus or minus 10 percentage points; cluster samples of 30 by 7 or 30 by 10; lot quality assurance sampling.
+source: KPC2000+ Field Guide (Child Survival Technical Support Project and CORE Monitoring and Evaluation Working Group, 2001), as summarized by the SPRING project: https://spring-nutrition.org/publications/tool-summaries/knowledge-practice-and-coverage-survey-kpc-2000-field-guide (sampling choices; standard modules of questions).
+source: CMD Register, build 0.64 (README, builds 0.32 and 0.33; `src/kpc.js`) and CBIO+ CMD Register Training, lesson 5.10: the list of indicators and the group that answers each; the sections of the questionnaire; items from WHO STEPS and GPAQ; twelve true-or-false statements; three blood pressure readings and the waist; skip rules written out on the printed form; the baseline chosen at a fixed interval during the census from three numbers (interviews wanted, households expected, share with an adult aged 35 to 79); later rounds by "Draw the sample"; a person who answered "Census only" or "No" at the census is not drawn.
+source: Ghana work plan of 14 December 2026: review of the KPC questionnaire and a pretest before the census; the interview kept to 40 minutes or less.
+unverified: The numbers of people in each group inside a sample of 300 (about 111 with high blood pressure, about 50 previously diagnosed, about 33 on treatment) are worked from the invented baseline of Module 8. They are for teaching and are not Ghana's figures.
+unverified: The steps for drawing a sample by hand (numbered list, interval, random start, numbered slips) are standard methods written out for this lesson. The KPC2000+ Field Guide, which was not read in full, has the authoritative versions.
+unverified: The advice to add about one tenth to the sample for absences and refusals is a common rule of thumb. For review by a survey specialist.
+unverified: How the Register rounds the sampling interval, and how it handles a household with no eligible adult at the chosen place in the count, was not checked. The lesson gives the principle and an invented example.
+unverified: The eight points on building a questionnaire were written for the course from the manual's warning and general survey practice. Whether the Ghana questionnaire has been translated and translated back was not found in the documents; the lesson gives translation as advice and does not say what Ghana did.
+unverified: The lesson says that a questionnaire should ask what a person did on a named day or in a named week, and not what the person "usually" does, where the standard question allows. This is general survey teaching.
+
+== intro | Welcome back
+V: icon | guide
+* Who answers, for each indicator
+* How to draw a sample from the census list
+* How to build a short questionnaire
+N: Welcome back. In the last lesson you saw what a KPC survey measures, and why a census lets you use a small sample.
+This lesson is practical. It has three parts. First, you will see which people must answer for each indicator, and what that does to the size of the sample. Second, you will learn to draw a sample from a list, in two ways, by hand. The Register does this for you, and you should still know how it is done. Third, you will learn eight points for building a questionnaire that people can answer.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+You want to measure whether people take their blood pressure medicine every day. The survey interviews 300 adults aged 35 to 79, chosen at random.
+Which of them should be asked the question about missed doses?
+MCQ[10.3]: A survey interviews 300 adults chosen at random. Who is asked about missed doses of blood pressure medicine?
++ Only those who have been prescribed medicine
+- All 300 adults
+- Only those with a raised reading on the day
+- Only the women
+! A person with no medicine cannot miss a dose. The question is asked of people who have been prescribed medicine, and the result is taken out of them. That may be only 30 or 40 of the 300.
+
+== teach | The indicator decides who answers
+V: icon | person ; clipboard
+| Indicator | Who answers |
+| Always or often adds salt at the table or in cooking | Every adult interviewed |
+| Blood pressure measured by a health worker in the past 12 months | Every adult interviewed |
+| Previously diagnosed | Adults counted as having high blood pressure |
+| Clinic visit for the condition in the past 3 months | Adults with a diagnosis |
+| Missed no doses in the past 7 days | Adults who have been prescribed medicine |
+| Blood pressure controlled, among those treated | Adults on treatment |
+N: In Module 9 you learned that the numerator and the denominator must describe the same group. In a survey, the denominator is the group of people who answer a question. So each indicator decides who answers.
+The table gives six examples from the Ghana survey.
+Two are answered by every adult interviewed. Does the person add salt? Has a health worker measured the person's blood pressure in the past twelve months?
+One is answered by the adults counted as having high blood pressure. Of them, how many had already been told? You will recognize the counting rule from Module 8. The survey uses the same one: a reading of 140 over 90 or more, or medicine for high blood pressure.
+One is answered by adults with a diagnosis. Did the person visit a clinic for the condition in the past three months?
+One is answered by adults who have been prescribed medicine. Did the person miss any doses in the past seven days?
+And one is answered by adults on treatment. Is the blood pressure under control?
+On a tablet, the questionnaire handles this by itself. A person who says that no health worker has ever measured the blood pressure is not asked when it was last measured. On paper, the form must say so in words beside each question: "Ask if the answer to G1 is Yes". The Register prints its paper form with every such rule written out.
+
+== teach | Small groups inside the sample
+V: bars | Every adult interviewed = 300 ; Counted as having high blood pressure = 111 ; Previously diagnosed = 50 ; On treatment = 33 | adults answering, in a sample of 300 (invented baseline)
+* Not every question is answered by the whole sample
+* The smaller the group, the less precise the result
+* Plan the sample for the smallest group that matters
+N: This has a consequence that catches many teams.
+Take a survey of 300 adults in the invented area of Module 8. All 300 answer about salt. About 37 in every 100 are counted as having high blood pressure. That is 111 people. Of those, 45 in every 100 have been told: 50 people. And 30 in every 100 are on treatment: 33 people.
+So the result on salt rests on 300 answers. The result on control among people treated rests on 33.
+Dr. Perry's figure of 96 respondents is for one indicator answered by everyone. It gives a result within about ten points either way. With 33 answers, the result may be 17 points out either way. A figure of "40 percent controlled" from 33 people could come from an area where the truth is 25 percent, or 55.
+Three things follow.
+Decide which indicators matter most before you fix the size of the sample. If the most important one is answered by a small group, the whole sample must be larger. This is one reason why Ghana interviews 300 and not 96.
+Do not ask for results by Care Group area from a survey of this size. Seven areas would have about 43 interviews each, and four or five people on treatment. The survey describes the whole project area.
+And at the end of the project, more people will be on treatment, so the small groups will be larger than at the start. The baseline is the round with the least precise results on care. Read it with that in mind. The fourth lesson shows how.
+
+== teach | Drawing a simple random sample from a list
+V: steps | Make the list: every household with an adult of the right age ; Number it from 1 to the end ; Decide how many to draw, and add about a tenth for absences ; Draw the numbers at random ; In each household, choose one adult at random ; Give each pair its households, with directions
+* Every household on the list must have the same chance
+* Interviewers do not choose
+* The Register draws the sample for you
+N: Here is how to draw a simple random sample.
+Step one. Make the list. From the census, list every household with an adult in the age group you need. Leave out people who said at the census that they did not want to be contacted again.
+Step two. Number the list, from one to the end.
+Step three. Decide how many to draw. Add about a tenth, because some people will be away and a few will decline. For 300 interviews, draw 330.
+Step four. Draw the numbers at random. A tablet or a phone can produce random numbers. With no device, write each number on a slip of paper, mix the slips in a bag, and draw. The method must give every household on the list the same chance.
+Step five. In each household drawn, choose one adult of the right age at random. Number the adults by age and draw one number.
+Step six. Give each pair its households, with the house number and directions.
+One rule protects the whole survey. Interviewers do not choose whom to interview. If the chosen person is away, the pair returns later. It does not take the neighbor, or another adult in the same household. People who are easy to find at home differ from those who are not, and a sample of the easy ones gives a false picture.
+In the CMD Register, the Administrator types the date of a later round and touches Draw the sample. The Register picks the households at random, picks one adult in each, and shares the households among the Enumerator pairs. A sample that has been drawn cannot be drawn again. That rule stops anyone from drawing twice and keeping the list they like better.
+
+== teach | Sampling at intervals
+V: formula | Interval = households expected to have an adult of the right age / interviews wanted
+* Choose a starting point at random, between 1 and the interval
+* Then take every household at that interval
+* Useful on paper, and while the census is still going on
+N: There is a second method that is easy on paper. It is called systematic sampling, which means sampling at fixed intervals.
+Divide the number on the list by the number you want to draw. The result is the interval. Suppose a list has 720 households with an adult aged 35 to 79, and you want 240. 720 divided by 240 is 3.
+Choose a starting point at random between one and three. Say it is two. Take household two on the list, then five, then eight, adding three each time until the list ends.
+The random start matters. Without it, the first household on every list would always be chosen.
+Ghana uses intervals for its baseline. While the census is still going on there is no complete list to draw from. So the Register chooses households as the census proceeds: every so-many-th completed household with an adult aged 35 to 79. Each pair counts from a different starting point. The interview opens on the tablet as soon as the census record for that household is saved.
+The Register works out the interval from three numbers that the Administrator sets: the interviews wanted, the households expected in the census, and the share of households with an adult aged 35 to 79. If 1,200 households are expected and six in ten have such an adult, that is 720 households. For 240 interviews the interval is 3.
+Set the three numbers before the census starts, and leave them alone. If the interval is changed part-way, households in the streets done first have a different chance from those done later, and the sample no longer stands for the whole area.
+
+== teach | If you must use clusters
+V: icon | map ; houses
+* A funder or a very large area may require a cluster sample
+* Thirty clusters, with seven or ten people in each
+* Use the census list to choose the households within each cluster at random
+N: Sometimes a cluster sample is required. A funder may ask for it, so that results can be compared with other projects. Or the area may be so large that reaching scattered homes would take too long.
+Dr. Perry describes the standard design: thirty clusters, with seven or ten respondents in each.
+Even then, the census improves the survey. In the older method, the team picks one house in the cluster and then goes from door to door nearby until it has enough people. With a census, the team can list every household in each chosen cluster and draw from that list at random.
+A third design is called lot quality assurance sampling. Dr. Perry mentions it as a way to find which parts of a program area are doing less well. It needs each household to be chosen independently, which a census list allows. This course does not teach it.
+If you are asked to design a cluster sample or to use lot quality assurance sampling, work with someone who has done it before. The published KPC field guide has a full section on sampling choices.
+
+== teach | Building the questionnaire
+V: steps | Start from your indicators ; Use standard questions where they exist ; Keep it short ; Put easy questions first and sensitive ones later ; Mark clearly when to skip ; Translate, and translate back ; Look and measure, where you can ; Test it
+* Every question must feed an indicator you will use
+* A standard question lets you compare with other surveys
+* A test in the field finds the questions that do not work
+N: Now the questionnaire. Eight points will keep it sound.
+Start from your indicators. Write the list of indicators first. Then find the questions that each one needs. If a question feeds no indicator, remove it.
+Use standard questions where they exist. For this field the World Health Organization publishes a set called STEPS, with questions on tobacco, alcohol, food, and the history of raised blood pressure and diabetes, and a set on physical activity called GPAQ. The Ghana questionnaire takes its questions on these subjects from both. A standard question has been tested, and it lets you compare your result with national surveys. Use your Ministry of Health's definitions where it has them.
+Keep it short. The Ghana interview is planned for 40 minutes or less, and that is long. The manual's warning from the last lesson applies here most of all.
+Put easy questions first. The Ghana form begins with a few questions about the person. Questions on alcohol and on money for medicine come later, when trust has grown.
+Mark clearly when to skip, as you saw earlier in this lesson.
+Translate, and translate back. Have one person put the questions into each language of the area, and a second person translate them back, to see whether the meaning survived. Words for "high blood pressure" and "sugar" differ from place to place, and a wrong word changes the answer.
+Look and measure where you can. People say what they think is expected. So the Ghana interviewer asks to see the medicine, takes three blood pressure readings, and measures the waist.
+Test it. Ghana plans a test in the field before the census begins. A test finds the questions that people do not understand, and it shows how long the interview really takes.
+Begin every interview by explaining its purpose and asking whether the person agrees to take part. The person may decline, and may stop at any time.
+
+== teach | Questions about beliefs
+V: icon | talk ; question
+* Twelve statements, answered True, False or Don't know
+* They show which beliefs stand in the way
+* Read each statement the same way to everyone
+N: One part of the Ghana questionnaire deserves a note of its own. It reads twelve statements about common beliefs, and the person answers True, False or Don't know to each.
+Here are three of them. "You can tell your blood pressure is high because you get headaches or feel dizzy." "When the blood pressure reading is normal again, a person can stop the medicine." "Diabetes can be cured with bitter leaves or other herbs." All three are false. Ten of the twelve statements are false and two are true. The Register marks for the supervisor any interview in which all twelve were given the same answer.
+Why ask these? Because a belief can undo all the rest. A man who believes that he would feel high blood pressure will not see the point of a check while he feels well. A woman who believes that medicine is only for the days when her head aches will take it on those days only.
+The answers tell the project which beliefs to address in the group lessons and the home visits. Asked again at the end, they show whether those beliefs have changed.
+Two cautions apply to this kind of question. Read each statement exactly as written, in the same tone, to every person. An interviewer who smiles at the false ones will get a perfect score from everyone. And "Don't know" is an honest answer. Do not press a person to choose.
+
+== practice | Practice: who answers?
+V: icon | question
+N: Match each indicator to the group that must answer.
+MATCH[10.3]: Match each indicator to the group that answers.
+Always or often adds salt => Every adult interviewed
+Previously diagnosed with high blood pressure => Adults counted as having high blood pressure
+Missed no doses in the past 7 days => Adults who have been prescribed medicine
+Controlled, among those treated => Adults on treatment
+! The denominator of an indicator is the group that answers the question.
+MCQ[10.3]: A survey of 300 adults reports "control among people on treatment: 12 of 30, or 40 percent". What should a reader keep in mind?
++ The result rests on 30 people, so it is far less precise than a result that rests on 300
+- The result rests on 300 people, like every result in the survey
+- Forty percent is exact, because the tablet worked it out
+- The 270 others were wrongly left out
+! Only people on treatment answer. With 30 answers, the true figure could be many points higher or lower.
+MCQ[10.3]: A coordinator asks for the survey's results for each of seven Care Group areas. What is the best reply?
++ A survey of 300 has about 43 interviews in each area, and only a few people on treatment, so it can describe the whole project area and not each part
+- The results by area will be ready next week
+- The survey should be repeated seven times
+- Results by area are forbidden
+! Plan the sample for the smallest group that matters. This sample was planned for the whole area.
+
+== practice | Practice: drawing the sample
+V: icon | clipboard
+N: Work these out by hand.
+A census is expected to find 1,600 households. Half of them are expected to have an adult aged 35 to 79. You want 200 interviews, chosen at fixed intervals as the census proceeds.
+CALC[10.2]: 1,600 households expected, half with an adult aged 35 to 79, 200 interviews wanted. Work out the interval.
+? Households with an adult of the right age = 800 ~ 0.5 | households
+? Interval = 4 ~ 0 | households
+! 1,600 x 0.5 = 800. 800 divided by 200 is 4. Take every fourth such household.
+MCQ[10.2]: The interval is 4. How should a pair's first household be chosen?
++ At random, from the first 4
+- Always the first household the pair completes
+- The household nearest to the office
+- The one that the supervisor prefers
+! A random start gives every household the same chance.
+ORDER[10.2]: Put the steps for a simple random sample in order.
+1. List every household with an adult of the right age
+2. Number the list
+3. Decide how many to draw, with an allowance for absences
+4. Draw the numbers at random
+5. Choose one adult at random in each household drawn
+6. Give each pair its households
+! List, number, decide, draw, choose the person, assign.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a chosen household has moved away since the census? || Record it as moved. This is why you drew about a tenth more than you need. Do not add a household of your own choosing.
+W: What if the chosen adult is away for a month? || Record it. Do not interview another adult of the household in that person's place. The allowance of a tenth covers such cases.
+W: What if a question does not work in the test? || Change the wording, test again, and record the change. If it still fails, ask whether the indicator can be measured another way. Once the baseline has been done, do not change a question, or the two rounds can no longer be compared.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[10.3]: In a survey, what is the denominator of an indicator?
++ The group of people who answer the question
+- Everyone who lives in the area
+- The people who gave the answer the project hoped for
+- The interviewers
+! The numerator and the denominator must describe the same group.
+
+BLANK[10.3]: In the Ghana survey, who is asked whether any doses were missed in the past 7 days?
+? Adults who have been prescribed ___. = medicine | medication | medicines
+! A person with no medicine cannot miss a dose.
+
+MCQ[10.3]: Why may a survey of 300 adults give an imprecise figure for control among people on treatment?
++ Only a small part of the 300 are on treatment, so few people answer
+- Blood pressure cannot be measured in a survey
+- People on treatment refuse surveys
+- The tablet rounds the figure
+! The smaller the group that answers, the less precise the result.
+
+MCQ[10.3]: Which indicator is answered by every adult interviewed?
++ Blood pressure measured by a health worker in the past 12 months
+- Missed no doses in the past 7 days
+- Clinic visit for the condition in the past 3 months
+- Controlled, among those treated
+! Every adult can say whether a health worker measured the blood pressure in the past year.
+
+MCQ[10.3]: What should decide the size of the sample?
++ The smallest group whose result matters to the project
+- The number of interviewers who are free
+- The number of questions
+- The number of volunteers
+! Plan the sample for the smallest group that matters.
+
+BLANK[10.8]: Complete the rule for a questionnaire.
+? Every question must feed an ___ that you will use. = indicator
+! Write the indicators first. Remove any question that feeds none.
+
+MCQ[10.2]: Why must interviewers never choose whom to interview?
++ People who are easy to find differ from those who are not, so a sample of the easy ones gives a false picture
+- Interviewers are not trusted with lists
+- It would take longer
+- The funder forbids it
+! If the chosen person is away, the pair returns. It does not take a neighbor or another member of the household.
+
+CALC[10.2]: A list has 900 households with an adult aged 35 to 79. You want to draw 150 at fixed intervals. What is the interval?
+? Interval = 6 ~ 0 | households
+! 900 divided by 150 is 6. Choose a start at random between 1 and 6, then take every sixth.
+
+MCQ[10.2]: Why does the Register choose the baseline households at intervals during the census?
++ There is no complete list to draw from until the census is finished
+- Intervals are more accurate than a random draw
+- The enumerators prefer it
+- It makes the interviews shorter
+! Later rounds are drawn at random from the full Register.
+
+MCQ[10.2]: Why must the numbers behind the sampling interval be set before the census starts and then left alone?
++ A change part-way gives households done earlier a different chance from those done later
+- The tablet cannot store a new number
+- The funder must approve each change
+- The census would have to start again
+! An uneven chance means that the sample no longer stands for the whole area.
+
+MCQ[10.8]: Why use standard questions, such as those of the World Health Organization's STEPS survey?
++ They have been tested, and results can be compared with national surveys
+- They are shorter than any other questions
+- They need no translation
+- They are required by law in every country
+! Use your Ministry of Health's definitions where it has them.
+
+MCQ[10.8]: Why does the Ghana interviewer ask to see the medicine and take the blood pressure?
++ People may say what they think is expected, so the survey looks and measures where it can
+- To check whether the person is telling lies, and report it
+- To sell medicine
+- Because the questions are too hard
+! What is seen or measured is firmer than what is reported.
+
+MCQ[10.8]: An interviewer nods at each "correct" answer to the true-or-false statements. What is the result?
++ People follow her signals, and the survey shows knowledge that is not there
+- The interview is friendlier and so more accurate
+- Nothing changes
+- The interview becomes shorter and better
+! Read each statement the same way to everyone. "Don't know" is an honest answer.
+
+MCQ[10.8]: When may a question be reworded?
++ During the test, before the baseline. After the baseline it must stay the same
+- At any time, to improve it
+- Only at the endline
+- Whenever an interviewer finds it awkward
+! A change of wording after the baseline makes the two rounds impossible to compare.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 10 has the table of who answers for each indicator, the steps for drawing a sample, and the eight points for a questionnaire.
+In the next lesson you will plan the survey by hand: how many interviewers, for how many days.

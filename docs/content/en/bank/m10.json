@@ -1,0 +1,1415 @@
+[
+{
+"type": "blank",
+"comp": [
+"10.1"
+],
+"q": "What do the letters KPC stand for?",
+"why": "The survey measures what people know, what they do, and which services reach them.",
+"fields": [
+{
+"pre": "Knowledge,",
+"post": "and coverage.",
+"ans": [
+"practices",
+"practice"
+],
+"why": ""
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Which is an indicator of practice?",
+"why": "A practice is something a person does. Naming signs is knowledge. Being measured by a health worker is coverage.",
+"opts": [
+{
+"t": "Percentage of adults who always or often add salt at the table or in cooking",
+"ok": true
+},
+{
+"t": "Percentage of adults who can name two signs of a stroke",
+"ok": false
+},
+{
+"t": "Number of households with an adult aged 35 or older in the census",
+"ok": false
+},
+{
+"t": "Percentage of adults measured by a health worker in the past 12 months",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Why is a KPC survey not used to measure rates of stroke or death?",
+"why": "Dr. Perry explains that measuring mortality by survey needs a far larger sample than visiting every home.",
+"opts": [
+{
+"t": "These events are uncommon, so a survey would need a very large sample",
+"ok": true
+},
+{
+"t": "People refuse to answer questions about illness",
+"ok": false
+},
+{
+"t": "The rules for KPC surveys do not allow such questions",
+"ok": false
+},
+{
+"t": "A survey gives percentages, and events are counted as rates",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "match",
+"comp": [
+"10.1"
+],
+"q": "Match each tool to what it tells you.",
+"why": "The census goes to every household. The records follow those who are visited. The KPC survey goes to a sample of adults.",
+"pairs": [
+[
+"Census",
+"Who lives where: the denominator"
+],
+[
+"Routine records",
+"Readings, medicine and referrals for the people who are visited"
+],
+[
+"KPC survey",
+"What people know and do, and which services reach them"
+]
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Why must later KPC rounds use the same questions and method as the baseline?",
+"why": "Results can only be compared when they were measured in the same way.",
+"opts": [
+{
+"t": "So that a change in the result reflects a real change, and not a change in the question",
+"ok": true
+},
+{
+"t": "To save the cost of printing and translating a new questionnaire",
+"ok": false
+},
+{
+"t": "Because a question cannot be translated a second time without errors",
+"ok": false
+},
+{
+"t": "So that the interviewers can learn the questions by heart over time",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "In the Ghana survey, how is the person to interview chosen within a household?",
+"why": "Whoever opens the door is more often a woman or an older person. A random choice keeps working adults in the sample.",
+"opts": [
+{
+"t": "The tablet picks one adult aged 35 to 79 at random",
+"ok": true
+},
+{
+"t": "The interviewer speaks to whoever opens the door",
+"ok": false
+},
+{
+"t": "The head of the household always answers",
+"ok": false
+},
+{
+"t": "The oldest person is chosen",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "What does the 2005 manual warn about the KPC questionnaire?",
+"why": "Keep it to the indicators you will use. Opinions are often better gathered in group discussions.",
+"opts": [
+{
+"t": "Too many questions lower the quality of answers and lengthen the analysis",
+"ok": true
+},
+{
+"t": "It should include every topic that any partner may ask about later",
+"ok": false
+},
+{
+"t": "It must take at least two hours, or the answers cannot be trusted",
+"ok": false
+},
+{
+"t": "It should not be translated, because meaning is lost in translation",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "A survey finds that 60 percent of adults add salt at the table. What does it not tell you?",
+"why": "A survey gives numbers and not reasons. Module 11 covers the studies that find reasons.",
+"opts": [
+{
+"t": "Why they do",
+"ok": true
+},
+{
+"t": "The percentage who do",
+"ok": false
+},
+{
+"t": "How many adults were asked",
+"ok": false
+},
+{
+"t": "Which indicator was measured",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"10.2"
+],
+"q": "According to Dr. Perry, how many respondents does a simple random sample need to measure an indicator within about 10 percentage points?",
+"why": "A cluster sample needs 210 or 300 for similar precision.",
+"fields": [
+{
+"pre": "",
+"post": "respondents.",
+"ans": [
+"96"
+],
+"why": ""
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "What does the census provide that makes simple random sampling possible?",
+"why": "Each household can be drawn at random from the list.",
+"opts": [
+{
+"t": "A list of every household",
+"ok": true
+},
+{
+"t": "A larger budget for the survey",
+"ok": false
+},
+{
+"t": "Vehicles for the interviewers",
+"ok": false
+},
+{
+"t": "A permit from the Ministry",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why are KPC interviews in the Register done by Enumerator pairs and not by Leader Neighbors?",
+"why": "A worker asking her own neighbors about her own work will hear kind answers.",
+"opts": [
+{
+"t": "So that the survey stays independent of the workers whose results it checks",
+"ok": true
+},
+{
+"t": "Most Leader Neighbors cannot read the questionnaire well enough to ask it",
+"ok": false
+},
+{
+"t": "Enumerators are paid less, so the survey costs the project less",
+"ok": false
+},
+{
+"t": "Leader Neighbors do not know the households well enough to find the people",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "What is the Register's pulse survey best used for?",
+"why": "It is asked by Leader Neighbors of the people they visit, so it is quick and not independent.",
+"opts": [
+{
+"t": "A quick reading on one matter among people in care, such as waiting time at the clinic",
+"ok": true
+},
+{
+"t": "Judging whether the project met its targets",
+"ok": false
+},
+{
+"t": "Replacing the endline KPC survey",
+"ok": false
+},
+{
+"t": "Measuring strokes in the whole population",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "In a survey, what is the denominator of an indicator?",
+"why": "The numerator and the denominator must describe the same group.",
+"opts": [
+{
+"t": "The group of people who answer the question",
+"ok": true
+},
+{
+"t": "Everyone who lives in the area",
+"ok": false
+},
+{
+"t": "The people who gave the answer the project hoped for",
+"ok": false
+},
+{
+"t": "The interviewers",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"10.3"
+],
+"q": "In the Ghana survey, who is asked whether any doses were missed in the past 7 days?",
+"why": "A person with no medicine cannot miss a dose.",
+"fields": [
+{
+"pre": "Adults who have been prescribed",
+"post": ".",
+"ans": [
+"medicine | medication | medicines"
+],
+"why": ""
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "Why may a survey of 300 adults give an imprecise figure for control among people on treatment?",
+"why": "The smaller the group that answers, the less precise the result.",
+"opts": [
+{
+"t": "Only a small part of the 300 are on treatment, so few people answer",
+"ok": true
+},
+{
+"t": "Blood pressure cannot be measured in a survey",
+"ok": false
+},
+{
+"t": "People on treatment refuse surveys",
+"ok": false
+},
+{
+"t": "The tablet rounds the figure",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "Which indicator is answered by every adult interviewed?",
+"why": "Every adult can say whether a health worker measured the blood pressure in the past year.",
+"opts": [
+{
+"t": "Blood pressure measured by a health worker in the past 12 months",
+"ok": true
+},
+{
+"t": "Missed no doses in the past 7 days",
+"ok": false
+},
+{
+"t": "Clinic visit for the condition in the past 3 months",
+"ok": false
+},
+{
+"t": "Controlled, among those treated",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "What should decide the size of the sample?",
+"why": "Plan the sample for the smallest group that matters.",
+"opts": [
+{
+"t": "The smallest group whose result matters to the project",
+"ok": true
+},
+{
+"t": "The number of interviewers who are free",
+"ok": false
+},
+{
+"t": "The number of questions",
+"ok": false
+},
+{
+"t": "The number of volunteers",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"10.8"
+],
+"q": "Complete the rule for a questionnaire.",
+"why": "Write the indicators first. Remove any question that feeds none.",
+"fields": [
+{
+"pre": "Every question must feed an",
+"post": "that you will use.",
+"ans": [
+"indicator"
+],
+"why": ""
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why must interviewers never choose whom to interview?",
+"why": "If the chosen person is away, the pair returns. It does not take a neighbor or another member of the household.",
+"opts": [
+{
+"t": "People who are easy to find differ from those who are not, so a sample of the easy ones gives a false picture",
+"ok": true
+},
+{
+"t": "Interviewers are not trusted with lists",
+"ok": false
+},
+{
+"t": "It would take longer",
+"ok": false
+},
+{
+"t": "The funder forbids it",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.2"
+],
+"q": "A list has 900 households with an adult aged 35 to 79. You want to draw 150 at fixed intervals. What is the interval?",
+"why": "900 divided by 150 is 6. Choose a start at random between 1 and 6, then take every sixth.",
+"fields": [
+{
+"label": "Interval",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "households"
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why does the Register choose the baseline households at intervals during the census?",
+"why": "Later rounds are drawn at random from the full Register.",
+"opts": [
+{
+"t": "There is no complete list to draw from until the census is finished",
+"ok": true
+},
+{
+"t": "Intervals are more accurate than a random draw",
+"ok": false
+},
+{
+"t": "The enumerators prefer it",
+"ok": false
+},
+{
+"t": "It makes the interviews shorter",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why must the numbers behind the sampling interval be set before the census starts and then left alone?",
+"why": "An uneven chance means that the sample no longer stands for the whole area.",
+"opts": [
+{
+"t": "A change part-way gives households done earlier a different chance from those done later",
+"ok": true
+},
+{
+"t": "The tablet cannot store a new number",
+"ok": false
+},
+{
+"t": "The funder must approve each change",
+"ok": false
+},
+{
+"t": "The census would have to start again",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Why use standard questions, such as those of the World Health Organization's STEPS survey?",
+"why": "Use your Ministry of Health's definitions where it has them.",
+"opts": [
+{
+"t": "They have been tested, and results can be compared with national surveys",
+"ok": true
+},
+{
+"t": "They are shorter than any other questions",
+"ok": false
+},
+{
+"t": "They need no translation",
+"ok": false
+},
+{
+"t": "They are required by law in every country",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Why does the Ghana interviewer ask to see the medicine and take the blood pressure?",
+"why": "What is seen or measured is firmer than what is reported.",
+"opts": [
+{
+"t": "People may say what they think is expected, so the survey looks and measures where it can",
+"ok": true
+},
+{
+"t": "To check whether the person is telling lies, and report it",
+"ok": false
+},
+{
+"t": "To sell medicine",
+"ok": false
+},
+{
+"t": "Because the questions are too hard",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "An interviewer nods at each \"correct\" answer to the true-or-false statements. What is the result?",
+"why": "Read each statement the same way to everyone. \"Don't know\" is an honest answer.",
+"opts": [
+{
+"t": "People follow her signals, and the survey shows knowledge that is not there",
+"ok": true
+},
+{
+"t": "The interview is friendlier and so more accurate",
+"ok": false
+},
+{
+"t": "Nothing changes",
+"ok": false
+},
+{
+"t": "The interview becomes shorter and better",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "When may a question be reworded?",
+"why": "A change of wording after the baseline makes the two rounds impossible to compare.",
+"opts": [
+{
+"t": "During the test, before the baseline. After the baseline it must stay the same",
+"ok": true
+},
+{
+"t": "At any time, to improve it",
+"ok": false
+},
+{
+"t": "Only at the endline",
+"ok": false
+},
+{
+"t": "Whenever an interviewer finds it awkward",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "Six hours in the field. Interview 30 minutes, travel 30 minutes. How many interviews can one interviewer complete in a day?",
+"why": "360 minutes / (30 + 30) = 6.",
+"fields": [
+{
+"label": "Interviews in a day",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "interviews"
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "A survey needs 96 interviews. One interviewer completes 4 a day. How many interviewer-days are needed?",
+"why": "96 / 4 = 24.",
+"fields": [
+{
+"label": "Interviewer-days",
+"ans": 24.0,
+"tol": 0.0,
+"unit": "interviewer-days"
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "A survey needs 30 interviewer-days. There are 6 interviewers. How many days in the field, before spare days?",
+"why": "30 / 6 = 5.",
+"fields": [
+{
+"label": "Days in the field",
+"ans": 5.0,
+"tol": 0.0,
+"unit": "days"
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Travel time between households doubles. What happens to the plan?",
+"why": "Travel is part of the time each interview uses.",
+"opts": [
+{
+"t": "Fewer interviews fit in a day, so more interviewer-days are needed",
+"ok": true
+},
+{
+"t": "Nothing changes, since the sample is the same size",
+"ok": false
+},
+{
+"t": "Fewer interviewers are needed, since each walks further",
+"ok": false
+},
+{
+"t": "The sample becomes smaller, since fewer households are reached",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Why does a simple random sample usually mean more travel for each interview than a cluster sample?",
+"why": "A cluster sample groups interviews in a few places. A random sample spreads them out. It still needs far fewer interviews.",
+"opts": [
+{
+"t": "The chosen households are scattered across the whole area",
+"ok": true
+},
+{
+"t": "The interviews are longer in a random sample",
+"ok": false
+},
+{
+"t": "The interviewers walk more slowly on their own",
+"ok": false
+},
+{
+"t": "It needs more places than the area has",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Where should the figures for interview time and travel time come from?",
+"why": "Measure them. They differ with the questionnaire and the ground.",
+"opts": [
+{
+"t": "A field test of your own questionnaire in your own area",
+"ok": true
+},
+{
+"t": "The manager's estimate, from experience",
+"ok": false
+},
+{
+"t": "The report of another country's survey",
+"ok": false
+},
+{
+"t": "The figures in the funder's template",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Why not count the whole working day as time in the field?",
+"why": "Plan with the hours that can be spent on interviews and the travel between them.",
+"opts": [
+{
+"t": "Travel to and from the area, the morning meeting and the check of forms take part of it",
+"ok": true
+},
+{
+"t": "Interviewers are allowed to rest for half of each working day in the field",
+"ok": false
+},
+{
+"t": "People are at home for only one hour of the working day, so the rest is lost",
+"ok": false
+},
+{
+"t": "Supervisors do not allow more than four hours of interviews in any one day",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.5"
+],
+"q": "Eight interviewers attend 4 days of training and then work 6 days in the field. How many person-days of interviewers is that?",
+"why": "Each works 4 + 6 = 10 days. 8 x 10 = 80.",
+"fields": [
+{
+"label": "Person-days",
+"ans": 80.0,
+"tol": 0.0,
+"unit": "person-days"
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Which of these does Ira Stollak ask teams to count for each activity when planning?",
+"why": "Teams reach the field on foot, by shared taxi, by motorbike or by vehicle. Count each by days, and count fuel or fares.",
+"opts": [
+{
+"t": "The means of transport and the fuel",
+"ok": true
+},
+{
+"t": "The color of the forms",
+"ok": false
+},
+{
+"t": "The number of pages in the report",
+"ok": false
+},
+{
+"t": "The names of the donors",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"10.5"
+],
+"q": "According to the published field guide's estimate, which part of a KPC survey takes the most days?",
+"why": "It estimates 18 days before, 4 of interviewing and 6 after.",
+"fields": [
+{
+"pre": "The",
+"post": "before the interviews.",
+"ans": [
+"preparation",
+"preparing",
+"planning"
+],
+"why": ""
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Why should the training of interviewers not be cut short?",
+"why": "In this survey the training also covers measuring blood pressure by the method.",
+"opts": [
+{
+"t": "An interviewer who rewords questions or suggests answers spoils every interview she does",
+"ok": true
+},
+{
+"t": "Training is the cheapest part of a survey, so cutting it saves almost nothing",
+"ok": false
+},
+{
+"t": "Interviewers enjoy the training, and it builds the spirit of the survey team",
+"ok": false
+},
+{
+"t": "The funder counts the training days, and pays the project for each one of them",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Where does the total for the survey go when it is complete?",
+"why": "Each activity's own budget feeds the project budget from Module 5.",
+"opts": [
+{
+"t": "Into the line for surveys in the project budget",
+"ok": true
+},
+{
+"t": "Nowhere. It is kept apart from the budget",
+"ok": false
+},
+{
+"t": "Into the census form, under households",
+"ok": false
+},
+{
+"t": "Into the monthly work plans of the volunteers",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"10.6"
+],
+"q": "In a results table, what is the number who answered?",
+"why": "The number counted is the numerator. Dividing gives the percentage.",
+"fields": [
+{
+"pre": "The",
+"post": ".",
+"ans": [
+"denominator"
+],
+"why": ""
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.6"
+],
+"q": "51 of 114 adults with high blood pressure had been told before. What is the percentage, to one decimal place?",
+"why": "51 / 114 = 0.447. Times 100 = 44.7 percent.",
+"fields": [
+{
+"label": "Percentage",
+"ans": 44.7,
+"tol": 0.2,
+"unit": "percent"
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "What does a 95 percent confidence interval of 40 to 52 mean?",
+"why": "A sample gives an estimate. The range shows how far it may be from the truth.",
+"opts": [
+{
+"t": "If every adult had been asked, the result would very likely fall between 40 and 52 percent",
+"ok": true
+},
+{
+"t": "95 percent of the adults on the list answered, and their results fall between 40 and 52",
+"ok": false
+},
+{
+"t": "The result may be wrong by anything from 40 to 52 percent, so it should not be used",
+"ok": false
+},
+{
+"t": "Between 40 and 52 adults were asked this question, and 95 percent of them answered",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "blank",
+"comp": [
+"10.6"
+],
+"q": "Two results have the same percentage. One rests on 300 answers and the other on 36. Which has the wider range?",
+"why": "Fewer answers give a wider range.",
+"fields": [
+{
+"pre": "The one with",
+"post": "answers.",
+"ans": [
+"36"
+],
+"why": ""
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "A baseline is 46 percent (range 40 to 52). A later survey gives 88 percent (range 84 to 91). What can be said?",
+"why": "A real change is not yet proof of its cause, but it is more than chance.",
+"opts": [
+{
+"t": "The ranges do not overlap, so the change is very likely real",
+"ok": true
+},
+{
+"t": "Nothing can be said from two surveys alone",
+"ok": false
+},
+{
+"t": "The change is exactly 42 points, with no doubt",
+"ok": false
+},
+{
+"t": "The program is proven to have caused the change",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "The Register marks a home-visit figure that falls outside the survey's range. What does the mark tell you?",
+"why": "The mark shows a difference larger than chance explains. It does not show which source is right.",
+"opts": [
+{
+"t": "To look for the reason: the records may be too favorable, or the visits may reach different people from the survey",
+"ok": true
+},
+{
+"t": "That the survey is wrong and should be repeated",
+"ok": false
+},
+{
+"t": "That the records are wrong and should be deleted",
+"ok": false
+},
+{
+"t": "Nothing. Records and surveys never agree",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "An indicator is marked \"lower is better\". Which is one of these?",
+"why": "Read the name of the indicator before the number. For added salt, a high figure is bad news.",
+"opts": [
+{
+"t": "Always or often adds salt at the table or in cooking",
+"ok": true
+},
+{
+"t": "Blood pressure measured in the past 12 months",
+"ok": false
+},
+{
+"t": "Names at least two signs of a stroke",
+"ok": false
+},
+{
+"t": "Controlled, among those on treatment",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "Why compare your results with national figures with care?",
+"why": "A survey of adults aged 35 to 79 will find more high blood pressure than one of adults aged 18 to 69.",
+"opts": [
+{
+"t": "The national survey may have measured a different age group or asked in a different way",
+"ok": true
+},
+{
+"t": "National figures are always less exact than a project's own survey",
+"ok": false
+},
+{
+"t": "Local figures are always higher, because a project works where needs are greatest",
+"ok": false
+},
+{
+"t": "A project is not allowed to publish its results beside the national figures",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "Which result most clearly calls for action?",
+"why": "Act where the gap is wide and the result is tied to serious harm.",
+"opts": [
+{
+"t": "One in three people prescribed medicine went without it last month because of cost or an empty dispensary",
+"ok": true
+},
+{
+"t": "Eighty-one in a hundred know that salt is harmful",
+"ok": false
+},
+{
+"t": "A result that has no denominator",
+"ok": false
+},
+{
+"t": "The highest result in the table",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "Eighty-one in a hundred know salt is harmful, and sixty-three in a hundred add it always or often. What does this show?",
+"why": "People may know and still not do. Teaching the harm again will change little.",
+"opts": [
+{
+"t": "Knowledge is high and practice has not followed, so the work is on the practice and its reasons",
+"ok": true
+},
+{
+"t": "People were not telling the truth about what they know",
+"ok": false
+},
+{
+"t": "The survey made an error",
+"ok": false
+},
+{
+"t": "Salt is not a problem here",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "A behavior is poor and you do not know why. What is the next step?",
+"why": "The survey says how many, not why. Module 11 covers the studies that find the reasons.",
+"opts": [
+{
+"t": "Choose it for a closer study of the reasons",
+"ok": true
+},
+{
+"t": "Teach it again, more often",
+"ok": false
+},
+{
+"t": "Remove it from the indicators",
+"ok": false
+},
+{
+"t": "Repeat the KPC next month",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "What is Ira Stollak's advice on studies of barriers?",
+"why": "Each study takes people, days and analysis.",
+"opts": [
+{
+"t": "Choose carefully, and do them from time to time, not all at the start",
+"ok": true
+},
+{
+"t": "Do one for every indicator, before services begin",
+"ok": false
+},
+{
+"t": "Never do them. The KPC gives the reasons",
+"ok": false
+},
+{
+"t": "Leave them to the funder's own researchers",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "The survey shows people go without medicine, and you already know that the dispensary is out of stock. What do you need?",
+"why": "Study the reasons you do not know. Act on the ones you do.",
+"opts": [
+{
+"t": "The supply, not another study",
+"ok": true
+},
+{
+"t": "A larger sample next time",
+"ok": false
+},
+{
+"t": "A new set of questions",
+"ok": false
+},
+{
+"t": "A second, fuller census",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+}
+]

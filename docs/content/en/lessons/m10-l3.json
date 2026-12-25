@@ -1,0 +1,776 @@
+{
+"id": "m10-l3",
+"comps": [
+"10.4",
+"10.5"
+],
+"sources": [
+"Ira Stollak, feedback note on the asynchronous training (project document): learners should plan a KPC by hand from its variables (how long an interview takes, how long the travel between households takes, each interviewer's daily pay and transport) and not from a tool that hides them. Zoom meeting of 25 November 2026, 17:18 to 17:25: the number to interview and the time for each interview give the number of interviewers and the length of the survey; if it takes too long, add interviewers; the survey's budget feeds the project budget. Comments 4, 6 and 13 on the course outline (interviewers from staff or hired; KPC surveys are costly; budgets for single tasks).",
+"KIKOP (Kisii, Kenya) KPC survey report, Curamericas, 18 August 2018: https://old.curamericas.org/wp-content/uploads/2022/06/Kisii-KPC-survey-report-18.08.2018.docx (12 interviewers in six teams of two, four supervisors from the county and sub-county health teams, a coordinator; five days of training with two field tests; six days planned for 300 interviews; tablets).",
+"KPC2000+ Field Guide (2001), as summarized by the SPRING project: https://spring-nutrition.org/publications/tool-summaries/knowledge-practice-and-coverage-survey-kpc-2000-field-guide (28 days in all: 18 before, 4 of interviewing, 6 after; training of 5 days for the core team, 4 days for supervisors and interviewers, 2 days for the analysis team; the kinds of expense).",
+"Ghana work plan of 14 December 2026 and CMD Register, build 0.64: twelve enumerators in six pairs, paid for each shift of three hours; one Survey supervisor; self-paced lessons in the Register Training and two days of training in person, with a pretest of the questionnaire; the baseline KPC of about 300 adults done during the census; the endline KPC over about three weeks in June and July 2028; an interview of about 35 minutes with three blood pressure readings and the waist; the quality check by pair (interviews done, refused and to do; shortest, average and longest interview; readings ending in 0; flagged interviews).",
+"Style sheet of this course: lessons state no amounts of money."
+],
+"unverified": [
+"The formulas in this lesson (interviews in a day, pair-days, days in the field, person-days) were written for the course from the variables Ira Stollak names. They are simple arithmetic, but the worked figures (an interview of 40 minutes, 20 minutes of travel, two shifts of three hours) are invented and must be replaced by each team's own timings from a field test. The Ghana documents do not state how many KPC interviews a pair completes in a shift.",
+"The lesson builds the budget as a list of quantities (person-days, items) and asks the learner to apply local daily rates on paper. Ira Stollak's note asks that learners work with cost per interviewer per day. A reviewer should confirm that quantities without prices meet that aim.",
+"The allowance of one spare day in five and the advice on supervision were written for the course. Ghana has one Survey supervisor for six pairs, helped by the Register's check on each pair.",
+"Figures from the Kenya report were taken from the report by a reading tool and should be checked against the original.",
+"The suggestions on who can serve as interviewers and the remark that outside interviewers add to health officials' trust in the results were written for the course.",
+"The statement that a baseline interview done at the door during the census needs no extra travel, while a later round has travel between scattered households, follows from the Register's design. The time it adds to the census was not found in the Ghana documents."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"How many interviews in a day",
+"How many interviewers, for how many days",
+"The full list of what the survey needs",
+"All by hand"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. You know whom to interview and how to draw the sample. Now you will plan the survey itself.\nIra Stollak asked for this lesson to be done by hand. A tool could give you the answer in a second. But then you would not learn what the answer depends on. How long does one interview take? How long does it take to get from one household to the next? How many people do you need, and for how many days? A manager who has worked these out with a pencil can defend the plan, and can change it when the field proves different.\nYou will build two things: a plan of days and people, and a list of everything the survey needs. This course states no amounts of money, so you will count in person-days. A person-day is one person working for one day. You can then apply your own daily rates on paper.\nYou will need paper and a pencil."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "Six hours in the field. Each interview takes 40 minutes, and travel to the next household takes 20 minutes. How many interviews in a day?",
+"why": "Six hours is 360 minutes. Each interview with its travel takes 40 + 20 = 60 minutes. 360 / 60 = 6.",
+"fields": [
+{
+"label": "Interviews in a day",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "interviews"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Try this first.\nA pair of interviewers can spend six hours a day in the field. Each interview takes forty minutes. Getting from one chosen household to the next takes twenty minutes on average. How many interviews can the pair complete in a day?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The variables",
+"points": [
+"Each one changes the answer",
+"Measure the first three in a field test",
+"Scattered samples mean more travel"
+],
+"visual": {
+"type": "steps",
+"args": [
+"How many interviews are needed ; How long one interview takes ; How long the travel between households takes ; How many hours a day can be spent in the field ; Whether interviewers work alone or in pairs ; How many interviewers you have"
+]
+},
+"nar": "A survey plan rests on six variables. A variable is a quantity that can change, and that changes the result when it does.\nThe first is the number of interviews. You set this in the last lesson: say three hundred, with a tenth more drawn for absences.\nThe second is the length of one interview. It depends on the questionnaire. The Ghana interview is planned at about 35 minutes, with three blood pressure readings and the waist. Measure yours in a field test. Do not guess.\nThe third is the travel time between households. Here a simple random sample has a price. The chosen households are scattered across the whole area, so each one may be a walk from the last. In a compact city area the walk is short. In scattered villages it can be the largest part of the day.\nThe fourth is the number of hours a day in the field. Do not count the whole working day. Take away the journey to the area and back, the morning meeting, and the check of records at the end. In Ghana the enumerators are paid for each shift of three hours, and a pair may work one shift or two in a day.\nThe fifth is whether interviewers work alone or in pairs. In Ghana they work in pairs: one asks and measures, the other types. A pair means two people for each interview.\nThe sixth is the number of interviewers. This is the one you can change most easily."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Step one: interviews in a day",
+"visual": {
+"type": "formula",
+"args": [
+"Interviews in a day = minutes in the field / (minutes for one interview + minutes of travel)"
+]
+},
+"table": [
+[
+"Minutes in the field",
+"Interview",
+"Travel",
+"Interviews in a day"
+],
+[
+"360",
+"40",
+"20",
+"6"
+],
+[
+"360",
+"40",
+"50",
+"4"
+],
+[
+"360",
+"60",
+"30",
+"4"
+],
+[
+"180",
+"40",
+"20",
+"3"
+]
+],
+"nar": "Start with one interviewer, or one pair, and one day.\nTake the minutes that can be spent in the field. Divide by the minutes for one interview plus the minutes of travel to the next household.\nWith six hours in the field, that is three hundred and sixty minutes. If an interview takes forty minutes and the travel takes twenty, each interview uses sixty minutes. Three hundred and sixty divided by sixty is six interviews in a day.\nNow look at what happens when one variable changes. If the households are far apart and travel takes fifty minutes, each interview uses ninety minutes, and the day gives four. If the questionnaire grows to sixty minutes, with thirty of travel, the day again gives four. This is the warning about long questionnaires from the last lesson, turned into days of work.\nThe last row is one shift of three hours. It gives three interviews.\nAlways round down. A fraction of an interview is not an interview.\nAllow for people who are out. The chosen adult is one named person. Many will be at work when the pair first comes, and the pair must return in the evening or at the weekend. Plan some shifts for those hours from the start."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Step two: pair-days, and days in the field",
+"points": [
+"300 interviews at 6 a day = 50 pair-days",
+"With 6 pairs: 9 days",
+"With 10 pairs: 5 days",
+"Add spare days for return visits and rain"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Days in the field = interviews needed / interviews in a day / number of interviewers or pairs (round up)"
+]
+},
+"nar": "Next, work out the total effort.\nDivide the interviews needed by the interviews in a day. Three hundred divided by six is fifty. The survey needs fifty pair-days. If your interviewers work alone, read that as fifty interviewer-days.\nNow divide by the number of pairs. With six pairs, fifty divided by six is eight and a third. Round up to nine days in the field. With ten pairs, it is five days.\nThis is the trade that Ira Stollak describes. If the survey will take too long, add interviewers to shorten it. The total effort stays about the same. What changes is the number of people to train and to supervise, and the number of days that supervisors are tied up.\nAdd spare days. Some people will be away and must be visited again. Rain will stop a day's work. This course suggests one spare day for every five days in the field. So nine days become eleven.\nA short survey has one more advantage. The answers are all gathered in the same few days, before a festival, a fast or a change in the price of food changes what people report.\nThe baseline in Ghana is a special case. It is done at the door, during the census, in every so-many-th household. There is no travel to add, because the pair is already there. What it adds is about 35 minutes in each chosen household. Three hundred interviews add about 175 hours to the census, shared among six pairs. Count that when you plan the census."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Step three: the people",
+"points": [
+"Interviewers should not be the volunteers whose work is measured",
+"The supervisor should not be a person whose own work the survey measures"
+],
+"visual": {
+"type": "icon",
+"args": [
+"group ; clipboard"
+]
+},
+"table": [
+[
+"Role",
+"What they do",
+"In the Ghana plan"
+],
+[
+"Coordinator",
+"Plans, trains, solves problems, checks quality",
+"The project's coordinator"
+],
+[
+"Supervisor",
+"Follows the pairs, reads interviews, checks each pair's work",
+"One Survey supervisor"
+],
+[
+"Interviewers",
+"Find the chosen households and conduct the interviews",
+"Twelve enumerators, in six pairs"
+],
+[
+"Analysis",
+"Work out the indicators, write the report",
+"The Register works out the indicators; the coordinator writes the report"
+]
+],
+"nar": "Who is needed?\nInterviewers come first. They should not be the volunteers whose work the survey measures. In Ghana, the twelve enumerators who do the census also do the surveys. Ira Stollak suggests asking early what your own staff can do and where you need outside help. Office staff, students, or staff from a neighboring project can serve.\nA supervisor follows the pairs. In Ghana this is the Survey supervisor. The Register helps her. For each pair it shows the interviews done, refused and still to do, and the shortest, average and longest interview. It marks an interview that took under fifteen minutes, one in which a whole section was answered in a few seconds, one in which the three readings were identical, and one in which all twelve statements got the same answer. These marks do not prove a fault. They tell the supervisor where to look.\nThe person who supervises should not be someone whose own work the survey measures. In Ghana the Promoters (nurse supervisors) do not supervise the survey for this reason. In the Kenya team's survey of 2018, the supervisors came from the county health teams. That gave the survey experienced supervisors, and it meant that the health authorities had seen the data collected with their own eyes.\nOne person coordinates. She plans, leads the training and solves problems as they come.\nSomeone must analyze the results. With tablets, much of this is done by the software. On paper, allow several days for tabulation by hand.\nPublished guidance adds a caution. A team with no experience of surveys should seek help from someone who has done one."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Step four: the calendar",
+"visual": {
+"type": "steps",
+"args": [
+"Before: plan, adapt and translate the questionnaire, draw the sample, train, field test ; During: interviews, with daily checks ; After: analyze, write, give the findings back"
+]
+},
+"table": [
+[
+"Stage",
+"Field guide's estimate",
+"Ghana plan"
+],
+[
+"Training of interviewers and supervisors",
+"4 days",
+"Self-paced lessons, then 2 days in person with a pretest"
+],
+[
+"Interviewing",
+"4 days",
+"Baseline: within the census. Endline: about three weeks"
+],
+[
+"Whole survey",
+"28 days: 18 before, 4 of interviews, 6 after",
+""
+]
+],
+"nar": "The days of interviewing are the smallest part of the calendar.\nThe published KPC field guide estimates twenty-eight days for a whole survey. Eighteen come before the interviews, four are for the interviews, and six come after.\nBefore the interviews come planning, adapting and translating the questionnaire, drawing the sample, and training. The field guide allows four days to train supervisors and interviewers. In Ghana the enumerators first work through lessons on the tablet at their own speed, and then have two days in person, in which the questionnaire is tested in the field. They are trained for the census and the survey together.\nDo not shorten the training. An interviewer who reads a question in her own words, or who suggests the answer, spoils every interview she does. In this survey the training must also cover measuring: three readings, taken by the method.\nAfter the interviews come the analysis, the report, and the feedback meetings with the community and the health office.\nWith a census list, a tablet and trained enumerators, a CBIO program can do this in less time than the field guide allows. But plan for the full sequence, and place it on the schedule you drew in Module 9."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Step five: the list of what the survey needs",
+"visual": {
+"type": "icon",
+"args": [
+"clipboard ; road"
+]
+},
+"table": [
+[
+"Line",
+"How to count it"
+],
+[
+"Interviewers",
+"Number x (training days + field days), or shifts"
+],
+[
+"Supervisor",
+"Training days + field days"
+],
+[
+"Coordinator",
+"Days before, during and after"
+],
+[
+"Transport",
+"Fares or vehicles x days"
+],
+[
+"Tablets",
+"Tablets, chargers and data; or printed copies of the questionnaire"
+],
+[
+"Tools",
+"Blood pressure machines with cuffs of each size, tape measures, batteries"
+],
+[
+"Training",
+"Room, materials, meals x days"
+],
+[
+"Analysis and report",
+"Person-days"
+],
+[
+"Giving the findings back",
+"Meetings"
+]
+],
+"nar": "The last step is the list of what the survey needs. This is the survey's budget, written in quantities.\nCount the people first, in person-days. For interviewers, add the training days to the field days and multiply by the number of people. Twelve enumerators with two days of training and eleven days in the field make 156 person-days. Where people are paid by the shift, count shifts.\nThen transport. How will the pairs reach the households: on foot, by shared taxi, by motorbike? Ira Stollak asks teams to count the means of transport and the fuel or fares for each activity.\nThen the questionnaire itself: tablets with chargers and data, or printed copies.\nThen the tools. This survey measures, so each pair needs a blood pressure machine, cuffs of more than one size, a tape measure and spare batteries.\nThen the training, the analysis and the report.\nLast, the feedback meetings. A survey whose results never return to the community has missed half its purpose.\nWhen the list is complete, write your own daily rate and price beside each line and multiply. Carry the total to the line for surveys in your project budget from Module 5. This is what Ira Stollak means by building the budget from the bottom up, one activity at a time.\nIra Stollak makes one point plainly. KPC surveys are costly. A project that already has enumerators, tablets and machines for its census has paid for much of its first survey. The second round, at the end, must be in the budget from the first day. Projects that forget it cannot show their result."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: plan the survey",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "240 interviews. Interview 45 minutes, travel 15 minutes. Five hours a day in the field. Six pairs.",
+"why": "Five hours is 300 minutes. 45 + 15 = 60 minutes for each interview. 300 / 60 = 5 a day. 240 / 5 = 48 pair-days. 48 / 6 pairs = 8 days. Add two spare days.",
+"fields": [
+{
+"label": "Interviews by one pair in a day",
+"ans": 5.0,
+"tol": 0.0,
+"unit": "interviews"
+},
+{
+"label": "Pair-days needed",
+"ans": 48.0,
+"tol": 0.0,
+"unit": "pair-days"
+},
+{
+"label": "Days in the field, before spare days",
+"ans": 8.0,
+"tol": 0.0,
+"unit": "days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "The same survey must be finished in four days. What is the simplest change?",
+"why": "Divide the pair-days by the days allowed: 48 / 4 = 12 pairs. More people must then be trained and supervised, and more machines are needed.",
+"opts": [
+{
+"t": "Add pairs: 48 pair-days in 4 days needs 12 pairs",
+"ok": true
+},
+{
+"t": "Shorten each interview to five minutes with the same team",
+"ok": false
+},
+{
+"t": "Interview only the households nearest to the office",
+"ok": false
+},
+{
+"t": "Drop the training, and use those days for interviews",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"10.5"
+],
+"q": "Match each role in the survey to its work.",
+"why": "Each role has its own work. The supervisor is not someone whose own results the survey measures.",
+"pairs": [
+[
+"Coordinator",
+"Plans, trains, solves problems and checks quality"
+],
+[
+"Supervisor",
+"Follows the pairs, reads interviews and checks each pair's work"
+],
+[
+"Interviewers",
+"Find the chosen households and conduct the interviews"
+],
+[
+"Analysis",
+"Working out the indicators and writing the report"
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Plan this survey by hand.\nYou need 240 interviews for the survey at the end of a project. Your field test showed that an interview takes forty-five minutes and that travel between chosen households takes fifteen minutes. Interviewers work in pairs and can spend five hours a day in the field. You have six pairs.\nWork out the three answers and type them in."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: the list in person-days",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"10.5"
+],
+"q": "Twelve interviewers and one supervisor. Three days of training and ten days in the field for all thirteen. Coordinator: 15 days.",
+"why": "Each person works 3 + 10 = 13 days. Interviewers: 12 x 13 = 156. Supervisor: 13. With the coordinator: 156 + 13 + 15 = 184.",
+"fields": [
+{
+"label": "Person-days of interviewers",
+"ans": 156.0,
+"tol": 0.0,
+"unit": "person-days"
+},
+{
+"label": "Person-days of the supervisor",
+"ans": 13.0,
+"tol": 0.0,
+"unit": "person-days"
+},
+{
+"label": "Total person-days, with the coordinator",
+"ans": 184.0,
+"tol": 0.0,
+"unit": "person-days"
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"10.5"
+],
+"q": "Does each line belong on the survey's list?",
+"why": "The survey's list holds what the survey itself needs. Stipends and lesson materials belong to other lines of the project budget.",
+"cats": [
+"On the list",
+"Not a line of the survey"
+],
+"items": [
+[
+"Fares for the days in the field",
+0
+],
+[
+"Batteries and cuffs for the blood pressure machines",
+0
+],
+[
+"Data for the tablets",
+0
+],
+[
+"Meetings to give the findings back",
+0
+],
+[
+"Monthly stipends of the volunteers",
+1
+],
+[
+"Flipcharts for Neighbor Group lessons",
+1
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Now count the people.\nA survey has twelve interviewers in six pairs, and one supervisor. All thirteen attend three days of training. They then spend ten days in the field, counting two spare days. The coordinator works fifteen days in all."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the field test shows interviews take twice as long as planned?",
+"a": "Shorten the questionnaire first. Go back to your indicators and remove questions that feed none of them. Then work out the plan again."
+},
+{
+"q": "What if the only people available as interviewers are your own volunteers?",
+"a": "Look first for others. A survey meant to check the program's results should not be carried out by the workers whose results it checks, and the CMD Register lets only Enumerator pairs record its survey interviews. If there is truly no one else, send each volunteer to an area that is not her own, use a supervisor from outside the project, and say in the report who the interviewers were."
+},
+{
+"q": "What if the plan needs more than you have?",
+"a": "Look again at the sample: which is the smallest group whose result you really need? Then look at the length of the questionnaire. Do not cut the training, and do not cut the round at the end."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "Six hours in the field. Interview 30 minutes, travel 30 minutes. How many interviews can one interviewer complete in a day?",
+"why": "360 minutes / (30 + 30) = 6.",
+"fields": [
+{
+"label": "Interviews in a day",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "interviews"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "A survey needs 96 interviews. One interviewer completes 4 a day. How many interviewer-days are needed?",
+"why": "96 / 4 = 24.",
+"fields": [
+{
+"label": "Interviewer-days",
+"ans": 24.0,
+"tol": 0.0,
+"unit": "interviewer-days"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "A survey needs 30 interviewer-days. There are 6 interviewers. How many days in the field, before spare days?",
+"why": "30 / 6 = 5.",
+"fields": [
+{
+"label": "Days in the field",
+"ans": 5.0,
+"tol": 0.0,
+"unit": "days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Travel time between households doubles. What happens to the plan?",
+"why": "Travel is part of the time each interview uses.",
+"opts": [
+{
+"t": "Fewer interviews fit in a day, so more interviewer-days are needed",
+"ok": true
+},
+{
+"t": "Nothing changes, since the sample is the same size",
+"ok": false
+},
+{
+"t": "Fewer interviewers are needed, since each walks further",
+"ok": false
+},
+{
+"t": "The sample becomes smaller, since fewer households are reached",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Why does a simple random sample usually mean more travel for each interview than a cluster sample?",
+"why": "A cluster sample groups interviews in a few places. A random sample spreads them out. It still needs far fewer interviews.",
+"opts": [
+{
+"t": "The chosen households are scattered across the whole area",
+"ok": true
+},
+{
+"t": "The interviews are longer in a random sample",
+"ok": false
+},
+{
+"t": "The interviewers walk more slowly on their own",
+"ok": false
+},
+{
+"t": "It needs more places than the area has",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Where should the figures for interview time and travel time come from?",
+"why": "Measure them. They differ with the questionnaire and the ground.",
+"opts": [
+{
+"t": "A field test of your own questionnaire in your own area",
+"ok": true
+},
+{
+"t": "The manager's estimate, from experience",
+"ok": false
+},
+{
+"t": "The report of another country's survey",
+"ok": false
+},
+{
+"t": "The figures in the funder's template",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Why not count the whole working day as time in the field?",
+"why": "Plan with the hours that can be spent on interviews and the travel between them.",
+"opts": [
+{
+"t": "Travel to and from the area, the morning meeting and the check of forms take part of it",
+"ok": true
+},
+{
+"t": "Interviewers are allowed to rest for half of each working day in the field",
+"ok": false
+},
+{
+"t": "People are at home for only one hour of the working day, so the rest is lost",
+"ok": false
+},
+{
+"t": "Supervisors do not allow more than four hours of interviews in any one day",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.5"
+],
+"q": "Eight interviewers attend 4 days of training and then work 6 days in the field. How many person-days of interviewers is that?",
+"why": "Each works 4 + 6 = 10 days. 8 x 10 = 80.",
+"fields": [
+{
+"label": "Person-days",
+"ans": 80.0,
+"tol": 0.0,
+"unit": "person-days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Which of these does Ira Stollak ask teams to count for each activity when planning?",
+"why": "Teams reach the field on foot, by shared taxi, by motorbike or by vehicle. Count each by days, and count fuel or fares.",
+"opts": [
+{
+"t": "The means of transport and the fuel",
+"ok": true
+},
+{
+"t": "The color of the forms",
+"ok": false
+},
+{
+"t": "The number of pages in the report",
+"ok": false
+},
+{
+"t": "The names of the donors",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"10.5"
+],
+"q": "According to the published field guide's estimate, which part of a KPC survey takes the most days?",
+"why": "It estimates 18 days before, 4 of interviewing and 6 after.",
+"fields": [
+{
+"pre": "The",
+"post": "before the interviews.",
+"ans": [
+"preparation",
+"preparing",
+"planning"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Why should the training of interviewers not be cut short?",
+"why": "In this survey the training also covers measuring blood pressure by the method.",
+"opts": [
+{
+"t": "An interviewer who rewords questions or suggests answers spoils every interview she does",
+"ok": true
+},
+{
+"t": "Training is the cheapest part of a survey, so cutting it saves almost nothing",
+"ok": false
+},
+{
+"t": "Interviewers enjoy the training, and it builds the spirit of the survey team",
+"ok": false
+},
+{
+"t": "The funder counts the training days, and pays the project for each one of them",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Where does the total for the survey go when it is complete?",
+"why": "Each activity's own budget feeds the project budget from Module 5.",
+"opts": [
+{
+"t": "Into the line for surveys in the project budget",
+"ok": true
+},
+{
+"t": "Nowhere. It is kept apart from the budget",
+"ok": false
+},
+{
+"t": "Into the census form, under households",
+"ok": false
+},
+{
+"t": "Into the monthly work plans of the volunteers",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. Some need a calculation. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 10 has the formulas for interviews in a day and days in the field, and the list of what a survey needs.\nIn the next lesson the survey is done, and you will read the results."
+}
+],
+"module": 10,
+"title": "Planning and budgeting a KPC survey",
+"paths": [
+"M"
+],
+"kind": "data",
+"words": 1832
+}

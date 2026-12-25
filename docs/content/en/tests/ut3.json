@@ -1,0 +1,691 @@
+{
+"id": "ut3",
+"title": "Unit test: baseline, priorities and the KPC survey",
+"draw": 10,
+"items": [
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "A census lists 1,250 adults aged 35 or older and measures 1,000 of them. 380 have a raised reading or take medicine for high blood pressure. Of these, 152 have been told before.",
+"paths": [
+"M"
+],
+"why": "1,000 / 1,250 = 80. 380 / 1,000 = 38. 152 / 380 = 40. Each figure has its own \"out of\".",
+"fields": [
+{
+"label": "Share measured",
+"ans": 80.0,
+"tol": 0.6,
+"unit": "percent"
+},
+{
+"label": "Counted as having high blood pressure, among those measured",
+"ans": 38.0,
+"tol": 0.6,
+"unit": "percent"
+},
+{
+"label": "Know it, among those counted",
+"ans": 40.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "500 people are counted as having high blood pressure. 150 take medicine, and 45 of those have a reading below 140 over 90. Work out control in both ways.",
+"paths": [
+"M"
+],
+"why": "45 / 500 = 9 percent. 45 / 150 = 30 percent. A report must say which one it gives.",
+"fields": [
+{
+"label": "Control among all people with high blood pressure",
+"ans": 9.0,
+"tol": 0.6,
+"unit": "percent"
+},
+{
+"label": "Control among those taking medicine",
+"ans": 30.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "At a census, 360 people are counted as having high blood pressure. 150 have been told before, and 100 take medicine. Of those on medicine, 40 are under control. Sort them into the groups that decide what happens next.",
+"paths": [
+"M"
+],
+"why": "360 - 150 = 210. 150 - 100 = 50. 100 - 40 = 60. With the 40 under control, the groups add up to 360.",
+"fields": [
+{
+"label": "Raised reading, never told (to be checked again)",
+"ans": 210.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "Told before, taking no medicine (referred back)",
+"ans": 50.0,
+"tol": 0.5,
+"unit": "people"
+},
+{
+"label": "On medicine, not under control (referred back)",
+"ans": 60.0,
+"tol": 0.5,
+"unit": "people"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "A project expects to send 270 people to the clinic after the census. The clinic can take 18 new patients a week. How many weeks are needed?",
+"paths": [
+"M"
+],
+"why": "270 / 18 = 15 weeks. Referrals are paced, with urgent cases first.",
+"fields": [
+{
+"label": "Weeks",
+"ans": 15.0,
+"tol": 0.5,
+"unit": "weeks"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "A final report says: \"Among people whose first reading was raised, the average upper number fell by 11 points by the second reading, before any treatment. This shows the effect of our counselling.\" What is the best comment?",
+"paths": [
+"M"
+],
+"why": "Use the second reading as the starting point for change, and judge the project by the cascade for the whole population.",
+"opts": [
+{
+"t": "People picked for a high reading tend to read lower next time whatever is done, so this fall cannot be credited to counselling",
+"ok": true
+},
+{
+"t": "The claim is sound, because the fall was measured",
+"ok": false
+},
+{
+"t": "The fall proves that the machines were faulty",
+"ok": false
+},
+{
+"t": "Eleven points is too small to report",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Which sentence reports a result most honestly?",
+"paths": [
+"M"
+],
+"why": "It gives the number, the \"out of\" and the percentage for both dates, and it states the limit. The rise is 25 points, not 25 percent.",
+"opts": [
+{
+"t": "\"Control among adults counted as having high blood pressure rose from 45 of 500 (9 percent) at the census to 190 of 560 (34 percent) two years later. We cannot say how much of this is due to the project.\"",
+"ok": true
+},
+{
+"t": "\"The project raised control by 25 percent.\"",
+"ok": false
+},
+{
+"t": "\"The project prevented 190 strokes.\"",
+"ok": false
+},
+{
+"t": "\"Control is now excellent in every household.\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "A baseline shows that most people with high blood pressure in an area have been told, and that few of them take medicine. At the meetings, people say: \"The clinic is far, the wait is long, and the tablets cost too much.\" What should the program do first?",
+"why": "Program priorities join what the data show with what the community says. Here the two lists meet.",
+"opts": [
+{
+"t": "Treat the two as one finding: work with the clinic on appointment times and supply, help households with health insurance, and support medicine-taking at home",
+"ok": true
+},
+{
+"t": "Set the community's complaints aside and concentrate on finding new cases",
+"ok": false
+},
+{
+"t": "Give up home visits and build a clinic",
+"ok": false
+},
+{
+"t": "Wait for a second survey before deciding",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "In one area the largest loss in the cascade is between having high blood pressure and knowing it. In another it is between knowing and taking medicine. What follows?",
+"why": "The list drawn from the data is local. The largest loss points to the first task.",
+"opts": [
+{
+"t": "The first work differs: finding and confirming in the first area, and reaching care and staying on medicine in the second",
+"ok": true
+},
+{
+"t": "Both areas should follow the same plan in the same order",
+"ok": false
+},
+{
+"t": "Neither area needs a plan until the losses are equal",
+"ok": false
+},
+{
+"t": "The second area has no problem",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "Community leaders ask a health project to clear the drains and to find work for young people. What is the best response?",
+"why": "Acknowledge local priorities. Say what the program can and cannot do, and carry the request to the assembly member or another body.",
+"opts": [
+{
+"t": "Say plainly that these are beyond a health program, take the requests to those who can act, and ask what health problems matter most",
+"ok": true
+},
+{
+"t": "Promise to do both by the end of the year",
+"ok": false
+},
+{
+"t": "Tell the leaders that such requests are not serious",
+"ok": false
+},
+{
+"t": "Ignore the requests and present the plan",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "A team considers offering a blood test for cholesterol to every adult. The baseline does not show it as a main loss, the clinic has no means to act on the results, and the community has not asked for it. How does it fare on the three tests?",
+"why": "Does it act on a main loss or cause here? Can we deliver it to everyone who needs it? Does the community want or accept it?",
+"opts": [
+{
+"t": "It fails all three, so it is not a first intervention",
+"ok": true
+},
+{
+"t": "It passes all three",
+"ok": false
+},
+{
+"t": "It passes the first test only, so it should start at once",
+"ok": false
+},
+{
+"t": "The tests do not apply to laboratory work",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "Home checks of blood pressure pass all three tests. Counselling on salt passes all three. The clinic says it cannot see new patients until two nurses return from training next month. What does this change?",
+"why": "Finding people comes before everything else, and the clinic must be ready before people are found.",
+"opts": [
+{
+"t": "The order: the clinic must be ready before many people are found, so begin with what does not depend on it and agree the date for referrals",
+"ok": true
+},
+{
+"t": "Nothing. Start everything at once",
+"ok": false
+},
+{
+"t": "Everything. Cancel the home checks",
+"ok": false
+},
+{
+"t": "Only the budget",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "\"Number of adults screened: 640.\" What is the best repair?",
+"why": "The repair adds the denominator, says exactly what is counted, and gives the period.",
+"opts": [
+{
+"t": "\"Percentage of adults aged 35 or older whose blood pressure was measured in the past 12 months: 640 of 800, or 80 percent\"",
+"ok": true
+},
+{
+"t": "\"Number of adults screened: 640, which exceeds the plan\"",
+"ok": false
+},
+{
+"t": "\"Many adults were screened this year\"",
+"ok": false
+},
+{
+"t": "\"Screening was well received in all Neighbor Groups\"",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"9.4"
+],
+"q": "In one quarter, 150 people were referred after a second raised reading. The clinic's records show that 96 of them were seen within 30 days. What is the coverage?",
+"why": "96 / 150 = 0.64, or 64 percent. And 54 people are still to be followed up.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 64.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "A report gives \"control: 55 percent\" for one Care Group area and \"control: 20 percent\" for another. The first is taken out of people on treatment and the second out of all people with high blood pressure. What is wrong?",
+"why": "State the denominator every time. Compare like with like.",
+"opts": [
+{
+"t": "The two figures have different denominators and cannot be compared",
+"ok": true
+},
+{
+"t": "Nothing. The first area is doing better",
+"ok": false
+},
+{
+"t": "The second area should be closed",
+"ok": false
+},
+{
+"t": "Percentages cannot be used for control",
+"ok": false
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"9.4"
+],
+"q": "Sort each indicator into its kind.",
+"why": "Counts of work done are services provided. A share of those in need who were reached is coverage. Control is a health result.",
+"cats": [
+"Services provided",
+"Coverage",
+"Health results"
+],
+"items": [
+[
+"Number of Neighbor Group lessons held this month",
+0
+],
+[
+"Number of second readings taken by the Promoters this quarter",
+0
+],
+[
+"Percentage of monthly households in which everyone who was due was visited",
+1
+],
+[
+"Percentage of adults aged 35 or older measured in the past 12 months",
+1
+],
+[
+"Percentage of people with high blood pressure who have it under control",
+2
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "A plan says: \"Referrals will be followed up by everyone.\" Three months later, no one has followed them up. What should the plan have said?",
+"why": "An activity that belongs to everyone belongs to no one. Name one role and a date.",
+"opts": [
+{
+"t": "One role in charge, what is done, and by when: for example, the Trainer reviews every open referral at each Care Group meeting",
+"ok": true
+},
+{
+"t": "The same, in capital letters",
+"ok": false
+},
+{
+"t": "That referrals are important",
+"ok": false
+},
+{
+"t": "Nothing. Plans cannot prevent this",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Which objective is written best?",
+"why": "It begins with an action verb and carries an indicator, a target and a date.",
+"opts": [
+{
+"t": "\"Raise the share of referred people seen at the clinic within 30 days from 50 percent to 75 percent by the end of month 12\"",
+"ok": true
+},
+{
+"t": "\"Improve referral\"",
+"ok": false
+},
+{
+"t": "\"Referrals should be better this year\"",
+"ok": false
+},
+{
+"t": "\"Work hard on referrals in all areas\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "A survey of 300 adults reports that 9 of 27 people on treatment have their blood pressure under control. A manager writes: \"Control is 33 percent.\" What should be added?",
+"paths": [
+"M"
+],
+"why": "Only people on treatment answer. Give the number who answered and the range.",
+"opts": [
+{
+"t": "That the figure rests on 27 answers, so the true figure could be far higher or lower",
+"ok": true
+},
+{
+"t": "That the figure rests on 300 answers",
+"ok": false
+},
+{
+"t": "Nothing. The tablet worked it out",
+"ok": false
+},
+{
+"t": "That the other 273 people have no high blood pressure",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "During the baseline, an enumerator finds that the adult chosen by the tablet is at work until evening. His wife is at home and willing. What does the pair do?",
+"paths": [
+"M"
+],
+"why": "Interviewers do not choose whom to interview. People who are easy to find differ from those who are not.",
+"opts": [
+{
+"t": "Record the best time to return, and come back for him",
+"ok": true
+},
+{
+"t": "Interview his wife in his place",
+"ok": false
+},
+{
+"t": "Interview the neighbor",
+"ok": false
+},
+{
+"t": "Record a refusal",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "A survey needs 270 interviews. A pair completes an interview in 40 minutes, with 20 minutes of travel to the next household, and spends six hours a day in the field. There are 5 pairs.",
+"paths": [
+"M"
+],
+"why": "360 / (40 + 20) = 6 a day. 270 / 6 = 45 pair-days. 45 / 5 pairs = 9 days. Add spare days for return visits.",
+"fields": [
+{
+"label": "Interviews by one pair in a day",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "interviews"
+},
+{
+"label": "Pair-days needed",
+"ans": 45.0,
+"tol": 0.0,
+"unit": "pair-days"
+},
+{
+"label": "Days in the field, before spare days",
+"ans": 9.0,
+"tol": 0.0,
+"unit": "days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "A project has no money left for its survey at the end. The coordinator proposes that the Leader Neighbors ask the survey questions at their next home visits. What is the main objection?",
+"paths": [
+"M"
+],
+"why": "Keep the survey independent. The round at the end must be in the budget from the first day.",
+"opts": [
+{
+"t": "A survey that checks the volunteers' results should not be carried out by those volunteers, and people will give kind answers to a neighbor",
+"ok": true
+},
+{
+"t": "Leader Neighbors cannot read",
+"ok": false
+},
+{
+"t": "Home visits are too short",
+"ok": false
+},
+{
+"t": "The funder forbids surveys",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "At the baseline, 24 percent of adults could name two signs of a stroke (range 19 to 29). At the end, 51 percent could (range 45 to 57). What can be said?",
+"paths": [
+"M"
+],
+"why": "Compare the ranges. A real change is not yet proof of its cause.",
+"opts": [
+{
+"t": "The ranges do not overlap, so the rise is very likely real, though the survey alone does not prove its cause",
+"ok": true
+},
+{
+"t": "Nothing. Two surveys can never be compared",
+"ok": false
+},
+{
+"t": "The rise is exactly 27 points and was caused by the project",
+"ok": false
+},
+{
+"t": "Knowledge has fallen",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "The survey gives control among people on treatment as 38 percent, with a range from 29 to 48. The home-visit records for the same year give 61 percent, and the Register marks the row. What should the coordinator do?",
+"paths": [
+"M"
+],
+"why": "The mark shows a difference larger than chance explains. It does not show which source is right.",
+"opts": [
+{
+"t": "Look for the reason: records that count old readings, different people reached, or readings recorded too favorably",
+"ok": true
+},
+{
+"t": "Report 61 percent, because it is higher",
+"ok": false
+},
+{
+"t": "Report 38 percent and delete the records",
+"ok": false
+},
+{
+"t": "Ignore the mark",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "A survey shows that 85 in 100 adults know that salt is harmful, 60 in 100 add it always or often, and one in three people prescribed medicine went without it last month because the dispensary had none. Where should effort go first?",
+"paths": [
+"M"
+],
+"why": "Act where the gap is wide, tied to serious harm, and the reason is known. Study the reasons you do not know.",
+"opts": [
+{
+"t": "To the supply of medicine, with the clinic and the district, because the gap is tied to strokes and its reason is known",
+"ok": true
+},
+{
+"t": "To more lessons saying that salt is harmful",
+"ok": false
+},
+{
+"t": "To a study of every result in the table",
+"ok": false
+},
+{
+"t": "To repeating the survey",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "Most adults know salt is harmful and most still add it. The team does not know why. What is the next step?",
+"paths": [
+"M"
+],
+"why": "The survey says how many, not why. Choose carefully, and study one or two behaviors at a time.",
+"opts": [
+{
+"t": "Choose this one behavior for a short study of the reasons",
+"ok": true
+},
+{
+"t": "Teach the harm of salt more often",
+"ok": false
+},
+{
+"t": "Drop salt from the plan",
+"ok": false
+},
+{
+"t": "Start studies on ten behaviors at once",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 8 to 10. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}
