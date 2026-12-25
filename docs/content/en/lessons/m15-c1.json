@@ -190,7 +190,7 @@
 ]
 },
 "cap": "A few hours, given to your neighbors.",
-"nar": "This work is a few hours each week, given to the families near you.\nThe project gives Leader Neighbors and Trainers a small stipend. It is thanks for your time. It is not a wage. The project has an end date, and the stipend will change before that date. Your Trainer or the nurse will tell you plainly when and how. Ask if you are not sure.\nYou gain other things, and these can last. You learn new skills. You see neighbors get well and stay well. And people come to respect you.\nOne rule protects you. If the work grows beyond what was agreed, say so. The project should make the work smaller again. It should not ask you for more and more."
+"nar": "This work is a few hours each week, given to the families near you.\nThe project gives Leader Neighbors and Trainers a small stipend. It is thanks for your time. It is not a wage. The stipend does not last for ever. Near the end it becomes smaller for a few months, and then it stops. Your Trainer or the nurse will tell you plainly when and how. Ask if you are not sure.\nYou gain other things, and these can last. You learn new skills. You see neighbors get well and stay well. And people come to respect you.\nOne rule protects you. If the work grows beyond what was agreed, say so. The project should make the work smaller again. It should not ask you for more and more."
 },
 {
 "id": "s10",
@@ -514,5 +514,5 @@
 "L"
 ],
 "kind": "chw",
-"words": 1097
+"words": 1104
 }

@@ -176,7 +176,7 @@
 "5.3"
 ],
 "q": "In scenario 2, why does a little over eight tenths of the cash fall in the first year?",
-"why": "Equipment, the census, training, the first survey and the study visit all come once. The second year holds six months of running costs, the lower stipend of the last months and the survey at the end.",
+"why": "Equipment, the census, training, the first survey and the study visit all come once. The second year holds six months of running costs, the three months of lower stipend and the survey at the end.",
 "opts": [
 {
 "t": "Costs that come once are placed in year 1, and the project runs only six months into year 2",
@@ -241,7 +241,7 @@
 "12, in 6 pairs"
 ]
 ],
-"nar": "Scenario two is the calculator's own example. It follows the Ghana plan, so you have nothing to enter.\nPress Reset to defaults and choose Cardiometabolic.\nRead the Program shape panel. It shows 4,550 people in 1,264 households, 48 Leader Neighbors, 7 Trainers, 2 Promoters, 1 coordinator and 1,365 adults aged 35 or older. It shows 58 tablets and 58 blood pressure machines, 1,297 first blood sugar tests, and 12 enumerators in 6 pairs.\nNow read the categories, as shares of the cash before the reserve. Stipends and staff are about 37 percent. Equipment is about 24 percent. The census and the surveys are 8 percent, the study visit 7 percent, blood sugar testing 7 percent, running costs 5 percent, training 4 percent, kits 3 percent, community activities 2 percent and support for the clinic 2 percent.\nRead By year. A little over eight tenths of the cash falls in the first year: about 83 percent.\nRead the panel Stipends, staff and recognition. Leader Neighbors receive the full stipend for 12 months and a lower one for the last 3 months of the project. Trainers receive a stipend and a transport allowance for 15 months.\nThese are the Ghana project's choices at the Ghana project's prices. Treat them as an example of a complete budget, not as a standard."
+"nar": "Scenario two is the calculator's own example. It follows the Ghana plan, so you have nothing to enter.\nPress Reset to defaults and choose Cardiometabolic.\nRead the Program shape panel. It shows 4,550 people in 1,264 households, 48 Leader Neighbors, 7 Trainers, 2 Promoters, 1 coordinator and 1,365 adults aged 35 or older. It shows 58 tablets and 58 blood pressure machines, 1,297 first blood sugar tests, and 12 enumerators in 6 pairs.\nNow read the categories, as shares of the cash before the reserve. Stipends and staff are about 37 percent. Equipment is about 24 percent. The census and the surveys are 8 percent, the study visit 7 percent, blood sugar testing 7 percent, running costs 5 percent, training 4 percent, kits 3 percent, community activities 2 percent and support for the clinic 2 percent.\nRead By year. A little over eight tenths of the cash falls in the first year: about 83 percent.\nRead the panel Stipends, staff and recognition. Leader Neighbors receive the full stipend for 12 months. Trainers receive a stipend and a transport allowance for 15 months. When those 15 months end, the other running costs stop, and the Leader Neighbor stipend alone continues for 3 more months at a lower level.\nThese are the Ghana project's choices at the Ghana project's prices. Treat them as an example of a complete budget, not as a standard."
 },
 {
 "id": "s07",
@@ -800,5 +800,5 @@
 "M"
 ],
 "kind": "data",
-"words": 1906
+"words": 1919
 }

@@ -1602,7 +1602,7 @@
 "why": "The stipend falls to a level that local sources might keep paying.",
 "opts": [
 {
-"t": "It lowers the stipend in the last months and watches whether the visits continue",
+"t": "It pays a lower stipend for three more months and watches whether the visits continue",
 "ok": true
 },
 {
@@ -3582,7 +3582,7 @@
 "why": "Move to the level that can last while you are still there to see.",
 "opts": [
 {
-"t": "It lowers the stipend in the last three months to a level that might be kept up, and watches what happens",
+"t": "It continues the stipend for three months at a lower level that might be kept up, and watches what happens",
 "ok": true
 },
 {

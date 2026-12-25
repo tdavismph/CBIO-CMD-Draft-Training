@@ -1,7 +1,7 @@
 comps: 15.11
 source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 16 with its handout (what sustainability means; three kinds of thing that can last; the parts of Care Groups that might continue; examples from Burundi, Rwanda and Mozambique; savings groups; preparing communities for the end of a project).
 source: CBIO Lecture Transcripts, Lecture 10, 29:45 to 45:12 (Tom Davis, Henry Perry and colleagues): two follow-up studies in Mozambique; not overworking volunteers; why volunteers are not paid; telling volunteers from the start that the project will leave; a Ministry needs someone with time to support Care Groups.
-source: Ghana work plan of 14 December 2026 and project narrative, version 8: twelve months of field work in a project of eighteen; Promoters who are nurses of the health service; clinic staff who record in the same Register; the stipend paid for 15 months, the last three at a lower rate, all inside the project, to test whether the work goes on (Budget Calculator defaults of 25 December 2026, which follow the plan); congregations asked to carry recognition and support for health insurance premiums, and to host support groups, cooking demonstrations and walking groups; monthly totals for the district's health information system; medicines covered by the national health insurance.
+source: Ghana work plan of 14 December 2026 and project narrative, version 8: twelve months of field work in a project of eighteen; Promoters who are nurses of the health service; clinic staff who record in the same Register; the full stipend for 12 months, then a lower one for three months after the 15 months in which the project's other running costs are paid, to test whether the work goes on (project lead, 25 December 2026; Budget Calculator defaults of the same date); congregations asked to carry recognition and support for health insurance premiums, and to host support groups, cooking demonstrations and walking groups; monthly totals for the district's health information system; medicines covered by the national health insurance.
 source: Lessons m15-l3 and m19-l1 of this course.
 unverified: The manual was read through a reading tool, in parts and in paraphrase. To check: in Burundi, Ministry of Health staff and community health workers led Care Groups in place of project staff with similar results; in Rwanda, Care Groups became 202 associations of which 23 (11 percent) were active six years after the project.
 unverified: The Mozambique follow-up findings (93 percent of volunteers still visiting after about two and a half and four and a half years) are as told in Lecture 10. The published studies were not read.
@@ -73,7 +73,7 @@ Burundi. In one project, staff of the Ministry of Health and its community healt
 Rwanda. A project turned its Care Groups into two hundred and two formal associations. After the project, a change in national policy made the volunteers' work harder. Six years later, twenty-three of the associations were still active: about one in nine.
 The lesson of these cases is that volunteers will often go on, and that what surrounds them decides how long.
 Now the limit of this evidence. All three were programs for mothers and young children, with unpaid volunteers and no equipment. This course found no study of what remains after a Care Group project for high blood pressure or diabetes. The Ghana project is among the first to try the approach for these conditions.
-So the project tests the question itself. The stipend is paid for 15 months, all inside the project. In the last three it is lowered to a level that local sources might keep paying. During those months the project looks at whether visits, readings and meetings go on. Whatever it finds will be worth more than a prediction.
+So the project tests the question itself. Leader Neighbors receive the full stipend for 12 months. Then the project's other running costs stop, and the stipend alone continues for three more months, at a lower level that local sources might keep paying. During those months the project looks at whether visits, readings and meetings go on. Whatever it finds will be worth more than a prediction.
 
 == teach | Seven conditions that help
 V: steps | 1. The work stays light ; 2. Any pay is at a level someone can keep paying ; 3. People were told from the start that the project would end ; 4. Someone in the health service has time to support the groups ; 5. They stay linked to the clinic ; 6. The community values and recognizes them ; 7. The tools keep working
@@ -110,7 +110,7 @@ At the start, say when the project will end. Say it to leaders, to the health of
 Throughout, work with the health service. Use its nurses as supervisors where you can. Hold meetings at or near the clinic. Send the district the monthly totals it asks for, in its own format. Use the Ministry's own messages and materials where they exist.
 From the middle of the project, agree what the health service and the community will carry afterward. Be exact. Who will meet the Trainers, and how often? Who will replace a machine? Who will go on testing blood sugar, and where? A health service that can support one meeting a month may keep it up. One that is asked for more than it has time for will not.
 Decide, too, which contacts must not stop. A person whose blood pressure is controlled, and who takes medicine every day, may need less than a monthly visit. A person newly found, or not yet controlled, needs more. A lighter schedule that a clinician has agreed is better than a full one that ends.
-Before the end, move to the level that can last, and watch what happens. This is what the lower stipend in Ghana's last three months is for.
+Before the end, move to the level that can last, and watch what happens. This is what Ghana's three months of lower stipend are for.
 At the end, hold a ceremony in each community. Give the certificates. Let people in care and leaders say in public what has changed. And tell everyone plainly whom the Leader Neighbors now turn to, and where a person in care goes for a check.
 Talk with your own staff as well. The manual notes that communities, and staff, feel uncertain as an end approaches. It is better spoken of than left unsaid.
 Then, if you can, go back after a year or two, and count.
@@ -214,7 +214,7 @@ MCQ[15.11]: What does a health service need in order to support Care Groups?
 ! This is the condition most often missing.
 
 MCQ[15.11]: How does the Ghana project test whether the work can last?
-+ It lowers the stipend in the last three months to a level that might be kept up, and watches what happens
++ It continues the stipend for three months at a lower level that might be kept up, and watches what happens
 - It stops all visits for three months
 - It asks the households to pay for each visit
 - It does not test this
