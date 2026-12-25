@@ -140,7 +140,7 @@ MCQ[15.1]: What is a Care Group?
 - {clinic} A room in the health facility
 ! About seven Leader Neighbors. They learn the lesson together, and each one teaches her own neighbors.
 
-MCQ[15.1]: What is a Neighbor Group?
+MCQ[15.1]: Which of these is a Neighbor Group?
 + {houses} A group of homes close together, served by one Leader Neighbor
 - {group} All the nurses of the clinic
 ! About twenty-six homes. The adults chose their Leader Neighbor.

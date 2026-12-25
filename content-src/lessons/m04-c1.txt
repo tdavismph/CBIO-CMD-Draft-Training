@@ -146,7 +146,7 @@ draw: 4
 V: icon | check
 C: Four questions. Listen and tap.
 N: Now check what you know. There are four questions. Listen, then tap. If you try again, you may hear different questions.
-MCQ[4.6]: Who leads a Care Group of Leader Neighbors?
+MCQ[4.6]: Who teaches the lesson of the month to a Care Group?
 + {group} The Trainer
 - {clinic} The clinic doctor
 - {leader} The chief
