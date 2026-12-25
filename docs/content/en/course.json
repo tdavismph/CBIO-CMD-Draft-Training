@@ -44,7 +44,7 @@
 "kind": "std",
 "built": true,
 "slides": 15,
-"words": 2321,
+"words": 2320,
 "audio": [],
 "bankModule": 1
 },
@@ -58,7 +58,7 @@
 "kind": "std",
 "built": true,
 "slides": 13,
-"words": 1937,
+"words": 1934,
 "audio": [],
 "bankModule": 1
 },
@@ -114,7 +114,7 @@
 "kind": "std",
 "built": true,
 "slides": 14,
-"words": 1953,
+"words": 1954,
 "audio": [],
 "bankModule": 2
 },
@@ -167,7 +167,7 @@
 "kind": "std",
 "built": true,
 "slides": 13,
-"words": 1997,
+"words": 2006,
 "audio": [],
 "bankModule": 3
 },
@@ -180,7 +180,7 @@
 "kind": "std",
 "built": true,
 "slides": 12,
-"words": 1939,
+"words": 1938,
 "audio": [],
 "bankModule": 3
 }
@@ -210,7 +210,7 @@
 "kind": "std",
 "built": true,
 "slides": 17,
-"words": 2623,
+"words": 2615,
 "audio": [],
 "bankModule": 4
 },
@@ -224,7 +224,7 @@
 "kind": "std",
 "built": true,
 "slides": 18,
-"words": 2638,
+"words": 2635,
 "audio": [],
 "bankModule": 4
 },
@@ -958,7 +958,7 @@
 "kind": "std",
 "built": true,
 "slides": 13,
-"words": 1860,
+"words": 1857,
 "audio": [],
 "bankModule": 15
 },
@@ -1365,7 +1365,7 @@
 "kind": "std",
 "built": true,
 "slides": 6,
-"words": 782,
+"words": 789,
 "audio": [],
 "bankModule": 20
 },
@@ -1447,7 +1447,108 @@
 "built": true
 }
 },
-"print": [],
+"print": [
+{
+"file": "jobaid-m01.html",
+"title": "Job aid, Module 1: What CBIO+ is and how it differs from other community health approaches",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m02.html",
+"title": "Job aid, Module 2: The evidence for CBIO+, and for community work on high blood pressure and diabetes",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m03.html",
+"title": "Job aid, Module 3: Deciding whether CBIO+ fits your setting, what you need to start, and how to phase it",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m04.html",
+"title": "Job aid, Module 4: Staffing configurations: Promoters, Leader Neighbor Trainers and Leader Neighbors",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m05.html",
+"title": "Job aid, Module 5: Budgeting with the CBIO+ Budget Calculator",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m06.html",
+"title": "Job aid, Module 6: Community entry: trust, first meetings, partnerships, agreements and health committees",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m07.html",
+"title": "Job aid, Module 7: Mapping, household numbering and the census in the CMD Register",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m08.html",
+"title": "Job aid, Module 8: The baseline from the census: the care cascade for high blood pressure and diabetes",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m09.html",
+"title": "Job aid, Module 9: Choosing the first interventions, setting indicators and writing the implementation plan",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m10.html",
+"title": "Job aid, Module 10: The KPC survey on the priority behaviors and coverage",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m11.html",
+"title": "Job aid, Module 11: Barrier Analysis on key behaviors",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m12.html",
+"title": "Job aid, Module 12: Positive Deviance Inquiry",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m13.html",
+"title": "Job aid, Module 13: The events register and the review of deaths and serious events",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m14.html",
+"title": "Job aid, Module 14: Routine home visitation: monthly visits, screening visits and priority contact",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m15.html",
+"title": "Job aid, Module 15: Setting up and using Care Groups and Neighbor Groups",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m16.html",
+"title": "Job aid, Module 16: Working with the clinic: referral, blood sugar screening and medicines",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m17.html",
+"title": "Job aid, Module 17: Supervision and quality assurance",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m18.html",
+"title": "Job aid, Module 18: Reviewing events and coverage data and changing the approach",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m19.html",
+"title": "Job aid, Module 19: Sustainability, handover, data protection and the final evaluation",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m20.html",
+"title": "Job aid, Module 20: Final assessment and certificate",
+"kind": "jobaid"
+}
+],
 "ui": {
 "appTitle": "CBIO+ course for cardiometabolic disease",
 "draftBanner": "Draft for review. Content has not yet been checked by CBIO-IGH, IGHA or clinical reviewers.",
@@ -2516,5 +2617,5 @@
 ]
 }
 },
-"version": "4288c14d75"
+"version": "4753bcb732"
 }

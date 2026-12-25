@@ -824,7 +824,7 @@
 "book"
 ]
 },
-"nar": "The job aid for Module 4 has the six staffing steps on one page, with the planning ratios, the limits and the five tests.\nYou have finished the lessons of Module 4. A unit test follows for the four modules of Level 1. After that, Module 5 uses your staffing structure to build a budget."
+"nar": "The job aid for Module 4 has the six staffing steps, with the planning ratios, the limits and the five tests.\nYou have finished the lessons of Module 4. A unit test follows for the four modules of Level 1. After that, Module 5 uses your staffing structure to build a budget."
 }
 ],
 "module": 4,
@@ -834,5 +834,5 @@
 "N"
 ],
 "kind": "std",
-"words": 2638
+"words": 2635
 }

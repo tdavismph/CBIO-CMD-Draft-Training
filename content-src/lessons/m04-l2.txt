@@ -292,5 +292,5 @@ MCQ[4.4]: In Ghana one Promoter supports only about four Trainers. Why so few?
 
 == jobaid | Job aid
 V: icon | book
-N: The job aid for Module 4 has the six staffing steps on one page, with the planning ratios, the limits and the five tests.
+N: The job aid for Module 4 has the six staffing steps, with the planning ratios, the limits and the five tests.
 You have finished the lessons of Module 4. A unit test follows for the four modules of Level 1. After that, Module 5 uses your staffing structure to build a budget.

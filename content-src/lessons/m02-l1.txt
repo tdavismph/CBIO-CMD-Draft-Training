@@ -206,5 +206,5 @@ MCQ[2.3]: A result is described as "a 63 percent fall in under-five mortality, e
 
 == jobaid | Job aid
 V: icon | book
-N: You have seen what projects found when they measured. The job aid for Module 2 has a one-page table of the projects, their populations and their results, with the source of each figure.
+N: You have seen what projects found when they measured. The job aid for Module 2 lists the projects and the three levels of result. The lesson's source notes give the source of each figure.
 In the next lesson you will look at programs that apply these principles across whole countries, and at what community programs on high blood pressure have achieved. You will also learn how to judge whether a change can fairly be credited to a program.

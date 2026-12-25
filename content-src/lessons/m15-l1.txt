@@ -237,5 +237,5 @@ MCQ[15.3]: A design differs from the Care Group criteria in two ways. What shoul
 
 == jobaid | Job aid
 V: icon | book
-N: The job aid for Module 15 has the criteria on one page, with the reason for each.
+N: The job aid for Module 15 has the criteria, with the reason for each.
 In the next lesson you will work out how many Leader Neighbors, Care Groups and Trainers an area needs.

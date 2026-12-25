@@ -750,7 +750,7 @@
 "book"
 ]
 },
-"nar": "The job aid for Module 4 has a one-page table of the roles: who each person is, what each does, who supports them, and what each may and may not do. It also has the staffing steps from the next lesson.\nIn the next lesson you will use these roles to build a staffing structure for a population."
+"nar": "The job aid for Module 4 has a summary of the roles: who each person is, what each does, and who supports them. It also has the staffing steps from the next lesson.\nIn the next lesson you will use these roles to build a staffing structure for a population."
 }
 ],
 "module": 4,
@@ -760,5 +760,5 @@
 "N"
 ],
 "kind": "std",
-"words": 2623
+"words": 2615
 }

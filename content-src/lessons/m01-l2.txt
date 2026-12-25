@@ -195,5 +195,5 @@ ORDER[1.4]: Put these steps for one person in order, from the census to control.
 
 == jobaid | Job aid
 V: icon | book
-N: You have finished this lesson. The job aid for Module 1 has a one-page picture of the three parts of CBIO+ for cardiometabolic disease and how they connect.
+N: You have finished this lesson. The job aid for Module 1 sets out the three parts of CBIO+ for cardiometabolic disease and how they connect.
 In the next lesson you will compare CBIO+ with other ways of running community health programs.

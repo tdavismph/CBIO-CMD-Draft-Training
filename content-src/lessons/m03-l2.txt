@@ -210,5 +210,5 @@ MCQ[3.6]: Which is the best example of involving the health service from the sta
 
 == jobaid | Job aid
 V: icon | book
-N: You can now list what a CBIO+ project needs, recognize warning signs, and explain why the health service is a partner from the start. You have also made a readiness check for your own organization. The job aid for Module 3 has the ten readiness questions on one page, for you to use with your team.
+N: You can now list what a CBIO+ project needs, recognize warning signs, and explain why the health service is a partner from the start. You have also made a readiness check for your own organization. The job aid for Module 3 lists what a project needs and the warning signs. The team study guide has the readiness questions, for you to use with your team.
 In the next lesson you will look at three ways to order the work: the CBIO foundation first, Care Groups first, or all together.

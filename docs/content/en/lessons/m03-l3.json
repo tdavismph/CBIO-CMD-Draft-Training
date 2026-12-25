@@ -570,7 +570,7 @@
 "book"
 ]
 },
-"nar": "You have finished Module 3. You can list the conditions CBIO+ needs, judge fit, answer objections, name the resources required, recognize warning signs, and choose an order of work. The job aid for Module 3 has a one-page table of the three sequences, with the gains and risks of each and the six questions for choosing.\nModule 4 is about people: who does what in a CBIO+ project, and how many of each you need."
+"nar": "You have finished Module 3. You can list the conditions CBIO+ needs, judge fit, answer objections, name the resources required, recognize warning signs, and choose an order of work. The job aid for Module 3 has a table of the three sequences, with the gains and risks of each and the six questions for choosing.\nModule 4 is about people: who does what in a CBIO+ project, and how many of each you need."
 }
 ],
 "module": 3,
@@ -579,5 +579,5 @@
 "M"
 ],
 "kind": "std",
-"words": 1939
+"words": 1938
 }

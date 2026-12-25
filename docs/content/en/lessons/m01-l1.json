@@ -585,7 +585,7 @@
 "book"
 ]
 },
-"nar": "You have finished the first lesson. The job aid for Module 1 is a two-page summary you can print. It lists the meaning of census-based and impact-oriented, the two kinds of priorities, and the seven steps of the cycle. There is also a study guide for teams who take this module together.\nIn the next lesson you will learn what the plus in CBIO+ adds: Care Groups and a strong link to the clinic."
+"nar": "You have finished the first lesson. The job aid for Module 1 is a summary you can print. It lists the meaning of census-based and impact-oriented, the two kinds of priorities, and the seven steps of the cycle. There is also a study guide for teams who take this module together.\nIn the next lesson you will learn what the plus in CBIO+ adds: Care Groups and a strong link to the clinic."
 }
 ],
 "module": 1,
@@ -595,5 +595,5 @@
 "N"
 ],
 "kind": "std",
-"words": 2321
+"words": 2320
 }
