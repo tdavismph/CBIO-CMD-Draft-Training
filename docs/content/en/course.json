@@ -1246,7 +1246,11 @@
 "N"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 15,
+"words": 2200,
+"audio": [],
+"bankModule": 18
 },
 {
 "id": "m18-l2",
@@ -2460,5 +2464,5 @@
 ]
 }
 },
-"version": "8e8de9019d"
+"version": "3d74abb3d2"
 }

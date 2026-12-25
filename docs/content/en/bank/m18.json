@@ -1,0 +1,451 @@
+[
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "What is the purpose of the review meeting?",
+"why": "The manual's purpose is to determine the factors that contribute to deaths and to identify actions that may prevent others.",
+"opts": [
+{
+"t": "To find what contributes to these events, and to decide on actions",
+"ok": true
+},
+{
+"t": "To decide who is to blame for each one, and what should follow",
+"ok": false
+},
+{
+"t": "To fill in the Register for the months since the last meeting",
+"ok": false
+},
+{
+"t": "To prepare the figures on deaths for the funder's yearly report",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "Who should attend?",
+"why": "Those who can act on the findings need to be in the room. Community leaders are encouraged to come when findings are shared.",
+"opts": [
+{
+"t": "The coordinator, Promoters, Trainers, and someone from the clinic",
+"ok": true
+},
+{
+"t": "The coordinator alone, so that the accounts stay private",
+"ok": false
+},
+{
+"t": "Only doctors, since the causes are a medical matter",
+"ok": false
+},
+{
+"t": "Only the families concerned and their Leader Neighbor",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "How often is the meeting held?",
+"why": "Often enough to review every event with care.",
+"opts": [
+{
+"t": "Each quarter, or as often as the number of events requires",
+"ok": true
+},
+{
+"t": "Every week, whatever the number of events",
+"ok": false
+},
+{
+"t": "Once only, at the end of the project",
+"ok": false
+},
+{
+"t": "Only after a death, and never after a stroke",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"18.1"
+],
+"q": "Which is the last of the manual's five steps?",
+"why": "The meeting ends with a plan: what will change, who, and by when.",
+"fields": [
+{
+"pre": "Create a work",
+"post": "for corrective action.",
+"ans": [
+"plan"
+],
+"why": ""
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "What does each summary brought to the meeting leave out?",
+"why": "Summaries carry no names, and what is said in the meeting stays there.",
+"opts": [
+{
+"t": "The person's name",
+"ok": true
+},
+{
+"t": "The dates from the record",
+"ok": false
+},
+{
+"t": "The four times of the last day",
+"ok": false
+},
+{
+"t": "The place where the person was lost",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "How do you begin to read a table of events?",
+"why": "Totals first. Then the largest numbers. Then say two findings in plain words.",
+"opts": [
+{
+"t": "Read the totals first, along the bottom and down the side",
+"ok": true
+},
+{
+"t": "Read the smallest number first",
+"ok": false
+},
+{
+"t": "Work out a rate for each cell",
+"ok": false
+},
+{
+"t": "Compare it at once with another country",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "How many findings should a team take from one table?",
+"why": "A team with two clear findings will act.",
+"opts": [
+{
+"t": "About two, stated in plain words",
+"ok": true
+},
+{
+"t": "At least fifteen",
+"ok": false
+},
+{
+"t": "None, until three years have passed",
+"ok": false
+},
+{
+"t": "One for each cell of the table",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "One of fourteen strokes was in a person on treatment whose blood pressure was under control. What does this show?",
+"why": "One such event is not a failure of the program.",
+"opts": [
+{
+"t": "Treatment lowers the chance of a stroke and does not remove it",
+"ok": true
+},
+{
+"t": "The treatment does not work",
+"ok": false
+},
+{
+"t": "The Leader Neighbor recorded false readings",
+"ok": false
+},
+{
+"t": "The clinic gave the wrong medicine",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "People stopped their medicine because the clinic had none. Which action fits?",
+"why": "The action must fit the blockage. These people already knew why the medicine matters.",
+"opts": [
+{
+"t": "Take the out of stock figures to the person in charge, and follow each report",
+"ok": true
+},
+{
+"t": "Teach people again why the medicine matters",
+"ok": false
+},
+{
+"t": "Put up a poster about the signs of a stroke",
+"ok": false
+},
+{
+"t": "Tell families to go to the clinic earlier in the day",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "A hospital sent two families on to another facility during an emergency. What does the team do?",
+"why": "A blockage in the health system is taken to those who can remove it.",
+"opts": [
+{
+"t": "Takes the finding, with the cases, to the district health office",
+"ok": true
+},
+{
+"t": "Tells families to travel faster next time",
+"ok": false
+},
+{
+"t": "Leaves it, since the hospital is not part of the project",
+"ok": false
+},
+{
+"t": "Asks the Leader Neighbors to treat such cases at home",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "match",
+"comp": [
+"18.3"
+],
+"q": "Match each part of an action to its question.",
+"why": "At the next review, the first question is what became of the last plan.",
+"pairs": [
+[
+"What",
+"What will change?"
+],
+[
+"Who",
+"Who will do it?"
+],
+[
+"By when",
+"By what date?"
+],
+[
+"Check",
+"How will we know it was done?"
+]
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "A program visits every home. Why are its yearly counts of strokes still uncertain?",
+"why": "There is no sampling error, but small numbers are unstable.",
+"opts": [
+{
+"t": "Small numbers move by chance from year to year",
+"ok": true
+},
+{
+"t": "It is taking a sample of homes",
+"ok": false
+},
+{
+"t": "Families never report a stroke",
+"ok": false
+},
+{
+"t": "Leader Neighbors cannot count",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "blank",
+"comp": [
+"18.5"
+],
+"q": "Below about how many deaths does Dr. Perry advise against working out a rate?",
+"why": "With 40 deaths, the true rate could be about a third higher or lower.",
+"fields": [
+{
+"pre": "Fewer than",
+"post": "deaths.",
+"ans": [
+"30 | thirty"
+],
+"why": ""
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "What can a project of a few thousand people show within a year or two?",
+"why": "The cascade is counted in hundreds and moves within months. The estimate is a calculation, reported with its range.",
+"opts": [
+{
+"t": "Change in the care cascade, with a modelled estimate of events averted",
+"ok": true
+},
+{
+"t": "A proven fall in deaths from stroke",
+"ok": false
+},
+{
+"t": "Nothing at all",
+"ok": false
+},
+{
+"t": "A fall in the national death rate",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "How should the Register's figure for events averted be reported?",
+"why": "It is worked out from the fall in blood pressure and published trials. It is not a count.",
+"opts": [
+{
+"t": "As an estimate from a calculation, with its range and its source",
+"ok": true
+},
+{
+"t": "As the number of strokes counted this year",
+"ok": false
+},
+{
+"t": "As proof that the project saved those lives",
+"ok": false
+},
+{
+"t": "It should never be reported",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+}
+]

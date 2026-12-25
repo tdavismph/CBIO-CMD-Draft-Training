@@ -1,0 +1,989 @@
+{
+"id": "m18-l1",
+"comps": [
+"18.1",
+"18.2",
+"18.3",
+"18.5"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, \"Mortality assessment\" (pp. 79 to 81): how often the meetings are held; who attends; the sources of data; the purpose; the five steps of analysis; blockages on the road to survival in the family, the community and the health system; the plan of action. \"Share the information\" (pp. 67 to 69): feedback to the community, and a community's own decisions.",
+"CBIO Lecture Transcripts, Lecture 12, 11:25 to 13:35 and 21:16 (Henry Perry): no sampling error when every home is visited, but small numbers are unstable; 40 deaths give a range of about one third either way; a rate from fewer than 30 deaths should not be calculated; combining years. Lecture 15, 08:00: rates may appear to rise as registration improves.",
+"CMD Register, build 0.65: Reports, section 7, \"Events and deaths\" (strokes, heart attacks, hospital admissions for blood pressure or sugar, foot ulcers and amputations since the start of home visits; deaths among adults aged 35 or older by reported cause; the note that at this population size the number of deaths is too small to show an effect of the project); section 3 and Settings (modelled events averted: a calculation from person-years on treatment, a yearly rate and the fall in blood pressure, with the planning assumption of 1.5 events a year for every 100 people with high blood pressure; source Ettehad and others, Lancet 2016;387:957-967).",
+"Lessons m13-l3, m16-l1 and m08-l2 of this course."
+],
+"unverified": [
+"The review of serious events is the course's own proposal, as lesson m13-l3 explains. It is not a tool of the Ghana project, and no form for it exists in the CMD Register. It needs review by the project lead, by Ira Stollak and by a clinician before it is used.",
+"The tables of events, the tally of delays and the cases used in the practice are invented for teaching.",
+"Sorting each reviewed event by the place on the \"long road\" where the person was lost (the six places of lesson m16-l1) is the course's own way of making the manual's first step fit long-term conditions. The manual sorts deaths by cause, age and sex.",
+"The four parts of an action (what, who, by when, how it will be checked) and the rule that the action must fit the blockage were written for this course from the manual's \"work plan for corrective actions\".",
+"The rules for the meeting's conduct (no blame of families or workers; summaries without names; what is said stays in the room) were written for this course. The manual encourages community leaders and members to attend and does not discuss confidentiality.",
+"The statement that a change is more believable when it lasts over years, fits the action taken, and appears in several areas is the course's summary of Dr. Perry's cautions. The worked figure of about seven expected events a year uses the Register's planning assumption and Ghana's planning estimate of 480 adults with raised blood pressure. Neither is a measured rate."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"The Register and the reviews have gathered the facts",
+"Now the team looks at them together",
+"This lesson: the meeting that reviews deaths and serious events",
+"Next: the care cascade, and what to change"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 18.\nBy now your program holds a great deal of information. The Register records each reading, each referral and each visit. It records each stroke, each heart attack and each death. For the most serious events, a family has given its account, as you learned in Module 13.\nInformation in a register helps no one. It must be looked at, by the people who can act on it.\nThis module is about looking and acting. It has two lessons for coordinators, managers and Promoters (nurse supervisors). This one covers the meeting at which the team reviews deaths and serious events. The next covers the care cascade and the other figures in the Register's reports. Leader Neighbor Trainers (Care Group Promoters) and Leader Neighbors (Care Group Volunteers) have a lesson of their own on using their own numbers.\nThis lesson asks you to read a table of events, to move from a finding to a change in the program, and to judge whether a change in the numbers is real.\nIt deals with deaths. Take it at your own pace."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "Of 14 strokes and heart attacks, 8 were in people who never reached the clinic after referral, or who started medicine and stopped. Where should the team look first?",
+"why": "More than half the events fall at two neighboring places on the road. The pattern points to what happens after a referral is made.",
+"opts": [
+{
+"t": "At the path from referral to staying on treatment: follow-up, cost, supply",
+"ok": true
+},
+{
+"t": "At the census, since some adults may have been away that day",
+"ok": false
+},
+{
+"t": "At the clinic's choice of medicine and dose for each person",
+"ok": false
+},
+{
+"t": "Nowhere yet, since fourteen events are too few to show anything",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nIn one year, a project reviews fourteen strokes and heart attacks. In eight of them, the person had been referred and never reached the clinic, or had started medicine and stopped. Where should the team look first?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The review meeting",
+"points": [
+"Every death of a person in care or at risk, and every stroke and heart attack",
+"Time for discussion, conclusions and a plan",
+"Care Group meetings also speak of each event"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Who: the coordinator, the Promoters, the Trainers, someone from the clinic ; When: each quarter, or as often as events require ; With: the one-page summaries, the Register's report on events, the referral and medicine figures ; For: to find what contributes to these events, and to act"
+]
+},
+"nar": "The 2005 manual calls it a mortality assessment meeting. This course calls it the review meeting, because here it also covers strokes and heart attacks that people survived.\nIts purpose, in the manual's words, is to determine the factors that contribute to deaths, and to identify actions that may reduce preventable deaths in the future.\nWho attends? In this design, the coordinator, the Promoters and the Trainers, with someone from the clinic, because part of every story takes place there. The manual adds that volunteers, community leaders and community members may wish to take part, and should be actively encouraged.\nHow often? Often enough to review every event with care. The manual gives a range from once a quarter to once a year, depending on the size of the program. Module 13 suggested each quarter.\nWhat is on the table? The one-page summary of each review, with no name. The Register's report on events and deaths, which counts strokes, heart attacks, hospital admissions, foot ulcers and amputations, and lists deaths by the cause the family reported. And the figures on referrals and on staying on treatment, for the same months.\nEvents are not left until this meeting. A Trainer speaks of a stroke in her area at the next Care Group meeting, and the Promoter hears of it the same day. The review meeting then looks at all the events of the period together, which is how patterns are seen.\nThe nurse who held each family interview tells it. She speaks for the family."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Five steps",
+"points": [
+"First the pattern, then the cases",
+"Each case is told by the person who held the interview",
+"The meeting ends with a plan"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Count the events by kind, and by where the person was lost ; 2. Choose the events that might have been prevented ; 3. Study those, case by case ; 4. Draw conclusions and recommendations ; 5. Write a plan for what will change"
+]
+},
+"nar": "The manual sets out five steps for the meeting.\nOne. Analyze the deaths by cause, and by age and sex. This gives the pattern. For this work, the course suggests counting the events by kind, and by the place on the long road where the person was lost.\nTwo. Select the events that may have been preventable.\nThree. Analyze those cases one by one, using the summary, the person's record and anything else that is known.\nFour. Form conclusions and recommendations.\nFive. Create a work plan for corrective action.\nThe order matters. The team begins with the whole picture, so that it knows where people are most often lost. Then it goes down into single cases, where the reasons are found. Then it comes back up to decide what to change.\nA project the size of Ghana's will have few events, and every one can be studied. A large program may have to choose. Choose from the places on the road where most people were lost, and the cases where the account suggests that something could have gone differently.\nA meeting that stops at step four has failed. Recommendations that no one is named to carry out are wishes."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Reading a table of events",
+"points": [
+"Read the totals first: down, then across",
+"Find the largest numbers",
+"State two findings in plain words"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Where the person was on the long road",
+"Stroke",
+"Heart attack",
+"All"
+],
+[
+"Never measured",
+"1",
+"0",
+"1"
+],
+[
+"Raised reading, never confirmed",
+"2",
+"0",
+"2"
+],
+[
+"Referred, never arrived",
+"2",
+"1",
+"3"
+],
+[
+"Started treatment, then stopped",
+"4",
+"1",
+"5"
+],
+[
+"On treatment, not controlled",
+"2",
+"0",
+"2"
+],
+[
+"On treatment and controlled",
+"1",
+"0",
+"1"
+],
+[
+"All",
+"12",
+"2",
+"14"
+]
+],
+"nar": "Step one produces a table. This one uses invented figures for one year. The rows are the six places on the long road that you met in Module 16, with a last row for people whose blood pressure was under control. The columns are the kind of event.\nHere is how to read any such table.\nRead the totals first. Look along the bottom row. Twelve of the fourteen events were strokes.\nThen look down the last column. Five people had started treatment and stopped. Three had been referred and never arrived. Two had a raised reading that was never confirmed. Two were on treatment and not controlled.\nThen find the largest numbers. Five and three sit next to each other. Eight of the fourteen people were lost between the referral and staying on treatment.\nNow say what you see, in plain words. Finding one: more than half of the people were lost after a referral was made, most of them after starting medicine. Finding two: only one of the fourteen was never measured, so the census and the screening visits are reaching people.\nTwo findings are enough. A team that leaves the meeting with two clear findings will act. A team that leaves with fifteen will not.\nNotice the row for people under control. Treatment lowers the chance of a stroke. It does not remove it. One such event is not a failure of the program.\nThe Register counts the events. It does not make this table. Someone makes it by hand from the summaries, which takes a few minutes for a project of this size."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Blockages on the road to survival",
+"points": [
+"The table shows where people were lost over months",
+"The delays show why help came late on the day",
+"Blockages lie in the family, in the community and in the health system"
+],
+"visual": {
+"type": "bars",
+"args": [
+"Recognizing the problem = 7 ; Deciding to seek care = 8 ; Reaching a hospital = 4 ; Receiving care there = 3",
+"of 12 events with a family interview (invented figures)"
+]
+},
+"nar": "The table shows where people were lost over the months before. It does not show why help came late on the day. For that, the team turns to the four delays, which the nurse marked on each summary.\nThe manual speaks of blockages on the road to survival, and says they may lie in three places.\nIn the family and the home. The signs were not recognized. The family did not know what to do, or did not seek care because of barriers it saw in the way.\nIn the community. There was no way to carry a sick person to care.\nIn the health system. The health worker or volunteer did not give support. The facility did not diagnose or treat properly. Staff or equipment were lacking. The referral failed.\nTo see the pattern, tally the delays across all the summaries. In the chart, with invented figures, twelve events had a family interview. A delay in deciding to seek care was found in eight. A delay in recognizing the problem was found in seven. One event can show several delays.\nNow the team knows where the road is most often blocked on the day. Here it is at home, before anyone has set out.\nNotice that the manual's list includes the program's own workers. The review looks at what the Leader Neighbor did, what the Trainer did and what the clinic did, as honestly as at what the family did."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "From a finding to a change",
+"visual": {
+"type": "steps",
+"args": [
+"The finding: what we saw ; The blockage: where the road was closed ; The action: what will change ; Who, and by when ; How we will know it was done, and whether it helped"
+]
+},
+"table": [
+[
+"Finding",
+"Action that fits",
+"Action that does not fit"
+],
+[
+"People stopped when the tablets ran out and the clinic had none",
+"Take the out of stock figures to the person in charge. Ask about supply a week before it ends",
+"Teach again why the medicine matters"
+],
+[
+"Families waited through the night",
+"Teach the signs to the whole household. Agree each household's emergency plan",
+"A poster at the clinic"
+],
+[
+"The hospital sent families on to another facility",
+"Take the cases to the district health office",
+"Tell families to hurry"
+]
+],
+"nar": "Steps four and five turn findings into change. This course suggests writing each action in four parts: what will change, who will do it, by when, and how the team will know.\nThe first rule is that the action must fit the blockage.\nSuppose the summaries show that people stopped their medicine when the tablets ran out and the dispensary had none. Teaching them again why the medicine matters will change nothing. They already knew. The action that fits is about supply: the out of stock figures go to the person in charge, and the Leader Neighbor asks each month how many days of tablets are left.\nSuppose families saw the signs in the evening and waited until morning. The action that fits reaches the whole household, not only the person in care: the signs of a stroke, and an emergency plan agreed on a calm day. The manual gives an example of the same kind from a community meeting. There was no transport for emergencies, and the community formed a committee to provide it.\nSuppose the blockage was in the health system. A hospital sent two families on to another facility. The team cannot fix that alone. It takes the finding, with the cases, to the district health office.\nThe second rule is to look at the program's own part. If three summaries show a referral that stayed open for ten weeks with no follow-up recorded, the finding is about the program.\nThe third rule is to check. At the next review, the first question is what became of the last plan.\nFindings also go back to the community, at the meetings the manual describes, always without names. Communities often see solutions that staff do not. In the Ghana design, the leaders of congregations are among those who can act."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Real change, or chance?",
+"points": [
+"When every home is visited, there is no sampling error",
+"Small numbers are still unstable",
+"Under about 30 deaths, do not work out a rate",
+"Look to the cascade, and to a trend that lasts"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; question"
+]
+},
+"nar": "Each year someone will ask whether strokes and deaths have fallen. When is a change real?\nDr. Perry makes a careful distinction. A program that visits every home is not taking a sample. It is counting everything, so there is no error from sampling. But there is still the instability of small numbers. A handful of events more or fewer, by chance alone, moves the rate.\nHe gives two figures. With forty deaths, the true rate could be about a third higher or a third lower than the one you measured. And as a rule of thumb, it does not make sense to work out a rate from fewer than thirty deaths.\nApply that here. The Register's planning assumption is one and a half strokes and heart attacks a year for every hundred people with high blood pressure. Ghana expects about 480 such people. That is about seven events a year. Even if the project prevented a fifth of them, the count would fall by one or two. Nobody could tell that from chance.\nThe Register says so itself. Under its table of deaths it notes that at this population size the number is too small to show an effect of the project.\nSo what can a project of this size show?\nThe care cascade. How many people know their condition, how many are on treatment, how many are under control. These are counted in hundreds, and they move within months. The next lesson reads them.\nA modelled estimate. From the fall in blood pressure among people on treatment, the Register works out how many events may have been averted. It is a calculation from published trials. It is not a count, and it must be reported as an estimate, with its range.\nA trend that lasts, and combined years. In Guatemala, the team compared the first two years of a project together with the last two years together.\nRemember the early rise. More events will be found once Leader Neighbors ask at every visit. A rise at the start may be good news about recording.\nAnd keep Dr. Perry's last caution. Even a real fall is not proof that the program caused it. Show the services given and the change in the cascade alongside."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "How the meeting is held",
+"points": [
+"No blame: of families, or of workers",
+"Summaries carry no names",
+"Everyone who can act is in the room",
+"What will change is written down before the meeting ends"
+],
+"visual": {
+"type": "icon",
+"args": [
+"group ; handshake"
+]
+},
+"nar": "A review of deaths can do harm if it is held badly. Four rules protect it. They were written for this course.\nNo blame. The purpose is to find what can change, not who was at fault. If a Leader Neighbor fears that a stroke in her group will be held against her, she will stop reporting events. Then the program is blind.\nRespect for the families. Each summary is the story of a family's worst days. It carries no name. In a small community people may still know who is meant, so what is said in the meeting stays there.\nThe right people. The clinic's staff are in the room, because some blockages are theirs to remove. Community leaders are encouraged to come to the part where findings are shared, because other blockages are theirs.\nA written plan. Before the meeting ends, each action is written down with a name and a date.\nClose the meeting with what has improved. The people in the room have just spent an hour on the deaths of neighbors they knew. They need to hear how many people are now on treatment and under control."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: read the table",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "At which place were the most people lost?",
+"why": "Read the last column. The largest number is 6.",
+"opts": [
+{
+"t": "Raised reading, never confirmed, with 6",
+"ok": true
+},
+{
+"t": "Never measured, with 5",
+"ok": false
+},
+{
+"t": "Referred, never arrived, with 2",
+"ok": false
+},
+{
+"t": "All places were equal",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "Which finding best sums up this table?",
+"why": "Eleven of the sixteen fall in the first two rows. This project's pattern differs from the one in the lesson, and so will its priorities: coverage of the census, and second readings.",
+"opts": [
+{
+"t": "Most people were lost before any referral: never measured, or never confirmed",
+"ok": true
+},
+{
+"t": "Most people were lost at the clinic, after starting treatment",
+"ok": false
+},
+{
+"t": "Heart attacks are the main problem, and strokes are rare",
+"ok": false
+},
+{
+"t": "Nothing can be said from sixteen events",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"18.2"
+],
+"q": "What percentage of the 16 events were in people never measured or never confirmed? Give a whole number.",
+"why": "5 + 6 = 11. 11 / 16 = 0.6875. Times 100 = 69 percent.",
+"fields": [
+{
+"label": "Lost before referral",
+"ans": 69.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Where the person was on the long road",
+"Stroke",
+"Heart attack",
+"All"
+],
+[
+"Never measured",
+"4",
+"1",
+"5"
+],
+[
+"Raised reading, never confirmed",
+"5",
+"1",
+"6"
+],
+[
+"Referred, never arrived",
+"2",
+"0",
+"2"
+],
+[
+"Started treatment, then stopped",
+"1",
+"1",
+"2"
+],
+[
+"On treatment, not controlled",
+"1",
+"0",
+"1"
+],
+[
+"On treatment and controlled",
+"0",
+"0",
+"0"
+],
+[
+"All",
+"13",
+"3",
+"16"
+]
+],
+"nar": "Here is a different project's table for one year, with invented figures. Read it and answer."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: from finding to change",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"18.3"
+],
+"q": "The review meeting",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You have presented the table and the tally of delays. A Trainer speaks first.",
+"who": "Trainer",
+"say": "\"These people were careless. We told them every month to take their medicine.\"",
+"ch": [
+[
+"\"Let us not speak of blame. Four of the five were told there were no tablets. What does our record say happened next?\"",
+"cause"
+],
+[
+"\"You are right. We will tell the Leader Neighbors to be stricter.\"",
+"blame"
+]
+]
+},
+"blame": {
+"id": "blame",
+"end": "bad",
+"title": "Nothing changes, and events stop being reported",
+"text": "People are scolded at the next visits. The dispensary's shelf is as empty as before. Leader Neighbors learn that a stroke in their group brings trouble, and next quarter two events are not recorded."
+},
+"cause": {
+"id": "cause",
+"ctx": "The Promoter finds that three of the four reports were answered \"not known\", and never checked again. Then the nurse from the clinic speaks.",
+"who": "Nurse from the clinic",
+"say": "\"We had none of that medicine for two months. It was not our fault.\"",
+"ch": [
+[
+"\"No one is at fault here. Let us write two actions: how the clinic tells the district when stock is low, and how we follow every report until the person has tablets. Who will do each, and by when?\"",
+"plan"
+],
+[
+"\"The supply is the health service's problem. Let us keep to what we can do.\"",
+"skip"
+]
+]
+},
+"skip": {
+"id": "skip",
+"end": "bad",
+"title": "Half the finding is left on the table",
+"text": "Four people went without medicine because a shelf was empty. If the team does not carry that to the person in charge and to the district, with the cases, no one will. The blockage in the health system stays."
+},
+"plan": {
+"id": "plan",
+"end": "good",
+"title": "Two actions, each with a name and a date",
+"text": "The clinic's in-charge and the coordinator will take the four cases and the out of stock figures to the district office this week. The Promoters will check every open report each Monday, and tell the clinician when a date is not known. The six hours of waiting become a third action: every household in care agrees its emergency plan by the end of next month. At the next review, the team begins with these three."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"review"
+]
+},
+"nar": "You are leading a review meeting. Nine people had a stroke this year. In five of the nine, the person had stopped medicine in the months before. In four of those five, the record shows \"the facility did not have it\". In six of the nine, the family waited more than six hours before setting out. Choose what you do."
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Practice: real, or chance?",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"18.5"
+],
+"q": "A project has 600 people with high blood pressure. The planning assumption is 1.5 strokes and heart attacks a year for every 100 such people. How many events would be expected in a year?",
+"why": "600 / 100 x 1.5 = 9 events a year.",
+"fields": [
+{
+"label": "Expected events",
+"ans": 9.0,
+"tol": 0.0,
+"unit": "events"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "That project recorded 9 strokes and heart attacks last year and 6 this year. The coordinator wants to report that events fell by a third. What is the best advice?",
+"why": "Three events fewer can be chance. Dr. Perry's rule of thumb is not to work out a rate from fewer than 30 deaths.",
+"opts": [
+{
+"t": "The numbers are too small. Report the counts, the cascade, and a modelled estimate with its range",
+"ok": true
+},
+{
+"t": "Report it. A fall of a third is large, and every event was recorded",
+"ok": false
+},
+{
+"t": "Report that events fell by exactly 33.3 percent in one year",
+"ok": false
+},
+{
+"t": "Report this year's figure only, and leave last year's out",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "In its first six months of home visits a project records 2 strokes. In the next six months it records 5. Leader Neighbors began asking about events at every visit only in month four. What is the most likely explanation?",
+"why": "A rise at the start may be good news about recording.",
+"opts": [
+{
+"t": "More events are being found as recording improves",
+"ok": true
+},
+{
+"t": "The project's work is causing strokes",
+"ok": false
+},
+{
+"t": "The census counted too few adults",
+"ok": false
+},
+{
+"t": "The medicines have stopped working",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Three questions on judging a change."
+},
+{
+"id": "s13",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a Leader Neighbor's Trainer is afraid to attend, because the person who died was in her Care Group?",
+"a": "Speak with her beforehand. Tell her that the review looks for what can change, and that her knowledge of the household is needed. In the meeting, stop any word of blame at once."
+},
+{
+"q": "What if no family interview was held for some events?",
+"a": "Count them, and ask why. Use what the person's record and the Leader Neighbor know. Then fix the cause, so that next time every event has its review."
+},
+{
+"q": "What if the same finding returns at every review?",
+"a": "The action did not fit, or it was not carried out. Ask which. Bring in the people who can remove that blockage, and try a different action."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s14",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "What is the purpose of the review meeting?",
+"why": "The manual's purpose is to determine the factors that contribute to deaths and to identify actions that may prevent others.",
+"opts": [
+{
+"t": "To find what contributes to these events, and to decide on actions",
+"ok": true
+},
+{
+"t": "To decide who is to blame for each one, and what should follow",
+"ok": false
+},
+{
+"t": "To fill in the Register for the months since the last meeting",
+"ok": false
+},
+{
+"t": "To prepare the figures on deaths for the funder's yearly report",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "Who should attend?",
+"why": "Those who can act on the findings need to be in the room. Community leaders are encouraged to come when findings are shared.",
+"opts": [
+{
+"t": "The coordinator, Promoters, Trainers, and someone from the clinic",
+"ok": true
+},
+{
+"t": "The coordinator alone, so that the accounts stay private",
+"ok": false
+},
+{
+"t": "Only doctors, since the causes are a medical matter",
+"ok": false
+},
+{
+"t": "Only the families concerned and their Leader Neighbor",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "How often is the meeting held?",
+"why": "Often enough to review every event with care.",
+"opts": [
+{
+"t": "Each quarter, or as often as the number of events requires",
+"ok": true
+},
+{
+"t": "Every week, whatever the number of events",
+"ok": false
+},
+{
+"t": "Once only, at the end of the project",
+"ok": false
+},
+{
+"t": "Only after a death, and never after a stroke",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"18.1"
+],
+"q": "Which is the last of the manual's five steps?",
+"why": "The meeting ends with a plan: what will change, who, and by when.",
+"fields": [
+{
+"pre": "Create a work",
+"post": "for corrective action.",
+"ans": [
+"plan"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "What does each summary brought to the meeting leave out?",
+"why": "Summaries carry no names, and what is said in the meeting stays there.",
+"opts": [
+{
+"t": "The person's name",
+"ok": true
+},
+{
+"t": "The dates from the record",
+"ok": false
+},
+{
+"t": "The four times of the last day",
+"ok": false
+},
+{
+"t": "The place where the person was lost",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "How do you begin to read a table of events?",
+"why": "Totals first. Then the largest numbers. Then say two findings in plain words.",
+"opts": [
+{
+"t": "Read the totals first, along the bottom and down the side",
+"ok": true
+},
+{
+"t": "Read the smallest number first",
+"ok": false
+},
+{
+"t": "Work out a rate for each cell",
+"ok": false
+},
+{
+"t": "Compare it at once with another country",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "How many findings should a team take from one table?",
+"why": "A team with two clear findings will act.",
+"opts": [
+{
+"t": "About two, stated in plain words",
+"ok": true
+},
+{
+"t": "At least fifteen",
+"ok": false
+},
+{
+"t": "None, until three years have passed",
+"ok": false
+},
+{
+"t": "One for each cell of the table",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "One of fourteen strokes was in a person on treatment whose blood pressure was under control. What does this show?",
+"why": "One such event is not a failure of the program.",
+"opts": [
+{
+"t": "Treatment lowers the chance of a stroke and does not remove it",
+"ok": true
+},
+{
+"t": "The treatment does not work",
+"ok": false
+},
+{
+"t": "The Leader Neighbor recorded false readings",
+"ok": false
+},
+{
+"t": "The clinic gave the wrong medicine",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "People stopped their medicine because the clinic had none. Which action fits?",
+"why": "The action must fit the blockage. These people already knew why the medicine matters.",
+"opts": [
+{
+"t": "Take the out of stock figures to the person in charge, and follow each report",
+"ok": true
+},
+{
+"t": "Teach people again why the medicine matters",
+"ok": false
+},
+{
+"t": "Put up a poster about the signs of a stroke",
+"ok": false
+},
+{
+"t": "Tell families to go to the clinic earlier in the day",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "A hospital sent two families on to another facility during an emergency. What does the team do?",
+"why": "A blockage in the health system is taken to those who can remove it.",
+"opts": [
+{
+"t": "Takes the finding, with the cases, to the district health office",
+"ok": true
+},
+{
+"t": "Tells families to travel faster next time",
+"ok": false
+},
+{
+"t": "Leaves it, since the hospital is not part of the project",
+"ok": false
+},
+{
+"t": "Asks the Leader Neighbors to treat such cases at home",
+"ok": false
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"18.3"
+],
+"q": "Match each part of an action to its question.",
+"why": "At the next review, the first question is what became of the last plan.",
+"pairs": [
+[
+"What",
+"What will change?"
+],
+[
+"Who",
+"Who will do it?"
+],
+[
+"By when",
+"By what date?"
+],
+[
+"Check",
+"How will we know it was done?"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "A program visits every home. Why are its yearly counts of strokes still uncertain?",
+"why": "There is no sampling error, but small numbers are unstable.",
+"opts": [
+{
+"t": "Small numbers move by chance from year to year",
+"ok": true
+},
+{
+"t": "It is taking a sample of homes",
+"ok": false
+},
+{
+"t": "Families never report a stroke",
+"ok": false
+},
+{
+"t": "Leader Neighbors cannot count",
+"ok": false
+}
+]
+},
+{
+"type": "blank",
+"comp": [
+"18.5"
+],
+"q": "Below about how many deaths does Dr. Perry advise against working out a rate?",
+"why": "With 40 deaths, the true rate could be about a third higher or lower.",
+"fields": [
+{
+"pre": "Fewer than",
+"post": "deaths.",
+"ans": [
+"30 | thirty"
+],
+"why": ""
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "What can a project of a few thousand people show within a year or two?",
+"why": "The cascade is counted in hundreds and moves within months. The estimate is a calculation, reported with its range.",
+"opts": [
+{
+"t": "Change in the care cascade, with a modelled estimate of events averted",
+"ok": true
+},
+{
+"t": "A proven fall in deaths from stroke",
+"ok": false
+},
+{
+"t": "Nothing at all",
+"ok": false
+},
+{
+"t": "A fall in the national death rate",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "How should the Register's figure for events averted be reported?",
+"why": "It is worked out from the fall in blood pressure and published trials. It is not a count.",
+"opts": [
+{
+"t": "As an estimate from a calculation, with its range and its source",
+"ok": true
+},
+{
+"t": "As the number of strokes counted this year",
+"ok": false
+},
+{
+"t": "As proof that the project saved those lives",
+"ok": false
+},
+{
+"t": "It should never be reported",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s15",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 18 has the five steps of the review meeting, the table to fill in by hand, the four parts of an action, and the rules for holding the meeting.\nIn the next lesson you will read the care cascade and the Register's other reports, and decide what to change."
+}
+],
+"module": 18,
+"title": "Reviewing deaths and serious events: the review meeting",
+"paths": [
+"M",
+"N"
+],
+"kind": "data",
+"words": 2200
+}
