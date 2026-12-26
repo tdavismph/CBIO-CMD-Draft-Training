@@ -1,0 +1,560 @@
+{
+"id": "m15-c4",
+"comps": [
+"15.14"
+],
+"sources": [
+"CBIO CMD flipcharts (tdavismph/cbio-cmd-flipcharts), Lesson A \"Your Work as a Leader Neighbor\" and Lesson B \"Using the Lessons\", drafts of November 2026: the plan of each 90-minute meeting, the materials, the stories, the picture messages, the role play, the possible concerns and the commitments.",
+"sources/cmd-facts.md: Lessons A and B are for Leader Neighbors only; Trainers train their Leader Neighbors with Lessons A and B, then a little at every meeting.",
+"Lessons m14-c1, m15-c1, m15-c2 and m15-c3 of this course."
+],
+"unverified": [
+"The flipcharts are drafts that have not been pre-tested or clinically reviewed. This lesson follows their text as it stood on 26 December 2026 and must be read against them again when they change.",
+"The advice to read the whole flipchart and to try the game and the role play before the meeting was written for this lesson.",
+"The flipcharts do not say at which meetings Lessons A and B are taught, only that they come before Lesson 1. This lesson says only \"before Lesson 1\"."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Two first lessons for your Leader Neighbors.",
+"nar": "Hello again. I am your guide.\nThis lesson is for Leader Neighbor Trainers (Care Group Promoters).\nBefore your Leader Neighbors (Care Group Volunteers) teach Lesson 1 to their neighbors, they learn two lessons with you. They are called Lesson A and Lesson B.\nLesson A is about their work. Lesson B is about how to use the lessons and help people change.\nIn this lesson you will learn what is in each one, and how to teach it.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A new Leader Neighbor says: I am not a nurse. What will I tell people? What do you say to her?",
+"why": "This is what the Trainer says in the story of Lesson A. The nurse and the health facility do the rest.",
+"opts": [
+{
+"t": "You will not work alone. You ask, check, encourage and refer",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Then you must learn to treat people as a nurse does",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "\"I am not a nurse.\"",
+"nar": "First, try a question. It is fine to get it wrong.\nA new Leader Neighbor is worried. She says: I am not a nurse. What will I tell people? What do you say to her? Tap one answer.\nThe first answer is: you will not work alone. You ask, check, encourage and refer. The second answer is: then you must learn to treat people as a nurse does."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Two lessons, for Leader Neighbors only",
+"visual": {
+"type": "steps",
+"args": [
+"Lesson A: your work as a Leader Neighbor ; Lesson B: using the lessons ; Then Lesson 1, for the Neighbor Groups"
+]
+},
+"cap": "Lesson A. Lesson B. Then Lesson 1.",
+"nar": "Lesson A and Lesson B are for Leader Neighbors only. They are not taught to the Neighbor Groups.\nEach one is a Care Group meeting of ninety minutes. Each one is a flipchart on the tablet, like the monthly lessons.\nYou teach them in the same eight steps that your Leader Neighbors will use. A game. Attendance. A story and questions. Pictures. An activity. Barriers. Practice in pairs. Commitments.\nSo the two lessons teach twice. They teach the messages. And they show how a lesson is taught."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Before you teach",
+"visual": {
+"type": "icon",
+"args": [
+"flipchart ; check"
+]
+},
+"cap": "Read it. Try it. Bring what you need.",
+"nar": "Prepare before each of the two meetings.\nRead the whole flipchart. The text side tells you what to read aloud and what to ask.\nTry the game yourself. Read the role play aloud.\nBring the attendance register, and two extra copies of the role play.\nFor Lesson A, bring one blood pressure machine to show. Your Leader Neighbors will learn to use it at the practical training.\nFor Lesson B, each Leader Neighbor needs her tablet, with Lesson 1 and the CMD Register."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Lesson A: learn, then share",
+"visual": {
+"type": "icon",
+"args": [
+"group ; houses"
+]
+},
+"cap": "Learn. Teach. Visit. Use it at home.",
+"nar": "Lesson A begins with a story. The neighbors choose Sister Akosua, because she does not carry their talk to others. She is worried. Ask your Leader Neighbors what worries them. Listen. Do not correct.\nThen show the pictures. The first message is: learn, then share.\nThe Care Group meets every two weeks. Each month there is one new lesson.\nEach month the Leader Neighbor teaches the lesson to her Neighbor Group. Later in the month she visits each of those households once.\nAnd she uses the Four Helpers in her own home. People follow what they see her do."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Lesson A: at every visit",
+"visual": {
+"type": "steps",
+"args": [
+"Ask ; Check ; Encourage ; Refer"
+]
+},
+"cap": "Ask. Check. Encourage. Refer.",
+"nar": "The second message of Lesson A is four words for every visit.\nAsk about the family's health, and listen for warning signs.\nCheck blood pressure. Tell the person the numbers, and write them on the card.\nEncourage people to keep their clinic visits and to take their medicine every day.\nRefer. When the tablet shows a referral, she gives the slip and explains why. A warning sign means the health facility the same day."
+},
+{
+"id": "s07",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A man has a severe headache and trouble speaking. What does the Leader Neighbor do?",
+"why": "A warning sign means the health facility the same day. She does not give medicine.",
+"opts": [
+{
+"t": "Send him to the health facility the same day",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Tell him to rest and come back next month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Give him medicine for the headache",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A warning sign.",
+"nar": "Here is a question.\nAt a visit, a man has a severe headache and trouble speaking. What does the Leader Neighbor do? Tap one answer.\nThe first answer is: tell him to rest and come back next month. The second answer is: send him to the health facility the same day. The third answer is: give him medicine for the headache."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Lesson A: keep trust, and report",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; register"
+]
+},
+"cap": "Private. Not a nurse. Report to you.",
+"nar": "The third message of Lesson A has three parts.\nWhat she hears and measures in a house stays private. She shares it only with you and the health worker.\nShe does not diagnose. She does not advise on medicine. She does not test blood. That is the nurse's job. A raised reading is a reason to refer.\nShe reports to you at every meeting. She reports each referral, and whether the person went."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Lesson A: the role play, the worries, the commitments",
+"visual": {
+"type": "icon",
+"args": [
+"talk ; handshake"
+]
+},
+"cap": "Act it. Talk about worries. Ask for a commitment.",
+"nar": "After the pictures comes the role play, The First Visit. Two Leader Neighbors play the family. You play Sister Akosua. Then ask: what did you see Akosua do?\nNext, ask what might prevent them from doing this work. Let them talk in pairs for three minutes. Help them to find answers.\nSome say: people will think I am a nurse. The answer is to say at the first visit: I am not a nurse. I check, I share lessons and I refer.\nSome say: what if a reading is very high? The tablet shows what to do. She calls you. She never decides on treatment.\nAt the end, each one says one commitment out loud. Do not press anyone who is not ready."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A Leader Neighbor says she has no time for the visits. What do you suggest?",
+"why": "This is the answer in Lesson A. She also plans the visits for the hours when families are at home. The work is planned to take six hours a week or less.",
+"opts": [
+{
+"t": "Visit houses that are close together on the same day",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Visit only the houses that are easy to reach",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "Leave the visits until you have more time",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "She has no time.",
+"nar": "Here is a question.\nA Leader Neighbor says: I do not have time for the visits. What do you suggest? Tap one answer.\nThe first answer is: visit only the houses that are easy to reach. The second answer is: leave the visits until you have more time. The third answer is: visit houses that are close together on the same day."
+},
+{
+"id": "s11",
+"sec": "teach",
+"title": "Lesson B: begin with their commitments",
+"visual": {
+"type": "icon",
+"args": [
+"check ; talk"
+]
+},
+"cap": "Ask first about Lesson A.",
+"nar": "Lesson B begins with a game called Making Eyeglasses. You read the steps without showing them. Then you show them. Your Leader Neighbors learn that people need to see and to practise, not only to hear.\nThen ask about Lesson A. What were the three messages? What was your commitment? Were you able to keep it? What made it hard?\nThen tell them: I have just done with you what you will do with your neighbors at every meeting and every visit."
+},
+{
+"id": "s12",
+"sec": "teach",
+"title": "Lesson B: ask before you tell",
+"visual": {
+"type": "icon",
+"args": [
+"talk ; listen"
+]
+},
+"cap": "One picture. One small step.",
+"nar": "The story of Lesson B is Two Visits.\nOn the first visit, Sister Akosua tells Uncle Kofi everything. You must stop this. You must do that. He looks at his phone.\nOn the next visit she asks about his day, and she listens. She shows one picture. Kofi chooses one small change.\nAsk your Leader Neighbors: what was different?\nThe last picture of Lesson B gives the reasons. People change in small steps. People change when they practise and when others encourage them. And people keep a commitment that they say out loud, and that someone asks about."
+},
+{
+"id": "s13",
+"sec": "teach",
+"title": "Lesson B: the cue pictures and the six steps",
+"visual": {
+"type": "steps",
+"args": [
+"Open Lesson 1 ; Find each cue picture ; Open a home visit in the Register ; Find the six steps"
+]
+},
+"cap": "Follow the cues.",
+"nar": "Lesson B shows the steps of a group lesson. A small cue picture marks each step. Ask your Leader Neighbors to open Lesson 1 on their tablets and to find each cue picture.\nLesson B also shows the six steps of a home visit. The tablet shows them in order. Ask them to open a home visit in the CMD Register and to find the six steps.\nTeach one rule for the tablet. Ask the question as it is written. Tap the answer the person gives, not the answer you hope for. Share only the messages on the page that opens.\nOne word helps them to remember. ASPIRE. Ask. Show. Probe. Inform. Request. Examine."
+},
+{
+"id": "s14",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A person gives an answer that is not on the tablet. What does the Leader Neighbor do?",
+"why": "She taps the closest answer and writes the person's words in the notes. Then she tells you.",
+"opts": [
+{
+"t": "Tap the closest answer, and write the words in the notes",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Tap the answer that she herself thinks is the best one",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "Stop the visit there, and go home without any record",
+"ok": false,
+"icon": "road"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "An answer that is not on the tablet.",
+"nar": "Here is a question.\nA person gives an answer that is not on the tablet. What does the Leader Neighbor do? Tap one answer.\nThe first answer is: tap the closest answer, and write the words in the notes. The second answer is: tap the answer that she herself thinks is the best one. The third answer is: stop the visit there, and go home without any record."
+},
+{
+"id": "s15",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if she says: if I do not tell them everything, they will not know it?",
+"a": "There are twelve group lessons, and a home visit every month. Each one adds a little. A person who hears ten things at once often does none of them."
+},
+{
+"q": "What if she says: older people will not play games?",
+"a": "Choose the seated form of the game. Ask an elder to lead it."
+},
+{
+"q": "What if a neighbor asks her whether she is paid?",
+"a": "She answers truthfully."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three worries of Leader Neighbors.",
+"nar": "Here are three worries that Leader Neighbors may have. Tap each one to hear what to say."
+},
+{
+"id": "s16",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "Who are Lesson A and Lesson B for?",
+"why": "They are for Leader Neighbors only. They are not taught to the Neighbor Groups.",
+"opts": [
+{
+"t": "Leader Neighbors only",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The Neighbor Groups",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "The clinic staff",
+"ok": false,
+"icon": "clinic"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "What is Lesson A about?",
+"why": "Lesson A is about her work: learn, then share; ask, check, encourage, refer; keep trust, and report.",
+"opts": [
+{
+"t": "The work of a Leader Neighbor",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The work of a clinic nurse",
+"ok": false,
+"icon": "nurse"
+},
+{
+"t": "The price of the medicines",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "Which four words does Lesson A give for every visit?",
+"why": "Ask, check, encourage, refer. She does not test blood and she does not treat.",
+"opts": [
+{
+"t": "Ask, check, encourage, refer",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Ask, test, treat, discharge",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Greet, sit, talk, leave",
+"ok": false,
+"icon": "road"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A reading is raised. What may the Leader Neighbor do?",
+"why": "A raised reading is a reason to refer. Only the health facility says whether a person has the condition.",
+"opts": [
+{
+"t": "Refer the person, and explain why",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Say that the person has the condition",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Change the dose of the medicine",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "After the game, how does Lesson B begin?",
+"why": "You ask about the messages and the commitments of Lesson A. That is what they will do with their neighbors.",
+"opts": [
+{
+"t": "You ask about the commitments from Lesson A",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "You teach Lesson 1 to the whole group",
+"ok": false,
+"icon": "flipchart"
+},
+{
+"t": "You check the blood pressure of everyone",
+"ok": false,
+"icon": "check"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "In the story Two Visits, what did Akosua do on the second visit?",
+"why": "She asked about his day and listened. She showed one picture, and he chose one small change.",
+"opts": [
+{
+"t": "She asked, listened and showed one picture",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "She spoke louder, and for much longer",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "She brought the nurse along with her",
+"ok": false,
+"icon": "nurse"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A Leader Neighbor is not ready to make a commitment. What do you do?",
+"why": "Each person chooses her own commitment. Do not press anyone who is not ready.",
+"opts": [
+{
+"t": "Thank her, and do not press her",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell her that she must make one",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Take her name off the group list",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s17",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. Lesson A and Lesson B come before Lesson 1, and they are for Leader Neighbors only. Lesson A is their work: learn, then share; ask, check, encourage, refer; keep trust, and report. Lesson B is how to use the lessons: follow the cues, ask before you tell, and agree on one small step.\nRead both flipcharts before you teach."
+}
+],
+"module": 15,
+"title": "Preparing new Leader Neighbors: Lessons A and B",
+"paths": [
+"T"
+],
+"kind": "chw",
+"words": 1290
+}

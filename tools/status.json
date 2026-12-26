@@ -273,5 +273,8 @@
  "step8": {
   "status": "in progress",
   "note": "REVIEW-NEEDED.md, README and the project status note are written. Waiting for review by Tom Davis and Ira Stollak. GitHub Pages is not yet switched on."
+ },
+ "m15-c4": {
+  "status": "checked"
  }
 }

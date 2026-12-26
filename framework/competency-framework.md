@@ -187,6 +187,7 @@ The Alliance's fidelity criteria had not arrived when this was written. When the
 | 15.11 | Name the conditions that help Care Groups for long-term conditions to continue after a project | K | M N | m15-l8, ut6 | 20 |
 | 15.12 | Lead a group lesson to standard | S | T L | m15-c2, m15-c3 | 10 |
 | 15.13 | Support Leader Neighbors: follow up absences, go with them on visits, and report honestly | D | T L | m15-c1, m15-c3 | 15 |
+| 15.14 | Prepare new Leader Neighbors with the two introductory lessons: Lesson A (their work) and Lesson B (using the lessons) | D | T | m15-c4 | 11 |
 
 ## Module 16: Working with the clinic: referral, blood sugar screening and medicines
 

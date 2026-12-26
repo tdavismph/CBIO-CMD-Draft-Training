@@ -59,6 +59,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m15-c1 | chw | 1097 | 2.7 | 5.5 | ok |
 | m15-c2 | chw | 1224 | 1.8 | 5.5 | ok |
 | m15-c3 | chw | 1486 | 2.3 | 5.5 | ok |
+| m15-c4 | chw | 1284 | 2.9 | 5.5 | ok |
 | m15-l1 | std | 1842 | 5.7 | 9.0 | ok |
 | m15-l2 | std | 1577 | 4.5 | 9.0 | ok |
 | m15-l3 | std | 1545 | 4.7 | 9.0 | ok |
@@ -145,4 +146,4 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/print/study-m19.html | ok |
 | docs/print/study-m20.html | ok |
 
-79 lessons checked; 0 files with a problem.
+80 lessons checked; 0 files with a problem.

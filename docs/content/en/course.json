@@ -1099,6 +1099,19 @@
 "words": 1486,
 "audio": [],
 "bankModule": 15
+},
+{
+"id": "m15-c4",
+"title": "Preparing new Leader Neighbors: Lessons A and B",
+"paths": [
+"T"
+],
+"kind": "chw",
+"built": true,
+"slides": 17,
+"words": 1290,
+"audio": [],
+"bankModule": 15
 }
 ]
 },
@@ -2750,8 +2763,12 @@
 "m20-c1": [
 "2.13",
 "3.7"
+],
+"m15-c4": [
+"2.8",
+"3.4"
 ]
 }
 },
-"version": "1d9fb49fa5"
+"version": "b65d62946c"
 }

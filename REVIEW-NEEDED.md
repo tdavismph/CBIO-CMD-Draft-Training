@@ -75,6 +75,7 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 | 39 | Practice checklist B is "Measuring blood pressure and waist". Six role-play kits were written: the first meeting with community leaders, a census interview with a raised reading, a monthly home visit, the review conversation after a stroke or a death, a group lesson in eight steps, and feedback after an observation. No storyboards or site-visit clips were made. |
 | 40 | Lesson plans (`plans/`) were not written for this course. |
 | 41 | Wrong answers rewritten across all lessons and tests so that the correct answer cannot be found by its length. Only wrong-answer lines changed, plus the narration lines of short lessons that read the answers aloud. Afterwards three correct answers were corrected to match their lessons: Module 3 lesson 2 (what decides how many households a worker covers; the guide's advice on computers) and Module 9 lesson 1 (Montero: work with the local government on water systems). Two feedback lines that named an answer by its position were reworded (Module 5 lesson 2, Module 8 lesson 3), and four wrong answers were replaced because they were arguably right or brought in mother-and-child content (Module 2 lesson 2, Module 14 lesson 1, Module 15 lesson 2, Module 16 lesson 3). |
+| 42 | Lesson `m15-c4`, "Preparing new Leader Neighbors: Lessons A and B", was added to Module 15 for Leader Neighbor Trainers only, at the project lead's request, to match lesson `m15-c4` of the first course. It tells the Trainer what the two introductory flipchart lessons contain and how to teach them. It has its own competency, 15.14. It has one question on each practice slide, because this course has no recorded narration for a second question. Lesson `m15-l4` for managers and Promoters was left as it was, because it already says that Leader Neighbors receive two lessons of their own before the twelve. |
 
 ## By module
 
@@ -634,6 +635,12 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - The rule that a Trainer steps in during an observed visit when a warning sign is about to be missed, or harmful advice given, is the course's own. For review by the project lead and a clinician.
 - Competency 15.12 is a field skill, shown when a Promoter watches a real meeting with the checklist. The questions tagged 15.12 here test knowledge only.
 
+**m15-c4 Preparing new Leader Neighbors: Lessons A and B**
+
+- The flipcharts are drafts that have not been pre-tested or clinically reviewed. This lesson follows their text as it stood on 26 December 2026 and must be read against them again when they change.
+- The advice to read the whole flipchart and to try the game and the role play before the meeting was written for this lesson.
+- The flipcharts do not say at which meetings Lessons A and B are taught, only that they come before Lesson 1. This lesson says only "before Lesson 1".
+
 **ut6 Unit test: Care Groups**
 
 - The cases and their figures are invented. The keyed answers apply what the lessons teach. The answers on planning a Leader Neighbor's month (15.8), on reading the Register's tables (15.10) and on what a program for long-term conditions must keep going (15.11) rest in part on reasoning written for the course. The targets of 70 and 80 percent for checklist scores are the CMD Register's settings.
@@ -784,4 +791,4 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 
 ## Count
 
-366 unverified statements are listed above, from 79 lessons and 7 unit tests.
+369 unverified statements are listed above, from 80 lessons and 7 unit tests.

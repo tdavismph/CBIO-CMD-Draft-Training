@@ -392,6 +392,18 @@ The points to remember from the short lessons of this module.
 - A true low number is better than a false high one.
 - Know each one. Thank each one.
 
+**Preparing new Leader Neighbors: Lessons A and B**
+
+- Lesson A. Lesson B. Then Lesson 1.
+- Read it. Try it. Bring what you need.
+- Learn. Teach. Visit. Use it at home.
+- Ask. Check. Encourage. Refer.
+- Private. Not a nurse. Report to you.
+- Act it. Talk about worries. Ask for a commitment.
+- Ask first about Lesson A.
+- One picture. One small step.
+- Follow the cues.
+
 Our own decisions and figures: _______________________________________
 
 _______________________________________

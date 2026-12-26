@@ -474,7 +474,7 @@
   "activities": 13,
   "best": 100,
   "note": "",
-  "date": "2026-12-25"
+  "date": "2026-12-26"
  },
  {
   "id": "m15-c2",
@@ -492,7 +492,16 @@
   "activities": 15,
   "best": 100,
   "note": "",
-  "date": "2026-12-25"
+  "date": "2026-12-26"
+ },
+ {
+  "id": "m15-c4",
+  "ok": true,
+  "slides": 17,
+  "activities": 11,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-26"
  },
  {
   "id": "m15-l1",

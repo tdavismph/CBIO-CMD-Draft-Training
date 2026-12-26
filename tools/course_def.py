@@ -102,6 +102,7 @@ LESSONS = [
     ("m15-c1", 15, "What a Care Group is and your part in it", "TL", "chw"),
     ("m15-c2", 15, "Leading the Neighbor Group lesson", "L", "chw"),
     ("m15-c3", 15, "Leading the Care Group meeting and coaching your Leader Neighbors", "T", "chw"),
+    ("m15-c4", 15, "Preparing new Leader Neighbors: Lessons A and B", "T", "chw"),
     ("m16-l1", 16, "High blood pressure and diabetes: the harm they do and where people are lost from care", "MN", "std"),
     ("m16-l2", 16, "Respectful care for people with long-term conditions", "MN", "std"),
     ("m16-l3", 16, "Assessing the local clinic and what care costs a family", "MN", "std"),

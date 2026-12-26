@@ -1,6 +1,6 @@
 # Progress
 
-Updated 2026-12-25. Statuses: not started, drafted, built, checked. Narration is tracked in the last column.
+Updated 2026-12-26. Statuses: not started, drafted, built, checked. Narration is tracked in the last column.
 
 Resume rule: read this file and DECISIONS.md, then continue from the first item that is not checked or done.
 
@@ -167,6 +167,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | m15-c1 | What a Care Group is and your part in it | T L | checked | none |
 | m15-c2 | Leading the Neighbor Group lesson | L | checked | none |
 | m15-c3 | Leading the Care Group meeting and coaching your Leader Neighbors | T | checked | none |
+| m15-c4 | Preparing new Leader Neighbors: Lessons A and B | T | checked | none |
 
 ### Module 16: Working with the clinic (Level 2)
 

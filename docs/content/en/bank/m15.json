@@ -707,6 +707,209 @@
 {
 "type": "mcq",
 "comp": [
+"15.14"
+],
+"q": "Who are Lesson A and Lesson B for?",
+"why": "They are for Leader Neighbors only. They are not taught to the Neighbor Groups.",
+"opts": [
+{
+"t": "Leader Neighbors only",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The Neighbor Groups",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "The clinic staff",
+"ok": false,
+"icon": "clinic"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "What is Lesson A about?",
+"why": "Lesson A is about her work: learn, then share; ask, check, encourage, refer; keep trust, and report.",
+"opts": [
+{
+"t": "The work of a Leader Neighbor",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The work of a clinic nurse",
+"ok": false,
+"icon": "nurse"
+},
+{
+"t": "The price of the medicines",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "Which four words does Lesson A give for every visit?",
+"why": "Ask, check, encourage, refer. She does not test blood and she does not treat.",
+"opts": [
+{
+"t": "Ask, check, encourage, refer",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Ask, test, treat, discharge",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Greet, sit, talk, leave",
+"ok": false,
+"icon": "road"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A reading is raised. What may the Leader Neighbor do?",
+"why": "A raised reading is a reason to refer. Only the health facility says whether a person has the condition.",
+"opts": [
+{
+"t": "Refer the person, and explain why",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Say that the person has the condition",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Change the dose of the medicine",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "After the game, how does Lesson B begin?",
+"why": "You ask about the messages and the commitments of Lesson A. That is what they will do with their neighbors.",
+"opts": [
+{
+"t": "You ask about the commitments from Lesson A",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "You teach Lesson 1 to the whole group",
+"ok": false,
+"icon": "flipchart"
+},
+{
+"t": "You check the blood pressure of everyone",
+"ok": false,
+"icon": "check"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "In the story Two Visits, what did Akosua do on the second visit?",
+"why": "She asked about his day and listened. She showed one picture, and he chose one small change.",
+"opts": [
+{
+"t": "She asked, listened and showed one picture",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "She spoke louder, and for much longer",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "She brought the nurse along with her",
+"ok": false,
+"icon": "nurse"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A Leader Neighbor is not ready to make a commitment. What do you do?",
+"why": "Each person chooses her own commitment. Do not press anyone who is not ready.",
+"opts": [
+{
+"t": "Thank her, and do not press her",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell her that she must make one",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Take her name off the group list",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"T"
+]
+},
+{
+"type": "mcq",
+"comp": [
 "15.1"
 ],
 "q": "What is a Care Group?",

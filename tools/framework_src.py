@@ -116,6 +116,7 @@ C = {
 "15.11": ("Name the conditions that help Care Groups for long-term conditions to continue after a project", "K"),
 "15.12": ("Lead a group lesson to standard", "S"),
 "15.13": ("Support Leader Neighbors: follow up absences, go with them on visits, and report honestly", "D"),
+"15.14": ("Prepare new Leader Neighbors with the two introductory lessons: Lesson A (their work) and Lesson B (using the lessons)", "D"),
 "16.1": ("Describe the harm that high blood pressure and diabetes do, and the six places where people are lost between a first raised reading and control", "K"),
 "16.2": ("Analyze why people are lost, using the reasons they give and the four delays", "D"),
 "16.3": ("Name the components of respectful care for people with long-term conditions, and explain how their absence keeps people away", "K"),
