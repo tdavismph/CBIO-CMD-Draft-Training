@@ -1,0 +1,253 @@
+{
+ "about": "State of the checks of the shared review document. Read review/SYNC.md before changing this file. A tab with 'to_import' has not been brought into the document yet: its Word file was uploaded to the document on 26 December 2026 ('asset'), and for some a blob was recorded ('blob'). To bring one in, follow 'Bringing a tab in again' in review/SYNC.md, with a new tab, the name and the order given here, and then store the tab's ids here with rev 1 and remove 'to_import'. The Word files were made from the review text as it stood before the change to [m01-l3 s03] of 26 December; make them again with tools/review_docx.py if the review text has changed since.",
+ "doc": {
+  "id": "cc26309a-5725-4d13-9e66-d7c93d607121",
+  "url": "https://claude.ai/artifact/SD8na8nPZ1KmjHutpnNnGp",
+  "name": "CBIO+ CMD course: full text for review"
+ },
+ "last_check": "None yet. Document made on 26 December 2026.",
+ "comments_after_seq": 0,
+ "tabs": [
+  {
+   "text": null,
+   "name": "How to use this document",
+   "tab": "a639f0c8-94e4",
+   "node": "0d163efe-e7bf",
+   "rev": 3,
+   "note": "A check writes under the heading 'Where editing stands' here. Edits by people to this tab are reported, not applied."
+  },
+  {
+   "text": "01-what-cbio-is",
+   "name": "1 What CBIO+ is",
+   "order": "b01",
+   "tab": "1fe01752-6ea3",
+   "node": "eb78c1d2-1c55",
+   "rev": 1
+  },
+  {
+   "text": "02-the-evidence",
+   "name": "2 The evidence",
+   "order": "b02",
+   "tab": "49cbc416-db3d",
+   "node": "f6cf0443-ff54",
+   "rev": 1
+  },
+  {
+   "text": "03-fit-needs-and-phasing",
+   "name": "3 Fit, needs and phasing",
+   "order": "b03",
+   "tab": "737e374e-9148",
+   "node": "484f780d-7a9e",
+   "rev": 1
+  },
+  {
+   "text": "04-staffing",
+   "name": "4 Staffing",
+   "order": "b04",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/b21ab566-a20a"
+   }
+  },
+  {
+   "text": "05-budgeting",
+   "name": "5 Budgeting",
+   "order": "b05",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/44ae6fb5-b65f"
+   }
+  },
+  {
+   "text": "06-community-entry",
+   "name": "6 Community entry",
+   "order": "b06",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/77b239a2-0c0f"
+   }
+  },
+  {
+   "text": "07-mapping-and-census",
+   "name": "7 Mapping and census",
+   "order": "b07",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/aba41c9a-de3b"
+   }
+  },
+  {
+   "text": "08-baseline",
+   "name": "8 Baseline",
+   "order": "b08",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/685e8904-733d"
+   }
+  },
+  {
+   "text": "09-interventions-and-plan",
+   "name": "9 Interventions and plan",
+   "order": "b09",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/30618f23-9e86"
+   }
+  },
+  {
+   "text": "10-kpc-survey",
+   "name": "10 KPC survey",
+   "order": "b10",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/e6c1e997-ea1b"
+   }
+  },
+  {
+   "text": "11-barrier-analysis",
+   "name": "11 Barrier Analysis",
+   "order": "b11",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/b6c69163-58ea"
+   }
+  },
+  {
+   "text": "12-positive-deviance-inquiry",
+   "name": "12 Positive Deviance Inquiry",
+   "order": "b12",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "blob": "blob/6a140726-1ff6"
+   }
+  },
+  {
+   "text": "13-events",
+   "name": "13 Events",
+   "order": "b13",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "d234d5dc72441edd7dae1ef114b6de2f"
+   }
+  },
+  {
+   "text": "14-home-visits",
+   "name": "14 Home visits",
+   "order": "b14",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "7ed3726962f145510fd053b762846255"
+   }
+  },
+  {
+   "text": "15-care-groups",
+   "name": "15 Care Groups",
+   "order": "b15",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "3006c2ea7b16f3c55af522b52133ae47"
+   }
+  },
+  {
+   "text": "16-working-with-the-clinic",
+   "name": "16 Working with the clinic",
+   "order": "b16",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "e76faa141fd1d10f3febc21356a6bb9d"
+   }
+  },
+  {
+   "text": "17-supervision",
+   "name": "17 Supervision",
+   "order": "b17",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "b49c985ae53c53b581961f20b1af9d23"
+   }
+  },
+  {
+   "text": "18-data-review",
+   "name": "18 Data review",
+   "order": "b18",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "92a9a3575eea5282fc20b2cbf1f79fd1"
+   }
+  },
+  {
+   "text": "19-sustainability",
+   "name": "19 Sustainability",
+   "order": "b19",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "ea870d0cb837acc305092abf6bfc4872"
+   }
+  },
+  {
+   "text": "20-final-assessment",
+   "name": "20 Final assessment",
+   "order": "b20",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "aec3e3ca5bd7a971392697146e1a75a0"
+   }
+  },
+  {
+   "text": "90-values",
+   "name": "Values (optional lesson)",
+   "order": "b90",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "c25ce6a9474985a17bf5ce66948738d2"
+   }
+  },
+  {
+   "text": "92-glossary",
+   "name": "Glossary",
+   "order": "b92",
+   "tab": null,
+   "node": null,
+   "rev": null,
+   "to_import": {
+    "asset": "6a0ff54547df4214409e5505b8bbba55"
+   }
+  }
+ ]
+}
