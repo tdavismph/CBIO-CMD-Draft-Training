@@ -77,7 +77,7 @@ A summary of the lists and tables in the lessons of this module, for printing. G
 
 ### Three kinds of public health work
 
-**Disease-oriented:** One disease or condition; Planned from the top; Example: an immunization campaign.
+**Disease-oriented:** One purpose: a chosen disease, condition or service; Planned from the top; Examples: a tuberculosis program, a vaccination campaign.
 
 **Services-oriented:** Basic services for those who need them; Clinics and health workers; Example: primary health care.
 
