@@ -1,7 +1,7 @@
 {
  "about": "Snapshot of the CBIO+ CMD Register Training (tdavismph/CMD-Register-Training, for CMD Register build 0.64), taken on 25 December 2026. The course links to that training; it does not copy it. The map from course lessons to Register lessons was made from the lesson titles and the training's README.",
  "training": "https://tdavismph.github.io/CMD-Register-Training/",
- "register": "https://tdavismph.github.io/cmd-register/",
+ "register": "https://tdavismph.github.io/cmd-register/#example",
  "manual": "https://tdavismph.github.io/cmd-register/docs/ghana-workplan.html",
  "key": "cmdtrain1",
  "video": {
