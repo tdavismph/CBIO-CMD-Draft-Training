@@ -1,11 +1,11 @@
 {
- "about": "State of the checks of the shared review document. Read review/SYNC.md before changing this file. A tab with 'to_import' has not been brought into the document yet: its Word file was uploaded to the document on 26 December 2026 ('asset'), and for some a blob was recorded ('blob'). To bring one in, follow 'Bringing a tab in again' in review/SYNC.md, with a new tab, the name and the order given here, and then store the tab's ids here with rev 1 and remove 'to_import'. The Word files were made from the review text as it stood before the change to [m01-l3 s03] of 26 December; make them again with tools/review_docx.py if the review text has changed since.",
+ "about": "State of the checks of the shared review document. Read review/SYNC.md before changing this file. 'rev' is the revision of each tab's text at the last check (1 = as first brought in).",
  "doc": {
   "id": "cc26309a-5725-4d13-9e66-d7c93d607121",
   "url": "https://claude.ai/artifact/SD8na8nPZ1KmjHutpnNnGp",
   "name": "CBIO+ CMD course: full text for review"
  },
- "last_check": "None yet. Document made on 26 December 2026.",
+ "last_check": "None yet. Document made on 26 and 27 December 2026.",
  "comments_after_seq": 0,
  "tabs": [
   {
@@ -44,210 +44,153 @@
    "text": "04-staffing",
    "name": "4 Staffing",
    "order": "b04",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/b21ab566-a20a"
-   }
+   "tab": "4c0aaed4-389e",
+   "node": "aaef2e07-8406",
+   "rev": 1
   },
   {
    "text": "05-budgeting",
    "name": "5 Budgeting",
    "order": "b05",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/44ae6fb5-b65f"
-   }
+   "tab": "0f98988c-2fa9",
+   "node": "4ccb50b4-473c",
+   "rev": 1
   },
   {
    "text": "06-community-entry",
    "name": "6 Community entry",
    "order": "b06",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/77b239a2-0c0f"
-   }
+   "tab": "c8aedd09-9622",
+   "node": "1cd3a44f-4d81",
+   "rev": 1
   },
   {
    "text": "07-mapping-and-census",
    "name": "7 Mapping and census",
    "order": "b07",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/aba41c9a-de3b"
-   }
+   "tab": "966ee97a-d298",
+   "node": "8acd08e4-c1a9",
+   "rev": 1
   },
   {
    "text": "08-baseline",
    "name": "8 Baseline",
    "order": "b08",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/685e8904-733d"
-   }
+   "tab": "a0d22101-6acc",
+   "node": "b7985890-7b64",
+   "rev": 1
   },
   {
    "text": "09-interventions-and-plan",
    "name": "9 Interventions and plan",
    "order": "b09",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/30618f23-9e86"
-   }
+   "tab": "02d17366-fe6e",
+   "node": "1ebafeeb-064b",
+   "rev": 1
   },
   {
    "text": "10-kpc-survey",
    "name": "10 KPC survey",
    "order": "b10",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/e6c1e997-ea1b"
-   }
+   "tab": "0b6fdace-5318",
+   "node": "74d24d26-18e4",
+   "rev": 1
   },
   {
    "text": "11-barrier-analysis",
    "name": "11 Barrier Analysis",
    "order": "b11",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/b6c69163-58ea"
-   }
+   "tab": "89f873ac-f843",
+   "node": "8b38b2b4-a5b6",
+   "rev": 1
   },
   {
    "text": "12-positive-deviance-inquiry",
    "name": "12 Positive Deviance Inquiry",
    "order": "b12",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "blob": "blob/6a140726-1ff6"
-   }
+   "tab": "f29450ef-944f",
+   "node": "f3c98728-4a1d",
+   "rev": 1
   },
   {
    "text": "13-events",
    "name": "13 Events",
    "order": "b13",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "d234d5dc72441edd7dae1ef114b6de2f"
-   }
+   "tab": "5745dcd8-c1c4",
+   "node": "86e53d0a-afb4",
+   "rev": 1
   },
   {
    "text": "14-home-visits",
    "name": "14 Home visits",
    "order": "b14",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "7ed3726962f145510fd053b762846255"
-   }
+   "tab": "78c49d99-ff97",
+   "node": "4bff7cab-de53",
+   "rev": 1
   },
   {
    "text": "15-care-groups",
    "name": "15 Care Groups",
    "order": "b15",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "3006c2ea7b16f3c55af522b52133ae47"
-   }
+   "tab": "9dd82c0f-fa97",
+   "node": "3261f1b8-f21a",
+   "rev": 1
   },
   {
    "text": "16-working-with-the-clinic",
    "name": "16 Working with the clinic",
    "order": "b16",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "e76faa141fd1d10f3febc21356a6bb9d"
-   }
+   "tab": "bf91b281-945f",
+   "node": "54a6c323-b49d",
+   "rev": 1
   },
   {
    "text": "17-supervision",
    "name": "17 Supervision",
    "order": "b17",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "b49c985ae53c53b581961f20b1af9d23"
-   }
+   "tab": "d0f7f2a6-8835",
+   "node": "a1fa909b-37cb",
+   "rev": 1
   },
   {
    "text": "18-data-review",
    "name": "18 Data review",
    "order": "b18",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "92a9a3575eea5282fc20b2cbf1f79fd1"
-   }
+   "tab": "25264ea2-6056",
+   "node": "2faffc1f-7d58",
+   "rev": 1
   },
   {
    "text": "19-sustainability",
    "name": "19 Sustainability",
    "order": "b19",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "ea870d0cb837acc305092abf6bfc4872"
-   }
+   "tab": "b2a5bd3b-51c0",
+   "node": "5642e54e-f1ed",
+   "rev": 1
   },
   {
    "text": "20-final-assessment",
    "name": "20 Final assessment",
    "order": "b20",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "aec3e3ca5bd7a971392697146e1a75a0"
-   }
+   "tab": "4d026e59-392e",
+   "node": "e37ff663-764a",
+   "rev": 1
   },
   {
    "text": "90-values",
    "name": "Values (optional lesson)",
    "order": "b90",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "c25ce6a9474985a17bf5ce66948738d2"
-   }
+   "tab": "bd748b6e-e639",
+   "node": "4e7b65ad-68a5",
+   "rev": 1
   },
   {
    "text": "92-glossary",
    "name": "Glossary",
    "order": "b92",
-   "tab": null,
-   "node": null,
-   "rev": null,
-   "to_import": {
-    "asset": "6a0ff54547df4214409e5505b8bbba55"
-   }
+   "tab": "e1b13491-cdab",
+   "node": "716ff8ea-a6ae",
+   "rev": 1
   }
  ]
 }
